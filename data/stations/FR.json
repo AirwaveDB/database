@@ -4877,7 +4877,7 @@
   },
   {
     "id": "awb_200891c5235ae1cf1f57",
-    "name": "Boombox radio",
+    "name": "Boombox Radio",
     "country": "FR",
     "subdivision": "Occitanie",
     "languages": [
@@ -5174,7 +5174,7 @@
   },
   {
     "id": "awb_d4bfb7345ded7206638c",
-    "name": "Cacao-Radio",
+    "name": "Cacao Radio",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -16671,8 +16671,8 @@
       "hotmix",
       "pop"
     ],
-    "homepage": "https://www.hotmixradio.com/",
-    "favicon": "https://www.hotmixradio.com/favicon.ico",
+    "homepage": "https://hotmixradio.com/",
+    "favicon": "https://cdn.hotmixradio.com/hotmix-2000s-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-18T18:14:54Z"
@@ -17866,8 +17866,8 @@
       "love-songs",
       "pop"
     ],
-    "homepage": "https://www.hotmixradio.com/",
-    "favicon": "https://www.hotmixradio.com/favicon.ico",
+    "homepage": "https://hotmixradio.com/",
+    "favicon": "https://cdn.hotmixradio.com/hotmix-love-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-18T18:14:54Z"
@@ -19521,6 +19521,25 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-27T06:42:21Z"
+  },
+  {
+    "id": "awb_64c28f3e5333bb2a580c",
+    "name": "IsraKidRadio",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr",
+      "he"
+    ],
+    "categories": [],
+    "tags": [
+      "israeli music"
+    ],
+    "homepage": "https://israkidradio.com/",
+    "favicon": "https://israkidradio.com/img/logo.israkidradio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-28T19:53:12Z"
   },
   {
     "id": "awb_663247fe9bfb98162cd8",
@@ -34465,7 +34484,7 @@
   },
   {
     "id": "awb_4242dc875d1bdd4fe48f",
-    "name": "Puissance Max La Radio",
+    "name": "Puissance Max la Radio",
     "country": "FR",
     "subdivision": "Auvergne-Rhône-Alpes",
     "languages": [
@@ -34480,8 +34499,8 @@
       "top 40",
       "top hits"
     ],
-    "homepage": "https://www.puissance-max-la-radio.fr/#apropos",
-    "favicon": "https://static.wixstatic.com/media/eea892_1334dfd05976420cba30d24bcba8af47~mv2.png/v1/fill/w_462,h_460,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Vierge.png",
+    "homepage": "https://puissance-max-la-radio.fr/",
+    "favicon": "https://www.image-heberg.fr/files/17675323612993863926.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-05T10:31:11Z"
@@ -46938,11 +46957,11 @@
     "favicon": "https://turkvox.eu/directory-assets/turkvox-radio-pwa-1200.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-23T22:11:34Z"
+    "updatedAt": "2026-11-28T22:12:10Z"
   },
   {
     "id": "awb_1cfef3b6daad55befecd",
-    "name": "Ulia.radio",
+    "name": "Ulia.Radio",
     "country": "FR",
     "subdivision": null,
     "languages": [],

@@ -2755,7 +2755,7 @@
       "soul",
       "talk"
     ],
-    "homepage": "https://www.laserinternational.co.uk/",
+    "homepage": "https://www.laserinternational.co.uk/archive-radio",
     "favicon": "https://primary.jwwb.nl/public/t/a/i/temp-dozjcpvcaeqpdalqxwlr/1000090564-ig-profile-photo-320-320-high.png?enable-io=true&width=532",
     "type": null,
     "sourceCount": 2,
@@ -17855,14 +17855,26 @@
     "name": "Krystal Radio",
     "country": "GB",
     "subdivision": "Essex",
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "dance",
+      "independent",
+      "music",
+      "pop",
+      "rock",
+      "soul"
+    ],
     "homepage": "https://krystalradio.net/",
     "favicon": null,
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-04-23T21:38:28Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-11-28T17:23:21Z"
   },
   {
     "id": "awb_8c98d56fc372ac103dd2",
@@ -23799,6 +23811,20 @@
     "updatedAt": "2026-03-19T22:20:17Z"
   },
   {
+    "id": "awb_cd1d9f91d4bccc9b67db",
+    "name": "POLYGLOT RADIO",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://polyglotradio.com/",
+    "favicon": "https://polyglotradio.com/wp-content/uploads/elementor/thumbs/2-1-qnt9jnzypsld7nqver3iinxt04y4c8ry9jczgroh24.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-28T13:33:30Z"
+  },
+  {
     "id": "awb_e879e94a2ec7ea76ea38",
     "name": "POP DAB",
     "country": "GB",
@@ -29249,13 +29275,13 @@
   },
   {
     "id": "awb_79b40fbcc2b92a7fc70b",
-    "name": "Sine FM",
+    "name": "SINE FM",
     "country": "GB",
     "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.sinefm.com/",
+    "homepage": "http://www.sinefm.com/",
     "favicon": "https://www.sinefm.com/wp-content/uploads/2019/11/sine-fm-logo-new-800.png",
     "type": null,
     "sourceCount": 2,
@@ -29327,7 +29353,7 @@
   },
   {
     "id": "awb_e39e1943fb657da33006",
-    "name": "SLE Radio One",
+    "name": "SLE RADIO ONE",
     "country": "GB",
     "subdivision": null,
     "languages": [
@@ -29354,7 +29380,7 @@
   },
   {
     "id": "awb_992620418267c5de6192",
-    "name": "SLE Radio Rave",
+    "name": "SLE RADIO RAVE",
     "country": "GB",
     "subdivision": null,
     "languages": [
@@ -33782,7 +33808,7 @@
       "uk"
     ],
     "homepage": "https://vibemusicradio.co.uk/",
-    "favicon": "https://vibemusicradio.co.uk/icon-512.png",
+    "favicon": "https://vibemusicradio.co.uk/station-logo-512.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-22T00:43:11Z"
