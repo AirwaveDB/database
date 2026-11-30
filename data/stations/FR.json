@@ -4919,6 +4919,28 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_9342e5a4421711d5fb6d",
+    "name": "BordeauxMediaFM",
+    "country": "FR",
+    "subdivision": "Nouvelle-Aquitaine",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "music",
+      "variety"
+    ],
+    "homepage": "https://bordeauxmediafm.com/",
+    "favicon": "https://media.base44.com/images/public/6ae7ab97cd12cc8ff3877dd0/236493738_FEA7D408-94A7-456C-97E2-D16F2002A294.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-11-29T20:28:22Z"
+  },
+  {
     "id": "awb_bb2fb5ff1383aa80a338",
     "name": "BPM",
     "country": "FR",
@@ -21604,6 +21626,32 @@
     "updatedAt": "2026-01-15T06:29:04Z"
   },
   {
+    "id": "awb_1a589bd9b1efdaff5581",
+    "name": "La radio du père noël",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "christmas",
+      "kids"
+    ],
+    "tags": [
+      "chansons de noël",
+      "christmas",
+      "enfants",
+      "kids",
+      "noel",
+      "noël"
+    ],
+    "homepage": "https://www.laradioduperenoel.com/",
+    "favicon": "https://static.wixstatic.com/media/42a18e_bfdea88082a84b248ae9bed2389e1e51~mv2.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-29T10:56:25Z"
+  },
+  {
     "id": "awb_7a982d642c77974cda50",
     "name": "La radio Plus",
     "country": "FR",
@@ -24303,24 +24351,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:45:39Z"
-  },
-  {
-    "id": "awb_453119288bf375423bcd",
-    "name": "Mezzo live",
-    "country": "FR",
-    "subdivision": "Paris",
-    "languages": [],
-    "categories": [
-      "classical"
-    ],
-    "tags": [
-      "classical"
-    ],
-    "homepage": "https://www.mezzo.tv/en%E2%81%A0",
-    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg-Z5Za_88MTaqP5CKCqvFlqvFs_4D0x89qsH-4Y7tDw&s=10",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-10-25T08:23:26Z"
   },
   {
     "id": "awb_370d991a95e22e378fd1",
@@ -46961,7 +46991,7 @@
   },
   {
     "id": "awb_1cfef3b6daad55befecd",
-    "name": "Ulia.Radio",
+    "name": "Ulia.radio",
     "country": "FR",
     "subdivision": null,
     "languages": [],

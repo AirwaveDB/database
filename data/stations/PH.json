@@ -1102,33 +1102,6 @@
     "updatedAt": "2026-03-24T03:33:12Z"
   },
   {
-    "id": "awb_5989de5122b255078072",
-    "name": "99.5 DZYW koolFM",
-    "country": "PH",
-    "subdivision": "Quezon City",
-    "languages": [
-      "en",
-      "tl"
-    ],
-    "categories": [
-      "news",
-      "pop",
-      "talk"
-    ],
-    "tags": [
-      "adult contemporary",
-      "news",
-      "pop",
-      "talk",
-      "top40"
-    ],
-    "homepage": "https://www.youtube.com/@smilenetworkph",
-    "favicon": "https://listen.smilemediaph.com/static/uploads/koolfm/album_art.1789441746.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-25T11:07:59Z"
-  },
-  {
     "id": "awb_61f4abfb9c90aa824b0a",
     "name": "99.5 One FM HD - DZYW",
     "country": "PH",
@@ -5447,6 +5420,33 @@
     "updatedAt": "2026-02-22T12:38:15Z"
   },
   {
+    "id": "awb_5989de5122b255078072",
+    "name": "koolFM Philippines",
+    "country": "PH",
+    "subdivision": "Quezon City",
+    "languages": [
+      "en",
+      "tl"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "adult contemporary",
+      "news",
+      "pop",
+      "talk",
+      "top40"
+    ],
+    "homepage": "https://smilemediaph.com/",
+    "favicon": "https://listen.smilemediaph.com/static/uploads/koolfm/album_art.1789441746.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-30T11:09:54Z"
+  },
+  {
     "id": "awb_50333809b17ebeaa46b9",
     "name": "KUYA HENRY PANCHO ILIGAN",
     "country": "PH",
@@ -5723,8 +5723,8 @@
     "homepage": "https://www.loveradio.com.ph/radio?station=99.5-love-radio-legazpi",
     "favicon": "https://api.loveradio.com.ph/v1/media/display?bucket=static.loveradio.com.ph&key=stations/2023/8/GUPrjc_6Tn55iX-9luNFi.webp",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-14T22:54:06Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-11-29T15:14:44Z"
   },
   {
     "id": "awb_80df9f774dfee0e62262",
@@ -6602,6 +6602,20 @@
     "updatedAt": "2026-06-05T15:38:31Z"
   },
   {
+    "id": "awb_4a72103230c76e608cc4",
+    "name": "OFW TAMBAYAN Legends FM",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.ofwtambayan-legendsradiofm.com/",
+    "favicon": "https://chatv3.ofwtambayan-legendsradiofm.com/storage/site/defaultimg_171855866620240617.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-30T06:09:09Z"
+  },
+  {
     "id": "awb_87b255d13ddd00a56476",
     "name": "OK FM 97.5 Olongapo",
     "country": "PH",
@@ -7032,6 +7046,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:06Z"
+  },
+  {
+    "id": "awb_3b752618ae20b27ed8b3",
+    "name": "Radio 143",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://tambayan.app/radio",
+    "favicon": "https://tambayan.app/static/brand/radio-143-logo.png?v=1794982907",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-30T06:27:55Z"
   },
   {
     "id": "awb_c9d74a3ecdd5ec46c89f",
@@ -9901,8 +9929,8 @@
     "homepage": "https://winradioph.net/win-stations/cebu/",
     "favicon": "https://radyoph.com/wp-content/uploads/2024/11/wincebu.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-11-29T16:26:18Z"
   },
   {
     "id": "awb_b92bee382a1c47f04dd5",
