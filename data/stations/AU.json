@@ -6592,35 +6592,6 @@
     "updatedAt": "2026-10-11T22:31:15Z"
   },
   {
-    "id": "awb_68839ee58cc16ac36ef0",
-    "name": "ABC Radio National (SA)",
-    "country": "AU",
-    "subdivision": "South Australia",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "news",
-      "public",
-      "talk"
-    ],
-    "tags": [
-      "arts",
-      "culture",
-      "education",
-      "national radio",
-      "news",
-      "news talk",
-      "public radio",
-      "talk"
-    ],
-    "homepage": "https://www.abc.net.au/listen/radionational/",
-    "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
-    "type": "public",
-    "sourceCount": 2,
-    "updatedAt": "2026-10-12T08:36:03Z"
-  },
-  {
     "id": "awb_e37d9162bcf397ae1645",
     "name": "ABC Radio National (TAS)",
     "country": "AU",
@@ -6780,6 +6751,35 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-01-15T08:29:20Z"
+  },
+  {
+    "id": "awb_68839ee58cc16ac36ef0",
+    "name": "ABC Radio National SA",
+    "country": "AU",
+    "subdivision": "South Australia",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "arts",
+      "culture",
+      "education",
+      "national radio",
+      "news",
+      "news talk",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://www.abc.net.au/listen/radionational",
+    "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
+    "type": "public",
+    "sourceCount": 2,
+    "updatedAt": "2026-10-12T08:36:03Z"
   },
   {
     "id": "awb_3fead8a25b9939df74e3",
@@ -20321,7 +20321,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://kooriradio.com/",
+    "homepage": "https://www.kooriradio.com/",
     "favicon": "https://www.kooriradio.com/wp-content/uploads/2024/09/cropped-Koori_Radio_logo-192x192.png",
     "type": null,
     "sourceCount": 2,
@@ -21198,6 +21198,20 @@
     "updatedAt": "2026-02-02T08:37:38Z"
   },
   {
+    "id": "awb_299c3183e03b20e0b6ee",
+    "name": "LISTNR - Christmas Classics",
+    "country": "AU",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://play.listnr.com/station/christmas-classics",
+    "favicon": "https://images.ctfassets.net/yxg7lydfj6tc/3zk3dCWsmg0DDmJv7DEj66/5b0f21d4e7234492223c62970acea132/LiSTNR-Square-Tile_3000x3000_CHRISTMAS_CLASSICS.jpg?w=1600&h=320&fm=webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T19:16:56Z"
+  },
+  {
     "id": "awb_f4fab41a01c39da40503",
     "name": "LiSTNR - Club Classics (HLS)",
     "country": "AU",
@@ -21335,6 +21349,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-31T23:23:10Z"
+  },
+  {
+    "id": "awb_789f1403483010eec578",
+    "name": "LISTNR - Dad Rock",
+    "country": "AU",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://play.listnr.com/station/dad-rock",
+    "favicon": "https://images.ctfassets.net/yxg7lydfj6tc/4rPiBNtxw0q7RRWvXQp0OT/23a6623e0a2603892dbea83fd914246f/social-3000x3000-dad-rock.jpg?w=640&h=320&fm=webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T19:05:23Z"
   },
   {
     "id": "awb_fb56dcd704d8133355a0",
@@ -22811,6 +22839,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-02-02T03:43:03Z"
+  },
+  {
+    "id": "awb_46620264b233972665b0",
+    "name": "LISTNR - Santa Radio",
+    "country": "AU",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://play.listnr.com/station/santa-radio",
+    "favicon": "https://images.ctfassets.net/yxg7lydfj6tc/9cc326a0-8825-4a5a-b685-91e423e43205/0f1944c8fd7e8010014c6bb1598eb132/listnr-santaradio-app-square-3000x3000.jpg?w=1600&h=320&fm=webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T19:11:33Z"
   },
   {
     "id": "awb_eb9996716041c24a57fa",
@@ -30686,6 +30728,31 @@
     "updatedAt": "2026-01-15T05:25:41Z"
   },
   {
+    "id": "awb_0980bc341adf7a3a2116",
+    "name": "Totally Radio - Christmas",
+    "country": "AU",
+    "subdivision": "New South Wales",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "christmas",
+      "pop"
+    ],
+    "tags": [
+      "christmas",
+      "hits",
+      "holiday",
+      "pop",
+      "xmas"
+    ],
+    "homepage": "https://totallyradio.com.au/",
+    "favicon": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6965f4585024100db7206a50/c8ffa91d4_TotallylogoHORZwhite1066x248.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-11-21T23:36:46Z"
+  },
+  {
     "id": "awb_3e82a5295a0004d788e4",
     "name": "Totally Radio - Classical",
     "country": "AU",
@@ -30961,31 +31028,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T06:35:43Z"
-  },
-  {
-    "id": "awb_0980bc341adf7a3a2116",
-    "name": "Totally Radio Christmas)",
-    "country": "AU",
-    "subdivision": "New South Wales",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "christmas",
-      "pop"
-    ],
-    "tags": [
-      "christmas",
-      "hits",
-      "holiday",
-      "pop",
-      "xmas"
-    ],
-    "homepage": "https://totallyradio.com.au/XMAS/",
-    "favicon": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6965f4585024100db7206a50/c8ffa91d4_TotallylogoHORZwhite1066x248.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-11-21T23:36:46Z"
   },
   {
     "id": "awb_f5560561951440ba1c8d",
