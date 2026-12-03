@@ -18,26 +18,6 @@
     "updatedAt": "2026-01-15T07:55:30Z"
   },
   {
-    "id": "awb_70af312343df8a089d3b",
-    "name": "Islom.uz",
-    "country": "UZ",
-    "subdivision": null,
-    "languages": [
-      "uz"
-    ],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "islamic"
-    ],
-    "homepage": "https://islom.uz/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:36:25Z"
-  },
-  {
     "id": "awb_3fe22e97ed2dce31f2f1",
     "name": "Mars FM Uzbekistan",
     "country": "UZ",
@@ -172,6 +152,48 @@
     "updatedAt": "2026-11-26T21:41:23Z"
   },
   {
+    "id": "awb_fe78ae8d7a10835af3ec",
+    "name": "Sezam FM",
+    "country": "UZ",
+    "subdivision": "Uzbekistan",
+    "languages": [
+      "ru",
+      "uz"
+    ],
+    "categories": [],
+    "tags": [
+      "rest-asia",
+      "uz",
+      "uzbekistan"
+    ],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Sezam+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T06:46:12Z"
+  },
+  {
+    "id": "awb_fe8a2d8b9c4bc07c9aa2",
+    "name": "Temp FM",
+    "country": "UZ",
+    "subdivision": "Uzbekistan",
+    "languages": [
+      "ru",
+      "uz"
+    ],
+    "categories": [],
+    "tags": [
+      "rest-asia",
+      "uz",
+      "uzbekistan"
+    ],
+    "homepage": "https://tempradio-live.uz/",
+    "favicon": "https://ui-avatars.com/api/?name=Temp+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T06:46:08Z"
+  },
+  {
     "id": "awb_57f7e4e9c6c89475a63c",
     "name": "The Holy Quran by Sheikh Mahmoud Al-Husari",
     "country": "UZ",
@@ -186,22 +208,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-23"
-  },
-  {
-    "id": "awb_1bdceccfeaa7ba53b740",
-    "name": "Truck FM",
-    "country": "UZ",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "music"
-    ],
-    "homepage": "https://fm.truckfm.uz:8000/64",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-09-02T09:12:12Z"
   },
   {
     "id": "awb_9852b8e5ea68e61df3b0",

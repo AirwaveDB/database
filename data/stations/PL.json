@@ -757,7 +757,7 @@
     "favicon": "http://stream.radiobest.eu:8000/logo.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-27T05:58:58Z"
+    "updatedAt": "2026-12-02T07:12:34Z"
   },
   {
     "id": "awb_16a33c59720939783c39",
@@ -779,7 +779,7 @@
     "favicon": "http://stream.radiobest.eu:8000/logo.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-27T06:48:00Z"
+    "updatedAt": "2026-12-02T10:05:26Z"
   },
   {
     "id": "awb_d013b3c05f20f2b85511",
@@ -801,7 +801,7 @@
     "favicon": "http://stream.radiobest.eu:8000/logo.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-27T01:17:54Z"
+    "updatedAt": "2026-12-02T04:47:18Z"
   },
   {
     "id": "awb_fe441815feb3d96d49cf",
@@ -823,7 +823,7 @@
     "favicon": "http://stream.radiobest.eu:8000/logo.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-27T03:49:42Z"
+    "updatedAt": "2026-12-02T04:49:17Z"
   },
   {
     "id": "awb_7461af3c7d18ae68c257",
@@ -1175,13 +1175,12 @@
     ],
     "tags": [
       "ambient",
-      "electronic",
-      "psybient"
+      "electronic"
     ],
     "homepage": "https://pc.costa-server.info.pl:11020/public/costas_ambient_radio",
-    "favicon": "https://pc.costa-server.info.pl:11020/static/uploads/costas_ambient_radio/album_art.1745752871.jpg",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -1977,6 +1976,27 @@
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-10-23T21:54:25Z"
+  },
+  {
+    "id": "awb_fa8d07ad78f8b9fcfbdb",
+    "name": "Eska Rock - Teraz Polski Rock",
+    "country": "PL",
+    "subdivision": null,
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "polish rock",
+      "rock"
+    ],
+    "homepage": "https://player.eskarock.pl/",
+    "favicon": "https://static.mytuner.mobi/media/tvos_radios/562/eska-rock-teraz-polski-rock.23ce19b5.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T14:31:22Z"
   },
   {
     "id": "awb_c029a523a3b97b936b41",
@@ -5091,7 +5111,7 @@
     "homepage": "https://moje.polskieradio.pl/Default.aspx?all=1",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -5111,30 +5131,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T23:48:52Z"
-  },
-  {
-    "id": "awb_2342a75a0f89cd7d4794",
-    "name": "Pro-Radio",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [
-      "pl"
-    ],
-    "categories": [
-      "rock"
-    ],
-    "tags": [
-      "alternative rock",
-      "art rock",
-      "post-rock",
-      "progressive rock",
-      "rock"
-    ],
-    "homepage": "http://www.proradio.pl/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:08:30Z"
   },
   {
     "id": "awb_fb58f828aa9ebd6930f5",
@@ -5343,20 +5339,6 @@
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_18835ab1769a4ba10800",
-    "name": "Radio 40plus Forty Plus",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radio40plus.pl/",
-    "favicon": "https://radio40plus.pl/wp-content/uploads/2023/04/Logo-RFZielone230x230small.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
     "id": "awb_cee5f55ff197ce4417e1",
@@ -6063,22 +6045,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_bf40d517ab0a0bf8c285",
-    "name": "Radio Centrum Rzeszow",
-    "country": "PL",
-    "subdivision": "Rzeszow",
-    "languages": [
-      "pl"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://radiocentrum.pl/",
-    "favicon": "http://radiocentrum.pl/wp-content/uploads/2015/08/cropped-ico1-192x192.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:29:03Z"
   },
   {
     "id": "awb_483bdc2e1369efa036f4",
@@ -7307,26 +7273,6 @@
     "updatedAt": "2026-01-15T05:31:15Z"
   },
   {
-    "id": "awb_2e83ad2f3d4f2594921d",
-    "name": "Radio Fama Zyrardow",
-    "country": "PL",
-    "subdivision": "Warsaw",
-    "languages": [
-      "pl"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "pop"
-    ],
-    "homepage": "http://www.radiofama.com.pl/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:47:10Z"
-  },
-  {
     "id": "awb_2219d93d97e5d0aaf361",
     "name": "Radio Famka",
     "country": "PL",
@@ -7887,7 +7833,7 @@
     "favicon": "https://plyty.radiohit.net.pl/wp-content/uploads/2026/11/logo-radio-hit-512x512px.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-26T22:26:20Z"
+    "updatedAt": "2026-12-01T22:29:28Z"
   },
   {
     "id": "awb_6fef9f62209c030878f0",
@@ -8308,27 +8254,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-01T12:17:04Z"
-  },
-  {
-    "id": "awb_b9f0e867f2b0bb6b62d6",
-    "name": "Radio KECh Nowogard",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [
-      "pl"
-    ],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "christian",
-      "christian music"
-    ],
-    "homepage": "https://sites.google.com/view/kech-nowogard/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:58:24Z"
   },
   {
     "id": "awb_e371e795435f4ce1df7c",
@@ -9893,7 +9818,7 @@
     "homepage": "https://radioosjakow.pl/",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -11452,7 +11377,7 @@
     "favicon": "https://stream.radiosar.pl/logo.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-27T01:28:40Z"
+    "updatedAt": "2026-12-02T01:35:12Z"
   },
   {
     "id": "awb_8905c570441dc64baced",
@@ -12051,20 +11976,6 @@
     "updatedAt": "2026-11-05T16:57:21Z"
   },
   {
-    "id": "awb_1761bb0023f1b774e4e4",
-    "name": "Radio Swinoujscie",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radioswinoujscie.pl/",
-    "favicon": "https://radioswinoujscie.pl/wp-content/uploads/2023/12/cropped-logo_rs-180x180.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
-  },
-  {
     "id": "awb_4d8a979e3357c127e9bb",
     "name": "Radio Synteza",
     "country": "PL",
@@ -12302,6 +12213,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-31T16:45:59Z"
+  },
+  {
+    "id": "awb_9ee2575012ebb399413b",
+    "name": "Radio Tysol",
+    "country": "PL",
+    "subdivision": "Pomorskie",
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "dance",
+      "eclectic",
+      "music",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://tysol.pl/radio-tysol",
+    "favicon": "https://i.ibb.co/Myz8DCbP/LOGO-Radio-Tysol.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T00:08:51Z"
   },
   {
     "id": "awb_935747743b12808e5c49",
@@ -13263,27 +13199,6 @@
     "updatedAt": "2026-12-01T12:19:48Z"
   },
   {
-    "id": "awb_a7dc471d80732f9333f0",
-    "name": "Radio40plus",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "fortyradio",
-      "muzyka dla kazdego",
-      "polskie radio",
-      "radio 40 plus",
-      "radio muzyka",
-      "radio40plus"
-    ],
-    "homepage": "https://radio40plus.pl/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:10Z"
-  },
-  {
     "id": "awb_d1d5c101745b36917ee9",
     "name": "Radio7 Mława",
     "country": "PL",
@@ -13617,40 +13532,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:53:11Z"
-  },
-  {
-    "id": "awb_1da2673cfe0d6261d080",
-    "name": "RadioRadio",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [
-      "pl"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://radioradio.fm/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:57:08Z"
-  },
-  {
-    "id": "awb_8dbf2c49a8455171eede",
-    "name": "RadioRadio.FM",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "talk"
-    ],
-    "tags": [
-      "talk & speech"
-    ],
-    "homepage": "https://radioradio.fm/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
     "id": "awb_0e48b804272e8e70f394",
@@ -16323,34 +16204,6 @@
     "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
-    "id": "awb_b69a4450a43b2312286c",
-    "name": "RMI Euro Disco",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [
-      "en",
-      "it"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "classic italian pop",
-      "euro disco",
-      "eurobeat",
-      "eurodance",
-      "europop",
-      "italian",
-      "italian pop",
-      "italo disco"
-    ],
-    "homepage": "https://radiomaxitalo.com/radiochannel/euro-disco/",
-    "favicon": "https://radiomaxitalo.com/wp-content/uploads/2022/11/RMI-Disco.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-04-11T09:36:59Z"
-  },
-  {
     "id": "awb_1188cdcc4768aa9caf7e",
     "name": "Rock Radio",
     "country": "PL",
@@ -16577,7 +16430,7 @@
     "favicon": "http://bcast.vigormultimedia.com:7000/sjcompl_192_192_nie_kasowac.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-27T10:00:23Z"
+    "updatedAt": "2026-12-02T15:30:54Z"
   },
   {
     "id": "awb_6a8307b78259863d8db5",
@@ -16599,7 +16452,7 @@
     "favicon": "http://bcast.vigormultimedia.com:7000/sjcompl_192_192_nie_kasowac.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-27T02:58:49Z"
+    "updatedAt": "2026-12-02T04:11:21Z"
   },
   {
     "id": "awb_a97c92681ac9281b8fbe",
@@ -16620,7 +16473,7 @@
     "favicon": "http://bcast.vigormultimedia.com:7000/sjcompl_192_192_nie_kasowac.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-27T01:42:34Z"
+    "updatedAt": "2026-12-02T01:55:21Z"
   },
   {
     "id": "awb_d4e9b951cc81c034ecc8",
@@ -17237,38 +17090,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_de786b1cede516c9ffeb",
-    "name": "Trójka",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "classical"
-    ],
-    "tags": [
-      "classical"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
-  },
-  {
-    "id": "awb_c0c07eb5f3ae1e6c50d4",
-    "name": "Trójka 3 i 3",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://trojka.polskieradio.pl/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-10-04T16:51:01Z"
   },
   {
     "id": "awb_b240d1030bc0db11851e",

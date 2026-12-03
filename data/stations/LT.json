@@ -492,6 +492,30 @@
     "updatedAt": "2026-10-15T23:32:10Z"
   },
   {
+    "id": "awb_3c71eb4a2348410f3708",
+    "name": "Liuteronų radijas",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "choral",
+      "christian",
+      "christian hymns",
+      "church music",
+      "lutheran"
+    ],
+    "homepage": "https://radijas.liuteronai.lt/public/liuteronu_radijas",
+    "favicon": "https://radijas.liuteronai.lt/static/uploads/browser_icon/original.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T22:46:54Z"
+  },
+  {
     "id": "awb_d4a6447c29660ee5ed94",
     "name": "LRT Klasika",
     "country": "LT",
@@ -546,20 +570,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-23"
-  },
-  {
-    "id": "awb_c95efb670016f710a5e0",
-    "name": "m-1",
-    "country": "LT",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://m-1.lt/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
     "id": "awb_ac7409604f0249f91c59",
@@ -727,6 +737,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T23:42:15Z"
+  },
+  {
+    "id": "awb_e898c68044912686cfe3",
+    "name": "Mega fm",
+    "country": "LT",
+    "subdivision": "Tauragė",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://megafm.lt/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T19:28:29Z"
   },
   {
     "id": "awb_3953764be7533b8aac08",
@@ -1203,7 +1231,7 @@
     "id": "awb_f0418ec6f2a427f541db",
     "name": "Radijo Stotis Kelyje",
     "country": "LT",
-    "subdivision": "Vilnius",
+    "subdivision": "Kaunas",
     "languages": [
       "lt"
     ],
@@ -1643,22 +1671,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-23"
-  },
-  {
-    "id": "awb_c5b872129e656ccc1632",
-    "name": "Revo Banga Rock",
-    "country": "LT",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "clear"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-09-15T00:34:29Z"
   },
   {
     "id": "awb_6cf1736837e4dd9ca3aa",

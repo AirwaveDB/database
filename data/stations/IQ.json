@@ -116,15 +116,11 @@
     "subdivision": null,
     "languages": [],
     "categories": [],
-    "tags": [
-      "arabic",
-      "iraq",
-      "kirkuk"
-    ],
+    "tags": [],
     "homepage": "https://www.alrasheedfm.com/",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-23"
   },
   {
@@ -211,6 +207,27 @@
     "updatedAt": "2026-01-14T22:54:45Z"
   },
   {
+    "id": "awb_2bf90451fbc7edbec781",
+    "name": "Babylon FM",
+    "country": "IQ",
+    "subdivision": "Iraq",
+    "languages": [
+      "ar",
+      "ku"
+    ],
+    "categories": [],
+    "tags": [
+      "iq",
+      "iraq",
+      "middle-east"
+    ],
+    "homepage": "https://eu7.fastcast4u.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T05:11:19Z"
+  },
+  {
     "id": "awb_1f454cb72491b907946c",
     "name": "Darusalam Radio",
     "country": "IQ",
@@ -270,6 +287,27 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_26f7201a93f24ce70a65",
+    "name": "Hawa Dijlah Radio",
+    "country": "IQ",
+    "subdivision": "Iraq",
+    "languages": [
+      "ar",
+      "ku"
+    ],
+    "categories": [],
+    "tags": [
+      "iq",
+      "iraq",
+      "middle-east"
+    ],
+    "homepage": "https://radioking.com/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T05:11:20Z"
+  },
+  {
     "id": "awb_b3f72f781ea4b0dd9a36",
     "name": "kanal 8",
     "country": "IQ",
@@ -300,6 +338,90 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_c1a62ce0ab3979c368ad",
+    "name": "Kurdistan24",
+    "country": "IQ",
+    "subdivision": "Iraq",
+    "languages": [
+      "ar",
+      "ku"
+    ],
+    "categories": [],
+    "tags": [
+      "iq",
+      "iraq",
+      "middle-east"
+    ],
+    "homepage": "https://radiomast.io/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiomast.io&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T05:11:19Z"
+  },
+  {
+    "id": "awb_a590aa827c6c90214b70",
+    "name": "M Radio 105.5 FM",
+    "country": "IQ",
+    "subdivision": "Iraq",
+    "languages": [
+      "ar",
+      "ku"
+    ],
+    "categories": [],
+    "tags": [
+      "iq",
+      "iraq",
+      "middle-east"
+    ],
+    "homepage": "https://usa13.fastcast4u.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T05:11:16Z"
+  },
+  {
+    "id": "awb_8504974d52ffef9a1fb5",
+    "name": "New Life Radio",
+    "country": "IQ",
+    "subdivision": "Iraq",
+    "languages": [
+      "ar",
+      "ku"
+    ],
+    "categories": [],
+    "tags": [
+      "iq",
+      "iraq",
+      "middle-east"
+    ],
+    "homepage": "https://s2.radio.co/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T05:11:36Z"
+  },
+  {
+    "id": "awb_abd470239ab9602d6809",
+    "name": "Parzink",
+    "country": "IQ",
+    "subdivision": "Iraq",
+    "languages": [
+      "ar",
+      "ku"
+    ],
+    "categories": [],
+    "tags": [
+      "iq",
+      "iraq",
+      "middle-east"
+    ],
+    "homepage": "https://a1.asurahosting.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T05:11:35Z"
   },
   {
     "id": "awb_d77b1c16adce00f87baf",

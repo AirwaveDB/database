@@ -22,7 +22,7 @@
     "favicon": "https://assets.laut.fm/51443b263d4b82dd4e7c24b811b8ddd7?t=_640x640",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-27T08:10:49Z"
+    "updatedAt": "2026-12-02T15:45:46Z"
   },
   {
     "id": "awb_c58e1bbc6161bda1a5a1",
@@ -373,14 +373,13 @@
       "latin"
     ],
     "tags": [
-      "latino",
       "music",
       "salsa"
     ],
     "homepage": "https://www.100porcientosalsa.com/",
-    "favicon": "https://www.100porcientosalsa.com/wp-content/uploads/2024/08/LOGOBALANCE.png",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -1196,8 +1195,8 @@
       "rock",
       "toxic"
     ],
-    "homepage": "https://alexwolfradio.com/?from=radio_browser",
-    "favicon": "https://alexwolfradio.com/assets/radio-logo.jpg",
+    "homepage": "https://alexwolfradio.com/",
+    "favicon": "https://dabplus.live/logo/3487909e60c040fd8cc4534dd3f7f44a.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-14T23:05:03Z"
@@ -1647,7 +1646,7 @@
       "local",
       "spain"
     ],
-    "homepage": "https://www.aragonplay.es/radios/aragon-radio-teruel",
+    "homepage": "https://www.aragonplay.es/radios/aragon-radio",
     "favicon": "https://graph.facebook.com/aragonradio/picture?width=200&height=200",
     "type": null,
     "sourceCount": 3,
@@ -1814,6 +1813,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-10T08:15:33Z"
+  },
+  {
+    "id": "awb_7bbe2600893cb0f90882",
+    "name": "AuroraFM",
+    "country": "ES",
+    "subdivision": "Madrid",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "dance",
+      "pop",
+      "rock",
+      "top hits"
+    ],
+    "homepage": "https://aurorafm.es/",
+    "favicon": "https://aurorafm.es/images/icons/favicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T22:58:02Z"
   },
   {
     "id": "awb_b96b4c6bf72e328fb74f",
@@ -3330,25 +3354,21 @@
     "id": "awb_3a6d55fc2fa2d7f18fb7",
     "name": "Cadena Ser + Granada",
     "country": "ES",
-    "subdivision": "Andalucía",
-    "languages": [
-      "es"
-    ],
+    "subdivision": null,
+    "languages": [],
     "categories": [
       "news",
       "sports"
     ],
     "tags": [
-      "culture",
       "debates y deportes",
-      "news",
       "noticias"
     ],
     "homepage": "https://cadenaser.com/",
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240620_210054883.jpg?alt=media&token=175e5ab8-cd0d-47e3-a6cb-6bf5bf6edec2",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-03-30T10:40:17Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
     "id": "awb_6a90c23e44784fef0ec0",
@@ -7666,20 +7686,6 @@
     "updatedAt": "2026-10-24T10:17:46Z"
   },
   {
-    "id": "awb_42eaaddc3963ead5c464",
-    "name": "Costa Calida International Radio",
-    "country": "ES",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://costacalidaradio.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:10Z"
-  },
-  {
     "id": "awb_28f1361b9f80b7683fcb",
     "name": "COSTA DEL MAR",
     "country": "ES",
@@ -9172,27 +9178,6 @@
     "updatedAt": "2026-01-15T05:51:16Z"
   },
   {
-    "id": "awb_f628e6f74fdef4aab56d",
-    "name": "EMISORA DIOCESANA Radios Tamaraceite",
-    "country": "ES",
-    "subdivision": "Islas Canarias",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "music",
-      "religious"
-    ],
-    "homepage": "https://diocesanadecanarias.com/",
-    "favicon": "https://ik.imagekit.io/7ftrkrun31/enacast/logos/2025/04/11/dioce_pkaFAbL.png?tr=w-256,h-None,fo-auto",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-16T20:23:55Z"
-  },
-  {
     "id": "awb_6e0cc615e99029a093fb",
     "name": "Emoción Radio",
     "country": "ES",
@@ -10245,6 +10230,57 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T07:58:24Z"
+  },
+  {
+    "id": "awb_e32df386f9b42b14b10c",
+    "name": "eXtra FM Cádiz 93.8",
+    "country": "ES",
+    "subdivision": "Andalucía",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "cadiz",
+      "extra fm",
+      "hits",
+      "pop",
+      "radioformula",
+      "top 40"
+    ],
+    "homepage": "https://www.extrapublicaciones.com/provinciadecadiz/",
+    "favicon": "https://www.extrapublicaciones.com/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T07:15:18Z"
+  },
+  {
+    "id": "awb_36e9d9ae985565193f03",
+    "name": "eXtra FM Ciudad Real 96.6",
+    "country": "ES",
+    "subdivision": "Castilla-La Mancha",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ciudad real",
+      "extra fm",
+      "hits",
+      "pop",
+      "radioformula",
+      "top 40",
+      "valdepenas"
+    ],
+    "homepage": "https://www.extrapublicaciones.com/provinciadeciudadreal/",
+    "favicon": "https://www.extrapublicaciones.com/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T07:15:19Z"
   },
   {
     "id": "awb_460b1e599c0e4d8ecf7c",
@@ -11515,27 +11551,6 @@
     "updatedAt": "2026-08-24"
   },
   {
-    "id": "awb_aa7624a1e96d5b553ea7",
-    "name": "Hit radio",
-    "country": "ES",
-    "subdivision": "Huesca",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "musica popular",
-      "noticias"
-    ],
-    "homepage": "http://www.hitradiofm.es/index.html",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:40:05Z"
-  },
-  {
     "id": "awb_33c27666cec3ae767e7d",
     "name": "Hit Radio FM Huesca 107.1",
     "country": "ES",
@@ -11550,7 +11565,7 @@
       "spain"
     ],
     "homepage": "http://www.hitradiofm.es/",
-    "favicon": "https://graph.facebook.com/hitpirineos/picture?width=200&height=200",
+    "favicon": "https://graph.facebook.com/hit.huesca/picture?width=200&height=200",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-01T09:27:17Z"
@@ -11904,7 +11919,7 @@
     "favicon": "https://www.urbanrevolution.es/wp-content/uploads/2022/10/urban-positivo-cuadrado-512x512-1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-27T04:04:36Z"
+    "updatedAt": "2026-12-02T04:32:02Z"
   },
   {
     "id": "awb_1a0d5615e13b0cbd99ad",
@@ -12010,22 +12025,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T03:25:25Z"
-  },
-  {
-    "id": "awb_14a8261d3cee4c883810",
-    "name": "IBI RADIO by Xopo",
-    "country": "ES",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "international"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
     "id": "awb_87c4b33da0579ba085b8",
@@ -15185,22 +15184,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:58:35Z"
-  },
-  {
-    "id": "awb_107036ddc748fe31d338",
-    "name": "LOS 40 Lanzarote",
-    "country": "ES",
-    "subdivision": "Lanzarote",
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.los40.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-20T11:36:06Z"
   },
   {
     "id": "awb_7a1812d2e14daaa93487",
@@ -19574,24 +19557,6 @@
     "updatedAt": "2026-12-01T09:39:56Z"
   },
   {
-    "id": "awb_3cd1f347ecd0a5919a7d",
-    "name": "Onda Tenerife",
-    "country": "ES",
-    "subdivision": "Tenerife",
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [
-      "smooth"
-    ],
-    "homepage": "https://www.radio-espana.es/onda-tenerife",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-20T20:15:22Z"
-  },
-  {
     "id": "awb_20e85ecdc278f0a8caa4",
     "name": "Onda Torrente Radio",
     "country": "ES",
@@ -20710,7 +20675,7 @@
     "favicon": "https://punkirratia.net/punkirratia.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-27T05:39:26Z"
+    "updatedAt": "2026-12-02T05:43:51Z"
   },
   {
     "id": "awb_2d748205b8cd10558fa7",
@@ -21896,20 +21861,6 @@
     "updatedAt": "2026-01-15T05:42:32Z"
   },
   {
-    "id": "awb_cecebdf35b97ec0f29fb",
-    "name": "Radio Begur",
-    "country": "ES",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.radiobegur.cat/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-07-09T18:48:33Z"
-  },
-  {
     "id": "awb_953ecebe9d64874d2172",
     "name": "Radio Bluesflac",
     "country": "ES",
@@ -21954,22 +21905,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-04-05T06:24:21Z"
-  },
-  {
-    "id": "awb_10e323a41ea6a2fe486f",
-    "name": "Radio Bolero (Alcoy 97.7 FM)",
-    "country": "ES",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.radiobolero.es/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:46:57Z"
   },
   {
     "id": "awb_4fe74edefde5ed076d8f",
@@ -23524,24 +23459,6 @@
     "updatedAt": "2026-01-15T06:09:01Z"
   },
   {
-    "id": "awb_072e6b9da0ba116cd41e",
-    "name": "Radio Guardo",
-    "country": "ES",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "pop"
-    ],
-    "homepage": "https://radioguardoamgu.org/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
-  },
-  {
     "id": "awb_ec557f8a6e6d7616d15e",
     "name": "Radio Guateque FM",
     "country": "ES",
@@ -24854,7 +24771,7 @@
     "id": "awb_07b14453a759a00034ba",
     "name": "Radio MARCA, escucha la radio que hace afición",
     "country": "ES",
-    "subdivision": "Galicia",
+    "subdivision": "Comunidad Valenciana",
     "languages": [
       "es",
       "eu",
@@ -24870,7 +24787,7 @@
       "spain"
     ],
     "homepage": "https://www.marca.com/radio.html",
-    "favicon": "https://pbs.twimg.com/profile_images/2016095581370765312/RnTun6kd_200x200.jpg",
+    "favicon": "https://pbs.twimg.com/profile_images/1762418471361482752/einJVrWq_200x200.jpg",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-01T09:51:56Z"
@@ -25848,24 +25765,6 @@
     "updatedAt": "2026-03-11T20:30:04Z"
   },
   {
-    "id": "awb_b64a7d9fd1181e84e5df",
-    "name": "Ràdio Pego 107.8",
-    "country": "ES",
-    "subdivision": "País Valencià",
-    "languages": [
-      "ca"
-    ],
-    "categories": [],
-    "tags": [
-      "pego"
-    ],
-    "homepage": "http://www.radiopego.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:23:17Z"
-  },
-  {
     "id": "awb_110b7cdd120ffdbfffe5",
     "name": "Radio Picariña",
     "country": "ES",
@@ -26442,24 +26341,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
-  },
-  {
-    "id": "awb_5494760afbc2c32bb469",
-    "name": "Ràdio Riba-roja",
-    "country": "ES",
-    "subdivision": "País Valencià",
-    "languages": [
-      "ca"
-    ],
-    "categories": [],
-    "tags": [
-      "riba-roja de túria"
-    ],
-    "homepage": "http://www.radioriba-roja.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:05:57Z"
   },
   {
     "id": "awb_c20c6abe571265344527",
@@ -27440,6 +27321,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-10T11:39:49Z"
+  },
+  {
+    "id": "awb_ec349129d9123d0afda0",
+    "name": "Radio Top 21 Gran Canaria",
+    "country": "ES",
+    "subdivision": "Canarias",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "latina"
+    ],
+    "homepage": "https://radiotop21.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-01T19:26:34Z"
   },
   {
     "id": "awb_29498077e44fafe1adce",
@@ -32700,30 +32599,6 @@
     "updatedAt": "2026-12-01T10:10:38Z"
   },
   {
-    "id": "awb_4de667449ad2e867fbc9",
-    "name": "Star People",
-    "country": "ES",
-    "subdivision": "Madrid",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "jazz"
-    ],
-    "tags": [
-      "acid jazz",
-      "funky",
-      "jazzy",
-      "rnb",
-      "soul"
-    ],
-    "homepage": "https://x.com/starpeopleradio",
-    "favicon": "https://cdn-radiotime-logos.tunein.com/s287505g.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:52:28Z"
-  },
-  {
     "id": "awb_0ba365e1997704209ff7",
     "name": "staronlineradio",
     "country": "ES",
@@ -33429,7 +33304,7 @@
     "favicon": "https://www.urbanrevolution.es/wp-content/uploads/2022/10/urban-positivo-cuadrado-512x512-1.png",
     "type": null,
     "sourceCount": 4,
-    "updatedAt": "2026-11-27T08:33:24Z"
+    "updatedAt": "2026-12-02T09:32:54Z"
   },
   {
     "id": "awb_60668b862f76c8a40ef9",
@@ -33641,20 +33516,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T01:17:31Z"
-  },
-  {
-    "id": "awb_d81dedcd5d2c3a4ace08",
-    "name": "Vinilo FM Bizkaia",
-    "country": "ES",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://vinilofm.es/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:09Z"
   },
   {
     "id": "awb_50c8812dd45c6edc7770",
@@ -33951,6 +33812,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-01T10:12:32Z"
+  },
+  {
+    "id": "awb_441880ac5a948d002f6b",
+    "name": "Xtreming Radio",
+    "country": "ES",
+    "subdivision": "Castilla y León",
+    "languages": [],
+    "categories": [
+      "electronic",
+      "rock"
+    ],
+    "tags": [
+      "dance",
+      "dj mix",
+      "house",
+      "misc",
+      "rock"
+    ],
+    "homepage": "https://xtremingradio.com/",
+    "favicon": "https://xtremingradio.com/storage/2025/05/4AA0.tmp_.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-02T11:29:04Z"
   },
   {
     "id": "awb_9b5a9fbd6587b6a1a5cc",
