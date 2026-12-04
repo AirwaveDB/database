@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-04T01:25:54.793Z",
+  "generatedAt": "2026-12-04T03:13:21.744Z",
   "schemaVersion": 1,
-  "stationCount": 65735,
-  "sourceRecordCount": 74655,
+  "stationCount": 65741,
+  "sourceRecordCount": 74661,
   "redirectCount": 67,
   "sources": {
-    "radio-browser": 66950,
+    "radio-browser": 66958,
     "verified-radio-streams": 7707
   },
   "quality": {
-    "withHomepage": 56733,
+    "withHomepage": 56735,
     "withFavicon": 42758,
-    "withLanguage": 46934,
-    "withCategory": 26634,
+    "withLanguage": 46935,
+    "withCategory": 26635,
     "unknownCountry": 1019,
     "withType": 2454,
     "normalizedLanguageValues": 547
@@ -228,7 +228,7 @@
     },
     {
       "code": "DE",
-      "stationCount": 6019
+      "stationCount": 6023
     },
     {
       "code": "DJ",
@@ -600,7 +600,7 @@
     },
     {
       "code": "MX",
-      "stationCount": 1980
+      "stationCount": 1981
     },
     {
       "code": "MY",
@@ -880,7 +880,7 @@
     },
     {
       "code": "US",
-      "stationCount": 11825
+      "stationCount": 11826
     },
     {
       "code": "UY",
