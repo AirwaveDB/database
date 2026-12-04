@@ -1195,8 +1195,8 @@
       "rock",
       "toxic"
     ],
-    "homepage": "https://alexwolfradio.com/",
-    "favicon": "https://dabplus.live/logo/3487909e60c040fd8cc4534dd3f7f44a.png",
+    "homepage": "https://alexwolfradio.com/?from=radio_browser",
+    "favicon": "https://alexwolfradio.com/assets/radio-logo.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-14T23:05:03Z"
@@ -7477,15 +7477,23 @@
     "country": "ES",
     "subdivision": "Comunidad Valenciana",
     "languages": [
+      "ca",
       "es"
     ],
-    "categories": [],
-    "tags": [],
+    "categories": [
+      "news",
+      "sports",
+      "talk"
+    ],
+    "tags": [
+      "news and talk",
+      "sports"
+    ],
     "homepage": "https://www.cope.es/emisoras/comunidad-valenciana/valencia-provincia/valencia",
-    "favicon": null,
+    "favicon": "https://cope.es/",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-09T21:54:51Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-03T20:56:35Z"
   },
   {
     "id": "awb_1aeec36953bec907ebcf",
@@ -16341,6 +16349,37 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_2a302138f2763ba62654",
+    "name": "MIXIA FM España",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin",
+      "news",
+      "oldies",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "90s",
+      "dance",
+      "hits",
+      "latin",
+      "news",
+      "pop",
+      "reggaeton",
+      "talk"
+    ],
+    "homepage": "https://mixiafm.floot.app/",
+    "favicon": "https://mixiafm.floot.app/_api/app/icon?size=512",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T11:16:34Z"
+  },
+  {
     "id": "awb_af7a71145addda3dd43e",
     "name": "Montserrat Ràdio",
     "country": "ES",
@@ -18023,8 +18062,8 @@
       "sports",
       "talks"
     ],
-    "homepage": "https://ondacero.es/",
-    "favicon": "https://statics.atresmedia.com/ondacero/webapp/static/logotipo.svg",
+    "homepage": "https://www.ondacero.es/emisoras/andalucia/huelva/directo/",
+    "favicon": "https://i.scdn.co/image/ab6775700000ee851a865a3769a3e6868928a43f",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-04-01T11:00:35Z"
@@ -32721,7 +32760,7 @@
       "organic house",
       "trance"
     ],
-    "homepage": "https://www.sufisoulradio.com/",
+    "homepage": "https://sufisoulradio.com/",
     "favicon": "https://sufisoulradio.com/assets/img/icon-512.png",
     "type": null,
     "sourceCount": 2,
@@ -33920,7 +33959,7 @@
       "regional"
     ],
     "homepage": "https://www.zintzilik.net/",
-    "favicon": "https://www.zintzilik.net/files/2025/10/cropped-zintzilik_burua_2025_2026-768x186.jpg",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV3vMNatPA5rYMqc_2JYTK7LqwaN2xuYLJxdfBOtJpnw&s=10",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-05T21:48:33Z"

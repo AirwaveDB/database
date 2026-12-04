@@ -1509,6 +1509,20 @@
     "updatedAt": "2026-04-18T13:02:48Z"
   },
   {
+    "id": "awb_dad9e20757426aff1b91",
+    "name": "2MG Mudgee 97.1",
+    "country": "AU",
+    "subdivision": "New South Wales",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://2mg.com.au/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T10:15:34Z"
+  },
+  {
     "id": "awb_9ae4856b80127e5046e5",
     "name": "2MIA - Griffith - 95.1 FM (AAC)",
     "country": "AU",
@@ -6725,7 +6739,7 @@
     "id": "awb_bb5ded60dc6fe9596645",
     "name": "ABC Radio Goulburn Murray",
     "country": "AU",
-    "subdivision": "Wodonga VIC",
+    "subdivision": "Victoria",
     "languages": [
       "en"
     ],
@@ -6745,7 +6759,7 @@
       "public radio",
       "talk"
     ],
-    "homepage": "https://www.abc.net.au/listen/live/goulburnmurray",
+    "homepage": "https://www.abc.net.au/listen/live/goulburnmurray/",
     "favicon": "https://live-production.wcms.abc-cdn.net.au/dcb14254d898b30957b98605ea57385f",
     "type": "public",
     "sourceCount": 2,
@@ -7052,35 +7066,6 @@
     "updatedAt": "2026-10-11T22:31:15Z"
   },
   {
-    "id": "awb_68839ee58cc16ac36ef0",
-    "name": "ABC Radio National (SA)",
-    "country": "AU",
-    "subdivision": "South Australia",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "news",
-      "public",
-      "talk"
-    ],
-    "tags": [
-      "arts",
-      "culture",
-      "education",
-      "national radio",
-      "news",
-      "news talk",
-      "public radio",
-      "talk"
-    ],
-    "homepage": "https://www.abc.net.au/listen/radionational/",
-    "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
-    "type": "public",
-    "sourceCount": 2,
-    "updatedAt": "2026-10-12T08:36:03Z"
-  },
-  {
     "id": "awb_e37d9162bcf397ae1645",
     "name": "ABC Radio National (TAS)",
     "country": "AU",
@@ -7240,6 +7225,35 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-01-15T08:29:20Z"
+  },
+  {
+    "id": "awb_68839ee58cc16ac36ef0",
+    "name": "ABC Radio National SA",
+    "country": "AU",
+    "subdivision": "South Australia",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "arts",
+      "culture",
+      "education",
+      "national radio",
+      "news",
+      "news talk",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://www.abc.net.au/listen/radionational",
+    "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
+    "type": "public",
+    "sourceCount": 2,
+    "updatedAt": "2026-10-12T08:36:03Z"
   },
   {
     "id": "awb_3fead8a25b9939df74e3",
@@ -21061,30 +21075,6 @@
     "updatedAt": "2026-01-27T21:23:08Z"
   },
   {
-    "id": "awb_3db91238b9e6cb175e12",
-    "name": "Killer Klown Clan Radio",
-    "country": "AU",
-    "subdivision": "New South Wales",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "hip-hop"
-    ],
-    "tags": [
-      "hip hop",
-      "horrorcore",
-      "juggalo",
-      "rap",
-      "underground hip hop"
-    ],
-    "homepage": "https://link.radioking.com/killer-klown-clan-radio",
-    "favicon": "https://image.radioking.io/radios/957501/logo/02eb9679-95d3-4a79-8403-425c6907596b.jpeg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-18T02:57:54Z"
-  },
-  {
     "id": "awb_c29124d50898506d20f1",
     "name": "KISS FM",
     "country": "AU",
@@ -28493,6 +28483,20 @@
     "updatedAt": "2026-12-02T07:28:22Z"
   },
   {
+    "id": "awb_bce7551da57a4ae2649e",
+    "name": "Real FM Mudgee 93.1",
+    "country": "AU",
+    "subdivision": "New South Wales",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://realfm.com.au/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T10:13:44Z"
+  },
+  {
     "id": "awb_dba90394fc876891955d",
     "name": "Rebel 99.4 Gold Coast",
     "country": "AU",
@@ -33509,6 +33513,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-09T11:16:19Z"
+  },
+  {
+    "id": "awb_455c4be98400b8980e1e",
+    "name": "Turath Mazloum",
+    "country": "AU",
+    "subdivision": "South Australia",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "religious",
+      "talk"
+    ],
+    "tags": [
+      "islamic",
+      "religious",
+      "talk & speech"
+    ],
+    "homepage": "https://tafaseer.net/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T14:16:51Z"
   },
   {
     "id": "awb_0fd097b423a7f87b957d",

@@ -1417,24 +1417,6 @@
     "updatedAt": "2026-11-16T09:11:51Z"
   },
   {
-    "id": "awb_8d56fc3f6aa96044d325",
-    "name": "ABC Lounge Jazz",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "ambient"
-    ],
-    "tags": [
-      "smooth lounge"
-    ],
-    "homepage": "https://www.abc-lounge.com/radio/fr/radio-lounge-folk-acoustique/",
-    "favicon": "https://www.abc-lounge.com/radio/wp-content/uploads/2019/11/cropped-Logo-DEF-600px-2019-180x180.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-13T14:26:32Z"
-  },
-  {
     "id": "awb_238dc8a0604868eea263",
     "name": "ABC Relax",
     "country": "FR",
@@ -5241,7 +5223,7 @@
   },
   {
     "id": "awb_200891c5235ae1cf1f57",
-    "name": "Boombox Radio",
+    "name": "Boombox radio",
     "country": "FR",
     "subdivision": "Occitanie",
     "languages": [
@@ -5600,7 +5582,7 @@
   },
   {
     "id": "awb_d4bfb7345ded7206638c",
-    "name": "Cacao Radio",
+    "name": "Cacao-Radio",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -11635,7 +11617,7 @@
   },
   {
     "id": "awb_31f6b9c5492374858e6a",
-    "name": "FIP",
+    "name": "Fip",
     "country": "FR",
     "subdivision": null,
     "languages": [],
@@ -19018,8 +19000,8 @@
       "love-songs",
       "pop"
     ],
-    "homepage": "https://www.hotmixradio.com/",
-    "favicon": "https://www.hotmixradio.com/favicon.ico",
+    "homepage": "https://hotmixradio.com/",
+    "favicon": "https://cdn.hotmixradio.com/hotmix-love-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-18T18:14:54Z"
@@ -22058,6 +22040,29 @@
     "updatedAt": "2026-01-15T04:51:21Z"
   },
   {
+    "id": "awb_7470107e13ffbec5ec15",
+    "name": "Kickdrum",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "hard techno",
+      "hardstyle",
+      "jumpstyle"
+    ],
+    "homepage": "https://kickdrum.internal-server.work/",
+    "favicon": "https://kickdrum.internal-server.work/site/logo-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T15:11:14Z"
+  },
+  {
     "id": "awb_9001837497504c9782a9",
     "name": "Kif Radio",
     "country": "FR",
@@ -23121,6 +23126,24 @@
     "updatedAt": "2026-01-15T01:50:53Z"
   },
   {
+    "id": "awb_c2e8263a6128a9b83b49",
+    "name": "LaRadioUtile",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "generaliste"
+    ],
+    "homepage": "https://la-radio-utile.site/",
+    "favicon": "https://la-radio-utile.site/gallery/favicons/favicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T16:42:45Z"
+  },
+  {
     "id": "awb_f3fe6976c3c719bdd6dd",
     "name": "Latcho Flamenco",
     "country": "FR",
@@ -24100,6 +24123,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
+    "id": "awb_163f1f7b54ff348475db",
+    "name": "LRdR",
+    "country": "FR",
+    "subdivision": "Haute-Savoie",
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "dance music",
+      "electro",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://play.radioking.io/lrdr/63463",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T16:31:11Z"
   },
   {
     "id": "awb_3b79e8c39877003e7a11",
@@ -28088,7 +28133,7 @@
   },
   {
     "id": "awb_94d5f4ef8b867e5a553f",
-    "name": "Nostalgie Eurodance",
+    "name": "Nostalgie EuroDance",
     "country": "FR",
     "subdivision": "Paris",
     "languages": [
@@ -28100,7 +28145,7 @@
       "nostalgie",
       "webradio"
     ],
-    "homepage": "https://www.nostalgie.fr/webradios/mur-des-radios/nostalgie-eurodance",
+    "homepage": "https://www.nostalgie.fr/",
     "favicon": "https://img.nrj.fr/4OnYcl14V_rv71fMit791HY9YSc=/500x500/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2FNOSTA-WR-EURO-DANCE.jpg",
     "type": "internet",
     "sourceCount": 2,
@@ -34869,7 +34914,7 @@
     "id": "awb_4954e18326dc8c8498d1",
     "name": "OZ Tarkan Radio",
     "country": "FR",
-    "subdivision": "Ile de France",
+    "subdivision": "Île-de-France",
     "languages": [
       "tr"
     ],
@@ -34878,7 +34923,7 @@
       "arabesk",
       "arabesk fantazi"
     ],
-    "homepage": "https://youtube.com/@oztarkan?si=GalYsZO5l2AhH-U5",
+    "homepage": "https://youtube.com/@oztarkan?si=HoHovorMf_seHqgw",
     "favicon": "https://cdn-profiles.tunein.com/s360777/images/logod.jpg?t=639242961550000000",
     "type": null,
     "sourceCount": 2,
@@ -36430,7 +36475,7 @@
   },
   {
     "id": "awb_4242dc875d1bdd4fe48f",
-    "name": "Puissance Max La Radio",
+    "name": "Puissance Max la Radio",
     "country": "FR",
     "subdivision": "Auvergne-Rhône-Alpes",
     "languages": [
@@ -36445,8 +36490,8 @@
       "top 40",
       "top hits"
     ],
-    "homepage": "https://www.puissance-max-la-radio.fr/#apropos",
-    "favicon": "https://static.wixstatic.com/media/eea892_1334dfd05976420cba30d24bcba8af47~mv2.png/v1/fill/w_462,h_460,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Vierge.png",
+    "homepage": "https://puissance-max-la-radio.fr/",
+    "favicon": "https://www.image-heberg.fr/files/17675323612993863926.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-05T10:31:11Z"
@@ -37329,20 +37374,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-15T19:53:46Z"
-  },
-  {
-    "id": "awb_c5f12ed14726b631a046",
-    "name": "Radio Anar",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radioanar.fm/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-10-23T20:15:08Z"
   },
   {
     "id": "awb_4af6ea295906ddaced0d",
@@ -38479,6 +38510,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T01:28:23Z"
+  },
+  {
+    "id": "awb_2f86baac42f37efada23",
+    "name": "Radio Canut",
+    "country": "FR",
+    "subdivision": "Lyon",
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radiocanut.org/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T18:41:09Z"
   },
   {
     "id": "awb_dab69794bf8df9e0b644",
@@ -40014,10 +40061,10 @@
       "spiritualité"
     ],
     "homepage": "https://radio-fidelite.fr/",
-    "favicon": null,
+    "favicon": "https://radio-fidelite.fr/wp-content/themes/angelus/assets/img/logo-clair-220.webp",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-04T20:01:15Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-03T15:16:10Z"
   },
   {
     "id": "awb_855d62cb2e581b01de35",
@@ -43823,6 +43870,31 @@
     "updatedAt": "2026-01-15T04:44:38Z"
   },
   {
+    "id": "awb_f2397b21e9626b159238",
+    "name": "radio shoppe (Central European Time)",
+    "country": "FR",
+    "subdivision": "Alpes-de-Haute-Provence",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "ambient",
+      "indie",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://radio-shoppe.com/",
+    "favicon": "https://radio-shoppe.eu/img/favicon/favicon-96x96.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T16:16:23Z"
+  },
+  {
     "id": "awb_5e6c509a5d446167108d",
     "name": "Radio Show",
     "country": "FR",
@@ -44189,6 +44261,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-28T18:30:18Z"
+  },
+  {
+    "id": "awb_dfc47ab75abea864e318",
+    "name": "Radio The Wolf",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radiothewolf.fr/",
+    "favicon": "https://radiothewolf.fr/api/client-logo/radio-the-wolf?v=1792580195604",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T16:50:46Z"
   },
   {
     "id": "awb_4e3effa0f870131630a7",
@@ -51266,6 +51352,24 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-28T02:49:42Z"
+  },
+  {
+    "id": "awb_cf641032b55e14346204",
+    "name": "Ulteam Radio",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "generaliste"
+    ],
+    "homepage": "https://ulteam-radio.fr/",
+    "favicon": "https://ulteam-radio.fr/uploads/695977272c29a/site/1772028990_b3300d84f4e19a08a5e6.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-03T16:48:01Z"
   },
   {
     "id": "awb_24b2a356ba6698e63df0",
