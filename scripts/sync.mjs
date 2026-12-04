@@ -423,7 +423,9 @@ async function main() {
         source: row.source,
         sourceId: row.sourceId,
         stationId: id,
-        country: row.countryCode,
+        // This is the mapped station's country, including a canonical ZZ.
+        // A source's country can differ after stable-ID clustering.
+        country: best.countryCode,
       });
     }
   }

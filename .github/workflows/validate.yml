@@ -25,5 +25,7 @@ jobs:
         run: |
           node --check scripts/sync.mjs
           node --check scripts/validate.mjs
+      - name: Test country mapping
+        run: node --test scripts/tests/*.test.mjs
       - name: Validate canonical data
         run: node scripts/validate.mjs

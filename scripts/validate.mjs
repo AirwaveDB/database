@@ -121,6 +121,10 @@ async function main() {
     sourceKeys.add(key);
     if (!ids.has(row.stationId)) fail(`${where}: unknown station id ${row.stationId}`);
     if (!COUNTRY.test(row.country)) fail(`${where}: invalid country ${row.country}`);
+    const station = stationsById.get(row.stationId);
+    if (station && row.country !== station.country) {
+      fail(`${where}: country ${row.country} != station ${row.stationId} country ${station.country}`);
+    }
     mappingsPerStation.set(row.stationId, (mappingsPerStation.get(row.stationId) || 0) + 1);
   }
 

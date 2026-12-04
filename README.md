@@ -19,6 +19,13 @@ Canonical data is stored as JSON under [`data/`](data/).
 
 Unknown or unclassified countries use `ZZ`.
 
+Each `data/source_map.json` row's `country` is the canonical country of its
+referenced `stationId`, including `ZZ`. It is not an independent upstream
+country claim. Sources can disagree about country while sharing a stable
+station ID; their `source` and `sourceId` are preserved unchanged. Stream
+generation uses this canonical country to place endpoints in the same country
+bucket as their station.
+
 ## Station schema
 
 The canonical machine-readable schema is [`schema/station.schema.json`](schema/station.schema.json), using JSON Schema 2020-12.
