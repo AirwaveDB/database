@@ -462,7 +462,7 @@
     "id": "awb_4d4d44464f31efb7b977",
     "name": "1st Greek 80s FLAC Radio",
     "country": "GR",
-    "subdivision": "Athens Greece",
+    "subdivision": "Kozani",
     "languages": [
       "el",
       "en"
@@ -7055,6 +7055,26 @@
     "updatedAt": "2026-01-14T23:29:44Z"
   },
   {
+    "id": "awb_c5343aca3f4cbae23017",
+    "name": "ELLINIKOS - radioportal.gr",
+    "country": "GR",
+    "subdivision": null,
+    "languages": [
+      "el"
+    ],
+    "categories": [],
+    "tags": [
+      "greece",
+      "greek",
+      "laiko"
+    ],
+    "homepage": "https://radioportal.gr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-04T17:56:57Z"
+  },
+  {
     "id": "awb_cb2a2f2bc140ce477397",
     "name": "Ellinikos 90.3",
     "country": "GR",
@@ -10307,6 +10327,56 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T03:49:38Z"
+  },
+  {
+    "id": "awb_b5e75ae37f7ab84f3372",
+    "name": "High Hood Radio",
+    "country": "GR",
+    "subdivision": "Athens",
+    "languages": [
+      "de",
+      "el",
+      "en",
+      "fr",
+      "it",
+      "la",
+      "sq"
+    ],
+    "categories": [
+      "hip-hop",
+      "oldies"
+    ],
+    "tags": [
+      "00s",
+      "00s hip hop",
+      "80s",
+      "80s hip hop",
+      "90s",
+      "90s hip hop",
+      "classic hip hop",
+      "discography",
+      "east coast rap",
+      "gangsta rap",
+      "hip hop",
+      "hip-hop",
+      "hip-hop & rap",
+      "hip-hop and rap oldies",
+      "hiphop",
+      "midwest rap",
+      "modern hip hop",
+      "radio",
+      "rap",
+      "rap hiphop rnb",
+      "real hip hop",
+      "underground hip hop",
+      "underground music",
+      "west coast rap"
+    ],
+    "homepage": "https://high-hood.com/",
+    "favicon": "https://scontent.fath6-1.fna.fbcdn.net/v/t39.99422-6/927575915_1785268555874556_3852964183502411239_n.png?stp=dst-jpg_tt6&cstp=mx1083x1086&ctp=s1083x1086&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=7KnJbBi6lXYQ7kNvwFUhDkh&_nc_oc=AdqC_xAGaurxZjacP_IPjGZaVkrlYmEhO3djFAEg1a_PbPNHRfX6K4Tdonryz7yuuoD0daF0w77yYD2Y9cbgL7qL&_nc_zt=14&_nc_ht=scontent.fath6-1.fna&_nc_gid=zBSsfkZPc7GijyQtuFzvVw&_nc_ss=7b3a8&oh=00_AQUpxETNfLZMh1SJMiETm3JFAStfmRElHtdfQzSm29a8MA&oe=6B1928B7",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-05T01:43:46Z"
   },
   {
     "id": "awb_248ac2c57d5c2ccd9197",
@@ -35570,7 +35640,7 @@
       "mainstream"
     ],
     "homepage": "https://www.mousikilampsi.gr/",
-    "favicon": "https://resources.live24.gr/resources/images/stations/79439164-f3d9-4c2b-8310-b82c67c3f5f2.png",
+    "favicon": "http://resources.live24.gr/resources/images/stations/79439164-f3d9-4c2b-8310-b82c67c3f5f2.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-04-01T19:28:57Z"

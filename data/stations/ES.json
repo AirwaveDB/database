@@ -2267,7 +2267,7 @@
   },
   {
     "id": "awb_14a68cf1e031a1db0967",
-    "name": "Bilbo Hiria irratia",
+    "name": "Bilbo Hiria Irratia",
     "country": "ES",
     "subdivision": null,
     "languages": [],
@@ -4189,7 +4189,7 @@
     "id": "awb_34f49e6a827da79c5307",
     "name": "Cadena SER: Noticias y Radio Online",
     "country": "ES",
-    "subdivision": "Región de Murcia",
+    "subdivision": "Aragón",
     "languages": [
       "es"
     ],
@@ -4200,8 +4200,8 @@
       "r de murcia",
       "spain"
     ],
-    "homepage": "https://cadenaser.com/ser-arco-norte/",
-    "favicon": "https://graph.facebook.com/SerArcoNorte/picture?width=200&height=200",
+    "homepage": "https://cadenaser.com/ser-calatayud/",
+    "favicon": "https://graph.facebook.com/SERCALATAYUD/picture?width=200&height=200",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-01T09:08:25Z"
@@ -7129,6 +7129,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-01T09:19:48Z"
+  },
+  {
+    "id": "awb_b1d35235b721cfa395d3",
+    "name": "Cope Puertollano",
+    "country": "ES",
+    "subdivision": "Ciudad Real",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "talk"
+    ],
+    "homepage": "https://www.lavozdepuertollano.es/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-05T07:26:21Z"
   },
   {
     "id": "awb_6209eb3260caaa520765",
@@ -11573,7 +11593,7 @@
       "spain"
     ],
     "homepage": "http://www.hitradiofm.es/",
-    "favicon": "https://graph.facebook.com/hit.huesca/picture?width=200&height=200",
+    "favicon": "https://graph.facebook.com/hitpirineos/picture?width=200&height=200",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-01T09:27:17Z"
@@ -13255,13 +13275,19 @@
     "country": "ES",
     "subdivision": null,
     "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.k-rock.eu/cms/",
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "alternative rock",
+      "indie",
+      "rock"
+    ],
+    "homepage": "https://www.k-rock.eu/",
     "favicon": "https://www.k-rock.eu/cms/wp-content/uploads/2000x1200-1-copy-1-1536x922.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-07-27T11:38:53Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-04T19:33:42Z"
   },
   {
     "id": "awb_167bdf236661f79bc927",
@@ -22750,6 +22776,31 @@
     "updatedAt": "2026-01-15T05:39:41Z"
   },
   {
+    "id": "awb_ebfe5636eadcb9d969eb",
+    "name": "Radio El Roi",
+    "country": "ES",
+    "subdivision": "Comunidad Valenciana",
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "religious",
+      "talk"
+    ],
+    "tags": [
+      "christian",
+      "gospel",
+      "religious",
+      "romanian",
+      "talk"
+    ],
+    "homepage": "https://web.radioelroi.com/",
+    "favicon": "https://web.radioelroi.com/logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-05T01:27:39Z"
+  },
+  {
     "id": "awb_9a8a42abc3a26b138180",
     "name": "Ràdio el Vendrell",
     "country": "ES",
@@ -24810,7 +24861,7 @@
     "id": "awb_07b14453a759a00034ba",
     "name": "Radio MARCA, escucha la radio que hace afición",
     "country": "ES",
-    "subdivision": "Comunidad Valenciana",
+    "subdivision": "Galicia",
     "languages": [
       "es",
       "eu",
@@ -24826,7 +24877,7 @@
       "spain"
     ],
     "homepage": "https://www.marca.com/radio.html",
-    "favicon": "https://pbs.twimg.com/profile_images/1762418471361482752/einJVrWq_200x200.jpg",
+    "favicon": "https://pbs.twimg.com/profile_images/2016095581370765312/RnTun6kd_200x200.jpg",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-01T09:51:56Z"
@@ -32760,7 +32811,7 @@
       "organic house",
       "trance"
     ],
-    "homepage": "https://sufisoulradio.com/",
+    "homepage": "https://www.sufisoulradio.com/",
     "favicon": "https://sufisoulradio.com/assets/img/icon-512.png",
     "type": null,
     "sourceCount": 2,
@@ -33959,7 +34010,7 @@
       "regional"
     ],
     "homepage": "https://www.zintzilik.net/",
-    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV3vMNatPA5rYMqc_2JYTK7LqwaN2xuYLJxdfBOtJpnw&s=10",
+    "favicon": "https://www.zintzilik.net/files/2025/10/cropped-zintzilik_burua_2025_2026-768x186.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-05T21:48:33Z"

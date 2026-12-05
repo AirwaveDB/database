@@ -7066,6 +7066,35 @@
     "updatedAt": "2026-10-11T22:31:15Z"
   },
   {
+    "id": "awb_68839ee58cc16ac36ef0",
+    "name": "ABC Radio National (SA)",
+    "country": "AU",
+    "subdivision": "South Australia",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "arts",
+      "culture",
+      "education",
+      "national radio",
+      "news",
+      "news talk",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://www.abc.net.au/listen/radionational/",
+    "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
+    "type": "public",
+    "sourceCount": 2,
+    "updatedAt": "2026-10-12T08:36:03Z"
+  },
+  {
     "id": "awb_e37d9162bcf397ae1645",
     "name": "ABC Radio National (TAS)",
     "country": "AU",
@@ -7225,35 +7254,6 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-01-15T08:29:20Z"
-  },
-  {
-    "id": "awb_68839ee58cc16ac36ef0",
-    "name": "ABC Radio National SA",
-    "country": "AU",
-    "subdivision": "South Australia",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "news",
-      "public",
-      "talk"
-    ],
-    "tags": [
-      "arts",
-      "culture",
-      "education",
-      "national radio",
-      "news",
-      "news talk",
-      "public radio",
-      "talk"
-    ],
-    "homepage": "https://www.abc.net.au/listen/radionational",
-    "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
-    "type": "public",
-    "sourceCount": 2,
-    "updatedAt": "2026-10-12T08:36:03Z"
   },
   {
     "id": "awb_3fead8a25b9939df74e3",
@@ -18119,6 +18119,24 @@
     "type": "community",
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_3336883ea20969943da9",
+    "name": "EMG World Radio",
+    "country": "AU",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "world music"
+    ],
+    "homepage": "https://emgworldradio.com.au/",
+    "favicon": "https://assets.clrd.net/uploads/logos/autodj/01a240bc-0559-7890-8d85-ae828e0ab081/4c44dda1-8dc8-45cd-afdb-896582eebbc8-master-3000x3000.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-05T10:20:15Z"
   },
   {
     "id": "awb_35d0dc3aed80dbda7fee",
