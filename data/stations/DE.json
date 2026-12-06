@@ -16730,7 +16730,7 @@
       "jpop"
     ],
     "homepage": "https://www.animeradio.de/",
-    "favicon": "https://www.animeradio.de/img/animeradio-stream-mp3-192.jpg",
+    "favicon": "https://www.animeradio.de/img/mascot/manami-guitar.webp",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-07-02T14:53:19Z"
@@ -19221,7 +19221,7 @@
       "oldies"
     ],
     "homepage": "https://antenne.nrw/",
-    "favicon": "https://wikimedia.org/",
+    "favicon": "https://www.radio.de/100/antennenrw70erhits.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-09T10:51:45Z"
@@ -20690,6 +20690,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-03T16:34:22Z"
+  },
+  {
+    "id": "awb_c08e136b4d68c4a74a64",
+    "name": "Artisballs FM",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://artisballs.blogspot.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-05T14:45:22Z"
   },
   {
     "id": "awb_9f6c026e52f2cc2ab155",
@@ -39559,6 +39573,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:27:30Z"
+  },
+  {
+    "id": "awb_be14557fe774c3012379",
+    "name": "Energy Christmas Hits",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.energy.de/streams/christmas-hits",
+    "favicon": "https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-06T09:33:42Z"
   },
   {
     "id": "awb_0ad8dbc025f5cfd3a43d",
@@ -69375,6 +69403,47 @@
     "updatedAt": "2026-12-01T13:08:56Z"
   },
   {
+    "id": "awb_02d252d11361f7252ba5",
+    "name": "Musicradiostation",
+    "country": "DE",
+    "subdivision": "Hessen",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "ambient",
+      "blues",
+      "classical",
+      "jazz",
+      "news",
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "blues",
+      "dance",
+      "jazz",
+      "kinder",
+      "klassik",
+      "lounge",
+      "musical",
+      "news",
+      "oldies",
+      "pop",
+      "radionovela",
+      "rock",
+      "rock'n'roll",
+      "schlager",
+      "world"
+    ],
+    "homepage": "https://www.musicradiostation.de/",
+    "favicon": "https://www.musicradiostation.de/app/icons/favicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-05T15:11:35Z"
+  },
+  {
     "id": "awb_5a392f9f3e37b9582834",
     "name": "musictraumland",
     "country": "DE",
@@ -90103,6 +90172,20 @@
     "updatedAt": "2026-01-15T01:44:13Z"
   },
   {
+    "id": "awb_685a09f179ee4fb1de6e",
+    "name": "Radio Nordstern",
+    "country": "DE",
+    "subdivision": "Niedersachsen",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/radionordstern",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-05T18:22:27Z"
+  },
+  {
     "id": "awb_f38c979971eafa5edc15",
     "name": "Radio Nostalgie",
     "country": "DE",
@@ -90716,9 +90799,9 @@
   },
   {
     "id": "awb_111b51398f4845819796",
-    "name": "Radio Paralax",
+    "name": "Radio PARALAX",
     "country": "DE",
-    "subdivision": "North Rhine-Westphalia",
+    "subdivision": "Nordrhein-Westfalen",
     "languages": [
       "de"
     ],

@@ -5904,17 +5904,23 @@
     "name": "Groot Nieuws Radio Non-Stop",
     "country": "NL",
     "subdivision": null,
-    "languages": [],
-    "categories": [],
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "religious"
+    ],
     "tags": [
+      "christian",
+      "gospel",
       "non-stop",
       "worship"
     ],
     "homepage": "https://www.grootnieuwsradio.nl/",
     "favicon": "https://images.cvandaag.nl/artikel-foto/0fdee9961e3678d8bd55c560ea6f0384/groot-nieuws-radio.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-05T13:43:47Z"
   },
   {
     "id": "awb_05ec0a450040e24d1c02",
@@ -6745,15 +6751,24 @@
     "id": "awb_131e8ac2c4088f928ace",
     "name": "Hollands Palet",
     "country": "NL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Zuid Holland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "golden oldies",
+      "nederlandstalig",
+      "top 40"
+    ],
     "homepage": "https://www.hollandspalet.nl/",
     "favicon": "https://jplayer-generator.live-streams.nl/upload/52038072.jpg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-06-28T15:07:04Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-05T20:44:34Z"
   },
   {
     "id": "awb_2b7fd905b5bb17370d84",
