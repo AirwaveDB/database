@@ -5223,7 +5223,7 @@
   },
   {
     "id": "awb_200891c5235ae1cf1f57",
-    "name": "Boombox Radio",
+    "name": "Boombox radio",
     "country": "FR",
     "subdivision": "Occitanie",
     "languages": [
@@ -5582,7 +5582,7 @@
   },
   {
     "id": "awb_d4bfb7345ded7206638c",
-    "name": "Cacao-Radio",
+    "name": "Cacao Radio",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -13737,6 +13737,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:29:20Z"
+  },
+  {
+    "id": "awb_5cd728f442dc928c45f5",
+    "name": "France et Kyushu Radio",
+    "country": "FR",
+    "subdivision": "Bretagne",
+    "languages": [],
+    "categories": [
+      "ambient",
+      "jazz",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "japanese music",
+      "jazz",
+      "lounge",
+      "pop rock",
+      "world music"
+    ],
+    "homepage": "https://radio.kenshiroshuko.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-06T12:18:56Z"
   },
   {
     "id": "awb_1dc8ef586f413c40f241",
@@ -34848,6 +34873,22 @@
     "updatedAt": "2026-12-01T13:48:55Z"
   },
   {
+    "id": "awb_4eed470132573bf08c41",
+    "name": "Oxygène Alpazur",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-07T06:29:26Z"
+  },
+  {
     "id": "awb_c6480bce36dbb4d16190",
     "name": "Oxygène Coulommiers",
     "country": "FR",
@@ -40063,6 +40104,27 @@
     "updatedAt": "2026-12-01T13:52:18Z"
   },
   {
+    "id": "awb_a8421014d1463ed1b465",
+    "name": "Radio Fg Starter",
+    "country": "FR",
+    "subdivision": "Paris",
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "deep house",
+      "disco house",
+      "house",
+      "tech house"
+    ],
+    "homepage": "https://medias.lesindesradios.fr/t:app(web)/t:r(KPTR1PsNbN)/fit-in/300x2000/filters:format(webp)/radios/radiofg/radiostream/sd1AI1njys/vignette_WI9P4ZVGec.jpeg",
+    "favicon": "https://podcast-images-prod.radio-assets.com/100/starter-fg-by-hakimakli.jpeg?version=0",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-06T17:05:51Z"
+  },
+  {
     "id": "awb_72a37b59e29112511f4e",
     "name": "Radio FG Techno",
     "country": "FR",
@@ -41087,6 +41149,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:45Z"
+  },
+  {
+    "id": "awb_fcac3e7ca8327eb90aac",
+    "name": "Radio Kardeche",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "languages": [
+      "fr",
+      "tr"
+    ],
+    "categories": [
+      "community",
+      "talk"
+    ],
+    "tags": [
+      "community",
+      "talk",
+      "turkish",
+      "turkish music",
+      "world music"
+    ],
+    "homepage": "https://www.radio-kardeche.com/",
+    "favicon": "https://www.radio-kardeche.com/wp-content/uploads/2026/11/rk-icon-512.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-07T01:14:50Z"
   },
   {
     "id": "awb_449e400ab8b7c6485dd8",
@@ -43511,6 +43599,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-01T13:54:42Z"
+  },
+  {
+    "id": "awb_24a538a1f3535b8fa68a",
+    "name": "Radio RPA",
+    "country": "FR",
+    "subdivision": "Provence-Alpes-Côte d'Azur",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "arles",
+      "hits",
+      "local news",
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://www.radiorpa.fr/",
+    "favicon": "https://www.radiorpa.fr/app/download/12185162095/LOGO-RPA-11-2020-Txt+Noir.png?t=1726927153",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-07T11:30:17Z"
   },
   {
     "id": "awb_3e12dd2ecb7998d24e5e",
