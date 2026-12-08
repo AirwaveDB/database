@@ -10518,6 +10518,30 @@
     "updatedAt": "2026-08-21T22:30:20Z"
   },
   {
+    "id": "awb_935bd9f8797bf47b4069",
+    "name": "1Live Originale",
+    "country": "DE",
+    "subdivision": "Nordrhein-Westfalen",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "2000er",
+      "2000s",
+      "2010er",
+      "2010s",
+      "pop"
+    ],
+    "homepage": "https://www1.wdr.de/radio/1live/musik/1live-streams/loopstream-1live-originale-100.html",
+    "favicon": "https://www1.wdr.de/radio/1live/app/loopstream-originale-neu-100~_v-gseapremiumxl.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-08T07:41:36Z"
+  },
+  {
     "id": "awb_9cd81acd96f9be9c739e",
     "name": "1LIVE RnB & Hip Hop",
     "country": "DE",
@@ -19241,7 +19265,7 @@
       "oldies"
     ],
     "homepage": "https://antenne.nrw/",
-    "favicon": "https://wikimedia.org/",
+    "favicon": "https://www.radio.de/100/antennenrw70erhits.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-09T10:51:45Z"
@@ -20945,6 +20969,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-09-29T18:45:21Z"
+  },
+  {
+    "id": "awb_8848924c1c52668e1ea8",
+    "name": "AYMEVA Oriental",
+    "country": "DE",
+    "subdivision": "Mecklenburg-Vorpommern",
+    "languages": [
+      "de",
+      "en",
+      "tr"
+    ],
+    "categories": [
+      "ambient",
+      "electronic"
+    ],
+    "tags": [
+      "deep house",
+      "lounge",
+      "oriental",
+      "turkish"
+    ],
+    "homepage": "https://aymeva.com/",
+    "favicon": "https://api.aymeva.com/uploads/branding/aymeva-oriental-logo-1024.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-07T17:46:58Z"
   },
   {
     "id": "awb_47dd1a8158b7179b65ef",
@@ -25358,7 +25408,7 @@
   },
   {
     "id": "awb_8190c9ddc390bf0a7507",
-    "name": "Blues Club - Laut.fm",
+    "name": "Blues Club - Laut.FM",
     "country": "DE",
     "subdivision": null,
     "languages": [
@@ -43458,7 +43508,7 @@
       "rock",
       "soul"
     ],
-    "homepage": "https://flaemingradio.de/",
+    "homepage": "https://www.flaemingradio.de/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -65840,7 +65890,7 @@
   },
   {
     "id": "awb_deb33c8f9e0dc702a70e",
-    "name": "MDR KULTUR",
+    "name": "mdr kultur",
     "country": "DE",
     "subdivision": "Saxony-Anhalt",
     "languages": [
@@ -65864,7 +65914,7 @@
       "mitteldeutscher rundfunk",
       "popkultur"
     ],
-    "homepage": "https://www.mdr.de/kultur/radio/index.html",
+    "homepage": "https://www.mdr.de/",
     "favicon": "https://www.mdr.de/kultur/logo-118-resimage_v-variantSmall1x1_w-512.png",
     "type": null,
     "sourceCount": 2,
@@ -77987,9 +78037,9 @@
   },
   {
     "id": "awb_b26a576ba1c27aef671a",
-    "name": "R.SA Live",
+    "name": "R.SA LIVE",
     "country": "DE",
-    "subdivision": "Saxony",
+    "subdivision": "Sachsen",
     "languages": [
       "de"
     ],
@@ -77998,7 +78048,7 @@
       "1980's",
       "80's"
     ],
-    "homepage": "http://rsa-sachsen.de/",
+    "homepage": "https://www.rsa-sachsen.de/",
     "favicon": "https://agginfo.quantumcast.cloud/m/rc/branding/5ae12897-a4cd-489e-b2c3-9be657ffbbe3/R.SA_Livestream_600x600_color.png",
     "type": null,
     "sourceCount": 2,
@@ -89302,6 +89352,40 @@
     "updatedAt": "2026-06-22T12:40:25Z"
   },
   {
+    "id": "awb_d65531271f8397dc94b2",
+    "name": "Radio Loccum",
+    "country": "DE",
+    "subdivision": "Niedersachsen, Hannover, mp3 128 Kbit",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "country",
+      "jazz",
+      "pop",
+      "religious",
+      "rock"
+    ],
+    "tags": [
+      "blasmusik",
+      "böhmisch-mährich",
+      "country",
+      "gospel",
+      "heimatliches",
+      "jazz-bigband",
+      "oberkrainer",
+      "plattdeusch",
+      "rock-pop",
+      "schlager",
+      "shantys"
+    ],
+    "homepage": "http://www.radioloccum.de/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-08T10:30:01Z"
+  },
+  {
     "id": "awb_acbfd9001dcbb23600cc",
     "name": "RADIO LOHRO",
     "country": "DE",
@@ -90907,9 +90991,9 @@
   },
   {
     "id": "awb_111b51398f4845819796",
-    "name": "Radio Paralax",
+    "name": "Radio PARALAX",
     "country": "DE",
-    "subdivision": "North Rhine-Westphalia",
+    "subdivision": "Nordrhein-Westfalen",
     "languages": [
       "de"
     ],
@@ -97009,7 +97093,7 @@
     "id": "awb_186711f97e59a0cb39b8",
     "name": "Radio Z",
     "country": "DE",
-    "subdivision": "Bavaria",
+    "subdivision": "Bayern",
     "languages": [
       "de"
     ],
@@ -97022,7 +97106,7 @@
       "local radio",
       "non commercial"
     ],
-    "homepage": "https://www.radio-z.net/",
+    "homepage": "https://radio-z.net/",
     "favicon": null,
     "type": "community",
     "sourceCount": 2,
@@ -114537,6 +114621,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
+  },
+  {
+    "id": "awb_df3ba66e746587b50e13",
+    "name": "SWR1 Rheinland/Pfalz",
+    "country": "DE",
+    "subdivision": "Rheinland/Pfalz",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies",
+      "rock"
+    ],
+    "tags": [
+      "oldies",
+      "rock"
+    ],
+    "homepage": "https://swr.de/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-08T07:05:06Z"
   },
   {
     "id": "awb_c960ad5a6dfec557ad35",
