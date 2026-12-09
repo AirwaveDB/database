@@ -12533,6 +12533,32 @@
     "updatedAt": "2026-01-15T01:37:59Z"
   },
   {
+    "id": "awb_61ca0bc553135847803b",
+    "name": "North LoFi FM",
+    "country": "RU",
+    "subdivision": "Sankt-Peterburg",
+    "languages": [
+      "en",
+      "es",
+      "fr",
+      "ru"
+    ],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chillout",
+      "embient",
+      "lo-fi",
+      "lofi"
+    ],
+    "homepage": "https://lofifm.ru/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-09T06:44:08Z"
+  },
+  {
     "id": "awb_8835a966373a5d3185f9",
     "name": "Nostalgia OST",
     "country": "RU",
@@ -41601,7 +41627,7 @@
     "id": "awb_73b08585e9683a25ea90",
     "name": "Радио стиховед",
     "country": "RU",
-    "subdivision": null,
+    "subdivision": "Russia",
     "languages": [
       "ru"
     ],
@@ -41612,13 +41638,19 @@
       "art pop",
       "art radio",
       "beautiful music",
-      "pop music"
+      "pop music",
+      "suno",
+      "авторская песня",
+      "классическая музыка",
+      "поэзия",
+      "разное",
+      "стихи"
     ],
     "homepage": "https://stihoved.ru/radio_stihoved/",
     "favicon": "https://stihoved.ru/upload_radio/radio_logo2.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-06T03:38:42Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-09T09:59:04Z"
   },
   {
     "id": "awb_4874f0abf61afa682503",

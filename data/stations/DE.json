@@ -19265,7 +19265,7 @@
       "oldies"
     ],
     "homepage": "https://antenne.nrw/",
-    "favicon": "https://www.radio.de/100/antennenrw70erhits.png",
+    "favicon": "https://wikimedia.org/",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-09T10:51:45Z"
@@ -25408,7 +25408,7 @@
   },
   {
     "id": "awb_8190c9ddc390bf0a7507",
-    "name": "Blues Club - Laut.FM",
+    "name": "Blues Club - Laut.fm",
     "country": "DE",
     "subdivision": null,
     "languages": [
@@ -62847,7 +62847,7 @@
       "techno"
     ],
     "homepage": "https://www.leipzig-beatzz.de/",
-    "favicon": "https://is3-ssl.mzstatic.com/image/thumb/Purple126/v4/9c/75/28/9c75281d-92b1-a6e0-8373-cc9dc35a86d0/source/60x60bb.jpg",
+    "favicon": "https://assets.website-files.com/5f5ff904eff116e46575e21b/5f6007dbf31b43899f2f51c9_Beatzz%20Logo%20Wei%C3%9F-p-800.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:12Z"
@@ -64824,6 +64824,26 @@
     "updatedAt": "2026-12-01T13:08:07Z"
   },
   {
+    "id": "awb_111b31f1b12aadda4489",
+    "name": "Main-Kinzig-Radio",
+    "country": "DE",
+    "subdivision": "Hessen",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "oldies"
+    ],
+    "homepage": "https://mainkinzigradio.de/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-09T14:46:30Z"
+  },
+  {
     "id": "awb_7c68451c892c685da194",
     "name": "Makrele St.Pauli",
     "country": "DE",
@@ -65890,7 +65910,7 @@
   },
   {
     "id": "awb_deb33c8f9e0dc702a70e",
-    "name": "mdr kultur",
+    "name": "MDR KULTUR",
     "country": "DE",
     "subdivision": "Saxony-Anhalt",
     "languages": [
@@ -65914,7 +65934,7 @@
       "mitteldeutscher rundfunk",
       "popkultur"
     ],
-    "homepage": "https://www.mdr.de/",
+    "homepage": "https://www.mdr.de/kultur/radio/index.html",
     "favicon": "https://www.mdr.de/kultur/logo-118-resimage_v-variantSmall1x1_w-512.png",
     "type": null,
     "sourceCount": 2,
@@ -70161,6 +70181,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-01T13:11:10Z"
+  },
+  {
+    "id": "awb_bbb70778cada6f9e5ed1",
+    "name": "Namaste DJ",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://airwaveradio.streamfy2026.workers.dev/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-08T18:27:16Z"
   },
   {
     "id": "awb_06a622ca6881e4938a86",
@@ -78037,9 +78071,9 @@
   },
   {
     "id": "awb_b26a576ba1c27aef671a",
-    "name": "R.SA LIVE",
+    "name": "R.SA Live",
     "country": "DE",
-    "subdivision": "Sachsen",
+    "subdivision": "Saxony",
     "languages": [
       "de"
     ],
@@ -78048,7 +78082,7 @@
       "1980's",
       "80's"
     ],
-    "homepage": "https://www.rsa-sachsen.de/",
+    "homepage": "http://rsa-sachsen.de/",
     "favicon": "https://agginfo.quantumcast.cloud/m/rc/branding/5ae12897-a4cd-489e-b2c3-9be657ffbbe3/R.SA_Livestream_600x600_color.png",
     "type": null,
     "sourceCount": 2,
@@ -90991,9 +91025,9 @@
   },
   {
     "id": "awb_111b51398f4845819796",
-    "name": "Radio PARALAX",
+    "name": "Radio Paralax",
     "country": "DE",
-    "subdivision": "Nordrhein-Westfalen",
+    "subdivision": "North Rhine-Westphalia",
     "languages": [
       "de"
     ],
@@ -95865,6 +95899,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-01T13:21:16Z"
+  },
+  {
+    "id": "awb_97bc6a7f645239f3134a",
+    "name": "Radio ThomCarst - Live",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en",
+      "pl"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "afro house",
+      "electronic",
+      "melodic techno",
+      "progressive house",
+      "techno"
+    ],
+    "homepage": "https://schurakin.tail5693f8.ts.net/",
+    "favicon": "https://schurakin.tail5693f8.ts.net/logo.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-08T22:37:03Z"
   },
   {
     "id": "awb_813456ac6daf1be44d0e",
@@ -103395,6 +103455,26 @@
     "updatedAt": "2026-12-01T13:24:00Z"
   },
   {
+    "id": "awb_9fdf1036c825f74f98a1",
+    "name": "Rock Rookie Radio",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://laut.fm/rock-rookie-radio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-08T18:52:40Z"
+  },
+  {
     "id": "awb_63eeae73b9858d5872b9",
     "name": "Rock The Folk",
     "country": "DE",
@@ -109876,6 +109956,34 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T04:25:41Z"
+  },
+  {
+    "id": "awb_2c2f50c84faa953f22bd",
+    "name": "SOMNI",
+    "country": "DE",
+    "subdivision": "Baden-Württemberg",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic",
+      "latin",
+      "pop"
+    ],
+    "tags": [
+      "catalan",
+      "edm",
+      "indie",
+      "latin",
+      "melodic house",
+      "pop",
+      "urban"
+    ],
+    "homepage": "https://laut.fm/somni",
+    "favicon": "https://assets.laut.fm/b9cf620fdce6f63c2a8f956e7b361041?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-08T20:31:28Z"
   },
   {
     "id": "awb_2cd1fbc6bd35aa6ead49",

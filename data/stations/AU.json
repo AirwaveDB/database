@@ -7066,6 +7066,35 @@
     "updatedAt": "2026-10-11T22:31:15Z"
   },
   {
+    "id": "awb_68839ee58cc16ac36ef0",
+    "name": "ABC Radio National (SA)",
+    "country": "AU",
+    "subdivision": "South Australia",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "arts",
+      "culture",
+      "education",
+      "national radio",
+      "news",
+      "news talk",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://www.abc.net.au/listen/radionational/",
+    "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
+    "type": "public",
+    "sourceCount": 2,
+    "updatedAt": "2026-10-12T08:36:03Z"
+  },
+  {
     "id": "awb_e37d9162bcf397ae1645",
     "name": "ABC Radio National (TAS)",
     "country": "AU",
@@ -7225,35 +7254,6 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-01-15T08:29:20Z"
-  },
-  {
-    "id": "awb_68839ee58cc16ac36ef0",
-    "name": "ABC Radio National SA",
-    "country": "AU",
-    "subdivision": "South Australia",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "news",
-      "public",
-      "talk"
-    ],
-    "tags": [
-      "arts",
-      "culture",
-      "education",
-      "national radio",
-      "news",
-      "news talk",
-      "public radio",
-      "talk"
-    ],
-    "homepage": "https://www.abc.net.au/listen/radionational",
-    "favicon": "https://live-production.wcms.abc-cdn.net.au/556166359443f9aaa26ce7b905c4a29f",
-    "type": "public",
-    "sourceCount": 2,
-    "updatedAt": "2026-10-12T08:36:03Z"
   },
   {
     "id": "awb_3fead8a25b9939df74e3",
@@ -34124,6 +34124,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T02:30:35Z"
+  },
+  {
+    "id": "awb_62c0a7d48116d0737cab",
+    "name": "Voice Of The Avon 101.3",
+    "country": "AU",
+    "subdivision": "Western Australia",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.voiceoftheavon.org.au/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-09T09:04:13Z"
   },
   {
     "id": "awb_7f6d17215e7570130aa9",
