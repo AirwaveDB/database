@@ -1195,8 +1195,8 @@
       "rock",
       "toxic"
     ],
-    "homepage": "https://alexwolfradio.com/",
-    "favicon": "https://dabplus.live/logo/3487909e60c040fd8cc4534dd3f7f44a.png",
+    "homepage": "https://alexwolfradio.com/?from=radio_browser",
+    "favicon": "https://alexwolfradio.com/assets/radio-logo.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-14T23:05:03Z"
@@ -2267,7 +2267,7 @@
   },
   {
     "id": "awb_14a68cf1e031a1db0967",
-    "name": "Bilbo Hiria irratia",
+    "name": "Bilbo Hiria Irratia",
     "country": "ES",
     "subdivision": null,
     "languages": [],
@@ -2438,6 +2438,35 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:42:32Z"
+  },
+  {
+    "id": "awb_7ca8ddf8d993aca12bb1",
+    "name": "Bunker Klub Radio",
+    "country": "ES",
+    "subdivision": "Catalonia",
+    "languages": [
+      "ca",
+      "es"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "electro",
+      "electronic",
+      "house",
+      "progressive",
+      "techno",
+      "trance",
+      "uplifting trance",
+      "vocal trance"
+    ],
+    "homepage": "https://bunkerklub.com/",
+    "favicon": "https://bunkerklub.com/wp-content/uploads/2026/06/cropped-favicon-192x192.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-09T16:48:51Z"
   },
   {
     "id": "awb_df883f476d394e80f7b1",
@@ -4189,7 +4218,7 @@
     "id": "awb_34f49e6a827da79c5307",
     "name": "Cadena SER: Noticias y Radio Online",
     "country": "ES",
-    "subdivision": "Región de Murcia",
+    "subdivision": "Aragón",
     "languages": [
       "es"
     ],
@@ -4200,8 +4229,8 @@
       "r de murcia",
       "spain"
     ],
-    "homepage": "https://cadenaser.com/ser-arco-norte/",
-    "favicon": "https://graph.facebook.com/SerArcoNorte/picture?width=200&height=200",
+    "homepage": "https://cadenaser.com/ser-calatayud/",
+    "favicon": "https://graph.facebook.com/SERCALATAYUD/picture?width=200&height=200",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-01T09:08:25Z"
@@ -5124,6 +5153,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-01T09:13:45Z"
+  },
+  {
+    "id": "awb_2d487311aa1c22250fae",
+    "name": "Cassettefm",
+    "country": "ES",
+    "subdivision": "Navarra, Comunidad Foral de",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.radiocassettefm.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T10:41:34Z"
   },
   {
     "id": "awb_f02a0aa3b58d7ff3fbd6",
@@ -9383,6 +9426,57 @@
     "updatedAt": "2026-01-15T05:32:00Z"
   },
   {
+    "id": "awb_3e6a80c98d0d2e920ac3",
+    "name": "Esencia Dance",
+    "country": "ES",
+    "subdivision": "Madrid, Comunidad de",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "disco",
+      "edm",
+      "electro",
+      "house",
+      "no ads",
+      "trance"
+    ],
+    "homepage": "https://www.esenciaradio.com/radiochannel/esenciadance/",
+    "favicon": "https://www.esenciaradio.com/wp-content/uploads/2021/04/esenciadance23-100x100.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T01:02:44Z"
+  },
+  {
+    "id": "awb_ac8a03ef53a40fb3c98c",
+    "name": "Esencia Latino",
+    "country": "ES",
+    "subdivision": "Madrid, Comunidad de",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin",
+      "pop"
+    ],
+    "tags": [
+      "latin",
+      "no ads",
+      "pop",
+      "reggaeton",
+      "urban"
+    ],
+    "homepage": "https://www.esenciaradio.com/radiochannel/esencialatino/",
+    "favicon": "https://www.esenciaradio.com/wp-content/uploads/2021/04/esencialatino23-100x100.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-09T23:30:17Z"
+  },
+  {
     "id": "awb_06bbccec947b7e75728e",
     "name": "Esencia Radio",
     "country": "ES",
@@ -11593,7 +11687,7 @@
       "spain"
     ],
     "homepage": "http://www.hitradiofm.es/",
-    "favicon": "https://graph.facebook.com/hitpirineos/picture?width=200&height=200",
+    "favicon": "https://graph.facebook.com/hit.huesca/picture?width=200&height=200",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-01T09:27:17Z"
@@ -13283,7 +13377,7 @@
       "indie",
       "rock"
     ],
-    "homepage": "https://www.k-rock.eu/cms/",
+    "homepage": "https://www.k-rock.eu/",
     "favicon": "https://www.k-rock.eu/cms/wp-content/uploads/2000x1200-1-copy-1-1536x922.png",
     "type": null,
     "sourceCount": 2,
@@ -24908,7 +25002,7 @@
     "id": "awb_07b14453a759a00034ba",
     "name": "Radio MARCA, escucha la radio que hace afición",
     "country": "ES",
-    "subdivision": "Andalucía",
+    "subdivision": "Galicia",
     "languages": [
       "es",
       "eu",
@@ -24924,7 +25018,7 @@
       "spain"
     ],
     "homepage": "https://www.marca.com/radio.html",
-    "favicon": "https://pbs.twimg.com/profile_images/830439040218439682/M7-5RkWu_200x200.jpg",
+    "favicon": "https://pbs.twimg.com/profile_images/2016095581370765312/RnTun6kd_200x200.jpg",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-01T09:51:56Z"

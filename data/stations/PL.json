@@ -163,6 +163,26 @@
     "updatedAt": "2026-09-25T12:36:13Z"
   },
   {
+    "id": "awb_0a744365606554d9aaf4",
+    "name": "Akademickie Radio Centrum (Lublin)",
+    "country": "PL",
+    "subdivision": "Lubelskie",
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://centrum.fm/",
+    "favicon": "https://centrum.fm/wp-content/uploads/2023/10/cropped-RC_logo_black_color1-11.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-09T19:54:11Z"
+  },
+  {
     "id": "awb_be72ac7d6d0f200f3814",
     "name": "Akademickie Radio LUZ",
     "country": "PL",
@@ -1380,6 +1400,35 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
+    "id": "awb_bc350f446e4d0cba985f",
+    "name": "Distracted Flow Radio AI",
+    "country": "PL",
+    "subdivision": "Podlaskie",
+    "languages": [
+      "en",
+      "pl"
+    ],
+    "categories": [
+      "metal",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "ai",
+      "ai music",
+      "alternative",
+      "industrial",
+      "metal",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://radio.distractedflow.pl/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T06:19:16Z"
   },
   {
     "id": "awb_ee4f8a2a67f27990e349",
@@ -5515,8 +5564,8 @@
     "homepage": "https://929.lu/",
     "favicon": "https://meta.929.lu/logo/929-fm-600.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-29T21:53:56Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-09T19:57:04Z"
   },
   {
     "id": "awb_06dd6edaed71a58a6e5f",
@@ -13334,7 +13383,7 @@
     "id": "awb_95cd269c4c05e765860a",
     "name": "RadioCmp3.eu - Kanał Główny",
     "country": "PL",
-    "subdivision": "Warsaw",
+    "subdivision": "Warszawa",
     "languages": [
       "pl"
     ],
