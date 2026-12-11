@@ -12916,6 +12916,34 @@
     "updatedAt": "2026-09-26T04:02:32Z"
   },
   {
+    "id": "awb_8065905bf07c27d20117",
+    "name": "Radio Space '90",
+    "country": "RO",
+    "subdivision": "Bucharest",
+    "languages": [
+      "en",
+      "ro"
+    ],
+    "categories": [
+      "electronic",
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "90s",
+      "dance",
+      "eurodance",
+      "hits",
+      "pop",
+      "trance"
+    ],
+    "homepage": "https://radiospace90.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T22:26:41Z"
+  },
+  {
     "id": "awb_f7fef94f34e303822288",
     "name": "Radio Stabil Pitesti",
     "country": "RO",
@@ -14305,22 +14333,6 @@
     "updatedAt": "2026-11-30T10:47:49Z"
   },
   {
-    "id": "awb_10d721d1196d738910ca",
-    "name": "RadioPlay Colinde Romania -Cluj Napoca",
-    "country": "RO",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "colinde"
-    ],
-    "homepage": "https://radioplay.ro/",
-    "favicon": "https://radioplay.ro/wp-content/uploads/2019/04/rpmare-180x180.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-05-21T10:40:22Z"
-  },
-  {
     "id": "awb_5477f0f9c2eedc3790b3",
     "name": "RadioPlay Dance",
     "country": "RO",
@@ -14375,6 +14387,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_c408bc8c480ab65ed6f0",
+    "name": "RadioPlay Trance",
+    "country": "RO",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "ro"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "edm",
+      "electro",
+      "trance"
+    ],
+    "homepage": "https://radioplay.ro/",
+    "favicon": "https://cp.castpanel.eu/w/radioplay-trance/logo.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T15:55:57Z"
   },
   {
     "id": "awb_f45d247d38b7a94c46de",

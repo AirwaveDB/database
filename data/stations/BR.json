@@ -1988,7 +1988,7 @@
   },
   {
     "id": "awb_9dd03b3d54f99ea3c97a",
-    "name": "Arara azul FM",
+    "name": "Arara Azul FM",
     "country": "BR",
     "subdivision": "PA",
     "languages": [],
@@ -8062,6 +8062,20 @@
     "updatedAt": "2026-12-02T11:07:48Z"
   },
   {
+    "id": "awb_d4a16b2f16e6ce39de80",
+    "name": "Grande Rio FM",
+    "country": "BR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.granderiofm.com.br/",
+    "favicon": "https://www.granderiofm.com.br//favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T16:18:41Z"
+  },
+  {
     "id": "awb_7986e5f1a9d655147d12",
     "name": "Grande Rio FM 99,1 Penedo",
     "country": "BR",
@@ -8293,22 +8307,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-27T00:08:10Z"
-  },
-  {
-    "id": "awb_343d932bd5b83f54866d",
-    "name": "HR Rádio BR",
-    "country": "BR",
-    "subdivision": "Minas Gerais",
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "funk antigo"
-    ],
-    "homepage": "https://dj.sparko-lab.com/api/radio/stream/cmwf9umew00nip70i2vivktg3/Anyath-Radio_HT",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-13T18:00:35Z"
   },
   {
     "id": "awb_0ca0cdf0a21456b0d4a8",
@@ -14416,6 +14414,20 @@
     "updatedAt": "2026-12-02T11:49:57Z"
   },
   {
+    "id": "awb_3a1102265f213c3aa7ca",
+    "name": "Petrolina FM",
+    "country": "BR",
+    "subdivision": "Pernambuco",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.petrolinafm.com/",
+    "favicon": "https://pbr-str.srvsite.com/arquivos/8327/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T16:43:17Z"
+  },
+  {
     "id": "awb_2efcf5e972c00708d0d8",
     "name": "Phonkio Radio",
     "country": "BR",
@@ -18800,7 +18812,7 @@
     "favicon": "https://cdn-profiles.tunein.com/s364794/images/logog.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-30T04:26:44Z"
+    "updatedAt": "2026-12-11T15:58:14Z"
   },
   {
     "id": "awb_3e8c399c2f455eddc1b5",
@@ -20515,7 +20527,7 @@
       "soul"
     ],
     "homepage": "https://radiocharme.com/",
-    "favicon": "https://app.box.com/s/lup4s98pb04e1nbx7l6uaimd67nmqihq",
+    "favicon": "https://dc701.4shared.com/img/zh0QflM_ge/s24/1a20fdcb808/512x512__1_?async&rand=0.8732736673507576",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-24T23:23:50Z"
@@ -29489,6 +29501,23 @@
     "updatedAt": "2026-12-02T13:10:00Z"
   },
   {
+    "id": "awb_3d526ac973f932b4ed25",
+    "name": "Rádio Lucas",
+    "country": "BR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "entretenimento",
+      "variado"
+    ],
+    "homepage": "http://radiolucas.com.br/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T15:51:41Z"
+  },
+  {
     "id": "awb_220f935310342866130f",
     "name": "Rádio Luiz Bahia 104.9 FM - TV News BA",
     "country": "BR",
@@ -31273,6 +31302,22 @@
     "updatedAt": "2026-11-19T21:16:24Z"
   },
   {
+    "id": "awb_f4acee6be85e43ed3fdc",
+    "name": "Radio Mix MANAUS 100,7 FM",
+    "country": "BR",
+    "subdivision": "Amazonas",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "alternative"
+    ],
+    "homepage": "https://radiomixfm.com.br/manaus/ao-vivo/",
+    "favicon": "https://radiomixfm.com.br/ao-vivo/logo-mixfm-manaus.svg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T00:35:51Z"
+  },
+  {
     "id": "awb_d902b6ac58827d602c9a",
     "name": "Rádio Mix Play Piracicaba",
     "country": "BR",
@@ -31505,6 +31550,24 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_71693d5980b10c23de4c",
+    "name": "Rádio Moto Web",
+    "country": "BR",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "flashback"
+    ],
+    "homepage": "https://radiomotoweb.com.br/",
+    "favicon": "https://radiomotoweb.com.br/brand/logo-quadrado-600.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T17:38:05Z"
   },
   {
     "id": "awb_64853dee6ecb9390f790",
@@ -33785,6 +33848,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-02T13:28:02Z"
+  },
+  {
+    "id": "awb_3ae981c8c36b8d26532b",
+    "name": "Rádio Parque Regina",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult hits",
+      "eclética",
+      "mpbn"
+    ],
+    "homepage": "https://www.radioparqueregina.audiohd.com.br/",
+    "favicon": "https://www.radioparqueregina.audiohd.com.br/admin/assets/img/locutores/padrao.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T14:15:35Z"
   },
   {
     "id": "awb_629363953d1ca5dea9eb",
@@ -38284,12 +38367,14 @@
     "subdivision": "Paraná",
     "languages": [],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "sertanejo"
+    ],
     "homepage": "http://www.radiot.fm/",
     "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-09T22:28:17Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-10T19:49:28Z"
   },
   {
     "id": "awb_ba391d277914743acca9",
@@ -38302,13 +38387,14 @@
     ],
     "tags": [
       "pop",
+      "serta",
       "sertanejo"
     ],
     "homepage": "http://www.radiot.fm/",
     "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-09T22:35:27Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-10T19:51:01Z"
   },
   {
     "id": "awb_3e5bbe7e402f6a91b462",
@@ -38345,8 +38431,8 @@
     "homepage": "http://www.radiot.fm/",
     "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-09T22:18:28Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-10T17:00:35Z"
   },
   {
     "id": "awb_ec697cf84a196bddfff9",
@@ -38368,6 +38454,25 @@
     "updatedAt": "2026-12-10T15:03:50Z"
   },
   {
+    "id": "awb_94f0bb3eee82c2858058",
+    "name": "Rádio T Fm (Foz do Iguaçu - PR)",
+    "country": "BR",
+    "subdivision": "Paraná",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "sertanejo"
+    ],
+    "homepage": "http://www.radiot.fm/",
+    "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T17:14:46Z"
+  },
+  {
     "id": "awb_2d15aa67d2c5ff844130",
     "name": "Rádio T Fm (Guarapuava - PR)",
     "country": "BR",
@@ -38383,8 +38488,27 @@
     "homepage": "http://www.radiot.fm/",
     "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
     "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-10T17:09:59Z"
+  },
+  {
+    "id": "awb_d1cc5a6825c495b5609a",
+    "name": "Rádio T Fm (Irati - PR)",
+    "country": "BR",
+    "subdivision": "Paraná",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "sertanejo"
+    ],
+    "homepage": "http://www.radiot.fm/",
+    "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
+    "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-09T22:29:36Z"
+    "updatedAt": "2026-12-10T17:24:37Z"
   },
   {
     "id": "awb_4bfb84794419e582c76c",
@@ -38425,6 +38549,44 @@
     "updatedAt": "2026-12-10T14:51:29Z"
   },
   {
+    "id": "awb_9f3fb8fda4bbfb3ca8ce",
+    "name": "Rádio T Fm (Palotina - PR)",
+    "country": "BR",
+    "subdivision": "Paraná",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "sertanejo raiz"
+    ],
+    "homepage": "http://www.radiot.fm/",
+    "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T18:42:32Z"
+  },
+  {
+    "id": "awb_6c92c85a84cf46b3871d",
+    "name": "Rádio T Fm (Paranavaí - PR)",
+    "country": "BR",
+    "subdivision": "Paraná",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "sertaneja"
+    ],
+    "homepage": "http://www.radiot.fm/",
+    "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-10T17:34:17Z"
+  },
+  {
     "id": "awb_8d9d4c6527000e56f153",
     "name": "Rádio T Fm (Ponta Grossa - PR)",
     "country": "BR",
@@ -38445,7 +38607,7 @@
   },
   {
     "id": "awb_e3d5ef4ab658c41de362",
-    "name": "Rádio T Fm (Telêmaco Borba - PR",
+    "name": "Rádio T Fm (Telêmaco Borba - PR)",
     "country": "BR",
     "subdivision": "Paraná",
     "languages": [],
@@ -38460,7 +38622,7 @@
     "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-10T16:49:25Z"
+    "updatedAt": "2026-12-10T16:53:58Z"
   },
   {
     "id": "awb_810325d358c92141b592",
@@ -40421,6 +40583,26 @@
     "updatedAt": "2026-12-02T13:26:41Z"
   },
   {
+    "id": "awb_c1d8ec447609887a1aab",
+    "name": "Rádio Vida em Cristo – Betim",
+    "country": "BR",
+    "subdivision": "Minas Gerais",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "gospel"
+    ],
+    "homepage": "https://sites.google.com/view/radio-vida-em-cristo",
+    "favicon": "https://www.webradio.com.br/wp-content/uploads/webradio-importer/radio-252277.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T15:05:48Z"
+  },
+  {
     "id": "awb_3682a7121974e4b44704",
     "name": "Rádio Vida FM Brasil",
     "country": "BR",
@@ -41223,7 +41405,7 @@
     "favicon": "https://img.radios.com.br/radio/md/radio153613_1780312732.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T03:42:57Z"
+    "updatedAt": "2026-12-11T10:30:22Z"
   },
   {
     "id": "awb_6cb06c1396d8c2e25ef1",
