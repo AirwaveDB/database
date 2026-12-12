@@ -92,7 +92,7 @@
     "id": "awb_1237cd6082a64b5ec1d2",
     "name": "107.4 Radio Voyage",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -100,7 +100,7 @@
     "favicon": "https://www.radyovoyage.com/media/rdwlpzdt/voyage_dunya-poz.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-06-28T12:53:28Z"
+    "updatedAt": "2026-12-11T21:02:11Z"
   },
   {
     "id": "awb_e697329aba4dffd8d77f",
@@ -252,7 +252,7 @@
     "favicon": "https://www.turkuvazradyolar.com/icon-512.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-05T15:27:36Z"
+    "updatedAt": "2026-12-12T03:20:49Z"
   },
   {
     "id": "awb_375c1a32752b42399594",
@@ -288,7 +288,7 @@
     "id": "awb_4549ca7c92890f2bf181",
     "name": "A Spor Radyo",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -302,13 +302,13 @@
     "favicon": "https://ui-avatars.com/api/?name=A+Spor+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:26Z"
+    "updatedAt": "2026-12-11T21:37:49Z"
   },
   {
     "id": "awb_470d2d60c2b7f9915f28",
     "name": "Abuzer FM",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "tr"
     ],
@@ -325,7 +325,7 @@
     "favicon": "https://oetpai.fra1.digitaloceanspaces.com/new_images/onestop_51424770_294131.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:22:03Z"
+    "updatedAt": "2026-12-12T02:11:23Z"
   },
   {
     "id": "awb_340db29d47a5b10537e8",
@@ -395,24 +395,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-01T15:15:42Z"
-  },
-  {
-    "id": "awb_6fb0480432e0c20ada93",
-    "name": "Ada FM 98.5",
-    "country": "TR",
-    "subdivision": "Giresun",
-    "languages": [
-      "tr"
-    ],
-    "categories": [],
-    "tags": [
-      "arabesk"
-    ],
-    "homepage": "https://www.adafm.com.tr/",
-    "favicon": "https://www.adafm.com.tr/favicon.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-05T15:21:32Z"
   },
   {
     "id": "awb_99aabf022e62f3fd1b57",
@@ -683,8 +665,9 @@
     "id": "awb_28f5726c853601d6fd94",
     "name": "Apacik Radyo",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
+      "el",
       "en",
       "tr"
     ],
@@ -701,7 +684,7 @@
     "favicon": "https://www.apacikradyo.com.tr/themes/custom/acikradyo/assets/img/favicon.png",
     "type": "community",
     "sourceCount": 2,
-    "updatedAt": "2026-12-01T21:42:24Z"
+    "updatedAt": "2026-12-11T19:48:34Z"
   },
   {
     "id": "awb_bc1e2f4d06d962fa36ac",
@@ -742,7 +725,7 @@
     "id": "awb_1cf83791d0a03cabec37",
     "name": "Arabesk Türkiye",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -756,7 +739,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Arabesk+T%C3%BCrkiye&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:41Z"
+    "updatedAt": "2026-12-12T01:57:14Z"
   },
   {
     "id": "awb_ce15dccae663d4b874b2",
@@ -782,7 +765,7 @@
     "id": "awb_0a2fd3e05ed869602d98",
     "name": "Arabeskin Merkezi FM",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -796,7 +779,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Arabeskin+Merkezi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:42Z"
+    "updatedAt": "2026-12-11T20:27:40Z"
   },
   {
     "id": "awb_8db9aef37c523a4c3c83",
@@ -822,7 +805,7 @@
     "id": "awb_b235c8bff46dd04fef3e",
     "name": "Arazaman",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -836,7 +819,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Arazaman&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:39Z"
+    "updatedAt": "2026-12-12T01:32:17Z"
   },
   {
     "id": "awb_af3b720d55375fd519ac",
@@ -1062,7 +1045,7 @@
     "favicon": "https://www.canliradyodinle.fm/wp-content/uploads/barisr-adyo.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-13T14:03:39Z"
+    "updatedAt": "2026-12-12T01:07:41Z"
   },
   {
     "id": "awb_a8850632d61eba7ec777",
@@ -1227,7 +1210,7 @@
     "id": "awb_caa189f742840ebb2103",
     "name": "BesteFM",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "tr"
     ],
@@ -1245,7 +1228,7 @@
     "favicon": "https://bestefm.com/assets/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-04-11T13:49:34Z"
+    "updatedAt": "2026-12-11T20:24:00Z"
   },
   {
     "id": "awb_aa6dec8d1c055e73bae4",
@@ -1374,7 +1357,7 @@
     "id": "awb_61669a7ca475d4c4b4a8",
     "name": "Bitlis FM 98.8",
     "country": "TR",
-    "subdivision": "Güroymak",
+    "subdivision": "Bitlis",
     "languages": [
       "ku",
       "tr"
@@ -1385,7 +1368,7 @@
     "favicon": "https://www.bitlisfm.com.tr/wp-content/uploads/2024/12/bitlisfm_logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-01T08:12:58Z"
+    "updatedAt": "2026-12-11T21:05:17Z"
   },
   {
     "id": "awb_a495b42490e885b00059",
@@ -1426,7 +1409,7 @@
     "favicon": "https://www.canliradyolardinle.com/img/205x205/bizim-iller-radyo.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-30T09:18:59Z"
+    "updatedAt": "2026-12-12T03:20:45Z"
   },
   {
     "id": "awb_8f006f82bbf6d4965051",
@@ -1608,7 +1591,7 @@
     "id": "awb_017a1c2d59c58bc5c9c3",
     "name": "Bogazliyan FM",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -1622,7 +1605,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Bogazliyan+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:43Z"
+    "updatedAt": "2026-12-11T23:21:28Z"
   },
   {
     "id": "awb_a0cd8e77cdaa9d92f0a5",
@@ -1850,7 +1833,7 @@
     "id": "awb_6c12938393b2dad54d96",
     "name": "Damar Turk FM",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "de",
       "fr",
@@ -1862,13 +1845,13 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAlkZWbK47GUO6iQFP2yohP0z_5X3WpdjdMQ&amp;s",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-04-04T20:32:23Z"
+    "updatedAt": "2026-12-12T00:37:53Z"
   },
   {
     "id": "awb_79eda46f264effbb31ca",
     "name": "Damar Türk FM",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -1882,7 +1865,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Damar+T%C3%BCrk+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:42Z"
+    "updatedAt": "2026-12-12T00:50:58Z"
   },
   {
     "id": "awb_0c195706856cb9f26e84",
@@ -2021,7 +2004,7 @@
     "id": "awb_9da456c335a38a0aef72",
     "name": "Demokrat FM",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -2035,7 +2018,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Demokrat+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:41Z"
+    "updatedAt": "2026-12-12T03:37:48Z"
   },
   {
     "id": "awb_cccbefb263963289c472",
@@ -2109,7 +2092,7 @@
     "favicon": "https://radyodevrek.com.tr/public/favicon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-20T08:37:52Z"
+    "updatedAt": "2026-12-12T00:35:36Z"
   },
   {
     "id": "awb_4f5034afa3a09147fa82",
@@ -2183,13 +2166,13 @@
     "favicon": "https://www.dinamo.fm/favicons/dinamo-deep-favicon.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T04:39:19Z"
+    "updatedAt": "2026-12-11T18:17:18Z"
   },
   {
     "id": "awb_1da58c9adefda6d59499",
     "name": "dinamo.fm discotheque",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "en",
       "tr"
@@ -2207,7 +2190,7 @@
     "favicon": "https://www.dinamo.fm/favicons/dinamo-disco-favicon.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T02:04:19Z"
+    "updatedAt": "2026-12-11T20:06:45Z"
   },
   {
     "id": "awb_b35105ad16c219d0740f",
@@ -2235,7 +2218,7 @@
     "id": "awb_18ef70fa187d5f788e31",
     "name": "dinamo.fm legacy",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "en",
       "tr"
@@ -2258,7 +2241,7 @@
     "favicon": "https://www.dinamo.fm/favicons/dinamo-legacy-favicon.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:42Z"
+    "updatedAt": "2026-12-11T22:49:29Z"
   },
   {
     "id": "awb_7edc0fde3b3291cc2ace",
@@ -2339,7 +2322,7 @@
     "id": "awb_173bf527a4d7f5eb635c",
     "name": "dinamo.fm smog",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "en",
       "tr"
@@ -2358,7 +2341,7 @@
     "favicon": "https://www.dinamo.fm/favicons/dinamo-smog-favicon.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T08:05:13Z"
+    "updatedAt": "2026-12-11T22:42:21Z"
   },
   {
     "id": "awb_cc0a413a69dc071e0aed",
@@ -2541,7 +2524,7 @@
     "id": "awb_db33cc4ff5559aae56fe",
     "name": "Dream Türk Radyo",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -2555,7 +2538,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Dream+T%C3%BCrk+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:43Z"
+    "updatedAt": "2026-12-11T20:55:52Z"
   },
   {
     "id": "awb_f2dda45809cc9262cc9e",
@@ -2719,7 +2702,7 @@
     "id": "awb_f72837a163d5a183937f",
     "name": "Eker Radyo",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -2733,7 +2716,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Eker+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:42Z"
+    "updatedAt": "2026-12-11T21:47:55Z"
   },
   {
     "id": "awb_02e9eb55a92be01eb886",
@@ -3383,7 +3366,7 @@
     "id": "awb_67e8afd027b226fe674c",
     "name": "Genç FM",
     "country": "TR",
-    "subdivision": "Bandırma",
+    "subdivision": "Balıkesir",
     "languages": [
       "tr"
     ],
@@ -3397,7 +3380,7 @@
     "favicon": "https://www.gencfm.com.tr/static/2022/05/18/logo1234-1652884523-699.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:58:35Z"
+    "updatedAt": "2026-12-11T20:13:34Z"
   },
   {
     "id": "awb_92eb6b4417173cddd4d7",
@@ -3465,7 +3448,7 @@
     "id": "awb_3c64ad3267830141ba26",
     "name": "Gevaş Sesi Radyosu",
     "country": "TR",
-    "subdivision": "Gevaş",
+    "subdivision": "Van",
     "languages": [
       "ku",
       "tr"
@@ -3476,7 +3459,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T19:54:01Z"
   },
   {
     "id": "awb_f2e85a84c836d1480813",
@@ -3490,7 +3473,7 @@
     "favicon": "https://www.gimsa.com.tr/images/apple-touch-icon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-11T21:06:56Z"
   },
   {
     "id": "awb_7184ece4db407f78acce",
@@ -3563,7 +3546,7 @@
     "favicon": "https://www.radyogonul.com.tr/radyo-gonul-osmaniye.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-01T07:43:03Z"
+    "updatedAt": "2026-12-11T21:53:34Z"
   },
   {
     "id": "awb_e89769d6746409ebca76",
@@ -3585,7 +3568,7 @@
     "id": "awb_6d68005842156465b1f8",
     "name": "Gözde FM",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -3599,7 +3582,7 @@
     "favicon": "https://ui-avatars.com/api/?name=G%C3%B6zde+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:57Z"
+    "updatedAt": "2026-12-11T19:35:42Z"
   },
   {
     "id": "awb_830a9d021f6b1988a23c",
@@ -3659,7 +3642,7 @@
     "id": "awb_827017bcce7426a509e8",
     "name": "Gül Fm",
     "country": "TR",
-    "subdivision": "kocaeli",
+    "subdivision": "Kocaeli",
     "languages": [
       "tr"
     ],
@@ -3674,7 +3657,7 @@
     "favicon": "https://www.radyogul.com.tr/images/logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-06T13:39:15Z"
+    "updatedAt": "2026-12-11T23:49:54Z"
   },
   {
     "id": "awb_49a3c993d45db1e740b6",
@@ -3735,7 +3718,7 @@
     "favicon": "https://gurbetcifm.com/panel/uploads/reference_v/555x343/gurbetci-logo.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-16T00:35:35Z"
+    "updatedAt": "2026-12-11T23:55:42Z"
   },
   {
     "id": "awb_7aca3e391784e0f6dc1e",
@@ -3847,7 +3830,7 @@
     "id": "awb_5f978a3dfe286038176a",
     "name": "Hamsi FM",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -3861,7 +3844,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Hamsi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:57Z"
+    "updatedAt": "2026-12-11T20:26:43Z"
   },
   {
     "id": "awb_29111dc996de8cc141ef",
@@ -3908,7 +3891,7 @@
     "id": "awb_68fcf74be07776c7e117",
     "name": "Hatay Radyo Akdeniz",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -3922,7 +3905,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Hatay+Radyo+Akdeniz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:57Z"
+    "updatedAt": "2026-12-11T22:50:22Z"
   },
   {
     "id": "awb_f19a3570aa50d4588c4b",
@@ -3978,7 +3961,7 @@
     "id": "awb_8a5f77f11971ba701b70",
     "name": "HAYATMiX",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -3992,7 +3975,7 @@
     "favicon": "https://ui-avatars.com/api/?name=HAYATMiX&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:57Z"
+    "updatedAt": "2026-12-11T21:21:20Z"
   },
   {
     "id": "awb_a58ac24cef24c59e71ad",
@@ -4065,7 +4048,7 @@
     "id": "awb_718d447930cc878ae811",
     "name": "Heart FM Turkiye",
     "country": "TR",
-    "subdivision": "ANKARA",
+    "subdivision": "Ankara",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -4073,13 +4056,13 @@
     "favicon": "https://heartfm.com.tr/img/logo-dark.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-03T09:45:33Z"
+    "updatedAt": "2026-12-12T03:02:29Z"
   },
   {
     "id": "awb_6a86e70585c446024569",
     "name": "Hedef Radyo",
     "country": "TR",
-    "subdivision": "ANKARA",
+    "subdivision": "Ankara",
     "languages": [
       "tr"
     ],
@@ -4094,7 +4077,7 @@
     "favicon": "https://ik.imagekit.io/eywz9hvpg/pal/media/media/18/files/media_hedef-radyo-default-image_15042026044308_69df95eccf956.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-15T13:49:37Z"
+    "updatedAt": "2026-12-12T01:12:17Z"
   },
   {
     "id": "awb_afdf34ea8be546416458",
@@ -4184,7 +4167,7 @@
     "favicon": "http://www.heyradyo.com/assets/favicon.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-12T01:56:22Z"
   },
   {
     "id": "awb_93f2d8137dc324ddcba9",
@@ -4317,7 +4300,7 @@
     "favicon": "https://sslyayin.netyayin.net/imajfm/stream/;stream.mp3",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:27:11Z"
+    "updatedAt": "2026-12-11T23:02:04Z"
   },
   {
     "id": "awb_36827a249a07bb5c36e7",
@@ -4339,7 +4322,7 @@
     "id": "awb_8b0530766966a41fedf6",
     "name": "İmaj Pop 100.5",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -4353,7 +4336,7 @@
     "favicon": "https://ui-avatars.com/api/?name=%C4%B0maj+Pop+100.5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:57Z"
+    "updatedAt": "2026-12-11T22:16:13Z"
   },
   {
     "id": "awb_8f2e42f361492fbbf1b5",
@@ -4408,7 +4391,7 @@
     "id": "awb_b89e23b99749e924371f",
     "name": "Isra FM",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -4422,7 +4405,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Isra+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:15:58Z"
+    "updatedAt": "2026-12-11T19:41:33Z"
   },
   {
     "id": "awb_74fa9698f6e2e75e6d34",
@@ -4441,10 +4424,92 @@
     "updatedAt": "2026-03-15T18:17:44Z"
   },
   {
+    "id": "awb_edb91b323c9a2b88c078",
+    "name": "İstanbul FM Akustik",
+    "country": "TR",
+    "subdivision": "İstanbul",
+    "languages": [
+      "tr"
+    ],
+    "categories": [],
+    "tags": [
+      "acustic"
+    ],
+    "homepage": "https://www.istanbulfm.com.tr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T15:06:32Z"
+  },
+  {
+    "id": "awb_8cc9d5a7691d23a58ce2",
+    "name": "İstanbul FM Alaturka",
+    "country": "TR",
+    "subdivision": "Adana",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.istanbulfm.com.tr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T16:32:40Z"
+  },
+  {
+    "id": "awb_ec536f77f3813d61e124",
+    "name": "İstanbul FM Fantezi",
+    "country": "TR",
+    "subdivision": "İstanbul",
+    "languages": [
+      "tr"
+    ],
+    "categories": [],
+    "tags": [
+      "arabesk fantazi"
+    ],
+    "homepage": "https://www.istanbulfm.com.tr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T15:04:14Z"
+  },
+  {
+    "id": "awb_234192bac212f17aec95",
+    "name": "İstanbul FM Nostalji",
+    "country": "TR",
+    "subdivision": "İstanbul",
+    "languages": [
+      "tr"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.istanbulfm.com.tr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T14:06:54Z"
+  },
+  {
+    "id": "awb_de5235a2e86ddd6c9155",
+    "name": "İstanbul FM Slow",
+    "country": "TR",
+    "subdivision": "Adana",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "slow"
+    ],
+    "homepage": "https://www.istanbulfm.com.tr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T16:29:28Z"
+  },
+  {
     "id": "awb_77b112b547e450183fa1",
     "name": "istanbulfm",
     "country": "TR",
-    "subdivision": "istanbul",
+    "subdivision": "İstanbul",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -4452,7 +4517,7 @@
     "favicon": "https://asset.istanbulfm.com.tr/image/channels/v3/tvos/logo_2999.png?v=37",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-07T14:21:59Z"
+    "updatedAt": "2026-12-12T03:20:48Z"
   },
   {
     "id": "awb_6e2cd01cfb7b24a5241d",
@@ -4648,7 +4713,7 @@
     "id": "awb_effbb65ba864be558291",
     "name": "Kalbe Dokunan Şarkılar",
     "country": "TR",
-    "subdivision": "İstanbul Avrupa",
+    "subdivision": "İstanbul",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -4656,13 +4721,13 @@
     "favicon": "https://kalbedokunansarkilar.com.tr/uploads/logom/xlogo_1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-01T16:39:23Z"
+    "updatedAt": "2026-12-11T21:11:14Z"
   },
   {
     "id": "awb_5092ac242d6e8a197ebf",
     "name": "Kalp FM",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "tr"
     ],
@@ -4676,7 +4741,7 @@
     "favicon": "https://kalpfm.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T21:16:13Z"
   },
   {
     "id": "awb_d878fa49a5debf167b9e",
@@ -4716,7 +4781,7 @@
     "id": "awb_7d464c2c7108fbab105e",
     "name": "Karadut Fm",
     "country": "TR",
-    "subdivision": "Web Radyo",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -4731,7 +4796,7 @@
     "favicon": "https://www.karadutfm.com/resimler/sistem/20571KARADUT%20FM%20LOGO.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-06T13:06:37Z"
+    "updatedAt": "2026-12-11T23:45:53Z"
   },
   {
     "id": "awb_9de896d88a53a52023fc",
@@ -4778,7 +4843,24 @@
     "favicon": "https://bestefm.com/assets/favicon-32x32.png%22%20type=%22image/x-icon",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-22T08:00:33Z"
+    "updatedAt": "2026-12-11T21:33:06Z"
+  },
+  {
+    "id": "awb_c910c80202b70d6376ee",
+    "name": "Kemençe Fm",
+    "country": "TR",
+    "subdivision": "Sakarya",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "kemençe",
+      "türk halk müziği"
+    ],
+    "homepage": "https://www.kemencefm.com/",
+    "favicon": "https://www.kemencefm.com/content/images/playerbackground.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T22:20:59Z"
   },
   {
     "id": "awb_fe1d9fc7c3c6acb57dc7",
@@ -4798,7 +4880,7 @@
     "id": "awb_7453868ca47123580204",
     "name": "Kent fm Kirsehir",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -4812,7 +4894,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Kent+fm+Kirsehir&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:16:09Z"
+    "updatedAt": "2026-12-11T21:58:19Z"
   },
   {
     "id": "awb_4bcd74d02d44ffc64594",
@@ -5093,7 +5175,7 @@
     "favicon": "https://www.canliradyodinle.fm/wp-content/uploads/isra-fm.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T19:47:46Z"
   },
   {
     "id": "awb_90fbbf0be3db15fe873d",
@@ -5114,7 +5196,7 @@
     "favicon": "https://www.canliradyodinle.fm/wp-content/uploads/koroglu-fm.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T20:56:48Z"
   },
   {
     "id": "awb_ce605622a3cb70b91fe9",
@@ -5337,7 +5419,7 @@
     "id": "awb_51bd57c302fa114dc16e",
     "name": "Loops Radio Elektronica Station",
     "country": "TR",
-    "subdivision": "Istambul",
+    "subdivision": "İstanbul",
     "languages": [
       "tr"
     ],
@@ -5349,13 +5431,13 @@
     "favicon": "https://i.postimg.cc/XYRRHwry/android-chrome-512x512.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-12T08:49:06Z"
+    "updatedAt": "2026-12-11T20:56:55Z"
   },
   {
     "id": "awb_d934cd3be70adc60123c",
     "name": "Loops Radio House Station",
     "country": "TR",
-    "subdivision": "Istambul",
+    "subdivision": "İstanbul",
     "languages": [
       "en",
       "tr"
@@ -5370,13 +5452,13 @@
     "favicon": "https://loopsradio.com/wp-content/uploads/2023/09/cropped-loopsradiofaviconred-180x180.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T23:56:32Z"
   },
   {
     "id": "awb_3e56a7c94fb6e7f2c3bf",
     "name": "Loops Radio Progressive",
     "country": "TR",
-    "subdivision": "Istambul",
+    "subdivision": "İstanbul",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -5384,13 +5466,13 @@
     "favicon": "https://loopsradio.com/wp-content/uploads/2023/09/cropped-loopsradiofaviconred-180x180.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T21:19:22Z"
   },
   {
     "id": "awb_a40ea6029eeca7e9552a",
     "name": "Loops Radio Techno",
     "country": "TR",
-    "subdivision": "Istambul",
+    "subdivision": "İstanbul",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -5398,13 +5480,13 @@
     "favicon": "https://loopsradio.com/wp-content/uploads/2023/09/cropped-loopsradiofaviconred-180x180.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T20:35:27Z"
   },
   {
     "id": "awb_6b70bdd973d68251f737",
     "name": "LP Arabesk Fm",
     "country": "TR",
-    "subdivision": "manisa",
+    "subdivision": "Manisa",
     "languages": [
       "tr"
     ],
@@ -5416,13 +5498,13 @@
     "favicon": "https://images.zeno.fm/kYv17oRTpTiaLU9XEU6GlRjghJXGtVyJlk63noxalGM/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzAyZTA5ODMxLTc2MTQtNGQ1NS05OWRmLTNmYTdkZWMxNGNlNi9pbWFnZS8_dT0xNzk0MzY1NDA5NzE3.webp",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-11T22:55:51Z"
+    "updatedAt": "2026-12-12T01:38:30Z"
   },
   {
     "id": "awb_5c2f751d974ea1a583d4",
     "name": "LP Remix Fm",
     "country": "TR",
-    "subdivision": "manisa",
+    "subdivision": "Manisa",
     "languages": [
       "en",
       "tr"
@@ -5440,7 +5522,7 @@
     "favicon": "https://images.zeno.fm/Ra3Yrlu7F-RP3sd6p9iDAsy5Kg334KCWMflmF86qqmk/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvOWRjNzlkOTctMDNjNC00NzdlLThlZTUtMTdhMmRiMDgxN2MxL2ltYWdlLz91PTE3MTE0NjQ5NjgwMDA",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-01T22:03:06Z"
+    "updatedAt": "2026-12-11T20:48:02Z"
   },
   {
     "id": "awb_2b90c1965561e1da01ed",
@@ -5462,7 +5544,7 @@
     "id": "awb_ccb2a96f8bd4677a53e8",
     "name": "LP World Fm",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "en",
       "tr"
@@ -5479,7 +5561,7 @@
     "favicon": "https://images.zeno.fm/9QUnMa3MYXf9Hjx3V5UWxEIAB0DvCCkbuQYRhp5Kyd8/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUN3ak9uVzN3a01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURJamVTbmtnb01vZ0VFZW1WdWJ3L2ltYWdlLz91PTE3ODA5MjA0MDc4ODY.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-08T12:11:08Z"
+    "updatedAt": "2026-12-11T20:14:40Z"
   },
   {
     "id": "awb_59a3b1f004522f0aa323",
@@ -5780,7 +5862,7 @@
     "favicon": "https://www.cansuyufm.com/wp-content/uploads/2024/04/logo_100.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T20:44:59Z"
   },
   {
     "id": "awb_c8152716e3826e31f986",
@@ -5899,7 +5981,7 @@
     "id": "awb_b4c9b0f822af9498624e",
     "name": "Mihr Radio Ankara",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -5913,7 +5995,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Mihr+Radio+Ankara&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:16:10Z"
+    "updatedAt": "2026-12-11T21:11:14Z"
   },
   {
     "id": "awb_289c9fe954db636d79f9",
@@ -5959,13 +6041,13 @@
     "favicon": "https://mkradyo.com/mk.png?v=20260512-0247",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-01T17:14:48Z"
+    "updatedAt": "2026-12-11T21:45:06Z"
   },
   {
     "id": "awb_96ff1985611f51d8e0a0",
     "name": "Moral FM",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -5973,7 +6055,7 @@
     "favicon": "http://moralfm.com.tr/yonetim/uploads/image/logo-base-1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-11T21:07:49Z"
   },
   {
     "id": "awb_8bcb38692a7e4b8e47f8",
@@ -6007,7 +6089,7 @@
     "id": "awb_84a739e0f5af440e198f",
     "name": "Nostalji Keyif Radyo",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -6021,7 +6103,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Nostalji+Keyif+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:16:10Z"
+    "updatedAt": "2026-12-11T23:05:31Z"
   },
   {
     "id": "awb_4bac250187c189e98b4b",
@@ -6197,20 +6279,6 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
-    "id": "awb_0895a6c5c07c9c7035e0",
-    "name": "Ortaca FM",
-    "country": "TR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://www.ortacafm.com.tr/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-21T11:16:07Z"
-  },
-  {
     "id": "awb_30cdf7bf6471c16f258b",
     "name": "Ostim Radyo",
     "country": "TR",
@@ -6286,7 +6354,7 @@
     "favicon": "https://ik.imagekit.io/eywz9hvpg/pal/media/site_settings/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-08T08:48:10Z"
+    "updatedAt": "2026-12-11T22:28:07Z"
   },
   {
     "id": "awb_65da9532cd7b2a65ef6a",
@@ -6326,7 +6394,7 @@
     "id": "awb_ea7246940275ee1d416a",
     "name": "Pal Nostalji",
     "country": "TR",
-    "subdivision": "ANKARA",
+    "subdivision": "Ankara",
     "languages": [],
     "categories": [
       "pop"
@@ -6338,7 +6406,7 @@
     "favicon": "https://ik.imagekit.io/eywz9hvpg/pal/media/site_settings/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-08T08:51:58Z"
+    "updatedAt": "2026-12-12T01:45:39Z"
   },
   {
     "id": "awb_75d50e00041910f1f082",
@@ -6476,7 +6544,7 @@
     "id": "awb_d0b7d5fb8b7d4aa85c23",
     "name": "POP 90",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "tr"
     ],
@@ -6492,7 +6560,7 @@
     "favicon": "http://23613.live.streamtheworld.com/POP90AAC_SC",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-24T04:30:16Z"
+    "updatedAt": "2026-12-11T20:26:47Z"
   },
   {
     "id": "awb_93fd041687729faa6923",
@@ -6919,7 +6987,7 @@
     "favicon": "https://radioantalya.com/favicon.ico",
     "type": "public",
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T22:06:20Z"
   },
   {
     "id": "awb_312af0aa625c90feecb4",
@@ -6980,7 +7048,7 @@
     "id": "awb_e1d26d40c4eebfebda1d",
     "name": "Radio Corax",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "en"
     ],
@@ -6990,13 +7058,13 @@
     "favicon": "https://radiocorax.com/favicon-194x194.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-10-12T14:43:50Z"
+    "updatedAt": "2026-12-12T01:05:00Z"
   },
   {
     "id": "awb_66ad3677096a2d408a45",
     "name": "Radio Fury Fusion",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "en",
       "tr"
@@ -7019,13 +7087,13 @@
     "favicon": "https://furyfusion.net/playergorsel/logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:19Z"
+    "updatedAt": "2026-12-11T23:06:37Z"
   },
   {
     "id": "awb_fac5063e9d56a4ea0109",
     "name": "Radio Glamorize",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "en",
       "tr"
@@ -7041,7 +7109,7 @@
     "favicon": "https://radioglamorize.com/wp-content/uploads/2020/05/cropped-sdiavatar2-180x180.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-12T08:38:00Z"
+    "updatedAt": "2026-12-12T00:20:38Z"
   },
   {
     "id": "awb_842a8a627ed7085f386a",
@@ -7059,7 +7127,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM2Zs0Z4mz2ITq-L7o2mYtKqDNDp0z8fDeaQ&s",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-11T07:34:41Z"
+    "updatedAt": "2026-12-11T22:50:27Z"
   },
   {
     "id": "awb_adb4b0ba646ffda51be6",
@@ -7215,7 +7283,7 @@
     "id": "awb_d63dfd4b6b9df67a248d",
     "name": "radio-ruby",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -7229,7 +7297,7 @@
     "favicon": "https://ui-avatars.com/api/?name=radio-ruby&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:18Z"
+    "updatedAt": "2026-12-11T23:23:17Z"
   },
   {
     "id": "awb_6007ab4e525a584f3a41",
@@ -7274,7 +7342,7 @@
     "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-classic.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-27T07:18:51Z"
+    "updatedAt": "2026-12-12T03:12:42Z"
   },
   {
     "id": "awb_56348a2f6f634ba4250e",
@@ -7320,7 +7388,7 @@
     "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-energize.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-27T07:19:04Z"
+    "updatedAt": "2026-12-12T01:05:13Z"
   },
   {
     "id": "awb_7aa55b3f1c739fd99563",
@@ -7341,7 +7409,7 @@
     "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-jazz.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-27T07:18:51Z"
+    "updatedAt": "2026-12-12T02:36:28Z"
   },
   {
     "id": "awb_20b4efe202c201ab8387",
@@ -7407,7 +7475,7 @@
     "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-rock.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-27T07:19:04Z"
+    "updatedAt": "2026-12-12T02:07:11Z"
   },
   {
     "id": "awb_3abd6f087600684ba73a",
@@ -7472,7 +7540,7 @@
     "id": "awb_8ebccc22c78e40b2cbc0",
     "name": "Radyo 2000",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -7486,7 +7554,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+2000&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:18Z"
+    "updatedAt": "2026-12-11T23:58:04Z"
   },
   {
     "id": "awb_0c4e0af3fe1da448f095",
@@ -7592,7 +7660,7 @@
     "favicon": "https://www.radio.net/300/radio-42-fm-medya-konya-pr-music.png",
     "type": "public",
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-11T22:00:30Z"
   },
   {
     "id": "awb_d0b208cda0b89c8ebb11",
@@ -7972,7 +8040,7 @@
     "favicon": null,
     "type": "college",
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:28:27Z"
+    "updatedAt": "2026-12-12T02:07:07Z"
   },
   {
     "id": "awb_cd543f3bd29e22b720d7",
@@ -8092,7 +8160,7 @@
     "id": "awb_7920a34a486210583f41",
     "name": "Radyo Art",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -8106,7 +8174,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Art&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:19Z"
+    "updatedAt": "2026-12-11T22:13:57Z"
   },
   {
     "id": "awb_259a9e7e70d12fdeb757",
@@ -8313,7 +8381,7 @@
     "id": "awb_2d553fd9981bceb59360",
     "name": "Radyo Bora",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -8327,7 +8395,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Bora&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:18Z"
+    "updatedAt": "2026-12-12T01:57:08Z"
   },
   {
     "id": "awb_9183678d8d2edc616082",
@@ -8509,7 +8577,7 @@
     "id": "awb_dd340c4d8b3d383a2cdd",
     "name": "Radyo Dede Bilişim Test Yayını",
     "country": "TR",
-    "subdivision": "İstanbul Avrupa",
+    "subdivision": "İstanbul",
     "languages": [
       "tr"
     ],
@@ -8521,7 +8589,7 @@
     "favicon": "https://dedebilisim.com.tr/uploads/settings/1779818800_DedeBili%C5%9Fim%20logo%20yaz%C4%B1-crop.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-01T17:24:18Z"
+    "updatedAt": "2026-12-11T20:14:34Z"
   },
   {
     "id": "awb_421f3e0c8b99db5ed6c3",
@@ -8606,7 +8674,7 @@
     "id": "awb_61494e2ee0d32200ed7c",
     "name": "Radyo Devrek",
     "country": "TR",
-    "subdivision": "Devrek",
+    "subdivision": "Zonguldak",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -8614,7 +8682,7 @@
     "favicon": "https://radyodevrek.com.tr/uploads/logom/xlogo_1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-01T17:18:20Z"
+    "updatedAt": "2026-12-11T22:00:33Z"
   },
   {
     "id": "awb_e591aa979e46d3dec67d",
@@ -8930,7 +8998,7 @@
     "id": "awb_53ff4e9bd3efcc7c12bb",
     "name": "Radyo Extra",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -8944,7 +9012,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Extra&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:33Z"
+    "updatedAt": "2026-12-12T02:02:50Z"
   },
   {
     "id": "awb_9723bff9839bee75ba3f",
@@ -9077,7 +9145,7 @@
     "id": "awb_86e426cd9377f0ea19b3",
     "name": "Radyo Fresh",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -9091,7 +9159,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Fresh&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:33Z"
+    "updatedAt": "2026-12-12T00:41:40Z"
   },
   {
     "id": "awb_937d06451ab9da3f609f",
@@ -9107,7 +9175,7 @@
     "favicon": "https://www.radyozonguldak.com/yeni%20logo.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-20T08:44:43Z"
+    "updatedAt": "2026-12-12T02:40:02Z"
   },
   {
     "id": "awb_3b34622ba70dcb207c38",
@@ -9126,7 +9194,7 @@
     "favicon": "https://radyogercek.com/wp-content/uploads/2019/05/cropped-favicon-1-150x150.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-15T02:22:58Z"
+    "updatedAt": "2026-12-11T23:05:22Z"
   },
   {
     "id": "awb_49f42883d703ddebb54b",
@@ -9228,7 +9296,7 @@
     "favicon": "https://gonulmisralari.com/wp-content/uploads/2026/07/cropped-cropped-gonulmisralarilogo_small.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-14T11:51:20Z"
+    "updatedAt": "2026-12-11T21:16:19Z"
   },
   {
     "id": "awb_2fbab76957f00e9315a3",
@@ -9250,7 +9318,7 @@
     "id": "awb_b80acd8483f250d05bde",
     "name": "Radyo Gül",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "tr"
     ],
@@ -9260,7 +9328,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:26:15Z"
+    "updatedAt": "2026-12-11T21:32:11Z"
   },
   {
     "id": "awb_810792dde6e17d6c3252",
@@ -9386,7 +9454,7 @@
     "id": "awb_3d1474af830eec84d78c",
     "name": "Radyo Hevi",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -9400,7 +9468,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Hevi&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:34Z"
+    "updatedAt": "2026-12-12T02:36:38Z"
   },
   {
     "id": "awb_ae43797bd912698c5023",
@@ -9420,7 +9488,7 @@
     "id": "awb_2efb2183a86154319cce",
     "name": "Radyo Home - Ankara Havaları",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -9434,7 +9502,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Home+-+Ankara+Havalar%C4%B1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:33Z"
+    "updatedAt": "2026-12-12T00:42:44Z"
   },
   {
     "id": "awb_540dba8670d7ea4aa030",
@@ -9480,7 +9548,7 @@
     "id": "awb_832c0d19fb815e6655aa",
     "name": "Radyo Home - Maziden Bir Demet",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -9494,7 +9562,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Home+-+Maziden+Bir+Demet&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:33Z"
+    "updatedAt": "2026-12-11T19:44:43Z"
   },
   {
     "id": "awb_b6a9ab16f96436447275",
@@ -9520,7 +9588,7 @@
     "id": "awb_04dfe5efe0798f4fcce9",
     "name": "Radyo Home - Türkülerle Türkiye",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -9534,7 +9602,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Home+-+T%C3%BCrk%C3%BClerle+T%C3%BCrkiye&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:47Z"
+    "updatedAt": "2026-12-12T00:17:18Z"
   },
   {
     "id": "awb_3c53e81a32f474b9483b",
@@ -9572,7 +9640,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-06T12:52:15Z"
+    "updatedAt": "2026-12-12T01:26:27Z"
   },
   {
     "id": "awb_abd6620870a17d0553f4",
@@ -9640,7 +9708,7 @@
     "id": "awb_6f2688462f88d9f5698f",
     "name": "Radyo Kafses",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -9654,7 +9722,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Kafses&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:47Z"
+    "updatedAt": "2026-12-11T20:43:12Z"
   },
   {
     "id": "awb_25b0ae62a9baaaf48abf",
@@ -9879,7 +9947,7 @@
     "favicon": "https://radyomaksat.com.tr/uploads/logo/logo_1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-01T17:21:21Z"
+    "updatedAt": "2026-12-11T23:18:43Z"
   },
   {
     "id": "awb_36cd96a943305be4b129",
@@ -9919,7 +9987,7 @@
     "id": "awb_02cb107ad0f59bb26e9b",
     "name": "Radyo Mars",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -9927,13 +9995,13 @@
     "favicon": "https://radyomars.com/logo.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-12T00:00:35Z"
   },
   {
     "id": "awb_436044ba7b7fb24a4648",
     "name": "Radyo Mavi Denizim",
     "country": "TR",
-    "subdivision": "Pursaklar",
+    "subdivision": "Ankara",
     "languages": [
       "tr"
     ],
@@ -9943,7 +10011,7 @@
     "favicon": "https://www.radyomavidenizim.com/wp-content/uploads/2022/09/images.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-01T07:29:51Z"
+    "updatedAt": "2026-12-11T19:46:54Z"
   },
   {
     "id": "awb_dd74c6ee025112168d97",
@@ -10312,7 +10380,7 @@
     "id": "awb_06d18257ef813f3c5e73",
     "name": "Radyo Pal FM",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -10326,13 +10394,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Pal+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:47Z"
+    "updatedAt": "2026-12-12T03:12:52Z"
   },
   {
     "id": "awb_e07f9edcbcbff229c9e5",
     "name": "Radyo Paşa - Dinle Paşam!",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -10346,7 +10414,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Pa%C5%9Fa+-+Dinle+Pa%C5%9Fam%21&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:48Z"
+    "updatedAt": "2026-12-11T21:35:54Z"
   },
   {
     "id": "awb_d1cfad53ebc8a5eadf83",
@@ -10366,7 +10434,7 @@
     "id": "awb_22716f8b3cd76ca373ab",
     "name": "Radyo Pop Mix",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -10380,13 +10448,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Pop+Mix&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:18:47Z"
+    "updatedAt": "2026-12-12T02:18:25Z"
   },
   {
     "id": "awb_03e6ed5fee1708b77d84",
     "name": "Radyo Ritim",
     "country": "TR",
-    "subdivision": "ERZURUM",
+    "subdivision": "Erzurum",
     "languages": [
       "tr"
     ],
@@ -10398,7 +10466,7 @@
     "favicon": "https://radyoritm.com/resimler/logo.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-21T05:39:48Z"
+    "updatedAt": "2026-12-11T22:33:23Z"
   },
   {
     "id": "awb_e99d8d56d7087b61415f",
@@ -10490,7 +10558,7 @@
     "id": "awb_a83755f27581f1cfc15c",
     "name": "Radyo Sarıkamış",
     "country": "TR",
-    "subdivision": "Sarıkamış",
+    "subdivision": "Kars",
     "languages": [
       "ku",
       "tr"
@@ -10501,7 +10569,7 @@
     "favicon": "https://www.radyosarikamis.com/uploads/logo/sarisakmislogo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-01T07:14:12Z"
+    "updatedAt": "2026-12-11T19:36:22Z"
   },
   {
     "id": "awb_9e88846067783aec5baf",
@@ -10645,7 +10713,7 @@
     "id": "awb_96884907b4d3d8c91e4d",
     "name": "Radyo Sputnik",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "tr"
     ],
@@ -10663,13 +10731,13 @@
     "favicon": "https://cdn.img.anlatilaninotesi.com.tr/i/favicon/favicon-192x192.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-12T00:03:55Z"
   },
   {
     "id": "awb_86075f061c4c088b4193",
     "name": "Radyo SU",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -10683,7 +10751,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+SU&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:19:02Z"
+    "updatedAt": "2026-12-11T22:18:23Z"
   },
   {
     "id": "awb_ce69a68f68c79591cc53",
@@ -10721,7 +10789,7 @@
     "id": "awb_a505bb4862e7f78fae9f",
     "name": "Radyo Tatlıses",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -10735,7 +10803,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+Tatl%C4%B1ses&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:19:02Z"
+    "updatedAt": "2026-12-11T19:46:53Z"
   },
   {
     "id": "awb_9913dde31ddb2b9c522d",
@@ -10966,7 +11034,7 @@
     "favicon": "https://ik.fskit.net/radyohome/media/station/26/logo_square.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-14T14:02:58Z"
+    "updatedAt": "2026-12-11T21:41:09Z"
   },
   {
     "id": "awb_bd8b03990b63f7202c3a",
@@ -11013,7 +11081,7 @@
     "id": "awb_a746242ddae091c7a55e",
     "name": "Radyo Yakaza",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "tr"
     ],
@@ -11035,7 +11103,7 @@
     "favicon": "https://pub-e6cad2232a254205be709d1abf4799cc.r2.dev/radyo/logo/radyo-yakaza.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T14:31:22Z"
+    "updatedAt": "2026-12-12T01:42:11Z"
   },
   {
     "id": "awb_2eae215b09e9e83322b1",
@@ -11110,7 +11178,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T21:12:11Z"
   },
   {
     "id": "awb_35a1d1a8e69244af99f7",
@@ -11152,7 +11220,7 @@
     "id": "awb_51cff7441b0b92e4f8ce",
     "name": "Radyo44",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -11166,7 +11234,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo44&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:19:02Z"
+    "updatedAt": "2026-12-11T20:08:59Z"
   },
   {
     "id": "awb_3f8e98ec6522fc9203fb",
@@ -11557,7 +11625,7 @@
     "id": "awb_a874260494d723cb1de0",
     "name": "S1lhoutte - Slow FM",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "tr"
     ],
@@ -11574,13 +11642,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:39:41Z"
+    "updatedAt": "2026-12-11T20:49:10Z"
   },
   {
     "id": "awb_d5a275208eca140bde0e",
     "name": "S1lhoutte Arabesk FM",
     "country": "TR",
-    "subdivision": "Istanbul",
+    "subdivision": "İstanbul",
     "languages": [
       "tr"
     ],
@@ -11592,7 +11660,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T19:59:21Z"
   },
   {
     "id": "awb_3d7e761e7f2c06f240c0",
@@ -11639,7 +11707,7 @@
     "id": "awb_c7a6e3baf9a81e962a17",
     "name": "Saklikent FM",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -11653,7 +11721,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Saklikent+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:19:02Z"
+    "updatedAt": "2026-12-12T02:14:09Z"
   },
   {
     "id": "awb_b50589ed153352f2ed80",
@@ -11675,7 +11743,7 @@
     "id": "awb_bd7f7ed4e928f445eb7f",
     "name": "Sari Tramvay",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -11689,7 +11757,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Sari+Tramvay&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:19:00Z"
+    "updatedAt": "2026-12-12T02:26:58Z"
   },
   {
     "id": "awb_d4f02b4a74c9eccb107a",
@@ -11837,7 +11905,7 @@
     "id": "awb_3dbd1fc181710497dc2c",
     "name": "Sivas FM",
     "country": "TR",
-    "subdivision": "Sivas, turkey",
+    "subdivision": "Sivas",
     "languages": [
       "tr"
     ],
@@ -11853,13 +11921,13 @@
     "favicon": "https://www.sivasfm.com.tr/wp-content/uploads/2021/10/favico.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-21T12:05:14Z"
+    "updatedAt": "2026-12-11T22:53:01Z"
   },
   {
     "id": "awb_25122f1ae2abcf558872",
     "name": "Siyah Fm",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -11873,7 +11941,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Siyah+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:19:15Z"
+    "updatedAt": "2026-12-11T23:31:50Z"
   },
   {
     "id": "awb_bb60ccdf0f6035923132",
@@ -11889,7 +11957,7 @@
     "favicon": "https://sizirfm.com/assets/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T20:23:56Z"
   },
   {
     "id": "awb_3dd4806373b12a839fef",
@@ -11911,7 +11979,7 @@
     "id": "awb_fae2502a97577f8f97ff",
     "name": "Slow FM",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -11925,7 +11993,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Slow+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:19:15Z"
+    "updatedAt": "2026-12-11T20:52:15Z"
   },
   {
     "id": "awb_993f894c6ff035c46c9e",
@@ -11997,7 +12065,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-08T08:59:09Z"
+    "updatedAt": "2026-12-12T01:07:51Z"
   },
   {
     "id": "awb_46a9ecfdc513963015c8",
@@ -12034,7 +12102,7 @@
     "id": "awb_7361ea9618fad2998bbb",
     "name": "Süleymanlı Haber",
     "country": "TR",
-    "subdivision": "Ümraniye",
+    "subdivision": "İstanbul",
     "languages": [],
     "categories": [],
     "tags": [
@@ -12044,7 +12112,7 @@
     "favicon": "https://scontent-ber1-1.xx.fbcdn.net/v/t39.30808-1/475788548_122206616528079511_3495542322214287251_n.jpg?stp=c0.5000x0.5000f_dst-jpg_e15_p655x655_q70_tt1_u&efg=eyJ1cmxnZW4iOiJ1cmxnZW5fZnJvbV91cmwifQ&_nc_cid=0&_nc_ad=z-m&_nc_ht=scontent-ber1-1.xx&_nc_cat=106&_nc_ohc=GCkIhQ947b4Q7kNvwGihBhj&_nc_gid=Uj1kOv_5wjAbFU0mGAgWSQ&ccb=1-7&_nc_sid=f907e8&oh=00_AQR0lz5rvQgwP-p8XoigaMfL3xAlE2iTZiH8MrFHs7MQBw&oe=6B05DF4D",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-20T08:06:09Z"
+    "updatedAt": "2026-12-11T21:37:45Z"
   },
   {
     "id": "awb_7655878b221f59458123",
@@ -12142,7 +12210,7 @@
     "id": "awb_f853f7286831f032a4dd",
     "name": "Süper FM 99.9",
     "country": "TR",
-    "subdivision": "Viranşehir",
+    "subdivision": "Şanlıurfa",
     "languages": [
       "ku",
       "tr"
@@ -12153,7 +12221,7 @@
     "favicon": "https://www.superfmradyo.com.tr/img/logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-01T08:27:34Z"
+    "updatedAt": "2026-12-11T22:16:07Z"
   },
   {
     "id": "awb_f59d663a4cf3267c1aa3",
@@ -12356,7 +12424,7 @@
     "id": "awb_1e3c436f4ebad984bd14",
     "name": "TRT Çukurova",
     "country": "TR",
-    "subdivision": "Çukurova",
+    "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
@@ -12364,7 +12432,7 @@
     "favicon": "https://trt-public-static.trt.com.tr/eradyo/public/dm_upload/modul2/12de3bf5-2267-4eea-9e1c-22cec7288294.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-11T23:21:21Z"
   },
   {
     "id": "awb_f2c926989fa0ef38391f",
@@ -12400,7 +12468,7 @@
     "favicon": "https://trt-public-static.trt.com.tr/eradyo/public/dm_upload/modul2/41d20783-0d27-48af-a16b-d1df88610d70.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:44:15Z"
+    "updatedAt": "2026-12-11T20:28:26Z"
   },
   {
     "id": "awb_f8d0de063b0278043d74",
@@ -12650,7 +12718,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-12T01:44:40Z"
   },
   {
     "id": "awb_773951222e125fd4ad4a",
@@ -12956,7 +13024,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
+    "updatedAt": "2026-12-11T21:58:14Z"
   },
   {
     "id": "awb_35be64eefc69dd0d807c",
@@ -13044,7 +13112,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-08T08:15:34Z"
+    "updatedAt": "2026-12-11T20:30:21Z"
   },
   {
     "id": "awb_d6ae75d25eab237aa577",
@@ -13150,7 +13218,7 @@
     "id": "awb_8d79aaf88714ec5fe106",
     "name": "Virgin",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -13164,7 +13232,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Virgin&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:21:12Z"
+    "updatedAt": "2026-12-11T21:11:11Z"
   },
   {
     "id": "awb_bab0732e8a93f5538afe",
@@ -13209,7 +13277,7 @@
     "id": "awb_bf91fdee2668f4df9283",
     "name": "Vitamin FM 88.4",
     "country": "TR",
-    "subdivision": "karadeniz,pop,türkçe,rize",
+    "subdivision": "Rize",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -13217,7 +13285,7 @@
     "favicon": "https://vitaminfm.com/icon-512.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-12T09:16:35Z"
+    "updatedAt": "2026-12-11T20:52:10Z"
   },
   {
     "id": "awb_4f01f4cbe4351eaeba5b",
@@ -13253,7 +13321,7 @@
     "favicon": "https://radyovizyon.com.tr/wp-content/themes/vizyon/assets/st/4.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-17T10:54:06Z"
+    "updatedAt": "2026-12-12T00:26:31Z"
   },
   {
     "id": "awb_d8b8f7a082ef46123681",
@@ -13380,7 +13448,7 @@
     "id": "awb_7d08a37bb49cf6574900",
     "name": "Yol Arkadaşım",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -13394,7 +13462,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Yol+Arkada%C5%9F%C4%B1m&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:21:28Z"
+    "updatedAt": "2026-12-11T22:18:16Z"
   },
   {
     "id": "awb_30b0748afc6d6ebb1246",
@@ -13434,7 +13502,7 @@
     "id": "awb_e53bf70125658c1c20e1",
     "name": "Zenland",
     "country": "TR",
-    "subdivision": "Turkey",
+    "subdivision": null,
     "languages": [
       "tr"
     ],
@@ -13448,6 +13516,6 @@
     "favicon": "https://ui-avatars.com/api/?name=Zenland&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T15:21:28Z"
+    "updatedAt": "2026-12-11T20:05:39Z"
   }
 ]

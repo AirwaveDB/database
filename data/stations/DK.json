@@ -3,7 +3,7 @@
     "id": "awb_2f660888205f71ea9bca",
     "name": "00's Hits",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -17,7 +17,7 @@
     "favicon": "https://ui-avatars.com/api/?name=00%27s+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:24Z"
+    "updatedAt": "2026-12-11T20:34:37Z"
   },
   {
     "id": "awb_568288901366fad484a1",
@@ -109,7 +109,7 @@
     "id": "awb_0ea7b71c18949bcedf84",
     "name": "70er Hits",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -123,7 +123,7 @@
     "favicon": "https://ui-avatars.com/api/?name=70er+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:19Z"
+    "updatedAt": "2026-12-12T00:01:31Z"
   },
   {
     "id": "awb_7189b9a6f31a04d1dd43",
@@ -207,7 +207,7 @@
     "id": "awb_db15afbc80fd1cd32618",
     "name": "Always Elvis Radio",
     "country": "DK",
-    "subdivision": "Randers",
+    "subdivision": "Midtjylland",
     "languages": [],
     "categories": [
       "oldies"
@@ -223,7 +223,7 @@
     "favicon": "https://cdn6.aptoide.com/imgs/c/3/b/c3b89d33b4eda78e379811a3993c2d48_icon.png?w=128",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T22:39:50Z"
   },
   {
     "id": "awb_f03ba92d95b260b8dc8b",
@@ -239,7 +239,7 @@
     "favicon": "http://anr.dk/img/favicon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:42:05Z"
+    "updatedAt": "2026-12-11T23:52:12Z"
   },
   {
     "id": "awb_3e50eb97f5a72eecaa88",
@@ -259,8 +259,10 @@
     "id": "awb_ada5fbcb5ec3573e18d9",
     "name": "Charlie Classical",
     "country": "DK",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Syddanmark",
+    "languages": [
+      "da"
+    ],
     "categories": [
       "classical"
     ],
@@ -270,14 +272,14 @@
     "homepage": "https://charlie.nu/",
     "favicon": "https://charlie.nu/",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-12T08:20:50Z"
   },
   {
     "id": "awb_c263891fb2d4278b3867",
     "name": "Charlie Hit Radio",
     "country": "DK",
-    "subdivision": "Varde",
+    "subdivision": "Syddanmark",
     "languages": [
       "da"
     ],
@@ -287,7 +289,23 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-07T12:33:47Z"
+    "updatedAt": "2026-12-12T00:42:47Z"
+  },
+  {
+    "id": "awb_8f6342f6bca80c7a129a",
+    "name": "Charlie Min Efterskole Radio",
+    "country": "DK",
+    "subdivision": "Syddanmark",
+    "languages": [
+      "da"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://charlie.nu/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T13:07:34Z"
   },
   {
     "id": "awb_7d676721dd560311a9c7",
@@ -317,7 +335,7 @@
     "id": "awb_1cd56d71010c74661642",
     "name": "Classic 80s Rock",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -331,13 +349,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Classic+80s+Rock&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:21Z"
+    "updatedAt": "2026-12-12T02:34:41Z"
   },
   {
     "id": "awb_c950c6cff1acb47d6c61",
     "name": "Classic FM",
     "country": "DK",
-    "subdivision": "Vejle",
+    "subdivision": "Syddanmark",
     "languages": [
       "da"
     ],
@@ -355,7 +373,7 @@
     "favicon": "https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-15T06:09:01Z"
+    "updatedAt": "2026-12-11T21:07:51Z"
   },
   {
     "id": "awb_7ac9f648e880cccca062",
@@ -523,7 +541,7 @@
     "id": "awb_f513ecb5650ee95e2348",
     "name": "Danske 80'er Hits",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -537,13 +555,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Danske+80%27er+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:23Z"
+    "updatedAt": "2026-12-11T20:01:15Z"
   },
   {
     "id": "awb_f803b99069c7a03f22cb",
     "name": "Dansktop Favoritter",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -557,7 +575,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Dansktop+Favoritter&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:20Z"
+    "updatedAt": "2026-12-12T00:37:42Z"
   },
   {
     "id": "awb_8fd94037d50a98816b42",
@@ -577,7 +595,7 @@
     "id": "awb_d953db60a85b8b3d3f48",
     "name": "De Største Filmklassikere",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -591,7 +609,7 @@
     "favicon": "https://ui-avatars.com/api/?name=De+St%C3%B8rste+Filmklassikere&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:21Z"
+    "updatedAt": "2026-12-11T22:39:53Z"
   },
   {
     "id": "awb_98f67f46836da8183b42",
@@ -631,7 +649,7 @@
     "id": "awb_7f0edf63b62c5ad4959f",
     "name": "Din Radio",
     "country": "DK",
-    "subdivision": "København",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -639,7 +657,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:06Z"
+    "updatedAt": "2026-12-12T01:47:44Z"
   },
   {
     "id": "awb_1e52ed681530e407cb4d",
@@ -667,7 +685,7 @@
     "id": "awb_ff0901af4ab59321ace5",
     "name": "DR Nyheder",
     "country": "DK",
-    "subdivision": "København",
+    "subdivision": "Hovedstaden",
     "languages": [
       "da"
     ],
@@ -681,7 +699,7 @@
     "favicon": "http://www.dr.dk/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-15T03:53:08Z"
+    "updatedAt": "2026-12-11T21:33:05Z"
   },
   {
     "id": "awb_0fdd198e5bf75210cde4",
@@ -863,7 +881,7 @@
     "id": "awb_a0ca6f8b17f98d434305",
     "name": "DR P4 Esbjerg (AAC)",
     "country": "DK",
-    "subdivision": "Esbjerg",
+    "subdivision": "Syddanmark",
     "languages": [
       "da"
     ],
@@ -878,7 +896,7 @@
     "favicon": "https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-09-28T14:30:58Z"
+    "updatedAt": "2026-12-11T23:14:37Z"
   },
   {
     "id": "awb_e5cc5e21a0708848f39a",
@@ -972,7 +990,7 @@
     "id": "awb_d72ba21d214435d4e95e",
     "name": "DR P4 Midt & Vest",
     "country": "DK",
-    "subdivision": "Holstebro",
+    "subdivision": "Midtjylland",
     "languages": [
       "da"
     ],
@@ -986,7 +1004,7 @@
     "favicon": "http://www.dr.dk/favicon.ico",
     "type": null,
     "sourceCount": 4,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T21:07:46Z"
   },
   {
     "id": "awb_ec349156cd03611b310c",
@@ -1226,7 +1244,7 @@
     "id": "awb_c8820cd9f212c53caff0",
     "name": "DR P5 Esbjerg",
     "country": "DK",
-    "subdivision": "København",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1234,7 +1252,7 @@
     "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T23:17:45Z"
   },
   {
     "id": "awb_cabd547eb347c3ac64eb",
@@ -1436,7 +1454,7 @@
     "id": "awb_e06fc89e878122ebd586",
     "name": "dr p5 sjælland",
     "country": "DK",
-    "subdivision": "Zeeland",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -1446,7 +1464,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-16T09:55:27Z"
+    "updatedAt": "2026-12-12T01:33:06Z"
   },
   {
     "id": "awb_fe677492a61d01ec0aee",
@@ -1552,7 +1570,7 @@
     "id": "awb_2fc874de22410f9b42a3",
     "name": "DR P6 BEAT (AAC)",
     "country": "DK",
-    "subdivision": null,
+    "subdivision": "Hovedstaden",
     "languages": [
       "da"
     ],
@@ -1564,7 +1582,7 @@
     "favicon": "https://www.dr.dk/lyd/_next/static/media/p6beat.4efb4634.svg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:36:39Z"
+    "updatedAt": "2026-12-12T00:08:29Z"
   },
   {
     "id": "awb_60dfb6474c01f0da2fe9",
@@ -1593,7 +1611,7 @@
     "id": "awb_54e602e585a126a070f3",
     "name": "DR P8 JAZZ (AAC)",
     "country": "DK",
-    "subdivision": null,
+    "subdivision": "Hovedstaden",
     "languages": [
       "da"
     ],
@@ -1607,7 +1625,7 @@
     "favicon": "https://www.dr.dk/lyd/_next/static/media/p8jazz.3748d702.svg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-09-28T14:27:27Z"
+    "updatedAt": "2026-12-12T02:54:36Z"
   },
   {
     "id": "awb_61cd69fb3070b625cae8",
@@ -1657,7 +1675,7 @@
     "id": "awb_3467f3d9f5e8d26b5153",
     "name": "Folkets Radio",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -1671,13 +1689,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Folkets+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:22Z"
+    "updatedAt": "2026-12-11T19:31:44Z"
   },
   {
     "id": "awb_ebe16642ce1180aac5b0",
     "name": "Free FM World - Denmark",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -1691,7 +1709,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Free+FM+World+-+Denmark&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:20Z"
+    "updatedAt": "2026-12-11T21:57:03Z"
   },
   {
     "id": "awb_5308badf6a9e31801d1e",
@@ -1813,7 +1831,7 @@
     "id": "awb_4c9386690349758b3177",
     "name": "GLR - Gentofte Lokal Radio",
     "country": "DK",
-    "subdivision": "Gentofte",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1821,7 +1839,7 @@
     "favicon": "https://fmscan.org/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-11T19:41:31Z"
   },
   {
     "id": "awb_2b6f523384dad28a4e4f",
@@ -1895,7 +1913,7 @@
     "id": "awb_80d8302062e3982f4871",
     "name": "Hits 1 Danmark",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -1909,13 +1927,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Hits+1+Danmark&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:21Z"
+    "updatedAt": "2026-12-12T02:53:13Z"
   },
   {
     "id": "awb_e5ec33f686e59470cc36",
     "name": "Jazzkanalen",
     "country": "DK",
-    "subdivision": "Fredensborg",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1923,13 +1941,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-12T02:46:11Z"
   },
   {
     "id": "awb_443eb20025c6a9e2a773",
     "name": "Julekanalen (Classic FM Jul)",
     "country": "DK",
-    "subdivision": "Danmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -1946,7 +1964,7 @@
     "favicon": "https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-08T08:57:57Z"
+    "updatedAt": "2026-12-11T20:36:20Z"
   },
   {
     "id": "awb_288a68665e88f46b1295",
@@ -2119,7 +2137,7 @@
     "id": "awb_d0b030e36feed1d67275",
     "name": "Meditation",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -2133,13 +2151,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Meditation&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:19Z"
+    "updatedAt": "2026-12-12T00:40:35Z"
   },
   {
     "id": "awb_edfd0de7dcd361e8cd0c",
     "name": "Midtfjord Radio / Radio Nibenitten",
     "country": "DK",
-    "subdivision": "Nibe",
+    "subdivision": "Nordjylland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -2147,7 +2165,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-11T21:52:23Z"
   },
   {
     "id": "awb_2086cc47f1c124f177c0",
@@ -2330,7 +2348,7 @@
     "id": "awb_731b1f6e8c12bda24bcf",
     "name": "Northernsounds",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -2344,7 +2362,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Northernsounds&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:19Z"
+    "updatedAt": "2026-12-12T00:29:25Z"
   },
   {
     "id": "awb_63013271c4ec5aa01f0d",
@@ -2473,7 +2491,7 @@
     "id": "awb_4a4d87bac10bc66c1cdd",
     "name": "PartyRadio.pro",
     "country": "DK",
-    "subdivision": null,
+    "subdivision": "Sjælland",
     "languages": [
       "da"
     ],
@@ -2485,13 +2503,13 @@
     "favicon": "https://stream.partyradio.pro/static/uploads/partyradio/album_art.1785776464.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-07T00:31:36Z"
+    "updatedAt": "2026-12-11T20:43:10Z"
   },
   {
     "id": "awb_f0ed845a5e79ad236d0a",
     "name": "Plantland Radio",
     "country": "DK",
-    "subdivision": "Copenhagen",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [
       "ambient"
@@ -2507,7 +2525,7 @@
     "favicon": "https://www.plantlandradio.com/favicon.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T23:06:46Z"
   },
   {
     "id": "awb_3f22522f3d8b0e6579eb",
@@ -2533,7 +2551,7 @@
     "id": "awb_f5fb02e180d3fa927716",
     "name": "Pop FM - Premium",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -2547,13 +2565,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Pop+FM+-+Premium&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:45Z"
+    "updatedAt": "2026-12-11T21:50:24Z"
   },
   {
     "id": "awb_eb6c1ed6da167286b7f8",
     "name": "POP FM 80er",
     "country": "DK",
-    "subdivision": "Copenhagen",
+    "subdivision": "Hovedstaden",
     "languages": [
       "da"
     ],
@@ -2570,7 +2588,7 @@
     "favicon": "https://static.mytuner.mobi/media/tvos_radios/hmpru8q4znst.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T23:39:56Z"
   },
   {
     "id": "awb_8e39d13318dd4387fa1f",
@@ -2728,7 +2746,7 @@
     "id": "awb_208f15951aaeac1ff79b",
     "name": "Radio 10FM",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -2742,7 +2760,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+10FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:44Z"
+    "updatedAt": "2026-12-12T00:20:37Z"
   },
   {
     "id": "awb_5ccd5ad5551c0adba445",
@@ -2762,7 +2780,7 @@
     "id": "awb_5b60e29dc4f32966dfb0",
     "name": "Radio 7 Ravensburg",
     "country": "DK",
-    "subdivision": "Baden-Wuerttemberg",
+    "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [
@@ -2772,7 +2790,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-28T13:31:53Z"
+    "updatedAt": "2026-12-11T20:03:29Z"
   },
   {
     "id": "awb_d545848074c8764a253f",
@@ -2966,7 +2984,7 @@
     "id": "awb_00220d7a1f68fd34d672",
     "name": "Radio Dexter",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -2980,7 +2998,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Dexter&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:45Z"
+    "updatedAt": "2026-12-12T02:26:59Z"
   },
   {
     "id": "awb_75bd05bea64e1ba2d275",
@@ -3022,7 +3040,7 @@
     "id": "awb_49baaf23c09b2aef6b1f",
     "name": "Radio Faaborg Classic 24/7",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -3036,7 +3054,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Faaborg+Classic+24%2F7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:46Z"
+    "updatedAt": "2026-12-12T01:06:05Z"
   },
   {
     "id": "awb_ce205d1292350cbaf353",
@@ -3165,7 +3183,7 @@
     "id": "awb_37785d9e38d0d86c9a6e",
     "name": "Radio Haderslev",
     "country": "DK",
-    "subdivision": "Haderslev",
+    "subdivision": "Syddanmark",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3173,13 +3191,13 @@
     "favicon": "https://radiohaderslev.dk/wp-content/uploads/2018/12/RadioHaderslev_PNG.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-11T20:04:19Z"
   },
   {
     "id": "awb_ec6a90f693df8a4cac68",
     "name": "Radio Helsingør FM",
     "country": "DK",
-    "subdivision": "Helsingør",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3187,7 +3205,7 @@
     "favicon": "https://fmscan.org/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T20:01:11Z"
   },
   {
     "id": "awb_c60868e4901de4c0a164",
@@ -3214,7 +3232,7 @@
     "id": "awb_1afee4e59254c1b35c18",
     "name": "Radio Humleborg",
     "country": "DK",
-    "subdivision": "Fredensborg",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [
       "jazz",
@@ -3236,7 +3254,7 @@
     "favicon": "https://humleborg.dk/templates/yootheme/vendor/yootheme/theme-joomla/assets/images/favicon.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T22:28:16Z"
   },
   {
     "id": "awb_c4b84e8ecc81cbdb67db",
@@ -3266,7 +3284,7 @@
     "id": "awb_eacb9e53b7dad861d710",
     "name": "Radio Jazz",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -3280,13 +3298,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Jazz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:43Z"
+    "updatedAt": "2026-12-11T20:37:34Z"
   },
   {
     "id": "awb_06f70905d8621cdf8858",
     "name": "Radio Klitholm - Det Ny Kanal 1",
     "country": "DK",
-    "subdivision": "Hvide Sande",
+    "subdivision": "Midtjylland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3294,7 +3312,7 @@
     "favicon": "https://radioklitholm.dk/wp-content/uploads/2022/11/sortlogo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-11T21:57:11Z"
   },
   {
     "id": "awb_b6c486ad5813a752f41d",
@@ -3350,7 +3368,7 @@
     "id": "awb_af7a3d8b592fdbff7f78",
     "name": "Radio M",
     "country": "DK",
-    "subdivision": "Herning",
+    "subdivision": "Midtjylland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3358,13 +3376,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-12T00:19:21Z"
   },
   {
     "id": "awb_56d36e458af1df95113a",
     "name": "Radio Mælkebøtten",
     "country": "DK",
-    "subdivision": "Jylland",
+    "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3372,13 +3390,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
+    "updatedAt": "2026-12-12T02:09:09Z"
   },
   {
     "id": "awb_a41f756df2e086698c58",
     "name": "Radio Marlab",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -3392,7 +3410,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Marlab&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:46Z"
+    "updatedAt": "2026-12-11T19:26:28Z"
   },
   {
     "id": "awb_475ebcd175249aa1d5ac",
@@ -3419,7 +3437,7 @@
     "id": "awb_41212c06d6a7668c11c6",
     "name": "Radio Midtsjælland",
     "country": "DK",
-    "subdivision": "Bjæverskov",
+    "subdivision": "Sjælland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3427,7 +3445,7 @@
     "favicon": "https://radiomidt.dk/img/radiomidt_logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-11T22:47:39Z"
   },
   {
     "id": "awb_baacd32c35b57dc45bd0",
@@ -3463,7 +3481,7 @@
     "id": "awb_6d377b2453142140207e",
     "name": "Radio Ost FM",
     "country": "DK",
-    "subdivision": "Hinnerup",
+    "subdivision": "Midtjylland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3471,7 +3489,7 @@
     "favicon": "https://oestfm.dk/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-12T01:16:17Z"
   },
   {
     "id": "awb_cbb28e683f9a9e6b9738",
@@ -3544,7 +3562,7 @@
     "id": "awb_d793e772ec4c61bd628d",
     "name": "Radio Ringkøbing",
     "country": "DK",
-    "subdivision": "Ringkøbing",
+    "subdivision": "Midtjylland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3552,7 +3570,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-11T22:29:05Z"
   },
   {
     "id": "awb_3351222be25d8fb88a7a",
@@ -3577,7 +3595,7 @@
     "id": "awb_6b8977045272a5f6cadb",
     "name": "Radio Silkeborg",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -3591,7 +3609,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Silkeborg&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:45Z"
+    "updatedAt": "2026-12-12T02:57:20Z"
   },
   {
     "id": "awb_6f057a0e83d257150c3f",
@@ -3637,7 +3655,7 @@
     "id": "awb_7ccd59d2ff5004b4e98f",
     "name": "Radio Soft",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -3651,13 +3669,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Soft&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:43Z"
+    "updatedAt": "2026-12-11T23:58:05Z"
   },
   {
     "id": "awb_458207103dbe103d4b7e",
     "name": "Radio Soft - Københavns NR - Bispebjerg LR - Bella Chr",
     "country": "DK",
-    "subdivision": "København",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3665,7 +3683,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-12T01:09:52Z"
   },
   {
     "id": "awb_b74c3bd1f391394fb2f6",
@@ -3775,7 +3793,7 @@
     "id": "awb_c37c63657f23744527af",
     "name": "Radio Viborg",
     "country": "DK",
-    "subdivision": "Viborg",
+    "subdivision": "Midtjylland",
     "languages": [
       "da"
     ],
@@ -3792,7 +3810,7 @@
     "favicon": "https://radioviborg.dk/wp-content/uploads/2017/09/cropped-favicon-180x180.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T22:13:58Z"
   },
   {
     "id": "awb_b2f0ab692be81f54792b",
@@ -3823,7 +3841,7 @@
     "id": "awb_6ba136a916a995d1ecd6",
     "name": "Radio Viva",
     "country": "DK",
-    "subdivision": "Kolding",
+    "subdivision": "Syddanmark",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3831,7 +3849,7 @@
     "favicon": "https://radioviva.dk/wp-content/themes/radioviva_dk/images/logo.svg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-12T00:15:11Z"
   },
   {
     "id": "awb_346440c9c5d8096bd0bc",
@@ -4272,7 +4290,7 @@
     "id": "awb_e79ec0a6030fade8b2b2",
     "name": "The Lake Radio",
     "country": "DK",
-    "subdivision": "Copenhagen",
+    "subdivision": "Hovedstaden",
     "languages": [
       "da",
       "en"
@@ -4287,7 +4305,7 @@
     "favicon": "http://thelakeradio.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-07-01T00:13:45Z"
+    "updatedAt": "2026-12-11T22:48:15Z"
   },
   {
     "id": "awb_50b3132e92b10bfcd96a",
@@ -4343,7 +4361,7 @@
     "id": "awb_9f4df83e53c42bd570f1",
     "name": "TNT Radio",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -4357,7 +4375,7 @@
     "favicon": "https://ui-avatars.com/api/?name=TNT+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:44Z"
+    "updatedAt": "2026-12-11T22:06:26Z"
   },
   {
     "id": "awb_efdc174354c1466d600a",
@@ -4397,7 +4415,7 @@
     "id": "awb_c778f7dc238f959e5a9c",
     "name": "Valentines Radio",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -4411,7 +4429,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Valentines+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:46Z"
+    "updatedAt": "2026-12-12T02:05:37Z"
   },
   {
     "id": "awb_936216eb1a08524da015",
@@ -4501,7 +4519,7 @@
     "id": "awb_79e97efaf81610d96c63",
     "name": "VIPradio One World",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -4515,7 +4533,7 @@
     "favicon": "https://ui-avatars.com/api/?name=VIPradio+One+World&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:45Z"
+    "updatedAt": "2026-12-12T00:06:10Z"
   },
   {
     "id": "awb_ac9f88d16633c8ecfe53",
@@ -4549,7 +4567,7 @@
     "id": "awb_a76734edf33b607b5968",
     "name": "World Music Radio",
     "country": "DK",
-    "subdivision": "Randers",
+    "subdivision": "Midtjylland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -4557,13 +4575,13 @@
     "favicon": "http://wmr.dk/logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-11T20:55:51Z"
   },
   {
     "id": "awb_fec26c6b8c98d9b42654",
     "name": "World Music Radio",
     "country": "DK",
-    "subdivision": "Copenhague",
+    "subdivision": "Hovedstaden",
     "languages": [
       "en"
     ],
@@ -4579,13 +4597,13 @@
     "favicon": "https://cdn.onlineradiobox.com/img/logo/2/87222.v2.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:27:18Z"
+    "updatedAt": "2026-12-11T23:13:31Z"
   },
   {
     "id": "awb_6e62ca04e9ea87b70d2d",
     "name": "X FM K",
     "country": "DK",
-    "subdivision": "København",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -4593,6 +4611,6 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T20:40:56Z"
   }
 ]

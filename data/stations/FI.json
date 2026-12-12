@@ -282,7 +282,7 @@
     "id": "awb_921628e2e464940e7a0e",
     "name": "Hamsi FM",
     "country": "FI",
-    "subdivision": "Finland",
+    "subdivision": null,
     "languages": [
       "fi",
       "sv"
@@ -297,7 +297,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Hamsi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:44Z"
+    "updatedAt": "2026-12-11T22:17:35Z"
   },
   {
     "id": "awb_fada87fc69bb497071e0",
@@ -344,7 +344,7 @@
     "favicon": "https://hypr.website/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T04:42:48Z"
+    "updatedAt": "2026-12-11T18:59:25Z"
   },
   {
     "id": "awb_fb469f1d598c16d31373",
@@ -397,7 +397,7 @@
     "favicon": "https://www.jarviradio.fi/wp-content/uploads/2025/08/JRPUHE_LOGO_taajuus.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T20:59:04Z"
   },
   {
     "id": "awb_8cbc193f56de10b4989c",
@@ -493,7 +493,7 @@
     "id": "awb_1a96547e2983eb63d496",
     "name": "Kaaosradio Chiptune",
     "country": "FI",
-    "subdivision": "Helsinki",
+    "subdivision": null,
     "languages": [
       "en"
     ],
@@ -505,7 +505,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-09T20:18:58Z"
+    "updatedAt": "2026-12-12T08:41:09Z"
   },
   {
     "id": "awb_dbede36672232745e005",
@@ -543,7 +543,7 @@
     "favicon": "https://www.karjalainensyke.fi/wp-content/uploads/sites/5/2024/08/og-image-karjalainensyke.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-12T01:07:01Z"
   },
   {
     "id": "awb_ca5fa194a9f6bd7570d2",
@@ -618,7 +618,7 @@
     "favicon": null,
     "type": "community",
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T22:39:55Z"
   },
   {
     "id": "awb_e68d9511ee02edb5d8a8",
@@ -816,7 +816,7 @@
     "favicon": "https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/335.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T23:14:32Z"
   },
   {
     "id": "awb_903cf4fb00d38eb812e7",
@@ -893,7 +893,27 @@
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1749542901/brand_manager/stations/ssli16wlj77nvc1qxaz3.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-12T00:30:12Z"
+  },
+  {
+    "id": "awb_f32f04bd7b8174c14df9",
+    "name": "Radio 316",
+    "country": "FI",
+    "subdivision": null,
+    "languages": [
+      "fi"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian"
+    ],
+    "homepage": "https://sro.fi/radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T12:07:56Z"
   },
   {
     "id": "awb_fbaea53bdc7653d22608",
@@ -939,7 +959,7 @@
     "id": "awb_b32b4d16acf3bf88e4f7",
     "name": "Radio Boofi",
     "country": "FI",
-    "subdivision": "Southwest Finland (Varsinais-Suomi)",
+    "subdivision": "Varsinais-Suomi",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -947,7 +967,7 @@
     "favicon": "https://boofi.fi/boofi/radio-boofi.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-12T03:23:43Z"
   },
   {
     "id": "awb_08d6d1d7ef37f872aaca",
@@ -985,7 +1005,7 @@
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1675671002/brand_manager/stations/fmt3fagoxw3unvuxm1aj.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T20:34:30Z"
   },
   {
     "id": "awb_e0e31fa8dd788d2e6ce9",
@@ -1025,7 +1045,7 @@
     "favicon": "https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/463.png?ver=1583241345",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T23:37:37Z"
   },
   {
     "id": "awb_c739162648960d94af11",
@@ -1093,7 +1113,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:46:39Z"
+    "updatedAt": "2026-12-11T22:26:41Z"
   },
   {
     "id": "awb_62bbd8c4923beb9d4b53",
@@ -1175,7 +1195,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:11:33Z"
+    "updatedAt": "2026-12-11T22:52:58Z"
   },
   {
     "id": "awb_94e0cf640eb50746dbc0",
@@ -1355,7 +1375,7 @@
     "id": "awb_d379adb7bc45bf1f0fa1",
     "name": "Radio Mega",
     "country": "FI",
-    "subdivision": "Northern Ostrobothnia (Pohjois-Pohjanmaa)",
+    "subdivision": "Pohjois-Pohjanmaa",
     "languages": [
       "fi"
     ],
@@ -1372,7 +1392,7 @@
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1695977442/brand_manager/stations/axgv7nukphikxkagqldx.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T22:29:07Z"
   },
   {
     "id": "awb_4647cf95de34e51a0431",
@@ -1386,7 +1406,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGt9a82dooyJLF6ezBmg3exN_JynT88IilVYDRKESzfg&s=10",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-28T08:36:30Z"
+    "updatedAt": "2026-12-12T02:11:34Z"
   },
   {
     "id": "awb_6fad1059055845dbdbc5",
@@ -1450,7 +1470,7 @@
     "favicon": "https://www.radionova.fi/templates/radionova/images/radio-nova-logo.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-12T00:45:46Z"
   },
   {
     "id": "awb_2a76bc070d38ad45a9c8",
@@ -1579,7 +1599,7 @@
     "favicon": "https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-12T02:02:56Z"
   },
   {
     "id": "awb_bbda3d4a551543fce24c",
@@ -1824,7 +1844,7 @@
     "id": "awb_e325ccfc424fad56bee3",
     "name": "ReggaeNord",
     "country": "FI",
-    "subdivision": "Finland",
+    "subdivision": null,
     "languages": [
       "fi",
       "sv"
@@ -1839,7 +1859,7 @@
     "favicon": "https://ui-avatars.com/api/?name=ReggaeNord&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:44Z"
+    "updatedAt": "2026-12-12T02:43:42Z"
   },
   {
     "id": "awb_86ef79ae24c01cd088c0",
@@ -2034,7 +2054,7 @@
     "id": "awb_799c541e529db23d562e",
     "name": "SuomiRap",
     "country": "FI",
-    "subdivision": "National (Finland)",
+    "subdivision": "Uusimaa",
     "languages": [
       "fi"
     ],
@@ -2051,7 +2071,7 @@
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1710402023/brand_manager/stations/mdenzfihtj0m7lqv8lhb.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T20:01:16Z"
   },
   {
     "id": "awb_7bb7226bd35aa46ed880",
@@ -2083,7 +2103,7 @@
     "id": "awb_0c6fc4f3614c195b3bba",
     "name": "Tampereen Kiakkoradio: Tappara",
     "country": "FI",
-    "subdivision": "Tampere",
+    "subdivision": "Pirkanmaa",
     "languages": [
       "fi"
     ],
@@ -2093,7 +2113,7 @@
     "favicon": "https://kiakkoradio.fi/wp-content/uploads/2023/09/masnepp.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-12T00:12:45Z"
   },
   {
     "id": "awb_2a912bacb672bd41c3bd",
@@ -2115,7 +2135,7 @@
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1701166742/brand_manager/stations/h71vihwdoll5yuxpwgfe.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T19:56:38Z"
   },
   {
     "id": "awb_ae9346576891b5596d78",
@@ -2155,7 +2175,7 @@
     "id": "awb_237b550ae3c045011e0b",
     "name": "Utajärven seurakunnan Kirkkoradio",
     "country": "FI",
-    "subdivision": "Finland",
+    "subdivision": null,
     "languages": [
       "fi",
       "sv"
@@ -2170,7 +2190,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Utaj%C3%A4rven+seurakunnan+Kirkkoradio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:46Z"
+    "updatedAt": "2026-12-11T20:39:20Z"
   },
   {
     "id": "awb_722625a9ecc5310ccd6d",
@@ -2195,7 +2215,7 @@
     "favicon": null,
     "type": "community",
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T22:47:34Z"
   },
   {
     "id": "awb_1a4d6a9d95deaf66a3e0",
@@ -2384,7 +2404,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-12T00:10:54Z"
   },
   {
     "id": "awb_0a3cf5858e922df57ad7",
@@ -2608,7 +2628,7 @@
     "favicon": "https://images.cdn.yle.fi/f_auto,w_48,h_48,dpr_4.0/v1496664710/yle-areena-app.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-11T21:16:17Z"
   },
   {
     "id": "awb_114e59680955608715be",
@@ -2634,7 +2654,7 @@
     "id": "awb_9eef54fee36148377c6b",
     "name": "YleX",
     "country": "FI",
-    "subdivision": "National (Finland)",
+    "subdivision": null,
     "languages": [
       "fi"
     ],
@@ -2652,7 +2672,7 @@
     "favicon": "https://commons.wikimedia.org/wiki/File:YLEX_logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-07-28T16:20:29Z"
+    "updatedAt": "2026-12-11T22:02:27Z"
   },
   {
     "id": "awb_ab446f9fe1d20f166a67",

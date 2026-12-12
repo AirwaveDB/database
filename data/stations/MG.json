@@ -61,7 +61,7 @@
     "id": "awb_bf6922c6de7174d87d63",
     "name": "Cevam Radio",
     "country": "MG",
-    "subdivision": "Madagascar",
+    "subdivision": null,
     "languages": [
       "fr",
       "mg"
@@ -76,13 +76,13 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T08:26:29Z"
+    "updatedAt": "2026-12-11T21:17:46Z"
   },
   {
     "id": "awb_8d99723fbe9fa7da9486",
     "name": "Emmanuel Radio",
     "country": "MG",
-    "subdivision": "Madagascar",
+    "subdivision": null,
     "languages": [
       "fr",
       "mg"
@@ -97,7 +97,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Emmanuel+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T08:26:46Z"
+    "updatedAt": "2026-12-11T19:30:45Z"
   },
   {
     "id": "awb_c63ce530955fd061d8f2",
@@ -213,7 +213,7 @@
     "id": "awb_0d97d06865d3b31b5660",
     "name": "MRE webradio",
     "country": "MG",
-    "subdivision": "Madagascar",
+    "subdivision": null,
     "languages": [
       "fr",
       "mg"
@@ -228,7 +228,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T08:40:55Z"
+    "updatedAt": "2026-12-11T21:22:24Z"
   },
   {
     "id": "awb_e94cd58947cd5f6bf50b",
@@ -255,7 +255,7 @@
     "id": "awb_16ba8e4a16d25a1b795b",
     "name": "Radio Fahazavana",
     "country": "MG",
-    "subdivision": "Madagascar",
+    "subdivision": null,
     "languages": [
       "fr",
       "mg"
@@ -270,7 +270,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T08:43:46Z"
+    "updatedAt": "2026-12-12T00:41:47Z"
   },
   {
     "id": "awb_c8f901f53a968d4a4204",
@@ -357,6 +357,27 @@
     "updatedAt": "2026-10-22T23:16:59Z"
   },
   {
+    "id": "awb_6a8e334e0c8664e3a149",
+    "name": "Radio SOAFY 103 FM",
+    "country": "MG",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "mg"
+    ],
+    "categories": [],
+    "tags": [
+      "retro music",
+      "tropical",
+      "tropical music"
+    ],
+    "homepage": "https://www.radiosoafy.mg/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T13:47:30Z"
+  },
+  {
     "id": "awb_f0500b536cc1cb557e16",
     "name": "Radio Vazo Gasy",
     "country": "MG",
@@ -388,7 +409,7 @@
     "id": "awb_ee857cf1eb3442dc0909",
     "name": "Rna Antananarivo",
     "country": "MG",
-    "subdivision": "Madagascar",
+    "subdivision": null,
     "languages": [
       "fr",
       "mg"
@@ -403,7 +424,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Rna+Antananarivo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T08:50:01Z"
+    "updatedAt": "2026-12-11T22:47:34Z"
   },
   {
     "id": "awb_08f932ae8d3f1d1e0c84",
@@ -423,7 +444,7 @@
     "id": "awb_cc629ae2e97cfa376bbc",
     "name": "Tiako be... La radio",
     "country": "MG",
-    "subdivision": "Madagascar",
+    "subdivision": null,
     "languages": [
       "fr",
       "mg"
@@ -438,7 +459,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Tiako+be...+La+radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T08:52:42Z"
+    "updatedAt": "2026-12-11T20:50:06Z"
   },
   {
     "id": "awb_19b68fa5c80081784b07",
@@ -474,7 +495,7 @@
     "id": "awb_e95e4b0fdefc2101682f",
     "name": "Tropicast Radio Station",
     "country": "MG",
-    "subdivision": "Vakinakaratra",
+    "subdivision": "Antananarivo",
     "languages": [
       "mg"
     ],
@@ -486,6 +507,6 @@
     "favicon": "https://www.tropicastradio.com/tropicast-logo-256.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-21T11:44:08Z"
+    "updatedAt": "2026-12-12T00:25:35Z"
   }
 ]
