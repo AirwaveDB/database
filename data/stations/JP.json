@@ -117,7 +117,7 @@
     "id": "awb_32f3a6c4c9a5a61ffbbc",
     "name": "AFN The Eagle",
     "country": "JP",
-    "subdivision": "Japan",
+    "subdivision": null,
     "languages": [
       "ja"
     ],
@@ -131,7 +131,7 @@
     "favicon": "https://ui-avatars.com/api/?name=AFN+The+Eagle&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T05:47:04Z"
+    "updatedAt": "2026-12-13T15:29:34Z"
   },
   {
     "id": "awb_1cf0aff4836078844d2d",
@@ -214,7 +214,7 @@
     "id": "awb_ac9a4465af0507c133d5",
     "name": "An Opera Celebration",
     "country": "JP",
-    "subdivision": "Hokaido",
+    "subdivision": "Hokkaido",
     "languages": [
       "en"
     ],
@@ -229,7 +229,7 @@
     "favicon": "https://cdn.radoxo.com/images/japan/an-opera-celebration.webp?v=1791194402",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-17T12:05:17Z"
+    "updatedAt": "2026-12-13T13:00:55Z"
   },
   {
     "id": "awb_07e20e3daf7fef396876",
@@ -539,7 +539,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:28:39Z"
+    "updatedAt": "2026-12-13T10:36:14Z"
   },
   {
     "id": "awb_925b3af409f234887e14",
@@ -577,7 +577,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-23"
+    "updatedAt": "2026-12-13T15:07:03Z"
   },
   {
     "id": "awb_98af9b4c466c810e29dc",
@@ -732,7 +732,7 @@
     "id": "awb_6a944df47ec182b674f6",
     "name": "ICPRM RADIO Japan",
     "country": "JP",
-    "subdivision": "Japan",
+    "subdivision": null,
     "languages": [
       "ja"
     ],
@@ -746,7 +746,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T05:47:07Z"
+    "updatedAt": "2026-12-13T12:34:53Z"
   },
   {
     "id": "awb_cddaed588758d1a82199",
@@ -1394,7 +1394,7 @@
     "id": "awb_90786872e100f80446e7",
     "name": "NHK World Radio (Korean)",
     "country": "JP",
-    "subdivision": "tokyo",
+    "subdivision": "Tokyo",
     "languages": [
       "ko"
     ],
@@ -1411,7 +1411,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPOhkWJfkm-FcT4agmxooYSDpQbvXjMkbygX7ELFiIag&s=10",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-28T11:59:50Z"
+    "updatedAt": "2026-12-13T13:45:11Z"
   },
   {
     "id": "awb_944a2c582aecc7a8aaf4",
@@ -1481,7 +1481,7 @@
     "id": "awb_51455743b8d2484a1954",
     "name": "NHK WORLD RADIO 4",
     "country": "JP",
-    "subdivision": "tokyo",
+    "subdivision": "Tokyo",
     "languages": [],
     "categories": [],
     "tags": [
@@ -1491,7 +1491,7 @@
     "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-09-15T14:14:34Z"
+    "updatedAt": "2026-12-13T15:24:09Z"
   },
   {
     "id": "awb_f7e0fe1be43d26d4d089",
@@ -1507,13 +1507,13 @@
     "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T19:54:00Z"
+    "updatedAt": "2026-12-13T14:46:08Z"
   },
   {
     "id": "awb_86fe9dc3e20a339654b7",
     "name": "NHK WORLD RADIO 6",
     "country": "JP",
-    "subdivision": "tokyo",
+    "subdivision": "Tokyo",
     "languages": [],
     "categories": [],
     "tags": [
@@ -1523,13 +1523,13 @@
     "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-03-12T00:17:28Z"
+    "updatedAt": "2026-12-13T09:47:10Z"
   },
   {
     "id": "awb_9a1a5e262835ebf3a8cd",
     "name": "NHK WORLD RADIO 7",
     "country": "JP",
-    "subdivision": "tokyo",
+    "subdivision": "Tokyo",
     "languages": [],
     "categories": [],
     "tags": [
@@ -1539,7 +1539,7 @@
     "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-03-13T00:30:20Z"
+    "updatedAt": "2026-12-13T15:57:55Z"
   },
   {
     "id": "awb_ec2e207129bbaf0444a6",
@@ -1577,7 +1577,7 @@
     "id": "awb_65e19e75743e36452815",
     "name": "NHK WORLD RADIO-2",
     "country": "JP",
-    "subdivision": "tokyo",
+    "subdivision": "Tokyo",
     "languages": [],
     "categories": [],
     "tags": [
@@ -1587,7 +1587,7 @@
     "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-15T14:12:18Z"
+    "updatedAt": "2026-12-13T14:31:37Z"
   },
   {
     "id": "awb_4d47502a7be7d761c288",
@@ -1746,7 +1746,7 @@
     "favicon": "https://www.dropbox.com/scl/fi/cr0fnz92285jehid72r7p/Romanji-Hitorigotsu-by-Hachiware-Chiikawa-Full-lyrics-English-Vietnamese-Translation.mp3?rlkey=9naoagjdv4469sxx1ak7m9f1k&st=xjp5067g&dl=0",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-09T13:19:26Z"
+    "updatedAt": "2026-12-13T15:39:50Z"
   },
   {
     "id": "awb_9dac88efa1d4cd2c07b4",
@@ -1796,7 +1796,7 @@
     "favicon": "https://ottava.jp/img/common/touch_icon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:16:26Z"
+    "updatedAt": "2026-12-13T10:53:39Z"
   },
   {
     "id": "awb_8fd286f5f15d744d1985",
@@ -1859,7 +1859,7 @@
     "favicon": "https://www.xpand.website/assets/images/Radifm_0600.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-10-19T06:42:03Z"
+    "updatedAt": "2026-12-13T12:28:05Z"
   },
   {
     "id": "awb_2dc3c0355485bed86a0f",
@@ -1880,7 +1880,7 @@
     "favicon": "https://www.xpand.website/assets/images/Radifm_0600.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-10-19T06:42:03Z"
+    "updatedAt": "2026-12-13T10:45:33Z"
   },
   {
     "id": "awb_6eef2fbe4cb981e13712",
@@ -1935,7 +1935,7 @@
     "favicon": "https://www.xpand.website/assets/images/Radifm_0600.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-19T06:44:21Z"
+    "updatedAt": "2026-12-13T09:53:05Z"
   },
   {
     "id": "awb_1212211687bcbf6b623a",
@@ -1956,7 +1956,7 @@
     "favicon": "https://www.xpand.website/assets/images/Radifm_0600.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-10-19T06:44:58Z"
+    "updatedAt": "2026-12-13T12:54:48Z"
   },
   {
     "id": "awb_31f44811bfc863e398fc",
@@ -2046,7 +2046,7 @@
     "id": "awb_a4c8c27676d77f6add28",
     "name": "Radio Shiga",
     "country": "JP",
-    "subdivision": "shiga",
+    "subdivision": "Shiga",
     "languages": [
       "pt"
     ],
@@ -2058,7 +2058,7 @@
     "favicon": "https://cdn.radoxo.com/images/japan/radio-shiga.webp?v=1791194402",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-17T15:31:56Z"
+    "updatedAt": "2026-12-13T12:00:34Z"
   },
   {
     "id": "awb_adadd39b1ef948e0dd89",
@@ -2078,7 +2078,7 @@
     "id": "awb_ed89a96e15cf1f1c2bf6",
     "name": "RCVFM",
     "country": "JP",
-    "subdivision": "Japan",
+    "subdivision": null,
     "languages": [
       "ja"
     ],
@@ -2092,7 +2092,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Frcvfm.fr&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T05:49:48Z"
+    "updatedAt": "2026-12-13T14:11:02Z"
   },
   {
     "id": "awb_e4c532c4a3e9d4d72e2a",
@@ -2245,7 +2245,7 @@
     "favicon": "https://static.wixstatic.com/ficons/1173e1_15807acf4a474b03a67c854178f38727~mv2.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-23"
+    "updatedAt": "2026-12-13T14:38:49Z"
   },
   {
     "id": "awb_4de48dbfab31ca12c678",
@@ -2326,7 +2326,7 @@
     "favicon": "https://themaestroradio.com/maestro-radio-logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-10T22:45:04Z"
+    "updatedAt": "2026-12-12T22:45:15Z"
   },
   {
     "id": "awb_15b2d7d33726ee65238d",
@@ -2562,7 +2562,7 @@
     "id": "awb_0a36899ef60b3d6c94c8",
     "name": "神戸長田FMわぃわぃ (Radio FMYY)",
     "country": "JP",
-    "subdivision": "Kobe",
+    "subdivision": "Hyogo",
     "languages": [
       "ja"
     ],
@@ -2574,7 +2574,7 @@
     "favicon": "https://cdn.instant.audio/images/logos/jpradio-jp/fmyy.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-17T13:19:59Z"
+    "updatedAt": "2026-12-13T14:27:30Z"
   },
   {
     "id": "awb_1221bd3c9b9acc953672",

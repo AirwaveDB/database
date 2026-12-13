@@ -69,7 +69,7 @@
     "id": "awb_f20959fba8d983dc8648",
     "name": "8Radio.com",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -84,7 +84,7 @@
     "favicon": "https://ui-avatars.com/api/?name=8Radio.com&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:00:57Z"
+    "updatedAt": "2026-12-13T09:57:56Z"
   },
   {
     "id": "awb_a2c2c3127006b00edaa5",
@@ -151,7 +151,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-15T16:02:37Z"
+    "updatedAt": "2026-12-13T12:10:16Z"
   },
   {
     "id": "awb_382caecdece9f53b1cf2",
@@ -178,7 +178,7 @@
     "id": "awb_709938fcf2170bcd06a8",
     "name": "All 80s",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -193,7 +193,7 @@
     "favicon": "https://ui-avatars.com/api/?name=All+80s&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:00:55Z"
+    "updatedAt": "2026-12-13T12:56:53Z"
   },
   {
     "id": "awb_96c992ee32b8f45280dd",
@@ -304,7 +304,7 @@
     "favicon": "https://www.beat102103.com/images/ico/android-icon-192x192.png",
     "type": null,
     "sourceCount": 4,
-    "updatedAt": "2026-12-11T19:32:45Z"
+    "updatedAt": "2026-12-13T12:16:54Z"
   },
   {
     "id": "awb_fd2f829069c947ce9e11",
@@ -829,7 +829,7 @@
     "favicon": "https://www.redfm.ie/i/android-chrome-192x192.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T13:54:11Z"
   },
   {
     "id": "awb_d48006eef2ef01567805",
@@ -870,7 +870,7 @@
     "id": "awb_6ca9c5a96584f166bdb1",
     "name": "Cruize Radio Online",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -885,7 +885,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Cruize+Radio+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:00:59Z"
+    "updatedAt": "2026-12-13T11:45:46Z"
   },
   {
     "id": "awb_38119d49d2e91ee2c1e5",
@@ -919,7 +919,7 @@
     "id": "awb_9456821b5a101c3af0e2",
     "name": "Decades",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -934,7 +934,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmy2.radiolize.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:00:59Z"
+    "updatedAt": "2026-12-13T10:06:35Z"
   },
   {
     "id": "awb_82e6174a839261b84443",
@@ -1024,7 +1024,7 @@
     "favicon": "https://play-lh.googleusercontent.com/mVz6RPCPV4vBX875xKk8tiBJ-z-A2hqbf3QO2SSSYxe_RtyPUumEXlxmETuYbsXHsUw",
     "type": "community",
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T09:53:02Z"
   },
   {
     "id": "awb_f6fc7dd93478f4f6b796",
@@ -1070,7 +1070,7 @@
     "favicon": "https://www.98fm.com/favicon.ico?v=11",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T14:26:30Z"
   },
   {
     "id": "awb_c24cb8be39ca7d7676b3",
@@ -1138,15 +1138,24 @@
     "id": "awb_9361838b18640a7b058f",
     "name": "East Coast FM",
     "country": "IE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Wicklow",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "local",
+      "news",
+      "pop"
+    ],
     "homepage": "https://www.eastcoast.fm/",
     "favicon": null,
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T01:13:44Z"
   },
   {
     "id": "awb_7f29e3ffd87e0f047aa2",
@@ -1183,7 +1192,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T13:15:22Z"
   },
   {
     "id": "awb_cb0d7aa8f47d73074d48",
@@ -1341,7 +1350,7 @@
     "favicon": "https://mmo.aiircdn.com/606/655bcddbaa77f.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T09:58:04Z"
   },
   {
     "id": "awb_40cffd90dc5a10f35895",
@@ -1593,7 +1602,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T12:05:22Z"
   },
   {
     "id": "awb_028d5d1ab8882e0c5838",
@@ -1634,7 +1643,7 @@
     "id": "awb_d6b34f5223f1eb13ac67",
     "name": "Ireland's Classic Hits",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -1649,7 +1658,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faudioxi.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:01:17Z"
+    "updatedAt": "2026-12-13T12:19:21Z"
   },
   {
     "id": "awb_24edc8ab966189a36b02",
@@ -1717,7 +1726,7 @@
     "id": "awb_8cb8a4abb21f20bbca6a",
     "name": "Jazz Radio Ireland",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -1732,7 +1741,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fcarina.streamerr.co&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:01:15Z"
+    "updatedAt": "2026-12-13T11:19:40Z"
   },
   {
     "id": "awb_cda993e13cd5f4c1707a",
@@ -1796,7 +1805,7 @@
     "favicon": "https://liffeysoundfm.ie/wp-content/uploads/2017/01/Logo_edit-300x239.jpg",
     "type": "community",
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:03:21Z"
+    "updatedAt": "2026-12-13T13:49:31Z"
   },
   {
     "id": "awb_06bd482eea0833d2be42",
@@ -1920,7 +1929,7 @@
     "id": "awb_5b10f0db9b15b2081db6",
     "name": "Louth Meath FM",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -1935,7 +1944,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Louth+Meath+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:01:17Z"
+    "updatedAt": "2026-12-13T13:40:44Z"
   },
   {
     "id": "awb_03276170a7031984261f",
@@ -1969,7 +1978,7 @@
     "id": "awb_a0905243cdd22be8d336",
     "name": "Midwest Radio [AAC]",
     "country": "IE",
-    "subdivision": "Ballyhaunis",
+    "subdivision": "Mayo",
     "languages": [
       "en"
     ],
@@ -1979,13 +1988,13 @@
     "favicon": "https://www.midwestradio.ie/wp-content/uploads/2024/11/Midwest_Radio.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T15:53:13Z"
   },
   {
     "id": "awb_b57646033fba1dd852c0",
     "name": "Midwest Radio [MP3]",
     "country": "IE",
-    "subdivision": "Ballyhaunis",
+    "subdivision": "Mayo",
     "languages": [
       "en"
     ],
@@ -1997,7 +2006,7 @@
     "favicon": "https://www.midwestradio.ie/wp-content/uploads/2024/10/cropped-favicon-180x180.webp",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T14:06:30Z"
   },
   {
     "id": "awb_35aadf06d57f7e84bd5f",
@@ -2284,7 +2293,7 @@
     "id": "awb_cb9069df74520665e649",
     "name": "MPB Radio 2",
     "country": "IE",
-    "subdivision": null,
+    "subdivision": "Mayo",
     "languages": [
       "en",
       "ga"
@@ -2310,7 +2319,7 @@
     "favicon": "https://radiodns.mpbnl.nl/logos/mpb/radio2.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T15:41:16Z"
+    "updatedAt": "2026-12-13T15:52:01Z"
   },
   {
     "id": "awb_09ce91223417498232c1",
@@ -2372,7 +2381,7 @@
     "id": "awb_83badceaea268894fe6f",
     "name": "Nearfm",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -2387,7 +2396,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Nearfm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:01:18Z"
+    "updatedAt": "2026-12-13T15:54:37Z"
   },
   {
     "id": "awb_502d0f8e043a627cb6d8",
@@ -2481,7 +2490,7 @@
     "id": "awb_3699a3052248078bca9b",
     "name": "Ocean FM",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -2496,7 +2505,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Ocean+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:01:17Z"
+    "updatedAt": "2026-12-13T14:55:25Z"
   },
   {
     "id": "awb_7ba44b42735efbbea0ee",
@@ -2577,7 +2586,7 @@
     "favicon": "https://mmo.aiircdn.com/301/67eecd91a06c6.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T13:40:41Z"
   },
   {
     "id": "awb_69283e69d3d8020572db",
@@ -2635,7 +2644,7 @@
     "favicon": "https://mmo.aiircdn.com/301/67eea1328caba.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T12:21:31Z"
   },
   {
     "id": "awb_e10daf00f79a2437fada",
@@ -2737,7 +2746,7 @@
     "favicon": "https://mmo.aiircdn.com/301/67eed19d50886.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T15:13:28Z"
   },
   {
     "id": "awb_6b28c2f4c45d877b12d1",
@@ -2919,7 +2928,7 @@
     "favicon": "https://playfmdublin.com/wp-content/uploads/2023/08/Fav.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-13T16:07:24Z"
+    "updatedAt": "2026-12-13T13:47:46Z"
   },
   {
     "id": "awb_e68ed6c24391d6a58b84",
@@ -3083,7 +3092,7 @@
     "id": "awb_ecdb85e26c554f3cdd8d",
     "name": "Radio Corca Baiscinn",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -3098,7 +3107,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Corca+Baiscinn&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:01:15Z"
+    "updatedAt": "2026-12-13T15:24:04Z"
   },
   {
     "id": "awb_3f8dd01f4788b497256b",
@@ -3300,6 +3309,28 @@
     "updatedAt": "2026-01-15T05:11:51Z"
   },
   {
+    "id": "awb_41323b9ad170cb0b4a75",
+    "name": "RadioCrackle",
+    "country": "IE",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community",
+      "music",
+      "radio"
+    ],
+    "homepage": "https://radiocrackle.com/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T21:02:08Z"
+  },
+  {
     "id": "awb_b2cf40353f62a822338e",
     "name": "Raidió na Gaeltachta",
     "country": "IE",
@@ -3449,7 +3480,7 @@
     "favicon": "https://irp.cdn-website.com/af95f693/site_favicon_16_1676457849374.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:02:42Z"
+    "updatedAt": "2026-12-13T15:57:59Z"
   },
   {
     "id": "awb_0d35d928b7bff0c7c52a",
@@ -3526,7 +3557,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:23:20Z"
+    "updatedAt": "2026-12-13T13:40:34Z"
   },
   {
     "id": "awb_76f00986b9b7a75d194f",
@@ -3575,7 +3606,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-15T07:43:38Z"
+    "updatedAt": "2026-12-13T10:43:33Z"
   },
   {
     "id": "awb_e6b80263a5f356e52810",
@@ -3611,7 +3642,7 @@
     "id": "awb_61c70bb20d66725f9377",
     "name": "Scariff Bay Community Radio",
     "country": "IE",
-    "subdivision": "Co. Clare",
+    "subdivision": "Clare",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3619,7 +3650,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T15:24:03Z"
   },
   {
     "id": "awb_b05e47dfa0c6fcda10e9",
@@ -3685,7 +3716,7 @@
     "id": "awb_e8430b77a8c6e9565f3e",
     "name": "SOLID GOLD RADIO IRELAND",
     "country": "IE",
-    "subdivision": "LAOIS",
+    "subdivision": "Laois",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3693,7 +3724,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-11-11T23:35:45Z"
+    "updatedAt": "2026-12-13T13:54:09Z"
   },
   {
     "id": "awb_6eb80855ca4ba1c7c6ef",
@@ -3753,7 +3784,7 @@
     "id": "awb_ab65d7cb3a6040ad5f60",
     "name": "SPIN 1038",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -3768,7 +3799,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faudioxi.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:01:40Z"
+    "updatedAt": "2026-12-13T11:22:09Z"
   },
   {
     "id": "awb_3461835dfd861bca0ca5",
@@ -3790,7 +3821,7 @@
     "favicon": "https://www.spinsouthwest.com/i/android-icon-192x192.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T15:45:57Z"
   },
   {
     "id": "awb_7cce3e514f03f9e7aad8",
@@ -3859,7 +3890,7 @@
     "id": "awb_56ab67b6d4873c2a08ce",
     "name": "Studio 15 - Stradbally",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -3874,7 +3905,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Studio+15+-+Stradbally&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:01:41Z"
+    "updatedAt": "2026-12-13T11:30:30Z"
   },
   {
     "id": "awb_00d3fcdbfa25d2f5eefb",
@@ -4090,7 +4121,7 @@
     "id": "awb_5dbfe49d049c6cda272d",
     "name": "today evangelho line online",
     "country": "IE",
-    "subdivision": "Ireland",
+    "subdivision": null,
     "languages": [
       "en",
       "ga"
@@ -4105,7 +4136,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream2.svrdedicado.org&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:01:41Z"
+    "updatedAt": "2026-12-13T14:16:15Z"
   },
   {
     "id": "awb_937725138f025209e840",
@@ -4166,7 +4197,7 @@
     "favicon": "https://www.todayfm.com/i/android-icon-192x192.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-02-01T11:48:08Z"
+    "updatedAt": "2026-12-13T15:40:53Z"
   },
   {
     "id": "awb_9cabb848fb4c2d23a66a",
@@ -4366,6 +4397,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_6e53ab3bdf6fa8d7e2d8",
+    "name": "WLR FM",
+    "country": "IE",
+    "subdivision": "Waterford",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "local",
+      "news",
+      "pop"
+    ],
+    "homepage": "https://wlrfm.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T01:13:45Z"
   },
   {
     "id": "awb_a5871314e102faa79013",
