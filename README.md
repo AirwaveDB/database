@@ -1,14 +1,14 @@
 # AirwaveDB Database
 
-Canonical station metadata for the AirwaveDB internet radio directory.
+This repository maintains station names, IDs, locations, languages, categories and source mappings. It does not store audio URLs.
 
-AirwaveDB is a directory of internet radio stations and their playable stream endpoints. This repository stores station identity, normalized metadata, source mappings, and indexes. Consumer applications should use [`AirwaveDB/api`](https://github.com/AirwaveDB/api).
+**Looking for a stream?** [Choose a country](https://github.com/AirwaveDB/.github/blob/main/COUNTRIES.md) or open [Japan with stream URLs](https://raw.githubusercontent.com/AirwaveDB/api/main/v1/countries/jp.json). In each station's `streams` array, use `url` for audio. The station's `homepage` is its website.
 
 ## Data
 
-Canonical data is stored as JSON under [`data/`](data/).
+Canonical data is stored as JSON under [`data/`](data/). See [Japan metadata](https://raw.githubusercontent.com/AirwaveDB/database/main/data/stations/JP.json) for an example.
 
-- `data/stations/<CC>.json` — station metadata split by ISO 3166-1 alpha-2 country code
+- `data/stations/<CC>.json` — station metadata split by ISO 3166-1 alpha-2 country code where available
 - `data/source_map.json` — upstream source identifiers mapped to stable AirwaveDB station IDs
 - `data/redirects.json` — station ID redirects created when duplicate records are merged
 - `data/countries.json` — country index and station counts
@@ -69,20 +69,11 @@ Related but distinct language codes are not collapsed. For example, `cmn` is not
 
 ## Public API
 
-The consumer-facing JSON API is maintained in [`AirwaveDB/api`](https://github.com/AirwaveDB/api).
-
-Routes include:
-
-```text
-/v1/stations/:id
-/v1/countries/:code
-/v1/categories/:id
-/v1/languages/:code
-```
+The [API](https://github.com/AirwaveDB/api#public-files) joins station and stream records by ID. Use an API snapshot when you need both: the source repositories update independently. The canonical filename uses uppercase (`data/stations/JP.json`), while the public country filename uses lowercase (`v1/countries/jp.json`).
 
 ## Sources
 
-The automated import currently uses:
+See [source details](SOURCES.md) and the [data notice](NOTICE.md). The automated import currently uses:
 
 - [Radio Browser](https://www.radio-browser.info/)
 - [verified-radio-streams](https://github.com/eyalev/verified-radio-streams)
@@ -91,7 +82,7 @@ Source records are normalized and de-duplicated before they are written to `data
 
 ## Updates
 
-The database is rebuilt automatically every day. A large unexpected reduction in the upstream dataset is rejected instead of replacing a healthy snapshot.
+The [sync workflow](.github/workflows/sync.yml) runs on a daily schedule. Check [data/index.json](https://raw.githubusercontent.com/AirwaveDB/database/main/data/index.json) for the actual snapshot time. A large unexpected reduction in the upstream dataset is rejected instead of replacing a healthy snapshot.
 
 ## Contributing
 
