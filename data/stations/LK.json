@@ -3,7 +3,7 @@
     "id": "awb_fa0a2a3f2fc701d385f3",
     "name": "bestcoast.fm",
     "country": "LK",
-    "subdivision": "South-East coast",
+    "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [
@@ -13,7 +13,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
+    "updatedAt": "2026-12-13T19:17:42Z"
   },
   {
     "id": "awb_017a9aba35347d093d21",
@@ -482,7 +482,7 @@
     "id": "awb_d19f8b790beb3069ec23",
     "name": "Lankasri fm",
     "country": "LK",
-    "subdivision": "Sri lanka",
+    "subdivision": null,
     "languages": [
       "ta"
     ],
@@ -494,7 +494,7 @@
     "favicon": "https://assets.ibcstack.com/web/bravo/rl/img/ico/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:47:23Z"
+    "updatedAt": "2026-12-13T16:40:40Z"
   },
   {
     "id": "awb_aedd96434cf97a97e14c",
@@ -672,24 +672,61 @@
     "updatedAt": "2026-12-11T12:22:57Z"
   },
   {
+    "id": "awb_55265b1c0dd9fb3aa2cf",
+    "name": "Radio Plus Evergreen",
+    "country": "LK",
+    "subdivision": "Colombo",
+    "languages": [],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "2000s",
+      "60s",
+      "70s",
+      "90s",
+      "evergreen",
+      "original music",
+      "sinhala songs"
+    ],
+    "homepage": "https://radioplus.lk/",
+    "favicon": "https://radioplus.lk/wp-content/uploads/2025/12/logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T20:17:53Z"
+  },
+  {
     "id": "awb_e959f1d023f27dc447fe",
     "name": "Radio Plus Hitz",
     "country": "LK",
-    "subdivision": null,
+    "subdivision": "Colombo",
     "languages": [
-      "si"
+      "en",
+      "hi",
+      "si",
+      "ta"
     ],
-    "categories": [],
+    "categories": [
+      "pop"
+    ],
     "tags": [
+      "english",
       "entertainment",
+      "hindi",
+      "logn drive",
       "music",
-      "remixes"
+      "pop",
+      "regge",
+      "remixes",
+      "sinhala love songs",
+      "sinhala party",
+      "sinhala songs"
     ],
     "homepage": "https://radioplus.lk/",
     "favicon": "https://radioplus.lk/wp-content/uploads/2024/04/Radio-plus-Logo-2-2.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-08-23"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-13T20:23:37Z"
   },
   {
     "id": "awb_c3fc190624759817091c",
@@ -699,16 +736,19 @@
     "languages": [
       "si"
     ],
-    "categories": [],
+    "categories": [
+      "pop"
+    ],
     "tags": [
       "entertainment",
-      "music"
+      "music",
+      "pop music"
     ],
     "homepage": "https://radioplus.lk/",
     "favicon": "https://radioplus.lk/wp-content/uploads/2024/04/Radio-plus-Logo-2-2.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-08-23"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-13T19:57:43Z"
   },
   {
     "id": "awb_fb4f197e2b2072b7e933",
@@ -904,7 +944,7 @@
     "favicon": "https://shakthifm.com/images/logo.webp",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-23"
+    "updatedAt": "2026-12-13T18:55:43Z"
   },
   {
     "id": "awb_b8b9fdfa405da20f0870",
@@ -1137,7 +1177,7 @@
     "favicon": "https://onlineradiofm.in/assets/image/radio/180/photo.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-04-22T02:55:22Z"
+    "updatedAt": "2026-12-13T17:16:43Z"
   },
   {
     "id": "awb_2d90532ee5ff5a006a17",
@@ -1182,7 +1222,7 @@
     "id": "awb_6ce1bfa541c36a0b1e2d",
     "name": "Sun FM",
     "country": "LK",
-    "subdivision": "Sri Lanka",
+    "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1190,7 +1230,7 @@
     "favicon": "https://www.sunfm.lk/assets/images/liveradio/logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-13T16:20:53Z"
   },
   {
     "id": "awb_7d8c78ec1283793545d8",
@@ -1418,7 +1458,7 @@
     "favicon": "https://ik.imagekit.io/vbnradionetwork/youthfm.png?updatedAt=1794797253164",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-19T11:35:45Z"
+    "updatedAt": "2026-12-13T16:59:10Z"
   },
   {
     "id": "awb_16b455ec01b1e1c94fd1",

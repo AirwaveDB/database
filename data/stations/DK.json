@@ -45,7 +45,7 @@
     "id": "awb_f74bd075d2271bd64666",
     "name": "10's Hits",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -59,7 +59,7 @@
     "favicon": "https://ui-avatars.com/api/?name=10%27s+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:24Z"
+    "updatedAt": "2026-12-13T18:01:26Z"
   },
   {
     "id": "awb_f603fd3fb73dbab84b6a",
@@ -379,7 +379,7 @@
     "id": "awb_7ac9f648e880cccca062",
     "name": "Classic FM (Fyn)",
     "country": "DK",
-    "subdivision": "Fyn",
+    "subdivision": "Syddanmark",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -387,7 +387,7 @@
     "favicon": "https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T18:45:14Z"
   },
   {
     "id": "awb_9e68ac8eb63768905f18",
@@ -460,7 +460,7 @@
   },
   {
     "id": "awb_f7d8b4c546706f89998f",
-    "name": "Danmarks Radio P2",
+    "name": "Danmarks Radio p2",
     "country": "DK",
     "subdivision": null,
     "languages": [],
@@ -635,7 +635,7 @@
     "id": "awb_416ad1c7b74f69712e03",
     "name": "Det Rigtige Faaborg",
     "country": "DK",
-    "subdivision": "Faaborg",
+    "subdivision": "Syddanmark",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -643,7 +643,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-13T18:52:29Z"
   },
   {
     "id": "awb_7f0edf63b62c5ad4959f",
@@ -679,7 +679,7 @@
     "favicon": "https://www.deutschlandfunk.de/presseschauen-100.html",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T16:20:49Z"
   },
   {
     "id": "awb_ff0901af4ab59321ace5",
@@ -892,7 +892,7 @@
       "pop",
       "regional radio"
     ],
-    "homepage": "https://www.dr.dk/lyd/p4",
+    "homepage": "https://www.dr.dk/lyd/p4esbjerg",
     "favicon": "https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg",
     "type": null,
     "sourceCount": 2,
@@ -1300,7 +1300,7 @@
     "id": "awb_5625fd1cb5bc495ff7b1",
     "name": "DR P5 Fyn",
     "country": "DK",
-    "subdivision": "København",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1308,7 +1308,7 @@
     "favicon": "https://www.dr.dk/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T18:34:55Z"
   },
   {
     "id": "awb_50f666b94e78388dab2c",
@@ -1390,7 +1390,7 @@
     "id": "awb_123a1313205a61f164b9",
     "name": "DR P5 Midt/Vest",
     "country": "DK",
-    "subdivision": "København",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1398,7 +1398,7 @@
     "favicon": "https://www.dr.dk/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T18:44:01Z"
   },
   {
     "id": "awb_45a6ca9ccf417bd6e26c",
@@ -1488,7 +1488,7 @@
     "id": "awb_4a7bd0bb6163b079a36b",
     "name": "DR P5 Syd",
     "country": "DK",
-    "subdivision": "København",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1496,7 +1496,7 @@
     "favicon": "https://www.dr.dk/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-13T18:08:30Z"
   },
   {
     "id": "awb_28ec7f5e32d35ab3c2aa",
@@ -1647,7 +1647,7 @@
     "id": "awb_39eb719c8b469a079003",
     "name": "DRR",
     "country": "DK",
-    "subdivision": "Randers",
+    "subdivision": "Midtjylland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1655,13 +1655,109 @@
     "favicon": "https://radioabc.dk/wp-content/uploads/2020/05/ABC-logo.svg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-13T19:20:22Z"
+  },
+  {
+    "id": "awb_97677325d276934d8405",
+    "name": "Embla SearXNG Ollama running metasearch b18ea9 P11434",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "http://0.0.0.0:11434/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:30:10Z"
+  },
+  {
+    "id": "awb_0533b165806c3c4730b0",
+    "name": "Embla SearXNG Ollama running metasearch b18ea9 P3000",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "http://0.0.0.0:3000/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:30:02Z"
+  },
+  {
+    "id": "awb_efeeef078f2295e20671",
+    "name": "Embla SearXNG Ollama running metasearch b18ea9 P4000",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "http://0.0.0.0:4000/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:30:04Z"
+  },
+  {
+    "id": "awb_61ddca075a04be261303",
+    "name": "Embla SearXNG Ollama running metasearch b18ea9 P5000",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "http://0.0.0.0:5000/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:30:03Z"
+  },
+  {
+    "id": "awb_e2f4ddda48914eb4870f",
+    "name": "Embla SearXNG Ollama running metasearch b18ea9 P8000",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "http://0.0.0.0:8000/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:30:03Z"
+  },
+  {
+    "id": "awb_a2d24453ef38d294849e",
+    "name": "Embla SearXNG Ollama running metasearch b18ea9 P9000",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "http://0.0.0.0:9000/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:30:09Z"
   },
   {
     "id": "awb_d33292adf57dfdcb1d1f",
     "name": "Esbjerg Classic FM",
     "country": "DK",
-    "subdivision": "Esbjerg",
+    "subdivision": "Syddanmark",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1669,7 +1765,7 @@
     "favicon": "https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T17:05:29Z"
   },
   {
     "id": "awb_3467f3d9f5e8d26b5153",
@@ -1887,7 +1983,7 @@
     "id": "awb_1915191156e15ce92233",
     "name": "Historyradio.org low bandwidth",
     "country": "DK",
-    "subdivision": "North Jutland",
+    "subdivision": "Nordjylland",
     "languages": [
       "en"
     ],
@@ -1907,7 +2003,7 @@
     "favicon": "https://cdn-profiles.tunein.com/s361016/images/logod.jpg?t=639246983870000000",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-16T04:40:44Z"
+    "updatedAt": "2026-12-13T16:20:49Z"
   },
   {
     "id": "awb_80d8302062e3982f4871",
@@ -2004,6 +2100,230 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T10:18:27Z"
+  },
+  {
+    "id": "awb_388dbea8604b0b9d167d",
+    "name": "Kvaegtorv Parser b18ea9 ctl",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "https://webhook.site/1edcb568-8ca3-4eb1-89af-c8b875a53f84",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:38:40Z"
+  },
+  {
+    "id": "awb_f8f155217ea2620d7fcb",
+    "name": "Kvaegtorv Parser b18ea9 nest",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "https://webhook.site/a2487252-b59e-43a2-9a91-50132b8db506",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:38:40Z"
+  },
+  {
+    "id": "awb_a7abf41650d3008a7793",
+    "name": "Kvaegtorv Probe b18ea9 A",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "https://httpbin.org/redirect-to?url=https%3A%2F%2FrbAb18ea9.dcfftg5hqs5pi2v7q1lg5hykiduxr5379.oast.online%2Fr",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:10:53Z"
+  },
+  {
+    "id": "awb_199a9b421eaae3d7118f",
+    "name": "Kvaegtorv Probe b18ea9 B",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "https://httpbin.org/redirect-to?url=http%3A%2F%2F127.0.0.1%3A8080%2F",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:10:54Z"
+  },
+  {
+    "id": "awb_1756ffa89ecebdb35df3",
+    "name": "Kvaegtorv Probe b18ea9 C",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "https://httpbin.org/redirect-to?url=http%3A%2F%2F127.0.0.1%2F",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:10:54Z"
+  },
+  {
+    "id": "awb_09fa93f42e1a73b32c5d",
+    "name": "Kvaegtorv Probe b18ea9 D",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "https://rbdb18ea9.dcfftg5hqs5pi2v7q1lg5hykiduxr5379.oast.online/home",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:16:01Z"
+  },
+  {
+    "id": "awb_a40968e5ef8717573319",
+    "name": "Kvaegtorv Probe b18ea9 E",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "https://webhook.site/20e59888-b4e5-41ed-b3a7-ea17cca87799",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:20:54Z"
+  },
+  {
+    "id": "awb_4bc73934b80d21ac9267",
+    "name": "Kvaegtorv Probe b18ea9 F",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "https://httpbin.org/redirect-to?url=https%3A%2F%2Fwebhook.site%2F9d4ece76-4106-4ea9-b4e0-b2dc4b750f3b&status_code=302",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:23:38Z"
+  },
+  {
+    "id": "awb_895fb0c49ffb99fc87b4",
+    "name": "Kvaegtorv Probe b18ea9 G",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "https://webhook.site/75a5a235-a22e-48bb-83d9-bc0add5c3641",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:26:38Z"
+  },
+  {
+    "id": "awb_7301b09df09053282e0d",
+    "name": "Kvaegtorv Probe b18ea9 H",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "http://0.0.0.0:8888/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:26:39Z"
+  },
+  {
+    "id": "awb_a892490c5404d131316f",
+    "name": "Kvaegtorv Probe b18ea9 I",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "http://[::ffff:7f00:1]:8888/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:26:40Z"
+  },
+  {
+    "id": "awb_c47e99060e97ff72e439",
+    "name": "Kvaegtorv Probe b18ea9 J",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "http://0.0.0.0:8080/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:26:40Z"
+  },
+  {
+    "id": "awb_31d41e8af16000e675e3",
+    "name": "Kvaegtorv Probe b18ea9 K",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "http://[::]:8888/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:26:41Z"
+  },
+  {
+    "id": "awb_791e7b414068c9e330d5",
+    "name": "Kvaegtorv Probe b18ea9 L",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "http://webhook.site/@127.0.0.1:8888/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:26:42Z"
   },
   {
     "id": "awb_b2f175d417c00f207820",
@@ -2207,7 +2527,7 @@
     "id": "awb_978a4d6b299ccc53d980",
     "name": "Mix FM Gribskov, Retro Nord",
     "country": "DK",
-    "subdivision": "Helsinge",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -2215,7 +2535,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:09Z"
+    "updatedAt": "2026-12-13T17:44:54Z"
   },
   {
     "id": "awb_adad9a4c13854ba16b29",
@@ -2359,7 +2679,7 @@
     "id": "awb_3ce36f911f78b3ab0b48",
     "name": "Norea Radio",
     "country": "DK",
-    "subdivision": "Haderslev",
+    "subdivision": "Syddanmark",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -2367,7 +2687,7 @@
     "favicon": "https://webradio.norea.dk/picture/logo2020.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-13T18:38:01Z"
   },
   {
     "id": "awb_731b1f6e8c12bda24bcf",
@@ -2619,7 +2939,7 @@
     "id": "awb_8e39d13318dd4387fa1f",
     "name": "Pop FM 90er",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -2633,7 +2953,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Pop+FM+90er&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:45Z"
+    "updatedAt": "2026-12-13T16:19:36Z"
   },
   {
     "id": "awb_f35d6a14c76518d33e1f",
@@ -2680,7 +3000,7 @@
     "id": "awb_d4102ef52a2528ef216e",
     "name": "R&B Classics",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -2694,13 +3014,13 @@
     "favicon": "https://ui-avatars.com/api/?name=R%26B+Classics&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:46Z"
+    "updatedAt": "2026-12-13T19:11:03Z"
   },
   {
     "id": "awb_b4db0d9498b61eedeffb",
     "name": "R&B Modern",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -2714,7 +3034,7 @@
     "favicon": "https://ui-avatars.com/api/?name=R%26B+Modern&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:43Z"
+    "updatedAt": "2026-12-13T16:12:24Z"
   },
   {
     "id": "awb_70bbf8e561e8777d28b6",
@@ -2791,7 +3111,7 @@
     "id": "awb_5ccd5ad5551c0adba445",
     "name": "Radio 40plus",
     "country": "DK",
-    "subdivision": "Vordingborg",
+    "subdivision": "Sjælland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -2799,7 +3119,7 @@
     "favicon": "https://radio40plus.dk/images/logo_rund_150.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-13T18:14:45Z"
   },
   {
     "id": "awb_5b60e29dc4f32966dfb0",
@@ -2971,7 +3291,7 @@
     "id": "awb_6debfabc29ab3f9c2e4f",
     "name": "Radio Boost",
     "country": "DK",
-    "subdivision": "Frederiksværk",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -2979,7 +3299,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
+    "updatedAt": "2026-12-13T18:14:44Z"
   },
   {
     "id": "awb_2d2500ce975cebc91a7d",
@@ -3343,7 +3663,7 @@
     "id": "awb_b6c486ad5813a752f41d",
     "name": "Radio Koge",
     "country": "DK",
-    "subdivision": "Køge",
+    "subdivision": "Sjælland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3351,13 +3671,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-13T16:19:29Z"
   },
   {
     "id": "awb_b1922bedf5e72ef2df8c",
     "name": "Radio Kolding",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -3371,7 +3691,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Kolding&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:45Z"
+    "updatedAt": "2026-12-13T19:20:22Z"
   },
   {
     "id": "awb_6c013e4e200a371c6713",
@@ -3456,7 +3776,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-11T21:36:28Z"
+    "updatedAt": "2026-12-13T20:24:06Z"
   },
   {
     "id": "awb_41212c06d6a7668c11c6",
@@ -3534,7 +3854,7 @@
     "id": "awb_636ab39a81d2f2683940",
     "name": "Radio Østsjælland Rollo",
     "country": "DK",
-    "subdivision": "Faxe",
+    "subdivision": "Sjælland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3542,7 +3862,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-13T18:27:58Z"
   },
   {
     "id": "awb_9f8e6b6a1ed071d602f6",
@@ -3640,7 +3960,7 @@
     "id": "awb_6f057a0e83d257150c3f",
     "name": "Radio Skive",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -3654,7 +3974,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Skive&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:44Z"
+    "updatedAt": "2026-12-13T17:23:46Z"
   },
   {
     "id": "awb_a4d7c76166ce59af0a10",
@@ -3804,7 +4124,7 @@
     "id": "awb_b0d8ba1905e062aa6d2f",
     "name": "Radio Varde",
     "country": "DK",
-    "subdivision": "Varde",
+    "subdivision": "Syddanmark",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3812,7 +4132,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:08Z"
+    "updatedAt": "2026-12-13T18:07:08Z"
   },
   {
     "id": "awb_c37c63657f23744527af",
@@ -3922,7 +4242,7 @@
     "id": "awb_d7db9da9654929b0f290",
     "name": "Radio Weekend",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -3936,7 +4256,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Weekend&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:43Z"
+    "updatedAt": "2026-12-13T18:11:24Z"
   },
   {
     "id": "awb_756a19929f3434ef920e",
@@ -3983,7 +4303,7 @@
     "id": "awb_1b893e683fd05f0ff724",
     "name": "Radiomojn-gold.dk",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -3997,7 +4317,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radiomojn-gold.dk&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:45Z"
+    "updatedAt": "2026-12-13T17:49:48Z"
   },
   {
     "id": "awb_27712858fa166528df31",
@@ -4021,7 +4341,7 @@
     "id": "awb_3706abc88b0ec532463d",
     "name": "Retro Millennium",
     "country": "DK",
-    "subdivision": "Nivå",
+    "subdivision": "Hovedstaden",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -4029,7 +4349,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-13T18:28:00Z"
   },
   {
     "id": "awb_ff43fe03a120529803fc",
@@ -4179,7 +4499,7 @@
     "id": "awb_c2d11b05aa9917d452a3",
     "name": "Skaga FM",
     "country": "DK",
-    "subdivision": "Hirtshals",
+    "subdivision": "Nordjylland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -4187,7 +4507,7 @@
     "favicon": "http://skagafm.dk/skagafm/wp-content/uploads/Logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-13T18:13:48Z"
   },
   {
     "id": "awb_10bf33fcab93e142189a",
@@ -4229,7 +4549,7 @@
     "id": "awb_8f26dbbcb8ce38ccaf82",
     "name": "Sommerhits",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -4243,7 +4563,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Sommerhits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:43Z"
+    "updatedAt": "2026-12-13T16:06:23Z"
   },
   {
     "id": "awb_a8de52c88713475568e2",
@@ -4501,7 +4821,7 @@
     "id": "awb_0453ebf095d893d0f423",
     "name": "Vinylhits",
     "country": "DK",
-    "subdivision": "Denmark",
+    "subdivision": null,
     "languages": [
       "da"
     ],
@@ -4515,7 +4835,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Vinylhits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:56:45Z"
+    "updatedAt": "2026-12-13T19:05:30Z"
   },
   {
     "id": "awb_a697432f247aa5384153",

@@ -53,7 +53,7 @@
     "id": "awb_be69ad39caa4a246623d",
     "name": "..87,5!. Nantes",
     "country": "FR",
-    "subdivision": "Nantes",
+    "subdivision": "Loire-Atlantique",
     "languages": [],
     "categories": [
       "electronic",
@@ -79,7 +79,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T18:35:45Z"
   },
   {
     "id": "awb_571d1ac056fcda1f432f",
@@ -738,7 +738,7 @@
     "id": "awb_ad228dc612177651b6ab",
     "name": "100% Radio",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -752,7 +752,7 @@
     "favicon": "https://ui-avatars.com/api/?name=100%25+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:42:42Z"
+    "updatedAt": "2026-12-13T18:00:21Z"
   },
   {
     "id": "awb_aa9ad59153079925a79a",
@@ -857,7 +857,7 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:51:36Z"
+    "updatedAt": "2026-12-13T17:35:06Z"
   },
   {
     "id": "awb_234c4e4703dd188b9f57",
@@ -905,7 +905,7 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:30:27Z"
+    "updatedAt": "2026-12-13T16:15:16Z"
   },
   {
     "id": "awb_e0a28254b770f0c167d3",
@@ -953,7 +953,7 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:31:41Z"
+    "updatedAt": "2026-12-13T18:44:01Z"
   },
   {
     "id": "awb_2c5d3e4c11970abcfba6",
@@ -1140,7 +1140,7 @@
     "id": "awb_d07c8e45e582028e35e5",
     "name": "445Hz Candid Radio",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -1154,7 +1154,7 @@
     "favicon": "https://ui-avatars.com/api/?name=445Hz+Candid+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:42:42Z"
+    "updatedAt": "2026-12-13T16:55:13Z"
   },
   {
     "id": "awb_0e271bceda8a31a55358",
@@ -1338,7 +1338,7 @@
     "id": "awb_12be65be340459361382",
     "name": "91 FM",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -1352,7 +1352,7 @@
     "favicon": "https://ui-avatars.com/api/?name=91+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:42:41Z"
+    "updatedAt": "2026-12-13T19:06:36Z"
   },
   {
     "id": "awb_88b26375dd44212afbef",
@@ -1496,7 +1496,7 @@
     "id": "awb_95a41d9268e38d024265",
     "name": "Accent 4",
     "country": "FR",
-    "subdivision": "Grand Est",
+    "subdivision": "Grand-Est",
     "languages": [
       "fr"
     ],
@@ -1506,7 +1506,7 @@
     "favicon": "https://www.accent4.com/wp-content/uploads/2019/07/cropped-logo-white-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:43:13Z"
+    "updatedAt": "2026-12-13T17:40:20Z"
   },
   {
     "id": "awb_0a4200df8cc6e491cb00",
@@ -1544,7 +1544,7 @@
     "id": "awb_d1dc3de69eb8c19bd140",
     "name": "Active Radio",
     "country": "FR",
-    "subdivision": "Grand Est",
+    "subdivision": "Grand-Est",
     "languages": [
       "fr"
     ],
@@ -1554,7 +1554,7 @@
     "favicon": "https://active-radio.fr/wp-content/uploads/2024/06/active-radio-2.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:46:38Z"
+    "updatedAt": "2026-12-13T17:47:48Z"
   },
   {
     "id": "awb_d113efae2a411620a77f",
@@ -1768,7 +1768,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T20:44:09Z"
+    "updatedAt": "2026-12-13T18:42:53Z"
   },
   {
     "id": "awb_b4cb56c073b6bfbc323a",
@@ -2212,20 +2212,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:09Z"
-  },
-  {
-    "id": "awb_a2b085582829367feafb",
-    "name": "AI WAVE RADIO",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.miblradio.com.au/r/ai-wave-radio",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-10-19T12:17:27Z"
   },
   {
     "id": "awb_16aff2b8d250c46c5a6b",
@@ -3813,7 +3799,7 @@
     "id": "awb_ec9ac6ee95eed6d0356b",
     "name": "Allzik Disney",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -3823,7 +3809,7 @@
     "favicon": "https://www.allzicradio.com/media/radios/allzic-disney_600px-carre.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:34:09Z"
+    "updatedAt": "2026-12-13T17:56:14Z"
   },
   {
     "id": "awb_b8a7780c0408227ed026",
@@ -3948,7 +3934,7 @@
     "favicon": "https://grandgrenoble.alpes1.com/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:28:39Z"
+    "updatedAt": "2026-12-13T18:46:30Z"
   },
   {
     "id": "awb_4e46e32c6bcc86c78f8d",
@@ -4111,7 +4097,7 @@
     "id": "awb_ae3d4da23d83ea1b3332",
     "name": "Antxeta irratia",
     "country": "FR",
-    "subdivision": "Basque Country",
+    "subdivision": null,
     "languages": [],
     "categories": [
       "news"
@@ -4124,7 +4110,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-13T16:40:41Z"
   },
   {
     "id": "awb_3162ce409ce25b031dc9",
@@ -4516,7 +4502,7 @@
     "id": "awb_b479d818af472d89fe13",
     "name": "Azur FM 68 - Colmar",
     "country": "FR",
-    "subdivision": "Grand Est",
+    "subdivision": "Grand-Est",
     "languages": [
       "fr"
     ],
@@ -4526,7 +4512,7 @@
     "favicon": "http://www.azur-fm.com/upload/552559ec8d7ac8.44667209.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:57:08Z"
+    "updatedAt": "2026-12-13T16:28:19Z"
   },
   {
     "id": "awb_ee2777b05f84b3ac706c",
@@ -4628,7 +4614,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:07:14Z"
+    "updatedAt": "2026-12-13T16:35:33Z"
   },
   {
     "id": "awb_8e27f5d0b43349fe3a79",
@@ -5347,6 +5333,31 @@
     "updatedAt": "2026-12-13T10:38:30Z"
   },
   {
+    "id": "awb_19542cbb7de638a627d5",
+    "name": "Bram FM",
+    "country": "FR",
+    "subdivision": "Corrèze",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "actualité régionale",
+      "chroniques",
+      "découvertes musicales",
+      "local news",
+      "music",
+      "podcasts"
+    ],
+    "homepage": "https://bramfm.com/",
+    "favicon": "https://i0.wp.com/bramfm.com/wp-content/uploads/2021/12/cropped-favicon-96x96-1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T22:35:01Z"
+  },
+  {
     "id": "awb_d18614f11883a6253526",
     "name": "Brend Radio",
     "country": "FR",
@@ -5413,7 +5424,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-04-02T07:30:25Z"
+    "updatedAt": "2026-12-13T18:22:49Z"
   },
   {
     "id": "awb_4c412c177a9b26e645a5",
@@ -5763,7 +5774,7 @@
     "favicon": "https://www.vodio.fr/assets/images/favicon.ico",
     "type": "college",
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:04:00Z"
+    "updatedAt": "2026-12-13T17:47:57Z"
   },
   {
     "id": "awb_f31c2dce4a0f88b46720",
@@ -5797,7 +5808,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T11:17:41Z"
+    "updatedAt": "2026-12-13T18:03:40Z"
   },
   {
     "id": "awb_82a813019e72c8db34de",
@@ -6023,7 +6034,7 @@
     "favicon": "https://cause-commune.fm/wp-content/uploads/2018/08/logo-cc-ico-150x150.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T12:32:48Z"
+    "updatedAt": "2026-12-13T18:09:30Z"
   },
   {
     "id": "awb_b27ac75d9ded08001dc1",
@@ -6191,7 +6202,7 @@
     "id": "awb_dde8f88ea9a0bf37ae84",
     "name": "Chansons Oubliées Ou Presque",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -6205,7 +6216,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmanager7.streamradio.fr&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:45:07Z"
+    "updatedAt": "2026-12-13T19:13:31Z"
   },
   {
     "id": "awb_7318b2e0a08ab116ffb5",
@@ -6420,7 +6431,7 @@
     "id": "awb_db3196f3d03abed7cd41",
     "name": "Chérie FM",
     "country": "FR",
-    "subdivision": "Vallée du Rhone",
+    "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
@@ -6428,7 +6439,7 @@
     "favicon": "https://media.info/l/o/6/6812.1503485369.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-07-12T06:56:32Z"
+    "updatedAt": "2026-12-13T18:31:37Z"
   },
   {
     "id": "awb_2d1de4cec597d8b6ecac",
@@ -7562,7 +7573,7 @@
     "favicon": "http://www.cheriefmantilles.fr/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:32:26Z"
+    "updatedAt": "2026-12-13T17:25:31Z"
   },
   {
     "id": "awb_529a0dc7e56a74c1145f",
@@ -9957,7 +9968,7 @@
     "id": "awb_03b96915a12b2c452d8f",
     "name": "Diversité FM",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -9971,13 +9982,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Diversit%C3%A9+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:45:24Z"
+    "updatedAt": "2026-12-13T16:53:11Z"
   },
   {
     "id": "awb_cb107f9a086625af2df6",
     "name": "DJMIXRADIO",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -9991,7 +10002,7 @@
     "favicon": "https://ui-avatars.com/api/?name=DJMIXRADIO&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:45:25Z"
+    "updatedAt": "2026-12-13T18:00:15Z"
   },
   {
     "id": "awb_44a88c576e6586dfe6f3",
@@ -10329,7 +10340,7 @@
     "id": "awb_d5d99a30d7027bf5da0f",
     "name": "EAGLE COUNTRY RADIO",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -10343,7 +10354,7 @@
     "favicon": "https://ui-avatars.com/api/?name=EAGLE+COUNTRY+RADIO&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:45:24Z"
+    "updatedAt": "2026-12-13T18:55:43Z"
   },
   {
     "id": "awb_af2c217744a445ed103c",
@@ -10357,13 +10368,13 @@
     "favicon": "https://image.noelshack.com/fichiers/2026/42/4/1792083948-sans-titre-1.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-15T17:09:42Z"
+    "updatedAt": "2026-12-13T19:11:08Z"
   },
   {
     "id": "awb_bd950b02dd11fdfe96ea",
     "name": "Ecclesia FM",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -10377,7 +10388,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Ecclesia+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:45:25Z"
+    "updatedAt": "2026-12-13T18:14:43Z"
   },
   {
     "id": "awb_0981dffe048308dbf5b4",
@@ -10789,7 +10800,7 @@
     "id": "awb_3945402a19a5bd244710",
     "name": "Espace Latino",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -10803,7 +10814,7 @@
     "favicon": "https://www.radioespace.com/media/radio/thumb/180x180_64ecb84d55b4a-latino-sans-fond.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:11:51Z"
+    "updatedAt": "2026-12-13T18:52:23Z"
   },
   {
     "id": "awb_8c83f371af6871ecfa88",
@@ -11121,7 +11132,7 @@
     "favicon": "https://www.europe2.fr/wp-content/themes/melty/europeradio/assets/images/favicons/favicon128.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-09-23T06:10:18Z"
+    "updatedAt": "2026-12-13T16:45:51Z"
   },
   {
     "id": "awb_a74cf686c95f6692c724",
@@ -11534,7 +11545,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:27:56Z"
+    "updatedAt": "2026-12-13T18:42:55Z"
   },
   {
     "id": "awb_c3b2722f1c6021947fec",
@@ -11590,7 +11601,7 @@
     "id": "awb_7e0c2a2949bcd8b79480",
     "name": "F. HITS AQUITAINE",
     "country": "FR",
-    "subdivision": "GIRONDE",
+    "subdivision": "Gironde",
     "languages": [],
     "categories": [
       "pop"
@@ -11603,7 +11614,7 @@
     "favicon": "https://i.postimg.cc/QCrDdq8S/PP-FB-INSTA-FHITS-AQUITAINE.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-02-10T22:22:10Z"
+    "updatedAt": "2026-12-13T17:35:09Z"
   },
   {
     "id": "awb_95a59e840b5e698710e2",
@@ -12785,7 +12796,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:57:09Z"
+    "updatedAt": "2026-12-13T16:15:15Z"
   },
   {
     "id": "awb_31f6b9c5492374858e6a",
@@ -13321,7 +13332,7 @@
     "id": "awb_894d1b06cfe69e4aea35",
     "name": "Fip Nouveauté",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -13331,7 +13342,7 @@
     "favicon": "https://cdn-images.dzcdn.net/images/misc/d71406a51e630538c6fa9e9cc9e6a53c/1900x1900-000000-80-0-0.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:43:25Z"
+    "updatedAt": "2026-12-13T17:16:45Z"
   },
   {
     "id": "awb_b6aafafffaea35fb3178",
@@ -13370,8 +13381,8 @@
     "homepage": "https://www.radiofrance.fr/fip/radio-pop",
     "favicon": "https://www.radiofrance.fr/pikapi/images/867b3aac-d06c-4f79-85a3-fc1565526889/2048",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-09-02T01:49:50Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T22:56:07Z"
   },
   {
     "id": "awb_fe25a7b41a9d232e2ae1",
@@ -13568,7 +13579,7 @@
     "favicon": "https://media.tunedradios.com/w_600,h_600,q_40/static/radio/3635/logo/a3c1ba7049916f688ca3c1616ae85d85.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-11T22:55:57Z"
+    "updatedAt": "2026-12-13T18:36:53Z"
   },
   {
     "id": "awb_fba5dbf974287039a055",
@@ -14009,7 +14020,7 @@
     "id": "awb_ae5178c063aa3154abbb",
     "name": "France Bleu",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -14023,7 +14034,7 @@
     "favicon": "https://ui-avatars.com/api/?name=France+Bleu&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:45:38Z"
+    "updatedAt": "2026-12-13T18:22:41Z"
   },
   {
     "id": "awb_47776d83326bee1aa39e",
@@ -14076,7 +14087,7 @@
     "favicon": "https://www.francebleu.fr/images/favicon-112.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-15T03:49:38Z"
+    "updatedAt": "2026-12-13T18:41:20Z"
   },
   {
     "id": "awb_cdc3dc3198e90ea6bed4",
@@ -14092,7 +14103,7 @@
     "favicon": "https://www.francebleu.fr/favicons/apple-touch-icon-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:50:50Z"
+    "updatedAt": "2026-12-13T18:01:27Z"
   },
   {
     "id": "awb_8da11273b15a66c4ace9",
@@ -14208,7 +14219,7 @@
     "id": "awb_33b50cf536185aedea74",
     "name": "France Bleu Champagne-Ardenne",
     "country": "FR",
-    "subdivision": "Grand Est",
+    "subdivision": "Grand-Est",
     "languages": [
       "fr"
     ],
@@ -14218,7 +14229,7 @@
     "favicon": "https://www.francebleu.fr/favicons/apple-touch-icon-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:33:03Z"
+    "updatedAt": "2026-12-13T18:35:57Z"
   },
   {
     "id": "awb_1f5f8ad2594e5c71f186",
@@ -14403,7 +14414,7 @@
     "favicon": "https://www.francebleu.fr/favicons/apple-touch-icon-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:33:27Z"
+    "updatedAt": "2026-12-13T17:46:00Z"
   },
   {
     "id": "awb_4e1515497d8ee7552f92",
@@ -14425,7 +14436,7 @@
     "id": "awb_3022c1f1268f006a657c",
     "name": "France Bleu Lorraine Nord",
     "country": "FR",
-    "subdivision": "Grand Est",
+    "subdivision": "Grand-Est",
     "languages": [
       "fr"
     ],
@@ -14435,7 +14446,7 @@
     "favicon": "https://www.francebleu.fr/favicons/apple-touch-icon-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:51:28Z"
+    "updatedAt": "2026-12-13T16:07:29Z"
   },
   {
     "id": "awb_ba8309856220722b5492",
@@ -14586,7 +14597,7 @@
     "favicon": "https://www.francebleu.fr/img/logo_francebleu.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:16:49Z"
+    "updatedAt": "2026-12-13T16:40:41Z"
   },
   {
     "id": "awb_842b753f53e6d899c3e6",
@@ -14602,7 +14613,7 @@
     "favicon": "https://www.francebleu.fr/favicons/apple-touch-icon-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:16:49Z"
+    "updatedAt": "2026-12-13T17:07:48Z"
   },
   {
     "id": "awb_452d3188821befff01a6",
@@ -14700,7 +14711,7 @@
     "favicon": "https://www.francebleu.fr/favicons/apple-touch-icon-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:28:27Z"
+    "updatedAt": "2026-12-13T19:05:22Z"
   },
   {
     "id": "awb_da283a6f3651e07869e4",
@@ -14748,7 +14759,7 @@
     "favicon": "https://www.francebleu.fr/favicons/apple-touch-icon-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:24:32Z"
+    "updatedAt": "2026-12-13T16:58:03Z"
   },
   {
     "id": "awb_7fe69183ac0e66f6eab8",
@@ -15784,7 +15795,7 @@
     "id": "awb_c1d063730edc398b615a",
     "name": "FREQUENCE 3 - DANCE FLAC [Powered by IKOULA] - M2 Club",
     "country": "FR",
-    "subdivision": "Château-Renault",
+    "subdivision": "Indre-et-Loire",
     "languages": [
       "fr"
     ],
@@ -15799,7 +15810,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T17:04:42Z"
   },
   {
     "id": "awb_8c817415e41324b467ee",
@@ -15887,7 +15898,7 @@
     "id": "awb_6c3131295d25b72879e2",
     "name": "Frequence 3 FLAC",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [],
     "categories": [
       "pop"
@@ -15900,7 +15911,7 @@
     "favicon": "https://www.frequence3.com/wp-content/themes/frequence3/img/logo-frequence3.svg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-14T18:14:58Z"
+    "updatedAt": "2026-12-13T16:12:15Z"
   },
   {
     "id": "awb_81af93af6ba63764a626",
@@ -16154,7 +16165,7 @@
     "favicon": "https://api.net-radio.fr/static/img/stations/frequence3plus90sdance.png",
     "type": "internet",
     "sourceCount": 1,
-    "updatedAt": "2026-10-19T22:19:45Z"
+    "updatedAt": "2026-12-13T19:23:37Z"
   },
   {
     "id": "awb_d70413272d486e480546",
@@ -16204,7 +16215,7 @@
     "favicon": "https://api.net-radio.fr/static/img/stations/frequence3pluschambre404.png",
     "type": "internet",
     "sourceCount": 1,
-    "updatedAt": "2026-11-09T09:19:27Z"
+    "updatedAt": "2026-12-13T17:52:07Z"
   },
   {
     "id": "awb_dae72df92514f5c6ba37",
@@ -16230,7 +16241,7 @@
     "favicon": "https://api.net-radio.fr/static/img/stations/frequence3pluscollector.png",
     "type": "internet",
     "sourceCount": 1,
-    "updatedAt": "2026-10-19T22:20:08Z"
+    "updatedAt": "2026-12-13T17:14:28Z"
   },
   {
     "id": "awb_5da35a39aec182d606d7",
@@ -16255,7 +16266,7 @@
     "favicon": "https://api.net-radio.fr/static/img/stations/frequence3plusfrenchcollector.png",
     "type": "internet",
     "sourceCount": 1,
-    "updatedAt": "2026-10-19T22:20:08Z"
+    "updatedAt": "2026-12-13T18:53:42Z"
   },
   {
     "id": "awb_4695eba2b97a1ce00303",
@@ -16429,7 +16440,7 @@
     "favicon": "https://api.net-radio.fr/static/img/stations/frequence3plusreveil80.png",
     "type": "internet",
     "sourceCount": 1,
-    "updatedAt": "2026-10-19T22:20:08Z"
+    "updatedAt": "2026-12-13T18:59:25Z"
   },
   {
     "id": "awb_9271a9e3814bb5df8b62",
@@ -16605,7 +16616,7 @@
     "id": "awb_0e4bd6662afecbd07420",
     "name": "Fréquence K",
     "country": "FR",
-    "subdivision": "Provence-Alpes-Côte d'Azur",
+    "subdivision": "Provence-Alpes-Côte-d’Azur",
     "languages": [
       "fr"
     ],
@@ -16615,7 +16626,7 @@
     "favicon": "http://www.frequencek.net/wpp/webclip.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T14:28:25Z"
+    "updatedAt": "2026-12-13T17:23:55Z"
   },
   {
     "id": "awb_d7723fe6f8b8ce5ab069",
@@ -17118,7 +17129,7 @@
     "id": "awb_922211ef136b5bcdfa5c",
     "name": "Fuzion Maxima",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -17132,7 +17143,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Fuzion+Maxima&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:45:38Z"
+    "updatedAt": "2026-12-13T17:08:50Z"
   },
   {
     "id": "awb_2a3a6b57725f979142e4",
@@ -17964,7 +17975,7 @@
     "id": "awb_6cbb58621ea5f7828d12",
     "name": "Graffiti Radio",
     "country": "FR",
-    "subdivision": null,
+    "subdivision": "Pays-de-la-Loire",
     "languages": [
       "fr"
     ],
@@ -17976,7 +17987,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-01T10:44:52Z"
+    "updatedAt": "2026-12-13T17:25:35Z"
   },
   {
     "id": "awb_380ad1554b37ac5c1a21",
@@ -18411,7 +18422,7 @@
     "id": "awb_de55c0443914fdffbaef",
     "name": "here4ears",
     "country": "FR",
-    "subdivision": "Lille/Rijsel",
+    "subdivision": "Nord",
     "languages": [
       "en",
       "fr"
@@ -18440,7 +18451,7 @@
     "favicon": "http://www.facebook.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-15T07:41:05Z"
+    "updatedAt": "2026-12-13T18:53:45Z"
   },
   {
     "id": "awb_64930a1560b6e4083230",
@@ -18678,7 +18689,7 @@
     "favicon": "https://www.hits1radio.com/wp-content/uploads/2019/03/cropped-1024-5-180x180.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-05T14:10:51Z"
+    "updatedAt": "2026-12-13T19:21:23Z"
   },
   {
     "id": "awb_ee8c28ef92d2a2b2cf28",
@@ -18863,7 +18874,7 @@
     "id": "awb_05ba1d664ab41c355c0d",
     "name": "HITWEST",
     "country": "FR",
-    "subdivision": "Bretagne / Pays de la Loire",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -18873,7 +18884,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-17T10:23:38Z"
+    "updatedAt": "2026-12-13T16:30:17Z"
   },
   {
     "id": "awb_9a397d3542fed47b8608",
@@ -18993,7 +19004,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:52:39Z"
+    "updatedAt": "2026-12-13T16:35:20Z"
   },
   {
     "id": "awb_8a257d4654936bdf5365",
@@ -20935,7 +20946,7 @@
     "id": "awb_eec47e78a6a07f9126fc",
     "name": "IA Music & News - Arabic",
     "country": "FR",
-    "subdivision": "Europe",
+    "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [
@@ -20946,13 +20957,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-07-24T09:09:17Z"
+    "updatedAt": "2026-12-13T19:35:07Z"
   },
   {
     "id": "awb_08d101401fd8ad7085d1",
     "name": "IA Music & News - Chinese",
     "country": "FR",
-    "subdivision": "Europe",
+    "subdivision": null,
     "languages": [
       "zh"
     ],
@@ -20968,13 +20979,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-07-24T09:11:48Z"
+    "updatedAt": "2026-12-13T18:23:37Z"
   },
   {
     "id": "awb_9f36307362f7d7bed5b8",
     "name": "IA Music & News - English",
     "country": "FR",
-    "subdivision": "Europe",
+    "subdivision": null,
     "languages": [],
     "categories": [
       "news"
@@ -20988,7 +20999,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-07-24T09:13:32Z"
+    "updatedAt": "2026-12-13T17:54:56Z"
   },
   {
     "id": "awb_8ec252c213fe77737437",
@@ -21016,7 +21027,7 @@
     "id": "awb_4c666386c2eb16e21601",
     "name": "IA Music & News - Hindi",
     "country": "FR",
-    "subdivision": "Europe",
+    "subdivision": null,
     "languages": [],
     "categories": [
       "news"
@@ -21030,13 +21041,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-07-24T09:17:34Z"
+    "updatedAt": "2026-12-13T17:01:28Z"
   },
   {
     "id": "awb_037b236d8da7072229f3",
     "name": "IA Music & News - Italiano",
     "country": "FR",
-    "subdivision": "Europe",
+    "subdivision": null,
     "languages": [
       "it"
     ],
@@ -21052,7 +21063,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-07-24T09:19:10Z"
+    "updatedAt": "2026-12-13T16:46:40Z"
   },
   {
     "id": "awb_82822fc9004e78c89809",
@@ -21168,7 +21179,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-16T09:19:12Z"
+    "updatedAt": "2026-12-13T18:17:43Z"
   },
   {
     "id": "awb_01f0bab2f588ffc22f4d",
@@ -21301,13 +21312,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-16T09:32:57Z"
+    "updatedAt": "2026-12-13T16:36:51Z"
   },
   {
     "id": "awb_c9d0cefd2c3e56b58b47",
     "name": "IAradio Pop Rock",
     "country": "FR",
-    "subdivision": "Ile-de-France",
+    "subdivision": "Île-de-France",
     "languages": [
       "fr"
     ],
@@ -21322,7 +21333,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-16T09:26:44Z"
+    "updatedAt": "2026-12-13T17:44:57Z"
   },
   {
     "id": "awb_417fa95cb33bbe3626df",
@@ -21395,7 +21406,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-16T09:30:37Z"
+    "updatedAt": "2026-12-13T18:14:39Z"
   },
   {
     "id": "awb_46dbbdd689c64f2e52c8",
@@ -21449,7 +21460,7 @@
     "favicon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Logo_ICI_par_France_Bleu_et_France_3.svg/langfr-250px-Logo_ICI_par_France_Bleu_et_France_3.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-11T22:56:23Z"
+    "updatedAt": "2026-12-13T17:32:54Z"
   },
   {
     "id": "awb_d5cc819d017ca1ef3543",
@@ -21579,7 +21590,7 @@
     "id": "awb_7a9f138aa328e6b299f6",
     "name": "ICI Occitanie",
     "country": "FR",
-    "subdivision": "—Occitanie",
+    "subdivision": "Occitanie",
     "languages": [
       "fr"
     ],
@@ -21598,7 +21609,7 @@
     "favicon": "https://media.tunedradios.com/w_250,h_250,q_40/static/radio/5848/logo/c380faefc9103fe11ade0c95cd3c0959.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-20T08:02:51Z"
+    "updatedAt": "2026-12-13T19:33:13Z"
   },
   {
     "id": "awb_9b72b424b436e474d834",
@@ -21924,7 +21935,7 @@
     "favicon": "https://i.postimg.cc/BQZXKJnh/LOGO-3-2-bg1.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T20:53:41Z"
+    "updatedAt": "2026-12-13T16:13:36Z"
   },
   {
     "id": "awb_59958b09a5492c724646",
@@ -22104,7 +22115,7 @@
     "favicon": "https://www.jazzradio.fr/media/radio/thumb/180x180_classic-jazz.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-13T16:45:58Z"
   },
   {
     "id": "awb_a49180fc6b29374942e4",
@@ -22132,7 +22143,7 @@
     "favicon": "https://www.jazzradio.fr/media/radio/thumb/180x180_latin-jazz.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-13T18:59:20Z"
   },
   {
     "id": "awb_ac224dcc417562688ce8",
@@ -23236,7 +23247,7 @@
     "id": "awb_cdaf46a6310a19c5e0b4",
     "name": "K6FM Dijon",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -23250,7 +23261,7 @@
     "favicon": "https://ui-avatars.com/api/?name=K6FM+Dijon&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:08Z"
+    "updatedAt": "2026-12-13T18:49:58Z"
   },
   {
     "id": "awb_651ff74d2faa08b9a3a0",
@@ -23398,7 +23409,7 @@
     "id": "awb_3bf693ff45f6375db658",
     "name": "Kiss FM",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -23412,13 +23423,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Kiss+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:08Z"
+    "updatedAt": "2026-12-13T18:11:11Z"
   },
   {
     "id": "awb_0feca0545b0ed50a5b0b",
     "name": "Kiss FM (de Saint-Tropez à Monaco)",
     "country": "FR",
-    "subdivision": "Provence-Alpes-Côte d'Azur",
+    "subdivision": "Provence-Alpes-Côte-d’Azur",
     "languages": [
       "fr"
     ],
@@ -23428,13 +23439,13 @@
     "favicon": "http://www.kissfm.fr/wp-content/uploads/2023/09/apple-touch-icon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:57:09Z"
+    "updatedAt": "2026-12-13T18:43:58Z"
   },
   {
     "id": "awb_7c10121362139167d7d1",
     "name": "Kiss FM (de Toulon à Marseille)",
     "country": "FR",
-    "subdivision": "Provence-Alpes-Côte d'Azur",
+    "subdivision": "Provence-Alpes-Côte-d’Azur",
     "languages": [
       "fr"
     ],
@@ -23444,7 +23455,7 @@
     "favicon": "http://www.kissfm.fr/wp-content/uploads/2023/09/apple-touch-icon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:47:10Z"
+    "updatedAt": "2026-12-13T18:00:16Z"
   },
   {
     "id": "awb_a8ebee6a144bc578bcc9",
@@ -23589,7 +23600,7 @@
     "id": "awb_f5fe56f98429ef1f5b9f",
     "name": "Kréol FM",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -23603,7 +23614,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Kr%C3%A9ol+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:08Z"
+    "updatedAt": "2026-12-13T19:15:28Z"
   },
   {
     "id": "awb_61d1516c4010eb37ea3d",
@@ -23645,7 +23656,7 @@
     "id": "awb_a060d06d8402e1a89d5f",
     "name": "KWI Radio",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -23659,7 +23670,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:07Z"
+    "updatedAt": "2026-12-13T18:54:43Z"
   },
   {
     "id": "awb_0d2a64a73086385cff7e",
@@ -23684,6 +23695,29 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-10-13T15:58:03Z"
+  },
+  {
+    "id": "awb_d76c21052b899e156e79",
+    "name": "L'Interview Street",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hip-hop",
+      "interview",
+      "musique",
+      "rap"
+    ],
+    "homepage": "https://linterviewstreet.net/",
+    "favicon": "https://linterviewstreet.net/assets/logo-linterview-street.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T17:25:16Z"
   },
   {
     "id": "awb_56b9ba2e28c12b6e40ac",
@@ -24312,7 +24346,7 @@
     "id": "awb_15fc31feb877b05ac195",
     "name": "La radio des Français dans le monde",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -24326,7 +24360,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:07Z"
+    "updatedAt": "2026-12-13T17:44:48Z"
   },
   {
     "id": "awb_1a589bd9b1efdaff5581",
@@ -24677,7 +24711,7 @@
     "id": "awb_ca43dbc2634164e9cbf9",
     "name": "Latitude",
     "country": "FR",
-    "subdivision": "Grand Est",
+    "subdivision": "Grand-Est",
     "languages": [
       "fr"
     ],
@@ -24694,7 +24728,7 @@
     "favicon": "https://www.latitude.fm/wp-content/uploads/2020/09/favicon.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:55:29Z"
+    "updatedAt": "2026-12-13T18:26:18Z"
   },
   {
     "id": "awb_3a500228a4095477ea5b",
@@ -24724,6 +24758,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:36:34Z"
+  },
+  {
+    "id": "awb_1691c3ca6a1f45bf7f6e",
+    "name": "LCI",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "news"
+    ],
+    "homepage": "https://www.tf1info.fr/direct/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T01:53:28Z"
   },
   {
     "id": "awb_ca13347effeb263c272f",
@@ -25589,7 +25643,7 @@
     "favicon": "https://i1.wp.com/www.lyondemain.fr/wp-content/uploads/2018/09/cropped-logo-1-1.png?fit=300%2C100",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:24:53Z"
+    "updatedAt": "2026-12-13T16:46:40Z"
   },
   {
     "id": "awb_c977a1cae49437e5eb4f",
@@ -26100,7 +26154,7 @@
     "favicon": "https://listen.m2sradio.fr/assets/logo-01.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-02-24T14:29:38Z"
+    "updatedAt": "2026-12-13T17:40:22Z"
   },
   {
     "id": "awb_cc4622a7e46875810ab9",
@@ -26760,7 +26814,7 @@
     "id": "awb_f8382301a508c60114e3",
     "name": "MATHIS FM",
     "country": "FR",
-    "subdivision": "Grand Est",
+    "subdivision": "Grand-Est",
     "languages": [
       "fr"
     ],
@@ -26778,7 +26832,7 @@
     "favicon": "https://assets.laut.fm/b2a1a0964e2df9395796a5d783fe4d8a?t=_120x120",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-13T05:27:52Z"
+    "updatedAt": "2026-12-13T17:44:46Z"
   },
   {
     "id": "awb_c2dbd34d2ce4c242e2e9",
@@ -26798,7 +26852,7 @@
     "id": "awb_5a1c54e27637145adccf",
     "name": "Max Radio",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -26812,7 +26866,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Max+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:08Z"
+    "updatedAt": "2026-12-13T18:36:49Z"
   },
   {
     "id": "awb_66efb6c665235d9260ff",
@@ -26945,7 +26999,7 @@
     "id": "awb_cb7f7d074fccc6ac167d",
     "name": "Maxxi M",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -26959,7 +27013,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream3.vestaradio.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:24Z"
+    "updatedAt": "2026-12-13T17:57:43Z"
   },
   {
     "id": "awb_47dd4f81f907a353dba9",
@@ -27165,7 +27219,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-07-26T11:54:19Z"
+    "updatedAt": "2026-12-13T18:07:17Z"
   },
   {
     "id": "awb_4d24598945461492fd9b",
@@ -27403,7 +27457,7 @@
     "id": "awb_d50e4f007b5b034f70b9",
     "name": "Meuse FM Verdun",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -27416,7 +27470,7 @@
     "favicon": "http://meuse-fm.com/upload/57971918af90d7.26600923.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:45:39Z"
+    "updatedAt": "2026-12-13T16:02:47Z"
   },
   {
     "id": "awb_370d991a95e22e378fd1",
@@ -27753,7 +27807,7 @@
     "id": "awb_096664266ffe51058c17",
     "name": "MKM Radio - Caraibes",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -27767,13 +27821,13 @@
     "favicon": "https://ui-avatars.com/api/?name=MKM+Radio+-+Caraibes&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:23Z"
+    "updatedAt": "2026-12-13T17:06:45Z"
   },
   {
     "id": "awb_4120aef34281add5d3e0",
     "name": "Modiolus",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -27787,7 +27841,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:24Z"
+    "updatedAt": "2026-12-13T19:14:17Z"
   },
   {
     "id": "awb_c73fe2a2e7f6aaa75fec",
@@ -27998,7 +28052,7 @@
     "id": "awb_249b1991240b8c7e53f8",
     "name": "Mouteyen jean-philippe",
     "country": "FR",
-    "subdivision": "- guadeloupe",
+    "subdivision": "Guadeloupe",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -28006,7 +28060,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-13T16:15:11Z"
   },
   {
     "id": "awb_fc7bd207af2d126007f2",
@@ -28718,7 +28772,7 @@
     "id": "awb_c986696a8a2e8829dcb0",
     "name": "Musique Détente La Radio",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -28732,7 +28786,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhosting.radiomedia.fr&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:23Z"
+    "updatedAt": "2026-12-13T16:35:41Z"
   },
   {
     "id": "awb_2bbca9dc4d3287b26d9f",
@@ -28845,33 +28899,6 @@
     "updatedAt": "2026-12-12T03:27:52Z"
   },
   {
-    "id": "awb_5e6c8abee2dce81b3ac2",
-    "name": "Nebulah Radio",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "en",
-      "fr"
-    ],
-    "categories": [
-      "electronic",
-      "jazz",
-      "reggae"
-    ],
-    "tags": [
-      "dub",
-      "eclectic",
-      "house",
-      "jazz",
-      "world"
-    ],
-    "homepage": "https://www.nebulah-radio.com/",
-    "favicon": "https://res.cloudinary.com/bshano/image/upload/v1756493860/webradio/stations/nebulah-radio.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:49:28Z"
-  },
-  {
     "id": "awb_8408fc47859f59175382",
     "name": "Neptune FM",
     "country": "FR",
@@ -28968,7 +28995,7 @@
     "id": "awb_ada625934d20c88f8c39",
     "name": "Nice Radio",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -28982,7 +29009,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Nice+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:23Z"
+    "updatedAt": "2026-12-13T16:15:10Z"
   },
   {
     "id": "awb_e292d3a516b4abda9bb6",
@@ -29718,7 +29745,7 @@
     "favicon": "https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/640x640/nostalgie-disco-funk-1400-1400.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-29T16:56:13Z"
+    "updatedAt": "2026-12-13T17:20:27Z"
   },
   {
     "id": "awb_94d5f4ef8b867e5a553f",
@@ -31223,7 +31250,7 @@
     "id": "awb_70b503fff7c8b6a52f89",
     "name": "Nova Dance",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -31233,7 +31260,7 @@
     "favicon": "https://www.nova.fr/wp-content/thumbnails/uploads/sites/2/2024/04/NOVA-danse-400x496-1-t-1006x1006.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:05:52Z"
+    "updatedAt": "2026-12-13T16:46:46Z"
   },
   {
     "id": "awb_6a6fb93e5621dbe481e6",
@@ -32646,7 +32673,7 @@
     "id": "awb_bca6cb647b79fa04c186",
     "name": "NRJ Extra Vadance France",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -32660,7 +32687,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-11T01:09:23Z"
+    "updatedAt": "2026-12-13T16:13:39Z"
   },
   {
     "id": "awb_ad97932463efb487be7f",
@@ -34264,7 +34291,7 @@
     "id": "awb_7621c9788d2bc117be33",
     "name": "NRJ Paris",
     "country": "FR",
-    "subdivision": "Ile-de-France",
+    "subdivision": "Île-de-France",
     "languages": [
       "fr"
     ],
@@ -34280,7 +34307,7 @@
     "favicon": "https://cdn.uc.assets.prezly.com/b1be11c1-7593-48e0-b0d3-dfedd93ef5a2/-/preview/512x512/-/format/png/Newsroom%20Icon-NRJ.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-08T11:40:21Z"
+    "updatedAt": "2026-12-13T18:47:24Z"
   },
   {
     "id": "awb_8dfda4bd054dde3bc591",
@@ -35393,7 +35420,7 @@
     "id": "awb_8a61b1e79a9bb9ab53c8",
     "name": "Océane",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -35407,7 +35434,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Oc%C3%A9ane&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:56Z"
+    "updatedAt": "2026-12-13T16:02:40Z"
   },
   {
     "id": "awb_0e872a6e9489364f900d",
@@ -35626,7 +35653,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-09T09:35:28Z"
+    "updatedAt": "2026-12-13T19:17:26Z"
   },
   {
     "id": "awb_6b843c2feaf9c869ad4a",
@@ -35741,7 +35768,7 @@
     "id": "awb_8d5d1a182d3dc06f8f5f",
     "name": "Ouest FM Guyane",
     "country": "FR",
-    "subdivision": "Guyane",
+    "subdivision": "Guyane (française)",
     "languages": [],
     "categories": [],
     "tags": [
@@ -35751,7 +35778,7 @@
     "favicon": "http://img.sedoparking.com/templates/logos/sedo_logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-13T17:47:57Z"
   },
   {
     "id": "awb_8d085c738471b6d8edd6",
@@ -35893,7 +35920,7 @@
     "id": "awb_8ce991f868eec4700727",
     "name": "OUI FM BLUES'N'ROCK",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -35908,7 +35935,7 @@
     "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/oui-fm/images/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:11:29Z"
+    "updatedAt": "2026-12-13T17:30:45Z"
   },
   {
     "id": "awb_80eb444ca3dbb2781361",
@@ -36039,7 +36066,7 @@
     "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/oui-fm/images/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T18:45:17Z"
   },
   {
     "id": "awb_19f695e2909a5f4b2fc3",
@@ -36213,7 +36240,7 @@
     "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/oui-fm/images/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T17:47:50Z"
   },
   {
     "id": "awb_bc541238484d326fe9f1",
@@ -36233,7 +36260,7 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/oui-fm/radiostream/3fkpVzB8Cc/vignette.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T18:23:43Z"
   },
   {
     "id": "awb_a173bf0d73db5b1dd9f8",
@@ -36293,7 +36320,7 @@
     "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/oui-fm/images/favicon.ico",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-12T00:25:37Z"
+    "updatedAt": "2026-12-13T17:32:47Z"
   },
   {
     "id": "awb_6ee0c9d748f4fc4d3fc4",
@@ -36313,7 +36340,7 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/oui-fm/radiostream/xD29y7pjPX/vignette.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T17:10:54Z"
   },
   {
     "id": "awb_ceaf2e45a89c3c77f399",
@@ -36566,7 +36593,7 @@
     "favicon": "https://cdn-profiles.tunein.com/s360777/images/logod.jpg?t=639242961550000000",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-09-09T09:50:46Z"
+    "updatedAt": "2026-12-13T18:09:30Z"
   },
   {
     "id": "awb_b09e43d001d9317758ee",
@@ -36638,7 +36665,7 @@
     "id": "awb_8fe67826a6ff44a17c9e",
     "name": "Pep'Hit",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -36652,7 +36679,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fecmanager4.pro-fhi.net&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:56Z"
+    "updatedAt": "2026-12-13T17:55:10Z"
   },
   {
     "id": "awb_25d4fc04e888d8f34c52",
@@ -36972,7 +36999,7 @@
     "id": "awb_e002e2d9a1bc64e9f729",
     "name": "Play House Music Radio",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -36986,7 +37013,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:55Z"
+    "updatedAt": "2026-12-13T18:45:19Z"
   },
   {
     "id": "awb_5cee3be3980f5c8386a9",
@@ -37226,7 +37253,7 @@
     "favicon": "https://plixsend.eu/static/uploads/album_art.1777317998.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-17T00:50:10Z"
+    "updatedAt": "2026-12-13T17:08:59Z"
   },
   {
     "id": "awb_4447f5acaa65e187adaa",
@@ -37250,7 +37277,7 @@
     "favicon": "https://plixsend.eu/static/uploads/bfc/album_art.1789082752.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-17T01:43:30Z"
+    "updatedAt": "2026-12-13T18:27:57Z"
   },
   {
     "id": "awb_0aca27cf97fa0fdaea9f",
@@ -37298,7 +37325,7 @@
     "favicon": "https://plixsend.eu/static/uploads/cdvl/album_art.1789406142.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-17T01:08:54Z"
+    "updatedAt": "2026-12-13T18:22:39Z"
   },
   {
     "id": "awb_9c863fdf831f434e78f5",
@@ -37660,7 +37687,7 @@
     "id": "awb_89c65bd479c0c0bcf9bc",
     "name": "poussfm reggae",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -37674,7 +37701,7 @@
     "favicon": "https://ui-avatars.com/api/?name=poussfm+reggae&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:48:57Z"
+    "updatedAt": "2026-12-13T19:21:19Z"
   },
   {
     "id": "awb_4bdced5e6905bedc0eb4",
@@ -37972,7 +37999,7 @@
     "id": "awb_9bb2e05e4aebbc5eaf20",
     "name": "Public Health Radio Portugues",
     "country": "FR",
-    "subdivision": "Ile-de-France",
+    "subdivision": "Île-de-France",
     "languages": [],
     "categories": [],
     "tags": [
@@ -37982,7 +38009,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-16T12:51:19Z"
+    "updatedAt": "2026-12-13T18:17:51Z"
   },
   {
     "id": "awb_50e87af38440661476a0",
@@ -38190,7 +38217,7 @@
     "id": "awb_61d7d089c36686f0ffc2",
     "name": "Pulsrádio - França",
     "country": "FR",
-    "subdivision": "França",
+    "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
@@ -38198,7 +38225,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:10Z"
+    "updatedAt": "2026-12-13T17:12:08Z"
   },
   {
     "id": "awb_66268187b269e7ad50b7",
@@ -38635,7 +38662,7 @@
     "favicon": "http://www.radio6.fr/images/apple-touch-icon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:29:20Z"
+    "updatedAt": "2026-12-13T18:37:57Z"
   },
   {
     "id": "awb_e9ad920d91790fc5ff23",
@@ -38681,7 +38708,7 @@
     "id": "awb_6bcca0d7191907dc364e",
     "name": "Radio 70",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -38695,7 +38722,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmanager.conceptradio.fr&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:49:19Z"
+    "updatedAt": "2026-12-13T17:04:39Z"
   },
   {
     "id": "awb_2bb1c61aa9b59524386f",
@@ -38713,7 +38740,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
+    "updatedAt": "2026-12-13T19:13:38Z"
   },
   {
     "id": "awb_3961787e0ee927d51c71",
@@ -38951,7 +38978,7 @@
     "favicon": "https://radioalfa.net/wp-content/uploads/2020/10/cropped-logo-alfa-192x192.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-13T15:57:00Z"
+    "updatedAt": "2026-12-13T16:36:52Z"
   },
   {
     "id": "awb_9d49cbf8e683be0add19",
@@ -39145,7 +39172,7 @@
     "id": "awb_f5947775627b283c7acc",
     "name": "Ràdio Arrels",
     "country": "FR",
-    "subdivision": "pyrenees-orientales",
+    "subdivision": "Pyrénées-Orientales",
     "languages": [
       "ca"
     ],
@@ -39155,7 +39182,7 @@
     "favicon": "https://static.mytuner.mobi/media/tvos_radios/mWRYRgNmqr.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:05:50Z"
+    "updatedAt": "2026-12-13T17:05:30Z"
   },
   {
     "id": "awb_acb1b9a47ad58782f2f6",
@@ -39554,7 +39581,7 @@
     "favicon": "https://radio-boa.bzh/_ipx/f_webp&s_250x329/logo_white_vertical.svg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:25:17Z"
+    "updatedAt": "2026-12-13T16:15:08Z"
   },
   {
     "id": "awb_79f9193201d2daa54e35",
@@ -39576,7 +39603,7 @@
     "id": "awb_fd194c9fee3d9d073f85",
     "name": "Radio Bonne Humeur",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -39590,7 +39617,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Bonne+Humeur&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:52:17Z"
+    "updatedAt": "2026-12-13T16:35:47Z"
   },
   {
     "id": "awb_78a01789cf88a2664743",
@@ -40111,7 +40138,7 @@
     "favicon": "http://www.campuslille.com/favicon.ico",
     "type": "college",
     "sourceCount": 2,
-    "updatedAt": "2026-12-12T01:32:09Z"
+    "updatedAt": "2026-12-13T18:45:13Z"
   },
   {
     "id": "awb_11ee7d17da92c81e13c5",
@@ -40197,7 +40224,7 @@
     "id": "awb_2f86baac42f37efada23",
     "name": "Radio Canut",
     "country": "FR",
-    "subdivision": "Lyon",
+    "subdivision": "Métropole de Lyon",
     "languages": [
       "fr"
     ],
@@ -40207,7 +40234,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-03T18:41:09Z"
+    "updatedAt": "2026-12-13T16:36:44Z"
   },
   {
     "id": "awb_dab69794bf8df9e0b644",
@@ -40784,7 +40811,7 @@
     "id": "awb_80e9d0da3b22002118c1",
     "name": "Radio Cup Sud",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -40798,13 +40825,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Cup+Sud&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:52:18Z"
+    "updatedAt": "2026-12-13T19:15:24Z"
   },
   {
     "id": "awb_e9b12b56eed267d97465",
     "name": "RADIO DANCE années 90",
     "country": "FR",
-    "subdivision": "Provence-Alpes-Côte d'Azur, Cannes",
+    "subdivision": "Provence-Alpes-Côte-d’Azur",
     "languages": [
       "en"
     ],
@@ -40819,7 +40846,7 @@
     "favicon": "https://www.radio.dance/logo_radiodance90s_512.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:53:43Z"
+    "updatedAt": "2026-12-13T18:41:24Z"
   },
   {
     "id": "awb_c2c7912e39688d35480b",
@@ -40853,7 +40880,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-03-31T04:59:58Z"
+    "updatedAt": "2026-12-13T18:35:58Z"
   },
   {
     "id": "awb_427764c5e9660ac344dc",
@@ -41156,7 +41183,7 @@
     "id": "awb_51a22362b7a08feb8be2",
     "name": "Radio ECN",
     "country": "FR",
-    "subdivision": "Grand Est",
+    "subdivision": "Grand-Est",
     "languages": [
       "fr"
     ],
@@ -41166,7 +41193,7 @@
     "favicon": "http://www.radioecn.com/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:50:50Z"
+    "updatedAt": "2026-12-13T18:07:11Z"
   },
   {
     "id": "awb_f71a92ff8b3168a2a483",
@@ -41305,7 +41332,7 @@
     "id": "awb_acab499ee3dc23f8fea6",
     "name": "Radio Enfant",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -41319,7 +41346,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Enfant&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:52:18Z"
+    "updatedAt": "2026-12-13T19:13:33Z"
   },
   {
     "id": "awb_e74b7473605770c58d53",
@@ -41374,7 +41401,7 @@
     "favicon": "http://www.radioespace.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-15T02:11:34Z"
+    "updatedAt": "2026-12-13T18:55:37Z"
   },
   {
     "id": "awb_79a0b7b0c0ccc02fc24b",
@@ -41802,7 +41829,7 @@
     "favicon": "https://www.lawebradio.com/news/wp-content/uploads/2017/10/ima2-fgradio-undrgrnd-102017.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-03-20T17:56:35Z"
+    "updatedAt": "2026-12-13T17:41:29Z"
   },
   {
     "id": "awb_1a2c63efdff90b1dfb33",
@@ -41954,7 +41981,7 @@
     "id": "awb_c7b14d4dde45d454a057",
     "name": "Radio FMR",
     "country": "FR",
-    "subdivision": "Toulouse",
+    "subdivision": "Haute-Garonne",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -41962,7 +41989,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:10Z"
+    "updatedAt": "2026-12-13T19:10:59Z"
   },
   {
     "id": "awb_487c992e34c59967ac2e",
@@ -41986,7 +42013,7 @@
     "id": "awb_30ff89a0002080dc22ef",
     "name": "Radio Fréquence Méditerranée",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -42000,7 +42027,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Fr%C3%A9quence+M%C3%A9diterran%C3%A9e&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:52:19Z"
+    "updatedAt": "2026-12-13T16:19:29Z"
   },
   {
     "id": "awb_0321df2514a9e7b86924",
@@ -42525,7 +42552,7 @@
     "id": "awb_4236313780f9154e875b",
     "name": "Rádio IBNJ Paris",
     "country": "FR",
-    "subdivision": "Ile de France",
+    "subdivision": "Île-de-France",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -42533,7 +42560,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-13T21:53:46Z"
+    "updatedAt": "2026-12-13T16:17:13Z"
   },
   {
     "id": "awb_9046f077e2895b5a50c2",
@@ -42674,7 +42701,7 @@
     "favicon": "https://www.radioitalopower.com/assets/img/logo-big100.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-12T00:28:25Z"
+    "updatedAt": "2026-12-13T16:19:25Z"
   },
   {
     "id": "awb_a83687f8af1892864bf2",
@@ -42714,7 +42741,7 @@
     "id": "awb_7e07c7d6721c06905f48",
     "name": "Radio Judaica Lyon",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -42728,7 +42755,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Judaica+Lyon&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:52:19Z"
+    "updatedAt": "2026-12-13T19:08:41Z"
   },
   {
     "id": "awb_f9a24b855685d9943ce6",
@@ -42854,7 +42881,7 @@
     "id": "awb_9457a93e39bd1c811f3f",
     "name": "Radio Kreiz Breizh",
     "country": "FR",
-    "subdivision": "Brittany",
+    "subdivision": "Bretagne",
     "languages": [],
     "categories": [],
     "tags": [
@@ -42864,7 +42891,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-13T18:22:46Z"
   },
   {
     "id": "awb_09883710d3f9d571cda7",
@@ -42933,7 +42960,7 @@
     "id": "awb_f9c84aca77ed2dc99c40",
     "name": "Radio LA16 Charente",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -42947,7 +42974,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+LA16+Charente&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:52:33Z"
+    "updatedAt": "2026-12-13T17:53:16Z"
   },
   {
     "id": "awb_e1ce79c7a9b39d49896e",
@@ -42969,7 +42996,7 @@
     "favicon": "https://www.lapurdi.net/squelettes/img/logo_web_small.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T23:27:52Z"
+    "updatedAt": "2026-12-13T18:21:17Z"
   },
   {
     "id": "awb_dc9e303757687b995c02",
@@ -43094,7 +43121,7 @@
     "id": "awb_6263bc4b91f48e3f8216",
     "name": "Radio Loup Blanc",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -43108,7 +43135,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:52:34Z"
+    "updatedAt": "2026-12-13T18:03:39Z"
   },
   {
     "id": "awb_1301615adf979f1d85de",
@@ -43267,7 +43294,7 @@
     "id": "awb_e5d916d7829f792b81d8",
     "name": "Radio Media Antilles",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -43281,7 +43308,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Media+Antilles&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:52:34Z"
+    "updatedAt": "2026-12-13T18:45:02Z"
   },
   {
     "id": "awb_dab004c8fba2279b0387",
@@ -43465,7 +43492,7 @@
     "id": "awb_15db9459269b55adf5ea",
     "name": "RADIO MILLENIUM",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -43479,7 +43506,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:52:36Z"
+    "updatedAt": "2026-12-13T17:50:00Z"
   },
   {
     "id": "awb_88adfe0cd16ddce2317c",
@@ -43826,7 +43853,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:47:38Z"
+    "updatedAt": "2026-12-13T19:02:52Z"
   },
   {
     "id": "awb_79055730ff7faf04d2a5",
@@ -43887,13 +43914,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:17:41Z"
+    "updatedAt": "2026-12-13T18:11:14Z"
   },
   {
     "id": "awb_c12615ec87b22c7a5445",
     "name": "RADIO NOËL",
     "country": "FR",
-    "subdivision": "Grand EstGrand Est",
+    "subdivision": "Grand-Est",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -43901,7 +43928,7 @@
     "favicon": "https://v-images.cdnsw.com/site-favicons/1691619.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-08T00:44:34Z"
+    "updatedAt": "2026-12-13T18:41:32Z"
   },
   {
     "id": "awb_c328ccf68cd0d9086b84",
@@ -43961,7 +43988,7 @@
     "id": "awb_4ad0b977dd6619a05b21",
     "name": "Radio Nord Bretagne",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -43975,7 +44002,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Nord+Bretagne&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:52:35Z"
+    "updatedAt": "2026-12-13T16:13:34Z"
   },
   {
     "id": "awb_9dd74bd5fa781372ee24",
@@ -44038,7 +44065,7 @@
     "favicon": "https://www.nova.fr/wp-content/thumbnails/uploads/sites/2/2021/02/cropped-favicon-t-180x180.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T16:07:21Z"
   },
   {
     "id": "awb_5940e30ff7281fae86f3",
@@ -44152,7 +44179,7 @@
     "id": "awb_fbd54ad66ca727fd170b",
     "name": "Radio Nunc",
     "country": "FR",
-    "subdivision": "bouche de Rhône",
+    "subdivision": "Bouches-du-Rhône",
     "languages": [],
     "categories": [],
     "tags": [
@@ -44162,13 +44189,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-13T17:43:44Z"
   },
   {
     "id": "awb_205d9651e65b0adb08ca",
     "name": "Radio Octopus",
     "country": "FR",
-    "subdivision": "Rabastens",
+    "subdivision": "Tarn",
     "languages": [
       "fr"
     ],
@@ -44178,7 +44205,7 @@
     "favicon": "http://db.radioline.fr/pictures/radio_222037a8ef3cfc3a646f8e5def6681d9/logo200.jpg?size=200",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:33:40Z"
+    "updatedAt": "2026-12-13T17:29:23Z"
   },
   {
     "id": "awb_31e7c0d184234d8054da",
@@ -44254,7 +44281,7 @@
     "id": "awb_6f62a9bf2d2ca716b71e",
     "name": "Radio Oloron",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -44268,13 +44295,13 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Oloron&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:52:35Z"
+    "updatedAt": "2026-12-13T18:43:02Z"
   },
   {
     "id": "awb_09d8aa1133d7ba83a913",
     "name": "Radio Olympiades",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -44288,7 +44315,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:52:36Z"
+    "updatedAt": "2026-12-13T17:02:26Z"
   },
   {
     "id": "awb_b2091bad00752aefd45a",
@@ -44428,7 +44455,7 @@
     "id": "awb_f9ffecb3bf8c41e0d0b8",
     "name": "Ràdio País",
     "country": "FR",
-    "subdivision": "Béarn",
+    "subdivision": "Pyrénées-Atlantiques",
     "languages": [
       "oc"
     ],
@@ -44452,7 +44479,7 @@
     "favicon": "https://www.radiopais.fr/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T17:18:42Z"
   },
   {
     "id": "awb_a6af6be077621b84bb99",
@@ -44488,7 +44515,7 @@
     "id": "awb_afccf99c979b4ee24609",
     "name": "Radio Parole de Vie",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -44502,7 +44529,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Parole+de+Vie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:54:44Z"
+    "updatedAt": "2026-12-13T16:44:38Z"
   },
   {
     "id": "awb_441d875d8e688b5e68e3",
@@ -45244,7 +45271,7 @@
     "id": "awb_3d6945d95426ad995def",
     "name": "Radio Roanne",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -45258,7 +45285,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Roanne&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:54:42Z"
+    "updatedAt": "2026-12-13T17:37:35Z"
   },
   {
     "id": "awb_24a538a1f3535b8fa68a",
@@ -45321,7 +45348,7 @@
     "favicon": "https://www.radiorva.com/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:29:52Z"
+    "updatedAt": "2026-12-13T16:57:23Z"
   },
   {
     "id": "awb_65f6aeb28434aa34f3df",
@@ -45425,7 +45452,7 @@
     "id": "awb_bab6cdfefbdf95e6c4b2",
     "name": "Radio Salam",
     "country": "FR",
-    "subdivision": "Lyon",
+    "subdivision": "Métropole de Lyon",
     "languages": [
       "fr"
     ],
@@ -45437,7 +45464,7 @@
     "favicon": "https://radiosalam.com/wp-content/uploads/2024/08/radiosalam.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-04T18:58:57Z"
+    "updatedAt": "2026-12-13T18:03:41Z"
   },
   {
     "id": "awb_d9847ea2a83c2c2bc45e",
@@ -45739,7 +45766,7 @@
     "favicon": null,
     "type": "community",
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:44:38Z"
+    "updatedAt": "2026-12-13T18:17:45Z"
   },
   {
     "id": "awb_f2397b21e9626b159238",
@@ -45899,7 +45926,7 @@
     "id": "awb_e2f60c5c1cbd4d90a076",
     "name": "Radio Star Marseille",
     "country": "FR",
-    "subdivision": "Marseille",
+    "subdivision": "Bouches-du-Rhône",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -45907,13 +45934,13 @@
     "favicon": "https://www.radiostarsud.fr/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-17T18:54:36Z"
+    "updatedAt": "2026-12-13T19:39:38Z"
   },
   {
     "id": "awb_a13f7431ab75136e3e9b",
     "name": "Radio star VESOUL",
     "country": "FR",
-    "subdivision": "VESOUL",
+    "subdivision": "Haute-Saône",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -45921,7 +45948,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-13T17:23:49Z"
   },
   {
     "id": "awb_fffcace1a8438fa5c592",
@@ -46294,7 +46321,7 @@
     "favicon": "https://radio-toucaen.fr/wp-content/themes/radiotoucaen/img/logo-player-toucaen.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:28:17Z"
+    "updatedAt": "2026-12-13T16:58:09Z"
   },
   {
     "id": "awb_073f72e63307a4cc8a11",
@@ -46641,7 +46668,7 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/radiovfm/images/favicon.vnd.microsoft.icon",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:42:51Z"
+    "updatedAt": "2026-12-13T17:44:56Z"
   },
   {
     "id": "awb_0849baf4de05fae00848",
@@ -46811,7 +46838,7 @@
     "id": "awb_24c3252bdba145f7b799",
     "name": "Radio Vintage",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -46825,7 +46852,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Vintage&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:55:01Z"
+    "updatedAt": "2026-12-13T18:21:08Z"
   },
   {
     "id": "awb_5cee1e241e197912947f",
@@ -46934,7 +46961,7 @@
     "favicon": "https://www.radiozigzag.com/upload/players/5e8c9be47883d0.52483364.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:43:38Z"
+    "updatedAt": "2026-12-13T17:41:40Z"
   },
   {
     "id": "awb_b3d890959309aa871a7d",
@@ -47143,7 +47170,7 @@
     "id": "awb_006f6a1c842c0aa9379c",
     "name": "Radio404",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -47157,7 +47184,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:55:03Z"
+    "updatedAt": "2026-12-13T17:47:59Z"
   },
   {
     "id": "awb_6754e662d75272ac4001",
@@ -47660,7 +47687,7 @@
     "id": "awb_b672f40d513adc3a7eea",
     "name": "RBR",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -47674,7 +47701,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fvestaradio.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:55:03Z"
+    "updatedAt": "2026-12-13T16:23:06Z"
   },
   {
     "id": "awb_cd443903882c8305d2cb",
@@ -47841,7 +47868,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:15:05Z"
+    "updatedAt": "2026-12-13T18:13:50Z"
   },
   {
     "id": "awb_8ddea1e3318c66115f2f",
@@ -47881,7 +47908,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:30:45Z"
+    "updatedAt": "2026-12-13T17:22:53Z"
   },
   {
     "id": "awb_0e95b472b2e10780cc14",
@@ -47907,7 +47934,7 @@
     "id": "awb_cf0c4985f11ea004ef25",
     "name": "RCF Nice Côte d'Azur",
     "country": "FR",
-    "subdivision": "Provence-Alpes-Côte d'Azur",
+    "subdivision": "Provence-Alpes-Côte-d’Azur",
     "languages": [
       "fr"
     ],
@@ -47921,7 +47948,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:17:37Z"
+    "updatedAt": "2026-12-13T16:15:16Z"
   },
   {
     "id": "awb_28ed55153a08f1da83b2",
@@ -48576,7 +48603,7 @@
     "id": "awb_66c50a2ef806e7f9c15d",
     "name": "REWIND RADIO",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -48590,7 +48617,7 @@
     "favicon": "https://ui-avatars.com/api/?name=REWIND+RADIO&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:55:21Z"
+    "updatedAt": "2026-12-13T19:05:21Z"
   },
   {
     "id": "awb_be358cde3a1da35e0cd4",
@@ -48935,6 +48962,23 @@
     "updatedAt": "2026-12-13T11:55:05Z"
   },
   {
+    "id": "awb_42d3b41e2680f48c3995",
+    "name": "RFM Night Fever",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "disco",
+      "funk"
+    ],
+    "homepage": "https://www.rfm.fr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T18:23:44Z"
+  },
+  {
     "id": "awb_e2a6eda8e48f31c9b51e",
     "name": "RFM PARIS",
     "country": "FR",
@@ -49052,7 +49096,7 @@
     "favicon": "https://studio10.vestaradio.com/uploads/user-music/1769/covers/cover_1769_1794572604_ab3903.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-14T07:08:09Z"
+    "updatedAt": "2026-12-13T16:56:09Z"
   },
   {
     "id": "awb_ab8dfabf81516613b84f",
@@ -49713,7 +49757,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:35:55Z"
+    "updatedAt": "2026-12-13T17:01:21Z"
   },
   {
     "id": "awb_f36df4e08058550ee595",
@@ -49870,7 +49914,7 @@
     "favicon": "https://static.mytuner.mobi/media/tvos_radios/zqwhqb3axdeh.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-13T18:41:21Z"
   },
   {
     "id": "awb_f4402455763424c1bce0",
@@ -50017,7 +50061,7 @@
     "id": "awb_6d1463fe33827b3e4fc8",
     "name": "Roots Legacy",
     "country": "FR",
-    "subdivision": "Lille",
+    "subdivision": "Nord",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -50025,7 +50069,7 @@
     "favicon": "https://rootslegacy.fr/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-13T16:39:49Z"
   },
   {
     "id": "awb_4f8241de22af289cb524",
@@ -50383,7 +50427,7 @@
     "favicon": "https://www.frequenceplus.fr/img/favicon-32x32.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T15:45:53Z"
+    "updatedAt": "2026-12-13T17:34:15Z"
   },
   {
     "id": "awb_45e2afa2ed6af93abcdb",
@@ -50494,7 +50538,7 @@
     "favicon": "http://www.radiorve.com/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:32:04Z"
+    "updatedAt": "2026-12-13T18:03:32Z"
   },
   {
     "id": "awb_71b061abc7efa4f63508",
@@ -50508,7 +50552,7 @@
     "favicon": "https://www.sunouest.com/wp-content/uploads/2020/06/cropped-58331902-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-13T17:46:04Z"
   },
   {
     "id": "awb_ea8ace6bfcb8458d4834",
@@ -50702,7 +50746,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T21:41:07Z"
+    "updatedAt": "2026-12-13T16:43:46Z"
   },
   {
     "id": "awb_f2d11d4594047295049c",
@@ -50738,7 +50782,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-11T21:35:44Z"
+    "updatedAt": "2026-12-13T18:09:29Z"
   },
   {
     "id": "awb_0b4eccb333ba1c183e00",
@@ -50943,7 +50987,7 @@
     "favicon": "https://skyrock.fm/favicon.ico",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-13T12:22:36Z"
+    "updatedAt": "2026-12-13T18:09:24Z"
   },
   {
     "id": "awb_1f504578de31ee9ea315",
@@ -51307,7 +51351,7 @@
     "id": "awb_9b8b4b5d2e5d43ddaf09",
     "name": "Soulside Radio Cafe",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -51321,7 +51365,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Soulside+Radio+Cafe&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:55:34Z"
+    "updatedAt": "2026-12-13T16:36:50Z"
   },
   {
     "id": "awb_1dae8c265cb01d4461b6",
@@ -51543,7 +51587,7 @@
     "favicon": "https://www.studio909.fr/wp-content/uploads/2026/10/LOGO-STUDIO909-Vignette.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-11T21:54:29Z"
+    "updatedAt": "2026-12-13T16:42:36Z"
   },
   {
     "id": "awb_48df8605c1a4184a811e",
@@ -52029,7 +52073,7 @@
     "id": "awb_d7da1e45615274f9e1a4",
     "name": "Sunshine Radio",
     "country": "FR",
-    "subdivision": "Provence-Alpes-Côte d'Azur",
+    "subdivision": "Provence-Alpes-Côte-d’Azur",
     "languages": [],
     "categories": [
       "oldies"
@@ -52042,7 +52086,7 @@
     "favicon": "https://sunshineradio.fr/wp-content/uploads/2024/08/favicon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-04-24T11:14:22Z"
+    "updatedAt": "2026-12-13T17:50:52Z"
   },
   {
     "id": "awb_af9f3a13b83aa09dc67f",
@@ -52124,7 +52168,7 @@
     "id": "awb_e6d0f4ea96b5cb654d9b",
     "name": "Surf Radio Hits",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -52138,7 +52182,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmanager5.streamradio.fr&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:57:54Z"
+    "updatedAt": "2026-12-13T17:05:34Z"
   },
   {
     "id": "awb_cf0a392166afc8c266c2",
@@ -52271,7 +52315,7 @@
     "id": "awb_5f2dd286ec72f44ec281",
     "name": "Tamil Olli",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -52285,7 +52329,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Tamil+Olli&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:57:53Z"
+    "updatedAt": "2026-12-13T16:07:21Z"
   },
   {
     "id": "awb_523eeffba170ffb29f8e",
@@ -52489,7 +52533,7 @@
     "id": "awb_d7d93e3842bd712590a9",
     "name": "Texas Highway Radio",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -52503,13 +52547,13 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:57:53Z"
+    "updatedAt": "2026-12-13T17:37:30Z"
   },
   {
     "id": "awb_8cf97aefccbf7332d30d",
     "name": "THANX GOD RADIO Paris",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -52523,7 +52567,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:57:54Z"
+    "updatedAt": "2026-12-13T17:48:53Z"
   },
   {
     "id": "awb_843e8b5b397c79aad8b4",
@@ -52584,7 +52628,7 @@
     "id": "awb_03a977e3891e175403eb",
     "name": "Time To Relax",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -52598,7 +52642,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Time+To+Relax&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:57:52Z"
+    "updatedAt": "2026-12-13T18:04:47Z"
   },
   {
     "id": "awb_5dc7bcbafdfcbc76f58c",
@@ -52751,7 +52795,7 @@
     "favicon": "https://commons.wikimedia.org/wiki/File:Topitalia1_logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-04-29T18:38:37Z"
+    "updatedAt": "2026-12-13T18:13:49Z"
   },
   {
     "id": "awb_fea0635f0ea1f8284535",
@@ -54249,7 +54293,7 @@
     "favicon": "https://www.virageradio.com/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:39:47Z"
+    "updatedAt": "2026-12-13T18:28:10Z"
   },
   {
     "id": "awb_e99d6bf892bff5c1c091",
@@ -54270,7 +54314,7 @@
     "favicon": "https://www.virageradio.com/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:06:32Z"
+    "updatedAt": "2026-12-13T16:39:53Z"
   },
   {
     "id": "awb_4687796ded36e3cd6d7d",
@@ -54638,7 +54682,7 @@
     "id": "awb_d090b6e7cab58eac98eb",
     "name": "Voltingradio",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -54652,13 +54696,13 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:58:07Z"
+    "updatedAt": "2026-12-13T18:38:02Z"
   },
   {
     "id": "awb_1e520c99fafd5deeec27",
     "name": "VOLUBILIS (radio)",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -54672,7 +54716,7 @@
     "favicon": "https://ui-avatars.com/api/?name=VOLUBILIS+%28radio%29&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:58:07Z"
+    "updatedAt": "2026-12-13T16:28:15Z"
   },
   {
     "id": "awb_149339d521ec7bbad641",
@@ -54932,7 +54976,7 @@
     "id": "awb_0254361c55968739d8be",
     "name": "WebRadio Mission Timothée",
     "country": "FR",
-    "subdivision": "France",
+    "subdivision": null,
     "languages": [
       "fr"
     ],
@@ -54946,7 +54990,7 @@
     "favicon": "https://ui-avatars.com/api/?name=WebRadio+Mission+Timoth%C3%A9e&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T13:58:07Z"
+    "updatedAt": "2026-12-13T17:16:45Z"
   },
   {
     "id": "awb_877c2ea45e85bb5e4d96",
@@ -55056,7 +55100,7 @@
     "favicon": "https://images.lesindesradios.fr/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/witfm/images/logo_zEP0iiF4US.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:24:51Z"
+    "updatedAt": "2026-12-13T16:39:41Z"
   },
   {
     "id": "awb_21fb3b0d5b0a7e0bcb5b",

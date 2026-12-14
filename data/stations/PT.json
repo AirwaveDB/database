@@ -21,7 +21,7 @@
     "id": "awb_468571fac432992a1759",
     "name": "105.4 Cascais - O Rock da Linha",
     "country": "PT",
-    "subdivision": "Estremadura",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -35,7 +35,7 @@
     "favicon": "https://www.1054cascais.com/img/cover.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:39:08Z"
+    "updatedAt": "2026-12-13T18:20:11Z"
   },
   {
     "id": "awb_a0878d0515474f21e3a6",
@@ -227,7 +227,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:13:27Z"
+    "updatedAt": "2026-12-13T19:05:23Z"
   },
   {
     "id": "awb_05923e0b6fb44a4e3f77",
@@ -246,7 +246,7 @@
     "favicon": "https://cdn.radoxo.com/images/portugal/afrobeat-radio.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-27T20:09:25Z"
+    "updatedAt": "2026-12-13T16:40:44Z"
   },
   {
     "id": "awb_3b379f6fd411be908abd",
@@ -266,7 +266,7 @@
     "id": "awb_47c54460d4cb1d741b09",
     "name": "Alternativa Rádio Pt",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -280,7 +280,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:23:10Z"
+    "updatedAt": "2026-12-13T17:12:10Z"
   },
   {
     "id": "awb_0643e1db8380e88862cd",
@@ -353,7 +353,7 @@
     "favicon": "https://cdn-images.rtp.pt/play/images/apple-touch-icon.png-120x120.png",
     "type": null,
     "sourceCount": 4,
-    "updatedAt": "2026-01-15T06:37:46Z"
+    "updatedAt": "2026-12-13T18:49:50Z"
   },
   {
     "id": "awb_037cf23a7b59bc3b0690",
@@ -648,7 +648,7 @@
     "id": "awb_46eb85f03b19d2dfb2f9",
     "name": "Antena Minho",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -662,7 +662,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Antena+Minho&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:23:10Z"
+    "updatedAt": "2026-12-13T16:05:03Z"
   },
   {
     "id": "awb_d479273164e9693efc69",
@@ -705,6 +705,28 @@
     "updatedAt": "2026-12-13T12:44:18Z"
   },
   {
+    "id": "awb_00375d978a0343e12f7a",
+    "name": "Barca FM 99.6",
+    "country": "PT",
+    "subdivision": "Viana do Castelo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "local radio",
+      "música portuguesa",
+      "pop"
+    ],
+    "homepage": "https://barcafm.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/barca-fm.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T01:03:54Z"
+  },
+  {
     "id": "awb_0dfaf35feb556c6f3e8c",
     "name": "Batida FM",
     "country": "PT",
@@ -727,7 +749,7 @@
     "favicon": "https://batida.fm/favicon.ico",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-13T09:37:10Z"
+    "updatedAt": "2026-12-13T18:58:02Z"
   },
   {
     "id": "awb_b2416615bd2dcc6e092e",
@@ -753,7 +775,7 @@
     "id": "awb_bc5eb57143a1b217f932",
     "name": "Beach",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -767,7 +789,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Beach&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:23:23Z"
+    "updatedAt": "2026-12-13T16:26:42Z"
   },
   {
     "id": "awb_a69ee240074a09a5e2c3",
@@ -888,14 +910,65 @@
     "name": "Cidade FM",
     "country": "PT",
     "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "urban"
+    ],
     "homepage": "https://cidade.fm/",
     "favicon": "https://cidade.fm/favicon.ico",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-14T00:35:50Z"
+  },
+  {
+    "id": "awb_3657e97b759b55d7e9a5",
+    "name": "Cidade FM Funk",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "brazilian funk",
+      "funk",
+      "funk carioca"
+    ],
+    "homepage": "https://cidade.fm/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/cidade-funk.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:35:52Z"
+  },
+  {
+    "id": "awb_3d539569b26fe2f617af",
+    "name": "Cidade FM Latina",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "latin",
+      "pop"
+    ],
+    "tags": [
+      "latin",
+      "latin pop",
+      "reggaeton"
+    ],
+    "homepage": "https://cidade.fm/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/cidade-latina.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:35:54Z"
   },
   {
     "id": "awb_92e99b9f58a0d825e967",
@@ -916,6 +989,47 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:00:18Z"
+  },
+  {
+    "id": "awb_f6426debdc37dda827f6",
+    "name": "Classic Rock Portugal",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "classic rock",
+      "rock"
+    ],
+    "homepage": "https://www.classicrock.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/classic-rock-portugal.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T01:03:57Z"
+  },
+  {
+    "id": "awb_ded4bd7dac7751141f8b",
+    "name": "Clube Alt (Madeira)",
+    "country": "PT",
+    "subdivision": "Região Autónoma da Madeira",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "alternativa",
+      "alternative",
+      "música alternativa"
+    ],
+    "homepage": "https://radiosmadeira.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/clube-alt.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:40:36Z"
   },
   {
     "id": "awb_0bfe43ec65e6ee830100",
@@ -957,7 +1071,7 @@
     "id": "awb_3abe92fcab314e9ad34d",
     "name": "Costa Verde Radio",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -971,7 +1085,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic1.transmissaodigital.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:25:21Z"
+    "updatedAt": "2026-12-13T16:33:00Z"
   },
   {
     "id": "awb_7a41b258b884f648a1ab",
@@ -1203,7 +1317,7 @@
     "id": "awb_caba606930073e6e2e53",
     "name": "EUROPA WEB RÁDIO",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -1217,7 +1331,7 @@
     "favicon": "https://ui-avatars.com/api/?name=EUROPA+WEB+R%C3%81DIO&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:25:22Z"
+    "updatedAt": "2026-12-13T16:09:00Z"
   },
   {
     "id": "awb_b5e7a923aaa23308f2df",
@@ -1237,7 +1351,7 @@
     "id": "awb_6a1c53b3af7f78292ad2",
     "name": "Evora Flash Online",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -1251,7 +1365,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Evora+Flash+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:25:25Z"
+    "updatedAt": "2026-12-13T19:02:51Z"
   },
   {
     "id": "awb_f2c129832191ce4153f7",
@@ -1633,6 +1747,29 @@
     "updatedAt": "2026-01-14T23:52:39Z"
   },
   {
+    "id": "awb_36cf5ae04aa88ce6b801",
+    "name": "M80 Rádio – 2000",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "00s",
+      "2000s",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://m80.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/m80-2000.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T23:44:32Z"
+  },
+  {
     "id": "awb_659a3ecda2e286392e1d",
     "name": "M80 Rádio – 60s",
     "country": "PT",
@@ -1701,6 +1838,29 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_df6f443a4981aab83d8b",
+    "name": "M80 Rádio – 80s",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "classic hits",
+      "pop"
+    ],
+    "homepage": "https://m80.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/m80-80s.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T23:44:49Z"
+  },
+  {
     "id": "awb_408d09d092d5f606ac07",
     "name": "M80 Rádio – 90s",
     "country": "PT",
@@ -1715,6 +1875,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_fa9c6b792c49ab98005b",
+    "name": "M80 Rádio – 90s",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "90s",
+      "classic hits",
+      "pop"
+    ],
+    "homepage": "https://m80.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/m80-90s.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T23:44:52Z"
   },
   {
     "id": "awb_bfa9188cdf2cbbd5d0a0",
@@ -1740,6 +1923,26 @@
     "updatedAt": "2026-12-13T12:10:10Z"
   },
   {
+    "id": "awb_6baefed705891b84b85c",
+    "name": "M80 Rádio – Brasil",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "brazilian music",
+      "mpb",
+      "música brasileira"
+    ],
+    "homepage": "https://m80.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/m80-brasil.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T23:44:35Z"
+  },
+  {
     "id": "awb_5788cfc6557b239b033f",
     "name": "M80 Rádio – Dance",
     "country": "PT",
@@ -1763,6 +1966,29 @@
     "updatedAt": "2026-12-11T20:45:00Z"
   },
   {
+    "id": "awb_05e70fa5036afd933f3a",
+    "name": "M80 Rádio – Disco",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "70s",
+      "80s",
+      "dance",
+      "disco"
+    ],
+    "homepage": "https://m80.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/m80-disco.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T23:44:38Z"
+  },
+  {
     "id": "awb_1bfa549cd3129320a2c1",
     "name": "M80 Rádio – Indie",
     "country": "PT",
@@ -1784,10 +2010,33 @@
     "updatedAt": "2026-12-13T14:16:11Z"
   },
   {
+    "id": "awb_5f59d602abbffedd16e7",
+    "name": "M80 Rádio – Natal",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "christmas",
+      "christmas music",
+      "música de natal",
+      "natal"
+    ],
+    "homepage": "https://m80.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/m80-natal.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T23:44:44Z"
+  },
+  {
     "id": "awb_01e7c99428afe3268e95",
     "name": "M80 Rádio – Pop",
     "country": "PT",
-    "subdivision": "Lisbon",
+    "subdivision": "Lisboa",
     "languages": [
       "pt"
     ],
@@ -1805,13 +2054,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T17:16:46Z"
   },
   {
     "id": "awb_1c5a63e458dc770834ed",
     "name": "M80 Rádio – Portugal",
     "country": "PT",
-    "subdivision": "Lisbon",
+    "subdivision": "Lisboa",
     "languages": [
       "pt"
     ],
@@ -1827,7 +2076,28 @@
     "favicon": "http://webradiodirectory.com/wp-content/uploads/2021/01/f506762ed247f010c6c41c494c279e57.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T16:36:46Z"
+  },
+  {
+    "id": "awb_f64742a9843880a89abf",
+    "name": "M80 Rádio – Rock",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "classic rock",
+      "rock"
+    ],
+    "homepage": "https://m80.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/m80-rock.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T23:44:54Z"
   },
   {
     "id": "awb_f871946462862d8a2cf6",
@@ -1874,6 +2144,28 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T11:09:41Z"
+  },
+  {
+    "id": "awb_9e9f2ff39359869afe53",
+    "name": "M80 Rádio – Top One",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "hits",
+      "number ones"
+    ],
+    "homepage": "https://m80.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/m80-top-one.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T23:44:47Z"
   },
   {
     "id": "awb_f4a815601e493772e7ef",
@@ -1946,7 +2238,7 @@
     "id": "awb_63966732db7b6d4d4fd7",
     "name": "MetalON - The Heavy",
     "country": "PT",
-    "subdivision": "Marco de Canaveses",
+    "subdivision": "Porto",
     "languages": [],
     "categories": [
       "metal"
@@ -1959,7 +2251,7 @@
     "favicon": "https://metalon.org/wordpress/wp-content/uploads/2017/01/cropped-cropped-metalon-3-9.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T19:05:23Z"
   },
   {
     "id": "awb_cc78623448fc282d4c17",
@@ -2174,7 +2466,7 @@
     "id": "awb_6d62907fbf34a1ff0996",
     "name": "NWOBHM",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -2188,7 +2480,7 @@
     "favicon": "https://ui-avatars.com/api/?name=NWOBHM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:25:42Z"
+    "updatedAt": "2026-12-13T16:45:49Z"
   },
   {
     "id": "awb_9d6c50d86f62d6cd89e4",
@@ -2234,7 +2526,7 @@
     "id": "awb_096858a5297204fff8c2",
     "name": "ON FM",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -2248,7 +2540,7 @@
     "favicon": "https://ui-avatars.com/api/?name=ON+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:25:42Z"
+    "updatedAt": "2026-12-13T18:38:05Z"
   },
   {
     "id": "awb_2c78881a98f38dddff4d",
@@ -2338,7 +2630,7 @@
     "favicon": "https://www.oxigenio.fm/wp-content/uploads/2018/11/cropped-favicon-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-02-04T10:30:34Z"
+    "updatedAt": "2026-12-13T19:31:03Z"
   },
   {
     "id": "awb_85cfe7ba662615909934",
@@ -2363,6 +2655,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-02T23:15:25Z"
+  },
+  {
+    "id": "awb_7c1da3958f03c118833b",
+    "name": "Popular FM 90.9",
+    "country": "PT",
+    "subdivision": "Setúbal",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "música popular",
+      "música portuguesa",
+      "popular music",
+      "portuguese music"
+    ],
+    "homepage": "https://www.popularfm.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/popular-fm.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:54:04Z"
   },
   {
     "id": "awb_754c3b3ffaf36fbaf91b",
@@ -2440,7 +2753,7 @@
     "id": "awb_4f7b7b13392147edadb0",
     "name": "Posto Emissor do Funchal",
     "country": "PT",
-    "subdivision": "Madeira",
+    "subdivision": "Região Autónoma da Madeira",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -2448,7 +2761,7 @@
     "favicon": "https://i.imgur.com/cdAZeDr.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T19:16:29Z"
   },
   {
     "id": "awb_8dc05e2aabf274ab5132",
@@ -2470,7 +2783,7 @@
     "id": "awb_33b31e041ecb5c57d867",
     "name": "Posto Emissor do Funchal (PEF) - Canal 1 OM",
     "country": "PT",
-    "subdivision": "Madeira",
+    "subdivision": "Região Autónoma da Madeira",
     "languages": [
       "pt"
     ],
@@ -2480,7 +2793,7 @@
     "favicon": "https://www.celsoazevedo.com/files/2026/pef-am.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-13T00:08:53Z"
+    "updatedAt": "2026-12-13T18:07:03Z"
   },
   {
     "id": "awb_ee706552e7ec7d2f7447",
@@ -2646,7 +2959,7 @@
     "id": "awb_28c4611de63ad1bce4ec",
     "name": "Radio Afurada",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -2660,7 +2973,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:25:42Z"
+    "updatedAt": "2026-12-13T19:18:47Z"
   },
   {
     "id": "awb_b1ea8a37259bf4f7c6d6",
@@ -3016,10 +3329,35 @@
     "updatedAt": "2026-12-12T03:34:10Z"
   },
   {
+    "id": "awb_2702ac1d69e7c4c85b50",
+    "name": "Rádio Atlântida",
+    "country": "PT",
+    "subdivision": "Região Autónoma dos Açores",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "azores",
+      "açores",
+      "local radio",
+      "news",
+      "talk"
+    ],
+    "homepage": "https://www.radioatlantida.net/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-atlantida.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:54:06Z"
+  },
+  {
     "id": "awb_ef9ae85f1b25c529f03e",
     "name": "Rádio AVFM",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -3033,13 +3371,13 @@
     "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+AVFM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:29:13Z"
+    "updatedAt": "2026-12-13T19:06:38Z"
   },
   {
     "id": "awb_64ea333f6766664472ee",
     "name": "Rádio Azores High",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -3053,7 +3391,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:29:13Z"
+    "updatedAt": "2026-12-13T18:59:17Z"
   },
   {
     "id": "awb_159bd4a8b129b0414ca3",
@@ -3096,7 +3434,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:22:50Z"
+    "updatedAt": "2026-12-13T16:13:28Z"
   },
   {
     "id": "awb_1d148efad0434c323be3",
@@ -3145,7 +3483,7 @@
     "id": "awb_0332a66740335aad3376",
     "name": "Radio Barcelos FM 91.9",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -3159,7 +3497,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Barcelos+FM+91.9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:25:42Z"
+    "updatedAt": "2026-12-13T17:20:28Z"
   },
   {
     "id": "awb_23bdb5e2fb04833e759e",
@@ -3223,6 +3561,27 @@
     "updatedAt": "2026-12-13T15:22:08Z"
   },
   {
+    "id": "awb_7b86add7fa78ce6a697c",
+    "name": "Rádio Bonfim 104.9",
+    "country": "PT",
+    "subdivision": "Santarém",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "local radio",
+      "música popular",
+      "música portuguesa",
+      "popular music"
+    ],
+    "homepage": "https://radiobonfim.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-bonfim.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T01:04:01Z"
+  },
+  {
     "id": "awb_4900011e3d0d87ac2b67",
     "name": "Rádio Botareu",
     "country": "PT",
@@ -3271,6 +3630,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T19:30:44Z"
+  },
+  {
+    "id": "awb_c58328698eef690b483e",
+    "name": "Rádio Brigantia",
+    "country": "PT",
+    "subdivision": "Bragança",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "local radio",
+      "news",
+      "trás-os-montes"
+    ],
+    "homepage": "https://www.brigantia.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-brigantia.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T01:03:59Z"
   },
   {
     "id": "awb_1e5eeb607b6e42a1f4fb",
@@ -3341,6 +3722,28 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_9face9a361faa28926c6",
+    "name": "Rádio Cantinho da Madeira",
+    "country": "PT",
+    "subdivision": "Região Autónoma da Madeira",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "folclore",
+      "local radio",
+      "madeira",
+      "música madeirense",
+      "música popular"
+    ],
+    "homepage": "https://cantinhodamadeira.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/cantinho-da-madeira.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T01:04:03Z"
   },
   {
     "id": "awb_e260af5089f72b42d6f0",
@@ -3600,7 +4003,7 @@
     "id": "awb_e3e29ba1ab09cf37578f",
     "name": "Radio Clube de Grandola - RCG",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -3614,7 +4017,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Clube+de+Grandola+-+RCG&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:25:56Z"
+    "updatedAt": "2026-12-13T19:20:30Z"
   },
   {
     "id": "awb_29461988346c2be196fe",
@@ -3732,7 +4135,7 @@
     "id": "awb_1ddedd21123d45e745c2",
     "name": "Rádio Clube Madeira (106.8 FM)",
     "country": "PT",
-    "subdivision": "Madeira",
+    "subdivision": "Região Autónoma da Madeira",
     "languages": [
       "pt"
     ],
@@ -3742,13 +4145,13 @@
     "favicon": "https://www.celsoazevedo.com/files/random/2024/radio-clube.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T16:53:11Z"
   },
   {
     "id": "awb_9df3c60966025aadecf4",
     "name": "Rádio Comercial",
     "country": "PT",
-    "subdivision": "Lisbon",
+    "subdivision": "Lisboa",
     "languages": [
       "pt"
     ],
@@ -3766,7 +4169,73 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/drkZNBUn6W.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:18:30Z"
+    "updatedAt": "2026-12-13T18:28:00Z"
+  },
+  {
+    "id": "awb_498c61d0df1b573a11df",
+    "name": "Rádio Comercial 90",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "90s",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://radiocomercial.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/comercial-90.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:17:34Z"
+  },
+  {
+    "id": "awb_b654a4b43db31f2120d5",
+    "name": "Rádio Comercial Brasil",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "brazilian music",
+      "mpb",
+      "música brasileira"
+    ],
+    "homepage": "https://radiocomercial.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/comercial-brasil.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:17:37Z"
+  },
+  {
+    "id": "awb_2aeafb13d66d937286c6",
+    "name": "Rádio Comercial By Night",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chill",
+      "easy listening",
+      "love songs",
+      "soft"
+    ],
+    "homepage": "https://radiocomercial.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/comercial-by-night.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:17:39Z"
   },
   {
     "id": "awb_976e2258a54b7676d903",
@@ -3824,6 +4293,28 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_7d4517552f2a5310a51a",
+    "name": "Rádio Comercial One Hit Wonders",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "one hit wonders",
+      "pop"
+    ],
+    "homepage": "https://radiocomercial.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/comercial-one-hit-wonders.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:17:41Z"
+  },
+  {
     "id": "awb_a99a490be21ad0c3a2bd",
     "name": "Radio Comercial Portugal",
     "country": "PT",
@@ -3860,6 +4351,27 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_a8c34fd30699bfa6762d",
+    "name": "Rádio Comercial Santos Populares",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "música popular",
+      "popular music",
+      "portuguese music",
+      "santos populares"
+    ],
+    "homepage": "https://radiocomercial.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/comercial-santos-populares.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:17:43Z"
+  },
+  {
     "id": "awb_73d3d3dcae8dc7e492cb",
     "name": "Radio Commercial",
     "country": "PT",
@@ -3881,7 +4393,7 @@
     "id": "awb_22f6a11b88928ede134e",
     "name": "Radio Condestavel",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -3895,7 +4407,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Condestavel&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:25:56Z"
+    "updatedAt": "2026-12-13T17:14:29Z"
   },
   {
     "id": "awb_7abfc9de9908ab0c9207",
@@ -3984,6 +4496,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T22:56:21Z"
+  },
+  {
+    "id": "awb_766d11a1843c63ccc185",
+    "name": "Rádio de São Miguel 93.4",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "local radio",
+      "música portuguesa",
+      "regional"
+    ],
+    "homepage": "https://www.radiosaomiguel.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-sao-miguel.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:54:08Z"
   },
   {
     "id": "awb_fc86b18fd9a4fc1f06f5",
@@ -4143,7 +4675,7 @@
     "id": "awb_af64ddf1fd2d5f89a903",
     "name": "Radio EnterMedia",
     "country": "PT",
-    "subdivision": "Brag",
+    "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [
@@ -4153,7 +4685,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-22T06:44:22Z"
+    "updatedAt": "2026-12-13T17:47:55Z"
   },
   {
     "id": "awb_8fa497ab4ce976a5e304",
@@ -4199,7 +4731,7 @@
     "id": "awb_4082eda58c91baf0a06a",
     "name": "Radio Estrelas Do Norte",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -4213,7 +4745,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:25:56Z"
+    "updatedAt": "2026-12-13T19:19:29Z"
   },
   {
     "id": "awb_0ed284c466f0d263052a",
@@ -4278,7 +4810,7 @@
     "id": "awb_ca9ae9265883ddc65d51",
     "name": "Radio Faial Açores",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -4292,7 +4824,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Faial+A%C3%A7ores&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:25:56Z"
+    "updatedAt": "2026-12-13T18:43:55Z"
   },
   {
     "id": "awb_005c8fff56a48a48bc85",
@@ -4556,6 +5088,29 @@
     "updatedAt": "2026-12-13T09:51:49Z"
   },
   {
+    "id": "awb_ed982d20977277051dd7",
+    "name": "Rádio Gospel Seara Digital",
+    "country": "PT",
+    "subdivision": "Lisboa",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "gospel",
+      "louvor",
+      "música cristã"
+    ],
+    "homepage": "https://radiogospelsearadigital.playnoar.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T14:56:10Z"
+  },
+  {
     "id": "awb_1480252c626fe8531db6",
     "name": "Radio Granada",
     "country": "PT",
@@ -4596,7 +5151,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:19:04Z"
+    "updatedAt": "2026-12-13T16:07:29Z"
   },
   {
     "id": "awb_fc7cc139d3ee4508f5a8",
@@ -4678,7 +5233,7 @@
     "id": "awb_aa9c6a19accfcafa7abc",
     "name": "Radio Horizonte Algarve",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -4692,7 +5247,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Horizonte+Algarve&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:26:09Z"
+    "updatedAt": "2026-12-13T17:50:58Z"
   },
   {
     "id": "awb_fc93f57898aa367af22b",
@@ -4774,7 +5329,7 @@
     "favicon": "https://cdn.radoxo.com/images/portugal/radio-jornal-do-centro.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-27T20:09:48Z"
+    "updatedAt": "2026-12-13T16:07:25Z"
   },
   {
     "id": "awb_bd1d17344b4583c2ae1a",
@@ -4916,7 +5471,7 @@
     "id": "awb_b3c761f1e3e752db3ab4",
     "name": "Rádio Lisboa",
     "country": "PT",
-    "subdivision": "Lisbon",
+    "subdivision": "Lisboa",
     "languages": [
       "pt"
     ],
@@ -4932,7 +5487,7 @@
     "favicon": "https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/42/78/103539/1/c175.png",
     "type": "community",
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:24:53Z"
+    "updatedAt": "2026-12-13T17:20:28Z"
   },
   {
     "id": "awb_a397e59acf76308a614a",
@@ -5060,7 +5615,7 @@
     "id": "awb_3b22e58aee4e6dd50c58",
     "name": "Rádio Marginal",
     "country": "PT",
-    "subdivision": "Lisbon",
+    "subdivision": "Lisboa",
     "languages": [
       "pt"
     ],
@@ -5074,7 +5629,7 @@
     "favicon": "http://cdn-radiotime-logos.tunein.com/s25146q.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T18:41:26Z"
   },
   {
     "id": "awb_8e54eb141fa33b754442",
@@ -5264,7 +5819,7 @@
     "id": "awb_0559c792c86b0afe7438",
     "name": "Rádio Meo Sudoeste",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -5278,7 +5833,7 @@
     "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Meo+Sudoeste&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:29:27Z"
+    "updatedAt": "2026-12-13T17:44:49Z"
   },
   {
     "id": "awb_1e99bee976ffa91392b8",
@@ -5561,7 +6116,7 @@
     "id": "awb_766ffb82582a72e286f2",
     "name": "Radio Musica do Coraçao",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -5575,7 +6130,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver.vendaslotus.pt&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:26:23Z"
+    "updatedAt": "2026-12-13T19:28:50Z"
   },
   {
     "id": "awb_5739f552f1081a786c2c",
@@ -5674,7 +6229,7 @@
     "favicon": "https://www.radionova.fm/wp-content/uploads/2023/05/cropped-favicon-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:07:07Z"
+    "updatedAt": "2026-12-13T18:54:48Z"
   },
   {
     "id": "awb_38710761ca2c3f140bf0",
@@ -5975,7 +6530,7 @@
     "id": "awb_e990f1f02a386e4f2567",
     "name": "Rádio Oxigénio",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -5989,7 +6544,7 @@
     "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Oxig%C3%A9nio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:29:26Z"
+    "updatedAt": "2026-12-13T18:21:10Z"
   },
   {
     "id": "awb_10ce18c0c838d3a36178",
@@ -6141,6 +6696,33 @@
     "updatedAt": "2026-12-12T00:30:11Z"
   },
   {
+    "id": "awb_39c0d982777414011802",
+    "name": "Rádio Popular 101.0 FM (Madeira)",
+    "country": "PT",
+    "subdivision": "Região Autónoma da Madeira",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "câmara de lobos",
+      "local radio",
+      "madeira",
+      "música popular",
+      "música portuguesa",
+      "pop",
+      "popular music",
+      "portuguese music"
+    ],
+    "homepage": "https://rpopular.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-popular.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T21:31:20Z"
+  },
+  {
     "id": "awb_2872b951f1a203adb25f",
     "name": "Rádio Popular Afifense",
     "country": "PT",
@@ -6288,7 +6870,7 @@
     "id": "awb_aaf54534aac1fb29d4e6",
     "name": "Rádio Portuense Online",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -6302,7 +6884,7 @@
     "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Portuense+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:31:25Z"
+    "updatedAt": "2026-12-13T19:05:25Z"
   },
   {
     "id": "awb_7654537a6268c7835cac",
@@ -6457,7 +7039,7 @@
     "id": "awb_e74ffcf9b2ea9c9409c5",
     "name": "Rádio RDS",
     "country": "PT",
-    "subdivision": "Seixal",
+    "subdivision": "Setúbal",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -6465,7 +7047,7 @@
     "favicon": "https://scontent.flis5-4.fna.fbcdn.net/v/t39.30808-6/500655283_1250058963794271_2889443567232358165_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=w4U8bIGVv8QQ7kNvwFQYb3f&_nc_oc=Adl1a0tjkODtR6LsxYNF4xmjU3R7pnfIY4H62LN4IULEhOBmH867pgTZecknGItgI7w&_nc_zt=23&_nc_ht=scontent.flis5-4.fna&_nc_gid=VljbMq8gQlSef4mDIf-KBg&_nc_ss=8&oh=00_AfxZw2tULhaZnOXBJD5gH-GRFgzQ7so9glsW0xIr7XUahg&oe=69BAF319BoPBYDAYDIafnv8BMyMWrREjVeQAAAAASUVORK5CYII=",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T17:25:38Z"
   },
   {
     "id": "awb_f4ecede93e69c8357d67",
@@ -6933,7 +7515,7 @@
     "id": "awb_64d9d8d25c91cd4bb995",
     "name": "Radio Sons de Casa",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -6947,7 +7529,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Sons+de+Casa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:28:32Z"
+    "updatedAt": "2026-12-13T16:49:25Z"
   },
   {
     "id": "awb_d4545061724a44082fdb",
@@ -7065,6 +7647,26 @@
     "updatedAt": "2026-12-12T01:15:14Z"
   },
   {
+    "id": "awb_9ffca4950fd1e4b1f246",
+    "name": "Rádio Toca a Dançar",
+    "country": "PT",
+    "subdivision": "Porto",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "local radio",
+      "matosinhos",
+      "portuguese music"
+    ],
+    "homepage": "https://miguelmorais84.wixsite.com/radiotocaadancar",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-toca-a-dancar.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:42:14Z"
+  },
+  {
     "id": "awb_0ff45749c35b31305d25",
     "name": "Radio Transforma",
     "country": "PT",
@@ -7088,7 +7690,7 @@
     "id": "awb_8f96685422bf46cb6c41",
     "name": "Radio TugaNet",
     "country": "PT",
-    "subdivision": "Lisbon",
+    "subdivision": "Lisboa",
     "languages": [
       "en",
       "pt"
@@ -7112,7 +7714,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:52:39Z"
+    "updatedAt": "2026-12-13T18:52:28Z"
   },
   {
     "id": "awb_13f3cc546d3187910d99",
@@ -7138,7 +7740,7 @@
     "id": "awb_cd11df8c700ded018b7e",
     "name": "Radio Universidade De Coimbra",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -7152,7 +7754,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fruc.pt&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:28:44Z"
+    "updatedAt": "2026-12-13T16:30:19Z"
   },
   {
     "id": "awb_19d41ce25b94c5c7038e",
@@ -7230,7 +7832,7 @@
     "favicon": "https://cdn.radoxo.com/images/portugal/radio-us-nelas.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-27T20:09:25Z"
+    "updatedAt": "2026-12-13T17:43:55Z"
   },
   {
     "id": "awb_9b2b60e965d1458c54a3",
@@ -7288,7 +7890,7 @@
     "id": "awb_50d7203a5d8d0550a436",
     "name": "Radio Vibe",
     "country": "PT",
-    "subdivision": "Amadora",
+    "subdivision": "Lisboa",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -7296,13 +7898,13 @@
     "favicon": "https://radio-vibe-101-stream-render-4tnt.onrender.com/static/radio-vibe.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-13T16:01:38Z"
   },
   {
     "id": "awb_71ac55ced13cb292b9b8",
     "name": "Rádio Vida FM 97.1",
     "country": "PT",
-    "subdivision": "Lisbon",
+    "subdivision": "Lisboa",
     "languages": [
       "pt"
     ],
@@ -7315,13 +7917,13 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:34:09Z"
+    "updatedAt": "2026-12-13T18:10:24Z"
   },
   {
     "id": "awb_50659e32d706283123ea",
     "name": "Rádio Vida Terra Rica",
     "country": "PT",
-    "subdivision": "Parana",
+    "subdivision": null,
     "languages": [],
     "categories": [
       "religious"
@@ -7333,13 +7935,13 @@
     "favicon": "https://www.facebook.com/radiovidaterraricapr",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-04-27T21:23:50Z"
+    "updatedAt": "2026-12-13T16:14:23Z"
   },
   {
     "id": "awb_93b1c75ebcd7303a8d82",
     "name": "Radio Vidigueira",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -7353,7 +7955,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Vidigueira&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:28:44Z"
+    "updatedAt": "2026-12-13T16:13:34Z"
   },
   {
     "id": "awb_e841583e49245ecf5d8a",
@@ -7433,7 +8035,7 @@
     "id": "awb_e5bf85fd83d0203ecccb",
     "name": "Radio Voz De Alenquer",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -7447,7 +8049,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Voz+De+Alenquer&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:28:44Z"
+    "updatedAt": "2026-12-13T18:07:05Z"
   },
   {
     "id": "awb_a9bbbf19a84e22a7da7d",
@@ -7529,7 +8131,7 @@
     "id": "awb_7f8796f64151b44b06a4",
     "name": "Radio Zarco",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -7543,7 +8145,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Zarco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:28:44Z"
+    "updatedAt": "2026-12-13T18:59:22Z"
   },
   {
     "id": "awb_72fd381e9c820abbf588",
@@ -7714,7 +8316,7 @@
     "id": "awb_f48e4df0efcae3874982",
     "name": "RCP - Rádio Clube da Pampilhosa",
     "country": "PT",
-    "subdivision": "Pampilhosa",
+    "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [
@@ -7726,7 +8328,7 @@
     "favicon": "https://www.rcpfm.com/wp-content/uploads/2024/11/92.6elogo-1024x1024.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-27T10:02:37Z"
+    "updatedAt": "2026-12-13T18:34:53Z"
   },
   {
     "id": "awb_503cf08244021d362f33",
@@ -7815,6 +8417,156 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T22:28:05Z"
+  },
+  {
+    "id": "awb_27a20933d9f7e86b8341",
+    "name": "RDS Algarve 94.0",
+    "country": "PT",
+    "subdivision": "Faro",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "algarve",
+      "local news",
+      "portuguese music"
+    ],
+    "homepage": "https://rds.pt/ouvir-emissao-rds-94-0-algarve/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rds-algarve.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T02:55:10Z"
+  },
+  {
+    "id": "awb_6e95fb3a6c26eab1076c",
+    "name": "RDS Aveiro Coimbra 92.6",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "aveiro",
+      "coimbra",
+      "local news",
+      "portuguese music"
+    ],
+    "homepage": "https://rds.pt/ouvir-emissao-rds-92-6-aveiro-coimbra/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rds-aveiro-coimbra.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T02:55:14Z"
+  },
+  {
+    "id": "awb_da3b10b68ac58b16ecfe",
+    "name": "RDS Beira Baixa 98.7",
+    "country": "PT",
+    "subdivision": "Castelo Branco",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "beira baixa",
+      "idanha-a-nova",
+      "local news",
+      "portuguese music"
+    ],
+    "homepage": "https://rds.pt/ouvir-emissao-rds-98-7-beira-baixa/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rds-beira-baixa.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T02:55:09Z"
+  },
+  {
+    "id": "awb_29ecfefb46641efaa1a0",
+    "name": "RDS Fado",
+    "country": "PT",
+    "subdivision": "Setúbal",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "fado",
+      "portuguese music"
+    ],
+    "homepage": "https://rds.pt/ouvir-emissao-rds-digital-fado/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rds-fado.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T02:55:05Z"
+  },
+  {
+    "id": "awb_fe092189f5d07437e906",
+    "name": "RDS Oeste 94.2",
+    "country": "PT",
+    "subdivision": "Lisboa",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "local news",
+      "oeste",
+      "portuguese music"
+    ],
+    "homepage": "https://rds.pt/ouvir-emissao-rds-94-2-oeste/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rds-oeste.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T02:55:13Z"
+  },
+  {
+    "id": "awb_c3cbd59cf671ca40799c",
+    "name": "RDS Popular",
+    "country": "PT",
+    "subdivision": "Setúbal",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "popular music",
+      "portuguese music"
+    ],
+    "homepage": "https://rds.pt/ouvir-emissao-rds-digital-popular/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rds-popular.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T02:55:03Z"
+  },
+  {
+    "id": "awb_11813a25c5bd4687ed1b",
+    "name": "RDS Ribatejo 92.2",
+    "country": "PT",
+    "subdivision": "Lisboa",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "local news",
+      "portuguese music",
+      "ribatejo"
+    ],
+    "homepage": "https://rds.pt/ouvir-emissao-rds-92-2-ribatejo/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rds-ribatejo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T02:55:12Z"
   },
   {
     "id": "awb_148921bc24a8d95702c6",
@@ -8515,15 +9267,17 @@
     "tags": [
       "blues",
       "bossa nova",
+      "easy listening",
       "jazz",
       "other",
+      "smooth jazz",
       "soul"
     ],
     "homepage": "https://smoothfm.pt/",
     "favicon": "https://smoothfm.pt/images/seo-logo-512.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:48:09Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-14T00:25:48Z"
   },
   {
     "id": "awb_c0d6a4eec1fc4529bafb",
@@ -8545,6 +9299,175 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_372d6503c43b7618d7e6",
+    "name": "Smooth FM Blues",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "blues"
+    ],
+    "tags": [
+      "blues"
+    ],
+    "homepage": "https://smoothfm.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-fm-blues.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:25:50Z"
+  },
+  {
+    "id": "awb_aca3413d1541ac83ae25",
+    "name": "Smooth FM Bossa Nova",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "bossa nova",
+      "brazilian music",
+      "jazz"
+    ],
+    "homepage": "https://smoothfm.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-fm-bossa-nova.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:25:52Z"
+  },
+  {
+    "id": "awb_2cb215e05e4e010a3c51",
+    "name": "Smooth FM Classic Soul",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "classic soul",
+      "r&b",
+      "soul"
+    ],
+    "homepage": "https://smoothfm.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-fm-classic-soul.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:25:55Z"
+  },
+  {
+    "id": "awb_01105e0571e972cb85d5",
+    "name": "Smooth FM Cool",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "ambient",
+      "jazz"
+    ],
+    "tags": [
+      "chill",
+      "smooth jazz"
+    ],
+    "homepage": "https://smoothfm.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-fm-cool.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:25:57Z"
+  },
+  {
+    "id": "awb_1d458ace67e78624c498",
+    "name": "Smooth FM Covers",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "covers",
+      "easy listening",
+      "jazz"
+    ],
+    "homepage": "https://smoothfm.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-fm-covers.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:26:00Z"
+  },
+  {
+    "id": "awb_66133c6a62e4f26449a3",
+    "name": "Smooth FM Fusion",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "fusion",
+      "jazz",
+      "jazz fusion"
+    ],
+    "homepage": "https://smoothfm.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-fm-fusion.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:26:02Z"
+  },
+  {
+    "id": "awb_569eb96bd4f88971b825",
+    "name": "Smooth FM New Soul",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "neo soul",
+      "r&b",
+      "soul"
+    ],
+    "homepage": "https://smoothfm.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-fm-new-soul.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:26:04Z"
+  },
+  {
+    "id": "awb_b7d5d630b3ecb47018ee",
+    "name": "Smooth FM Vocal Jazz",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "jazz",
+      "vocal jazz"
+    ],
+    "homepage": "https://smoothfm.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-fm-vocal-jazz.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:26:06Z"
   },
   {
     "id": "awb_c5a8d25abcc4160e69be",
@@ -8625,7 +9548,7 @@
     "favicon": "https://www.tejofm.pt/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:03:48Z"
+    "updatedAt": "2026-12-13T18:03:35Z"
   },
   {
     "id": "awb_7cefb705f6e02f0e8971",
@@ -8744,6 +9667,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:28:38Z"
+  },
+  {
+    "id": "awb_c0504b0e90b293024266",
+    "name": "Top FM 95.9",
+    "country": "PT",
+    "subdivision": "Aveiro",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://topfm.pt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/top-fm.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:54:11Z"
   },
   {
     "id": "awb_fa5ca0cf43403c9cc76d",
@@ -8878,7 +9823,7 @@
     "id": "awb_e79b2e9b14feb4199610",
     "name": "TugaFm",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -8892,7 +9837,7 @@
     "favicon": "https://ui-avatars.com/api/?name=TugaFm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:31:40Z"
+    "updatedAt": "2026-12-13T19:12:30Z"
   },
   {
     "id": "awb_aa051a46d2faa04dbfb9",
@@ -9058,7 +10003,7 @@
     "id": "awb_26b9b7702ad3f4d11076",
     "name": "wh line on",
     "country": "PT",
-    "subdivision": "Portugal",
+    "subdivision": null,
     "languages": [
       "pt"
     ],
@@ -9072,7 +10017,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream2.svrdedicado.org&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T14:31:55Z"
+    "updatedAt": "2026-12-13T16:30:28Z"
   },
   {
     "id": "awb_2bc6c0bef2550ccbcce5",
