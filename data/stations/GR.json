@@ -13987,7 +13987,7 @@
     "id": "awb_7e472e55bf9760a5deef",
     "name": "Master",
     "country": "GR",
-    "subdivision": "Aigio",
+    "subdivision": "Dytikí Elláda",
     "languages": [
       "el"
     ],
@@ -14916,6 +14916,30 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
+    "id": "awb_053e9e2a1bbf8c73daed",
+    "name": "Mix FM - Greece",
+    "country": "GR",
+    "subdivision": "Attikí",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "hot ac",
+      "hot adult contemporary",
+      "hot hits",
+      "pop music"
+    ],
+    "homepage": "https://mixfmgreece.gr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T15:24:16Z"
+  },
+  {
     "id": "awb_1d2d3285c74dbf68b137",
     "name": "Mix FM GR",
     "country": "GR",
@@ -15488,6 +15512,24 @@
     "updatedAt": "2026-12-13T14:36:18Z"
   },
   {
+    "id": "awb_3f00281bceb057d2660f",
+    "name": "Music FM - Just Music (128 kbps)",
+    "country": "GR",
+    "subdivision": null,
+    "languages": [
+      "el"
+    ],
+    "categories": [],
+    "tags": [
+      "music"
+    ],
+    "homepage": "https://www.musicfm.gr/",
+    "favicon": "https://www.musicfm.gr/wp-content/uploads/2020/04/logo-musicfm-retina.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T19:50:00Z"
+  },
+  {
     "id": "awb_3202bf46482b1ea9661e",
     "name": "Music FM – Just Music",
     "country": "GR",
@@ -15503,13 +15545,14 @@
     "tags": [
       "00s hits",
       "80s",
-      "90s"
+      "90s",
+      "music"
     ],
     "homepage": "https://www.musicfm.gr/",
     "favicon": "https://www.musicfm.gr/wp-content/uploads/2020/04/logo-musicfm-retina.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-14T16:20:00Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-14T19:48:43Z"
   },
   {
     "id": "awb_5b463e47b2b325d06031",
@@ -35346,8 +35389,8 @@
     "tags": [
       "student radio"
     ],
-    "homepage": "http://my.aegean.gr/radio/Lesvos/",
-    "favicon": "http://my.aegean.gr/radio/Lesvos/pix/now-playing-lofosbox3.png",
+    "homepage": "https://my.aegean.gr/radio/Lesvos/",
+    "favicon": "https://resources.live24.gr/resources/images/stations/dca9db0a-5ae1-4b14-bf03-07199db9425f.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T19:24:43Z"
@@ -38907,6 +38950,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T11:33:06Z"
+  },
+  {
+    "id": "awb_f76bc11bcb9c6c8e9be1",
+    "name": "Στο κόκκινο 105.5",
+    "country": "GR",
+    "subdivision": "Attikí",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "left wing"
+    ],
+    "homepage": "https://www.avgi.gr/sto-kokkino",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcYVoxaFYnSj62aApvKLEC91qQqZmI_4tl66bIvzcjxQ&s=10",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T18:38:52Z"
   },
   {
     "id": "awb_11aeb23a0af628171d13",

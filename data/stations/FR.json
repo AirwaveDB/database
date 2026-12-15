@@ -20258,8 +20258,8 @@
       "love-songs",
       "pop"
     ],
-    "homepage": "https://www.hotmixradio.com/",
-    "favicon": "https://www.hotmixradio.com/favicon.ico",
+    "homepage": "https://hotmixradio.com/",
+    "favicon": "https://cdn.hotmixradio.com/hotmix-love-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-18T18:14:54Z"
@@ -35417,6 +35417,33 @@
     "updatedAt": "2026-12-12T02:36:32Z"
   },
   {
+    "id": "awb_a82e8fcdfbc7fbe143fe",
+    "name": "Ô Gayar Radio",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "reggae"
+    ],
+    "tags": [
+      "creole",
+      "dancehall",
+      "maloya",
+      "reggae",
+      "reunion",
+      "sega",
+      "tropical",
+      "zouk"
+    ],
+    "homepage": "https://ogayar-radio.pages.dev/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T20:22:20Z"
+  },
+  {
     "id": "awb_8a61b1e79a9bb9ab53c8",
     "name": "Océane",
     "country": "FR",
@@ -41329,26 +41356,6 @@
     "updatedAt": "2026-12-13T11:17:47Z"
   },
   {
-    "id": "awb_acab499ee3dc23f8fea6",
-    "name": "Radio Enfant",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
-    "homepage": "https://live1.jupinfo.fr/",
-    "favicon": "https://ui-avatars.com/api/?name=Radio+Enfant&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:13:33Z"
-  },
-  {
     "id": "awb_e74b7473605770c58d53",
     "name": "Radio Entre 2 Mers",
     "country": "FR",
@@ -42273,6 +42280,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-02T17:51:01Z"
+  },
+  {
+    "id": "awb_58c94f813f53d8896ad1",
+    "name": "Radio Good News",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "categories": [
+      "ambient",
+      "electronic"
+    ],
+    "tags": [
+      "atmospheric electronica",
+      "chillout",
+      "downtempo",
+      "paris",
+      "trip-hop"
+    ],
+    "homepage": "https://thisisradiogoodnews.com/live/",
+    "favicon": "https://image.radioking.io/radios/882256/logo/d60e5703-e5d0-4861-965f-d8bb065d3a74.jpeg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T08:04:39Z"
   },
   {
     "id": "awb_1fe81be90c6ad26b1ec0",
@@ -43985,26 +44018,6 @@
     "updatedAt": "2026-12-11T20:37:41Z"
   },
   {
-    "id": "awb_4ad0b977dd6619a05b21",
-    "name": "Radio Nord Bretagne",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=Radio+Nord+Bretagne&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:13:34Z"
-  },
-  {
     "id": "awb_9dd74bd5fa781372ee24",
     "name": "Radio Nostalgie France",
     "country": "FR",
@@ -44430,26 +44443,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-18T07:29:54Z"
-  },
-  {
-    "id": "awb_0521f1ea12119e255818",
-    "name": "Radio Oxygène Mercantour",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
-    "homepage": "https://vps.cbad.fr/",
-    "favicon": "https://ui-avatars.com/api/?name=Radio+Oxyg%C3%A8ne+Mercantour&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:26:31Z"
   },
   {
     "id": "awb_f9ffecb3bf8c41e0d0b8",
@@ -45230,26 +45223,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T10:26:43Z"
-  },
-  {
-    "id": "awb_cec94d41f554b46183bf",
-    "name": "Radio RFE",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
-    "homepage": "https://ecmanager5.pro-fhi.net/",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fecmanager5.pro-fhi.net&size=128",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:26:45Z"
   },
   {
     "id": "awb_bb59d29e5506413b6e50",
@@ -49917,6 +49890,153 @@
     "updatedAt": "2026-12-13T18:41:21Z"
   },
   {
+    "id": "awb_679f02eb1ef2d3b65f69",
+    "name": "RMN la radio (Baud/Locminé)",
+    "country": "FR",
+    "subdivision": "Bretagne",
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "pop rock",
+      "variety"
+    ],
+    "homepage": "https://www.rmn.bzh/",
+    "favicon": "https://medias.lesindesradios.fr/t:app(web)/t:r(yG8zndUBTr)/filters:format(webp)/filters:quality(100)/radios/rmn/images/footerLogo_FaOzEVX8qi.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T16:48:14Z"
+  },
+  {
+    "id": "awb_7acb5b44deecd941fa53",
+    "name": "RMN la radio (Carhaix)",
+    "country": "FR",
+    "subdivision": "Bretagne",
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "pop rock",
+      "variety"
+    ],
+    "homepage": "https://www.rmn.bzh/",
+    "favicon": "https://medias.lesindesradios.fr/t:app(web)/t:r(yG8zndUBTr)/filters:format(webp)/filters:quality(100)/radios/rmn/images/footerLogo_FaOzEVX8qi.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T16:50:08Z"
+  },
+  {
+    "id": "awb_9da69fbfa50328ef067c",
+    "name": "RMN la radio (Concarneau)",
+    "country": "FR",
+    "subdivision": "Bretagne",
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "pop rock",
+      "variety"
+    ],
+    "homepage": "https://www.rmn.bzh/",
+    "favicon": "https://medias.lesindesradios.fr/t:app(web)/t:r(yG8zndUBTr)/filters:format(webp)/filters:quality(100)/radios/rmn/images/footerLogo_FaOzEVX8qi.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T16:51:41Z"
+  },
+  {
+    "id": "awb_f9dda498d45571ff7a29",
+    "name": "RMN la radio (Gourin)",
+    "country": "FR",
+    "subdivision": "Bretagne",
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "pop rock",
+      "variety"
+    ],
+    "homepage": "https://www.rmn.bzh/",
+    "favicon": "https://medias.lesindesradios.fr/t:app(web)/t:r(yG8zndUBTr)/filters:format(webp)/filters:quality(100)/radios/rmn/images/footerLogo_FaOzEVX8qi.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T16:52:48Z"
+  },
+  {
+    "id": "awb_0bd47327f20aeb8b7f72",
+    "name": "RMN la radio (Ploërmel)",
+    "country": "FR",
+    "subdivision": "Bretagne",
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "pop rock",
+      "variety"
+    ],
+    "homepage": "https://www.rmn.bzh/",
+    "favicon": "https://medias.lesindesradios.fr/t:app(web)/t:r(yG8zndUBTr)/filters:format(webp)/filters:quality(100)/radios/rmn/images/footerLogo_FaOzEVX8qi.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T16:57:31Z"
+  },
+  {
+    "id": "awb_aac667328b2321596df1",
+    "name": "RMN la radio (Pontivy)",
+    "country": "FR",
+    "subdivision": "Bretagne",
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "pop rock",
+      "variety"
+    ],
+    "homepage": "https://www.rmn.bzh/",
+    "favicon": "https://medias.lesindesradios.fr/t:app(web)/t:r(yG8zndUBTr)/filters:format(webp)/filters:quality(100)/radios/rmn/images/footerLogo_FaOzEVX8qi.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T17:00:06Z"
+  },
+  {
+    "id": "awb_95dbc3282609740f800b",
+    "name": "RMN la radio (Rostrenen)",
+    "country": "FR",
+    "subdivision": "Bretagne",
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "pop rock",
+      "variety"
+    ],
+    "homepage": "https://www.rmn.bzh/",
+    "favicon": "https://medias.lesindesradios.fr/t:app(web)/t:r(yG8zndUBTr)/filters:format(webp)/filters:quality(100)/radios/rmn/images/footerLogo_FaOzEVX8qi.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T17:01:34Z"
+  },
+  {
     "id": "awb_f4402455763424c1bce0",
     "name": "RNB1",
     "country": "FR",
@@ -53123,6 +53243,34 @@
     "updatedAt": "2026-01-15T05:45:24Z"
   },
   {
+    "id": "awb_e9440f27ec2e27cdf205",
+    "name": "Tropiques Mix",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "afrobeats",
+      "amapiano",
+      "dancehall",
+      "latino",
+      "musique antillaise",
+      "shatta",
+      "soca",
+      "tropiques",
+      "zouk"
+    ],
+    "homepage": "https://play.radioking.io/tropiques-mix/306739",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T22:22:11Z"
+  },
+  {
     "id": "awb_b39bb34dc6e466ba2e5b",
     "name": "TSF Jazz",
     "country": "FR",
@@ -54654,29 +54802,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T08:23:03Z"
-  },
-  {
-    "id": "awb_32cfde61cfd2dd4912b5",
-    "name": "Voltige Radio Dance",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "dance",
-      "dancefloor",
-      "hits",
-      "pop"
-    ],
-    "homepage": "https://www.voltigeradio.net/",
-    "favicon": "https://www.voltigeradio.net/uploads/6925ac837cef6b0dabaaa932a884b08d.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-10-30T11:44:13Z"
   },
   {
     "id": "awb_d090b6e7cab58eac98eb",

@@ -9566,6 +9566,24 @@
     "updatedAt": "2026-01-14T22:54:12Z"
   },
   {
+    "id": "awb_756c7d165a14fa8feed0",
+    "name": "CROSSROADSPODCAST UK",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "talk music"
+    ],
+    "homepage": "https://www.nobexradio.com/radio/ns-crossroadspodcastuk/crossroadspodcast-uk",
+    "favicon": "https://api.nobexradio.com/public/stations/crossroadspodcastuk/logo",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T18:04:03Z"
+  },
+  {
     "id": "awb_7bb514a15b5ac18afe9b",
     "name": "Crucial Hip Hop and Electro",
     "country": "GB",
@@ -14753,6 +14771,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_fe1fb9d17d1ffd91e595",
+    "name": "HearMe - Waltzes Polkas and Marches",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "marches",
+      "polkas",
+      "waltzes"
+    ],
+    "homepage": "https://hearme.fm/radio/waltzes-polkas-marches/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T20:28:58Z"
   },
   {
     "id": "awb_abcad61c831af2406eae",
@@ -21706,6 +21744,22 @@
     "updatedAt": "2026-01-14T22:54:13Z"
   },
   {
+    "id": "awb_3f7ad0f4ca5984ae9400",
+    "name": "Moore Student Radio",
+    "country": "GB",
+    "subdivision": "Liverpool",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "student radio"
+    ],
+    "homepage": "https://www.moorestudentradio.co.uk/",
+    "favicon": "https://mmo.aiircdn.com/1191/6877e6d10af60.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T13:46:22Z"
+  },
+  {
     "id": "awb_b4e4c5993f6718f93d3f",
     "name": "Moorlands Radio",
     "country": "GB",
@@ -22151,7 +22205,7 @@
       "adult contemporary",
       "middle of the road"
     ],
-    "homepage": "https://www.nationplayer.com/",
+    "homepage": "https://www.nationplayer.com/nation-love/",
     "favicon": "https://mmo.aiircdn.com/677/69cd285a9a357.png",
     "type": null,
     "sourceCount": 2,
@@ -25974,6 +26028,24 @@
     "updatedAt": "2026-12-11T22:43:15Z"
   },
   {
+    "id": "awb_5de4f297d6abe700f0af",
+    "name": "Radio Exe Devon",
+    "country": "GB",
+    "subdivision": "Devon",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "local radio"
+    ],
+    "homepage": "https://www.radio-uk.co.uk/radio-exe",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T20:12:55Z"
+  },
+  {
     "id": "awb_ee511f708445a3c50899",
     "name": "Radio Eyesee",
     "country": "GB",
@@ -26466,6 +26538,34 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T09:39:35Z"
+  },
+  {
+    "id": "awb_0835903cc6aa188a6276",
+    "name": "Radio Margaret",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "1930s",
+      "1940s",
+      "ballroom",
+      "big band",
+      "dance band",
+      "easy listening",
+      "light orchestral",
+      "nostalgia",
+      "oldies"
+    ],
+    "homepage": "https://radiomargaret.co.uk/",
+    "favicon": "https://cdn.bsky.app/img/avatar/plain/did:plc:eobwxt46x4lw66vexhihxxuz/bafkreidyve36jholqmcb7f6qfikufm6vaic3rcydtmomtf6ubvrob2qfwq",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T18:09:57Z"
   },
   {
     "id": "awb_05c43c8820c460df9824",
@@ -29989,13 +30089,13 @@
   },
   {
     "id": "awb_79b40fbcc2b92a7fc70b",
-    "name": "SINE FM",
+    "name": "Sine FM",
     "country": "GB",
     "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "http://www.sinefm.com/",
+    "homepage": "https://www.sinefm.com/",
     "favicon": "https://www.sinefm.com/wp-content/uploads/2019/11/sine-fm-logo-new-800.png",
     "type": null,
     "sourceCount": 2,
@@ -33697,7 +33797,7 @@
     "id": "awb_1b8c2c9909a2c1604771",
     "name": "TotalRock Radio",
     "country": "GB",
-    "subdivision": "London, England",
+    "subdivision": "England",
     "languages": [],
     "categories": [
       "metal",

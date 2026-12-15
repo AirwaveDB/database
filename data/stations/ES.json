@@ -1050,6 +1050,39 @@
     "updatedAt": "2026-01-14T23:33:22Z"
   },
   {
+    "id": "awb_fa9d5c94849348761dc2",
+    "name": "AGNIUSA FM",
+    "country": "ES",
+    "subdivision": "Madrid",
+    "languages": [],
+    "categories": [
+      "electronic",
+      "latin",
+      "oldies"
+    ],
+    "tags": [
+      "andean music",
+      "bachata",
+      "cumbia",
+      "dance 80s 90s",
+      "electronic",
+      "italo disco",
+      "latin",
+      "melodic techno",
+      "merengue",
+      "radio madrid",
+      "salsa",
+      "slap house",
+      "spanish",
+      "synthpop"
+    ],
+    "homepage": "https://agniusa-fm.pages.dev/#escuchar",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T19:31:24Z"
+  },
+  {
     "id": "awb_2011c38dda45b19bca5d",
     "name": "Agro Radio 103.0",
     "country": "ES",
@@ -2881,26 +2914,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T15:31:25Z"
-  },
-  {
-    "id": "awb_85194e5c9196d899ea74",
-    "name": "Cadena Luna- La música de ti vida",
-    "country": "ES",
-    "subdivision": "Andalucía",
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [
-      "andalucía",
-      "local",
-      "spain"
-    ],
-    "homepage": "https://www.cadenaluna.es/",
-    "favicon": "https://graph.facebook.com/CadenaLunaRadio/picture?width=200&height=200",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:31:44Z"
   },
   {
     "id": "awb_8d558bdd604a0c11ce31",
@@ -11680,17 +11693,23 @@
     "id": "awb_baff7b925026c959b597",
     "name": "Hit FM",
     "country": "ES",
-    "subdivision": null,
+    "subdivision": "Madrid",
     "languages": [
       "es"
     ],
-    "categories": [],
-    "tags": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "rock"
+    ],
     "homepage": "https://hitfm.es/",
-    "favicon": null,
+    "favicon": "https://www.google.com/s2/favicons?domain=hitfm.es&sz=128",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-15T11:03:48Z"
   },
   {
     "id": "awb_33c27666cec3ae767e7d",
@@ -29141,7 +29160,7 @@
   },
   {
     "id": "awb_4a2a5ccdcc2c0e35d535",
-    "name": "Remember 90s By RamperDjs",
+    "name": "Remember La Ruta Destroy",
     "country": "ES",
     "subdivision": "Valencia",
     "languages": [
@@ -29151,13 +29170,16 @@
       "oldies"
     ],
     "tags": [
-      "90s"
+      "90s",
+      "actv",
+      "remember",
+      "ruta destroy"
     ],
     "homepage": "https://ramperdjs.com/",
     "favicon": "https://ramperdjs.com/logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:20:26Z"
+    "updatedAt": "2026-12-15T18:01:32Z"
   },
   {
     "id": "awb_6eed06b5ea0546943787",
