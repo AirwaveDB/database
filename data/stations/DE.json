@@ -15669,6 +15669,31 @@
     "updatedAt": "2026-12-11T20:30:22Z"
   },
   {
+    "id": "awb_80ee7e92c2f875fd4dbe",
+    "name": "AI Radio FM",
+    "country": "DE",
+    "subdivision": "Nordrhein-Westfalen",
+    "languages": [
+      "tr"
+    ],
+    "categories": [
+      "hip-hop",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "slow rock",
+      "turkish arabesque",
+      "turkish pop",
+      "turkish rap"
+    ],
+    "homepage": "https://airadyofm.com/",
+    "favicon": "https://airadyofm.com/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T01:51:05Z"
+  },
+  {
     "id": "awb_22dede5c8fbe230c9659",
     "name": "AI.OnAir",
     "country": "DE",
@@ -20823,30 +20848,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T15:51:28Z"
-  },
-  {
-    "id": "awb_7784eae281f93e075d75",
-    "name": "AYMEVA Chill",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "ambient",
-      "electronic"
-    ],
-    "tags": [
-      "chill",
-      "chillout",
-      "deep house",
-      "lounge"
-    ],
-    "homepage": "https://aymeva.com/",
-    "favicon": "https://live.aymeva.com/api/station/aymeva/art/3c4cde50216c5ff3ea1c6d00",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-09-08T19:18:23Z"
   },
   {
     "id": "awb_1420d8aa97692055494d",
@@ -47924,7 +47925,7 @@
     "homepage": "http://m.gaga.fm/",
     "favicon": "http://m.gaga.fm/gaga_logo_neu.png",
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-17T13:38:03Z"
   },
   {
@@ -95230,7 +95231,7 @@
   },
   {
     "id": "awb_7b44365c7ed5c851f87c",
-    "name": "Radio Santec",
+    "name": "radio santec",
     "country": "DE",
     "subdivision": null,
     "languages": [],
@@ -95238,7 +95239,7 @@
     "tags": [
       "religous"
     ],
-    "homepage": "https://radio-santec.com/en/home/audio/",
+    "homepage": "https://radio-santec.com/",
     "favicon": "https://radio-santec.com/wp-content/uploads/2019/02/radio_-santec_logo.png",
     "type": null,
     "sourceCount": 2,
@@ -111962,20 +111963,6 @@
     "updatedAt": "2026-12-08T20:31:28Z"
   },
   {
-    "id": "awb_2cd1fbc6bd35aa6ead49",
-    "name": "SonepRadio",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.sonepradio.de/news.php",
-    "favicon": "https://www.sonepradio.de/themes/sonepradio/images/logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-28T04:30:08Z"
-  },
-  {
     "id": "awb_1816ec18be3f2dfb4ea1",
     "name": "Songbirds And Heroines",
     "country": "DE",
@@ -116343,7 +116330,7 @@
   },
   {
     "id": "awb_52f8452aa6f27ae534e3",
-    "name": "swr 2",
+    "name": "SWR 2",
     "country": "DE",
     "subdivision": "Baden-Württemberg",
     "languages": [
@@ -116351,7 +116338,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.swr.de/unternehmen/empfang/webradio-hoeren-alle-streams-100.html",
+    "homepage": "https://www.swr.de/",
     "favicon": "https://www.swr.de/assets/swr/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,

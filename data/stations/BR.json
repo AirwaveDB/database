@@ -1615,6 +1615,26 @@
     "updatedAt": "2026-12-13T09:47:13Z"
   },
   {
+    "id": "awb_0963c7b3ed0f258425e1",
+    "name": "Antena 1 Brasil",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "bossa nova",
+      "easy listening",
+      "smooth jazz"
+    ],
+    "homepage": "https://antena1brasil.com.br/",
+    "favicon": "https://antena1brasil.com.br/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T03:36:56Z"
+  },
+  {
     "id": "awb_ed0921f6be95bfbcf6fa",
     "name": "Antena 1 FM 91.3 MHz / Juiz de Fora - MG",
     "country": "BR",
@@ -13979,24 +13999,6 @@
     "updatedAt": "2026-12-13T15:24:08Z"
   },
   {
-    "id": "awb_fdcad6f39ce62a6ebacc",
-    "name": "os matutos",
-    "country": "BR",
-    "subdivision": "São Paulo",
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "popular"
-    ],
-    "homepage": "https://www.owh.radio.br/",
-    "favicon": "https://cp-1.owh.radio.br/static/uploads/album_art.1779240973.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-10-31T02:20:38Z"
-  },
-  {
     "id": "awb_5dcfa0771648790242a0",
     "name": "Osasco Rádio Web",
     "country": "BR",
@@ -15048,6 +15050,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T12:00:28Z"
+  },
+  {
+    "id": "awb_f457ac4ff59cdb76e366",
+    "name": "Popular FM Litoral",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "música popular brasileira"
+    ],
+    "homepage": "http://www.popularfmlitoral.com.br/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T01:43:45Z"
   },
   {
     "id": "awb_d397803e9ec2e7f91a45",
@@ -17415,6 +17435,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:32:23Z"
+  },
+  {
+    "id": "awb_7b10d4ca3fd253e4be68",
+    "name": "Rádio Alvorada do Sertão",
+    "country": "BR",
+    "subdivision": "Paraíba",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "forro",
+      "news",
+      "patos",
+      "pop",
+      "variety"
+    ],
+    "homepage": "https://sites.google.com/view/radioalvoradadosertao",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T23:57:08Z"
   },
   {
     "id": "awb_9a29690c6aeac01b0eef",
@@ -22378,6 +22423,33 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T16:57:17Z"
+  },
+  {
+    "id": "awb_02209b5d71f226e158f4",
+    "name": "Rádio Coutinho",
+    "country": "BR",
+    "subdivision": "Espírito Santo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "cariacica",
+      "grande vitoria",
+      "noticias",
+      "pop",
+      "romantica",
+      "sucessos",
+      "variedades"
+    ],
+    "homepage": "https://muse.ai/s/radio-coutinho-xtxd7axqz96fxep/P8hFJupVJe-IN9-2leRkCqQALnneGBCSt2qs9JhXtq0",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T21:53:19Z"
   },
   {
     "id": "awb_9dd86f217fd62f27876a",
@@ -30416,7 +30488,7 @@
     "homepage": "https://maquinarock.webradiosite.com/",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -34824,6 +34896,29 @@
     "updatedAt": "2026-12-11T20:34:28Z"
   },
   {
+    "id": "awb_862d18fa4baf4f6b3fe2",
+    "name": "Rádio Play Sertão",
+    "country": "BR",
+    "subdivision": "Paraíba",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "forro",
+      "patos",
+      "pop",
+      "variety"
+    ],
+    "homepage": "https://sites.google.com/view/rdioplayserto/in%C3%ADcio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T23:57:09Z"
+  },
+  {
     "id": "awb_74cf7367eb5f4cf1b03c",
     "name": "Rádio Plenitude Cantares",
     "country": "BR",
@@ -35981,26 +36076,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:06:22Z"
-  },
-  {
-    "id": "awb_b5e510eefe43713adc90",
-    "name": "Rádio Rede Aleluia 99.5 FM",
-    "country": "BR",
-    "subdivision": "São Paulo",
-    "languages": [],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "christian-gospel",
-      "faith",
-      "gospel"
-    ],
-    "homepage": "https://redealeluia.com.br/",
-    "favicon": "https://redealeluia.com.br/wp-content/uploads/2025/10/cropped-Rede-Aleluia-Roxo-V-300x177.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:34:35Z"
   },
   {
     "id": "awb_2c331447df01c07570d2",

@@ -535,26 +535,6 @@
     "updatedAt": "2026-03-22T16:09:13Z"
   },
   {
-    "id": "awb_83beb86d2f9dd82b604e",
-    "name": "Alanya FM",
-    "country": "TR",
-    "subdivision": null,
-    "languages": [
-      "tr"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "türk pop"
-    ],
-    "homepage": "https://www.instagram.com/alanyafm106/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-21T11:10:45Z"
-  },
-  {
     "id": "awb_603cfd16c1f82810e90f",
     "name": "Alem Fm",
     "country": "TR",
@@ -967,20 +947,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T07:49:33Z"
-  },
-  {
-    "id": "awb_5218b315d9a2e4095453",
-    "name": "Baby Joy",
-    "country": "TR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://karnaval.com/radyolar/babyjoy",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-07-15T13:30:11Z"
   },
   {
     "id": "awb_9d41aeddcf54cd04553d",
@@ -1437,18 +1403,25 @@
     "name": "Bizim Radyo",
     "country": "TR",
     "subdivision": null,
-    "languages": [],
+    "languages": [
+      "tr"
+    ],
     "categories": [
+      "religious",
       "talk"
     ],
     "tags": [
+      "culture",
+      "islamic",
+      "religious",
+      "talk",
       "talk & speech"
     ],
     "homepage": "https://www.bizimradyo.com/",
-    "favicon": null,
+    "favicon": "https://bizimradyo.com/icons/icon-512.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-15T21:56:25Z"
   },
   {
     "id": "awb_dd3573527db4b2b62e08",
@@ -3847,30 +3820,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:53:55Z"
-  },
-  {
-    "id": "awb_e1f6f7c2430ef3a1d491",
-    "name": "Halkın Sesi Radyo",
-    "country": "TR",
-    "subdivision": null,
-    "languages": [
-      "ku",
-      "tr"
-    ],
-    "categories": [
-      "folk"
-    ],
-    "tags": [
-      "folk",
-      "kurdish folk music",
-      "protest",
-      "turkish folk"
-    ],
-    "homepage": "https://halkinsesiradyo.org/",
-    "favicon": "https://halkinsesiradyo.org/wp-content/uploads/2024/12/WhatsApp-Image-2023-06-02-at-18.26.17.webp",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-16T16:58:32Z"
   },
   {
     "id": "awb_5f978a3dfe286038176a",
@@ -11278,29 +11227,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-03-25T06:25:56Z"
-  },
-  {
-    "id": "awb_b65244d0d524660f9f4a",
-    "name": "Radyo Yaren",
-    "country": "TR",
-    "subdivision": null,
-    "languages": [
-      "tr"
-    ],
-    "categories": [
-      "folk"
-    ],
-    "tags": [
-      "folk",
-      "oyun havası",
-      "türk halk müziği",
-      "türkü"
-    ],
-    "homepage": "https://radyoyaren.com.tr/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-09-08T08:52:52Z"
   },
   {
     "id": "awb_1ea48fb2987b63557e67",

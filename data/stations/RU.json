@@ -1409,54 +1409,6 @@
     "updatedAt": "2026-12-13T15:45:52Z"
   },
   {
-    "id": "awb_f256d27a4afa744c85d8",
-    "name": "16Bit.FM iBeat",
-    "country": "RU",
-    "subdivision": "Moskva",
-    "languages": [
-      "en",
-      "ru"
-    ],
-    "categories": [
-      "electronic"
-    ],
-    "tags": [
-      "dance",
-      "electronic",
-      "house",
-      "progressive"
-    ],
-    "homepage": "https://16bitfm.com/",
-    "favicon": "https://16bitfm.com/images/logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:12:18Z"
-  },
-  {
-    "id": "awb_4f5d6b49a7f86fb30d34",
-    "name": "16Bit.FM iCafe",
-    "country": "RU",
-    "subdivision": "Moskva",
-    "languages": [
-      "en",
-      "ru"
-    ],
-    "categories": [
-      "ambient"
-    ],
-    "tags": [
-      "ambient",
-      "chillhouse",
-      "downtempo",
-      "trip-hop"
-    ],
-    "homepage": "https://16bitfm.com/",
-    "favicon": "https://16bitfm.com/images/logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:04:44Z"
-  },
-  {
     "id": "awb_ac79255cffec47ad3a16",
     "name": "1970's music collection",
     "country": "RU",
@@ -4831,46 +4783,6 @@
     "updatedAt": "2026-01-15T02:05:55Z"
   },
   {
-    "id": "awb_566accc8bd3b80684fe8",
-    "name": "dewoq Lo-Fi Radio",
-    "country": "RU",
-    "subdivision": "Tatarstan, Respublika",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://dewoq.ru/lofi-radio/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:56:34Z"
-  },
-  {
-    "id": "awb_0a34d1b7c20a39c3c654",
-    "name": "dewoq Radio",
-    "country": "RU",
-    "subdivision": "Tatarstan, Respublika",
-    "languages": [
-      "en",
-      "ru"
-    ],
-    "categories": [
-      "ambient",
-      "electronic"
-    ],
-    "tags": [
-      "chillout",
-      "deep house",
-      "drum and bass",
-      "house",
-      "techno"
-    ],
-    "homepage": "https://dewoq.ru/dewoq-radio/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:05:29Z"
-  },
-  {
     "id": "awb_26756238c69c3115bd7d",
     "name": "DFM",
     "country": "RU",
@@ -7663,6 +7575,27 @@
     "updatedAt": "2026-09-19T06:23:08Z"
   },
   {
+    "id": "awb_081ce18c9bab9d6fde96",
+    "name": "Gangsta Deep by DFM.ru",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "deep electronic",
+      "house"
+    ],
+    "homepage": "https://dfm.ru/online/gangsta-deep/stream",
+    "favicon": "https://dfm.ru/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T22:29:40Z"
+  },
+  {
     "id": "awb_30a8d23c92b72ef988d3",
     "name": "Garage FM",
     "country": "RU",
@@ -8405,7 +8338,7 @@
       "music",
       "sipout.ai"
     ],
-    "homepage": "https://get-radio.sipout.ai/?wave=lofi",
+    "homepage": "https://get-radio.sipout.ai/?wave=lofi&lang=ru",
     "favicon": "https://get-radio.sipout.ai/cover/wave/lofi.png",
     "type": null,
     "sourceCount": 2,
@@ -27012,8 +26945,8 @@
       "блюз",
       "рок"
     ],
-    "homepage": "https://sk-radio.com/sk-radio-internet-radiostanciya",
-    "favicon": "https://sk-radio.com/themes/iigroup/favicon.ico",
+    "homepage": "https://www.sk-radio.com/",
+    "favicon": "https://www.sk-radio.com/themes/iigroup/logo.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T16:13:29Z"
@@ -28350,7 +28283,7 @@
     "homepage": "https://t.me/waveanime",
     "favicon": "https://www.waveani.fun/favicon.ico",
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-12-11T23:55:43Z"
   },
   {
@@ -30026,32 +29959,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:00:02Z"
-  },
-  {
-    "id": "awb_2dce1450100ddf242b15",
-    "name": "Вести ФМ Киров 105.3 FM",
-    "country": "RU",
-    "subdivision": null,
-    "languages": [
-      "ru"
-    ],
-    "categories": [
-      "news",
-      "talk"
-    ],
-    "tags": [
-      "kirov",
-      "local news",
-      "news",
-      "politics",
-      "talk",
-      "vyatka"
-    ],
-    "homepage": "https://top-radio.ru/kirov/vesti-fm",
-    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250104_181905632.jpg?alt=media&token=2a3bcb43-2ddd-4eec-b172-d9d5c360780c",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:15:00Z"
   },
   {
     "id": "awb_9dc508641b98a3803ec1",
@@ -32659,27 +32566,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T06:36:23Z"
-  },
-  {
-    "id": "awb_4c4fb37e929dbe72097e",
-    "name": "Европа Плюс Хабаровск 105.6 FM",
-    "country": "RU",
-    "subdivision": null,
-    "languages": [
-      "ru"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "music",
-      "pop"
-    ],
-    "homepage": "https://top-radio.ru/xabarovsk/evropa-plyus",
-    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241009_225642241.jpg?alt=media&token=b29a70c4-be77-4331-b538-4bd869a39b3b",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:25:56Z"
   },
   {
     "id": "awb_08c972e8e5452f42e22f",
@@ -35844,27 +35730,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:02:44Z"
-  },
-  {
-    "id": "awb_0a6278722ae4743b274c",
-    "name": "Олегатор ФМ / OlegatorFM",
-    "country": "RU",
-    "subdivision": null,
-    "languages": [
-      "ru"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "dance",
-      "pop"
-    ],
-    "homepage": "https://xn--80affxiheqqw.xn--p1ai/",
-    "favicon": "https://xn--80affxiheqqw.xn--p1ai/assets/logo-cutout.webp?v=5",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-15T15:05:26Z"
   },
   {
     "id": "awb_b551241768dcf9fc37de",

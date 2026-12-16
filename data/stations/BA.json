@@ -562,28 +562,6 @@
     "updatedAt": "2026-01-15T00:17:33Z"
   },
   {
-    "id": "awb_679312c1d5b381920401",
-    "name": "Jajce",
-    "country": "BA",
-    "subdivision": null,
-    "languages": [
-      "bs",
-      "hr",
-      "sr"
-    ],
-    "categories": [],
-    "tags": [
-      "ba",
-      "bosnia-and-herzegovina",
-      "eastern-europe"
-    ],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=Jajce&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:38:22Z"
-  },
-  {
     "id": "awb_c07e32a98ce9db20694d",
     "name": "Kakanj, Radio Kakanj",
     "country": "BA",
@@ -2778,19 +2756,26 @@
     "id": "awb_3822fe9a1f4d871f5e61",
     "name": "RADIO VITEZ",
     "country": "BA",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Federacija Bosne i Hercegovine",
+    "languages": [
+      "bs",
+      "hr"
+    ],
     "categories": [
-      "classical"
+      "classical",
+      "pop",
+      "rock"
     ],
     "tags": [
-      "classical"
+      "classical",
+      "pop music",
+      "rock"
     ],
     "homepage": "https://www.radiovitez.ba/",
     "favicon": null,
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-23"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-15T23:14:12Z"
   },
   {
     "id": "awb_aeb92042855aaee7e025",
