@@ -146,6 +146,49 @@
     "updatedAt": "2026-12-13T11:09:42Z"
   },
   {
+    "id": "awb_db78593b4b7e0cb18cea",
+    "name": "107 Meridian FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "adult contemporary",
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://www.meridianfm.com/",
+    "favicon": "https://cdn-radiotime-logos.tunein.com/s98953g.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:37:52Z"
+  },
+  {
+    "id": "awb_5b9da62ad1b0fa115872",
+    "name": "107.1 Radio Ashford",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://radioashford.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/107-1-radio-ashford.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:37:54Z"
+  },
+  {
     "id": "awb_56fe0a1691bc94a531da",
     "name": "107.8 Black Diamond FM",
     "country": "GB",
@@ -1421,6 +1464,20 @@
     "updatedAt": "2026-12-13T17:26:52Z"
   },
   {
+    "id": "awb_6eecfd560b4476d36569",
+    "name": "2XS Radio",
+    "country": "GB",
+    "subdivision": "Derbyshire",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://2xsradio.com/",
+    "favicon": "https://2xsradio.com/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T17:53:20Z"
+  },
+  {
     "id": "awb_9d465ccd9b507ef018c6",
     "name": "3Bs Radio",
     "country": "GB",
@@ -1433,6 +1490,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-09-02T15:53:09Z"
+  },
+  {
+    "id": "awb_c9bd77b1ddb6bf51c26b",
+    "name": "3TFM",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "health",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://3tfm.org.uk/",
+    "favicon": "https://3tfm.org.uk/wp-content/uploads/2026/10/1000026496.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:09Z"
   },
   {
     "id": "awb_6b8458955de1df62f06f",
@@ -1730,17 +1811,24 @@
     "name": "95.6 BRFM",
     "country": "GB",
     "subdivision": "Kent",
-    "languages": [],
-    "categories": [],
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
     "tags": [
       "adult",
-      "contemporary"
+      "adult contemporary",
+      "community radio",
+      "contemporary",
+      "local"
     ],
     "homepage": "https://brfm.net/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:59:20Z"
+    "favicon": "https://www.brfm.net/wp-content/uploads/2025/01/cropped-en-GB_largeIconUri.png",
+    "type": "community",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T07:37:58Z"
   },
   {
     "id": "awb_438d7d6163c8ad8add25",
@@ -1943,6 +2031,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-05-21T13:12:41Z"
+  },
+  {
+    "id": "awb_f02739cbe72ab5826094",
+    "name": "Absolute Radio 70s",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "70s",
+      "classic rock",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/absolute-radio-70s",
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1700838307/brand_manager/stations/pjgrmcjrdjumldwqtomw.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:27:17Z"
   },
   {
     "id": "awb_b7d98e34a0051616b399",
@@ -2154,6 +2267,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-21T21:56:58Z"
+  },
+  {
+    "id": "awb_bbe108c68fe33a97df79",
+    "name": "AIR 107.2",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "dorset",
+      "local"
+    ],
+    "homepage": "https://www.radioair.uk/",
+    "favicon": "https://mmo.aiircdn.com/2675/69966f8316092.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:11:39Z"
   },
   {
     "id": "awb_6a2e018fde639f65d790",
@@ -2650,6 +2785,29 @@
     "updatedAt": "2026-01-15T05:05:52Z"
   },
   {
+    "id": "awb_ee51803ab329a268f6e7",
+    "name": "Andover Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "oldies"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "oldies"
+    ],
+    "homepage": "https://loveandover.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s306778/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:37:56Z"
+  },
+  {
     "id": "awb_f557fb3222571edf0a72",
     "name": "Andromeda Station",
     "country": "GB",
@@ -2780,6 +2938,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:09:14Z"
+  },
+  {
+    "id": "awb_c2bbc7e60de81ef4ba75",
+    "name": "Apple FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "somerset"
+    ],
+    "homepage": "https://www.applefm.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/apple-fm.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:11:41Z"
   },
   {
     "id": "awb_bd340511739f6e4b5908",
@@ -5499,6 +5679,51 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_2af736c87c0a4c4dbedd",
+    "name": "BCB Radio 106.6FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "multicultural"
+    ],
+    "homepage": "https://www.bcbradio.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s67836/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:29Z"
+  },
+  {
+    "id": "awb_cbd359d5a077fe4ab9d2",
+    "name": "BCfm",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "bristol",
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://www.bcfmradio.com/",
+    "favicon": "https://www.bcfmradio.com/wp-content/uploads/cropped-BCfm-favico.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:11:43Z"
+  },
+  {
     "id": "awb_8af9bc6cd5d764b0e197",
     "name": "Beat Geeks Radio",
     "country": "GB",
@@ -5732,6 +5957,29 @@
     "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
+    "id": "awb_85b9407dd1afbfbf8f4b",
+    "name": "Beverley FM 107.8",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://beverleyfm.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s234848/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:30Z"
+  },
+  {
     "id": "awb_7067f5dd286c6d97d9dc",
     "name": "Beware! The Radio",
     "country": "GB",
@@ -5848,6 +6096,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:04Z"
+  },
+  {
+    "id": "awb_9ab9ad4b52a2a0282b73",
+    "name": "BGfm",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "classic hits",
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://www.bgfm.wales/",
+    "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/d8/80/7fd8807b-a7af-4001-c36a-017a5d0b8d52/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/800x800bb.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:35Z"
   },
   {
     "id": "awb_2c7b8cfe594d0d35be2b",
@@ -6005,6 +6277,31 @@
     "updatedAt": "2026-01-30T06:21:24Z"
   },
   {
+    "id": "awb_a3f8236e9a57aa3b208e",
+    "name": "BigglesFM 104.8",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local radio",
+      "oldies",
+      "pop"
+    ],
+    "homepage": "http://www.bigglesfm.com/",
+    "favicon": "https://cdn-radiotime-logos.tunein.com/s106233g.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:38Z"
+  },
+  {
     "id": "awb_42dc050e1fea678df084",
     "name": "Bikers Hangout Radio",
     "country": "GB",
@@ -6104,6 +6401,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:12Z"
+  },
+  {
+    "id": "awb_bd4a396b79be4b3bf930",
+    "name": "Blast 106",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "pop",
+      "student radio",
+      "top 40"
+    ],
+    "homepage": "https://www.facebook.com/Blast106/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/blast-106.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:46Z"
   },
   {
     "id": "awb_287586aa8697baeff9ca",
@@ -6664,6 +6985,28 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_eae64e0300c8ed8434cc",
+    "name": "Bradley Stoke Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "bristol",
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://www.bradleystokeradio.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s142522/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:11:45Z"
+  },
+  {
     "id": "awb_f56962259923d5c26fd8",
     "name": "BranchFM",
     "country": "GB",
@@ -7172,6 +7515,29 @@
     "updatedAt": "2026-08-06T12:56:27Z"
   },
   {
+    "id": "awb_0478f5b56f4024ac2db0",
+    "name": "Bute Island Radio",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://www.buteislandradio.com/",
+    "favicon": "https://cdn-radiotime-logos.tunein.com/s116238g.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:11Z"
+  },
+  {
     "id": "awb_57b77ff03397b264aae8",
     "name": "Buzzislam",
     "country": "GB",
@@ -7322,6 +7688,77 @@
     "updatedAt": "2026-01-15T03:09:18Z"
   },
   {
+    "id": "awb_77c92bc2ced4681d8987",
+    "name": "CamGlen Radio",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://camglenradio.org/",
+    "favicon": "https://cdn-radiotime-logos.tunein.com/s116472g.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:12Z"
+  },
+  {
+    "id": "awb_6fd0a8af25a2e0e50cc8",
+    "name": "Canalside Radio 102.8FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "pop"
+    ],
+    "homepage": "https://www.canalsideradio.net/",
+    "favicon": "https://b2718823.assetcdn.net/2.0/2718823/wp-content/uploads/2022/05/cropped-canalside-radio-icon-1.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:34Z"
+  },
+  {
+    "id": "awb_713ceaeffc916889a2ad",
+    "name": "Cando FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "pop"
+    ],
+    "homepage": "https://candofm.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/cando-fm.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:36Z"
+  },
+  {
     "id": "awb_5c58eca72d0468c38812",
     "name": "Cannock Chase Radio FM",
     "country": "GB",
@@ -7388,19 +7825,23 @@
     "id": "awb_6b22e476ce61fe389888",
     "name": "Capital (Nottinghamshire)",
     "country": "GB",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
     "categories": [
       "pop"
     ],
     "tags": [
+      "nottinghamshire",
+      "pop",
       "top 40"
     ],
     "homepage": "https://www.capitalfm.com/",
     "favicon": "https://www.capitalfm.com/assets_v4r/capital/img/favicon-196x196.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T23:39:33Z"
   },
   {
     "id": "awb_320c76261d500789e676",
@@ -7426,6 +7867,51 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_787a767cb51df1837f4c",
+    "name": "Capital Brighton",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "brighton",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/brighton/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-brighton.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:15Z"
+  },
+  {
+    "id": "awb_b8e774bcad8edb31e4e4",
+    "name": "Capital Burnley & Pendle",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "burnley",
+      "pendle",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/burnley/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-burnley.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:16Z"
+  },
+  {
     "id": "awb_c25443c24b91efb7c225",
     "name": "Capital Chill",
     "country": "GB",
@@ -7445,6 +7931,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T02:10:00Z"
+  },
+  {
+    "id": "awb_f4b2c00a3905c5331d04",
+    "name": "Capital Coventry",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "coventry",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/coventry/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-coventry.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:18Z"
   },
   {
     "id": "awb_f1a1345a921d7a8adae5",
@@ -7484,6 +7992,50 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_15c20a121561feaa9aaf",
+    "name": "Capital Derbyshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "derbyshire",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/derbyshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-derbyshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:19Z"
+  },
+  {
+    "id": "awb_1ae997f01c074f64a3c2",
+    "name": "Capital Essex",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "essex",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/essex/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-essex.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:21Z"
   },
   {
     "id": "awb_b23e9c77c05a3e44ccfb",
@@ -7687,6 +8239,28 @@
     "updatedAt": "2026-01-15T03:00:48Z"
   },
   {
+    "id": "awb_f4ed5c9c523db9d903c3",
+    "name": "Capital Leicester",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "leicester",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/leicestershire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-leicester.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:22Z"
+  },
+  {
     "id": "awb_1ef5b5169ed6af8b2957",
     "name": "Capital Liverpool",
     "country": "GB",
@@ -7721,6 +8295,28 @@
     "updatedAt": "2026-12-13T18:10:30Z"
   },
   {
+    "id": "awb_0e35297984497e732653",
+    "name": "Capital North Oxfordshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "oxfordshire",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/northoxfordshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-north-oxfordshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:24Z"
+  },
+  {
     "id": "awb_f8ce995c382da2f8ffc1",
     "name": "Capital North Wales - North Wales Coast",
     "country": "GB",
@@ -7740,6 +8336,140 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-26T23:07:00Z"
+  },
+  {
+    "id": "awb_5bb80c02a2d35a9625a6",
+    "name": "Capital Preston & Blackburn",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "blackburn",
+      "pop",
+      "preston",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/preston/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-preston.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:25Z"
+  },
+  {
+    "id": "awb_35798a6d185b3c158a2f",
+    "name": "Capital South East Staffordshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "staffordshire",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/southeaststaffordshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-south-east-staffordshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:27Z"
+  },
+  {
+    "id": "awb_a0d4e48f2bbaee6ed5c4",
+    "name": "Capital South Wales",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "south wales",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/southwales/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-south-wales.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:28Z"
+  },
+  {
+    "id": "awb_a8ef220ffae199374b64",
+    "name": "Capital Stratford",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "stratford-upon-avon",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/stratford/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-stratford.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:30Z"
+  },
+  {
+    "id": "awb_30bd52b623ca3b377b49",
+    "name": "Capital Teesside",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "teesside",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/teesside/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-teesside.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:31Z"
+  },
+  {
+    "id": "awb_6efab4f0d122f019abf1",
+    "name": "Capital Tyne and Wear",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "newcastle",
+      "pop",
+      "top 40",
+      "tyne and wear"
+    ],
+    "homepage": "https://www.capitalfm.com/tynewear/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/capital-tyne-and-wear.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:39:34Z"
   },
   {
     "id": "awb_874e1cb4706cdedac0c7",
@@ -7787,17 +8517,25 @@
     "id": "awb_d6c387407e133fa20676",
     "name": "Capital Xtra Reloaded",
     "country": "GB",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
     "tags": [
-      "non-stop old skool & anthems"
+      "dance",
+      "hip-hop",
+      "non-stop old skool & anthems",
+      "old skool",
+      "r&b"
     ],
     "homepage": "https://www.capitalxtra.com/reloaded/",
-    "favicon": null,
+    "favicon": "https://www.globalplayer.com/assets/track-placeholders/capitalxtrareloaded.jpg",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-02-28T22:05:19Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-16T23:52:02Z"
   },
   {
     "id": "awb_150a7b725b648a0d9908",
@@ -7818,6 +8556,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:58:48Z"
+  },
+  {
+    "id": "awb_5e0c1ecd72d568d0c77f",
+    "name": "Capital XTRA UK",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "dance",
+      "grime",
+      "hip-hop",
+      "r&b"
+    ],
+    "homepage": "https://www.capitalxtra.com/",
+    "favicon": "https://www.globalplayer.com/assets/track-placeholders/capitalxtra.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:51:59Z"
   },
   {
     "id": "awb_feeb10fe56a652a75cf7",
@@ -7902,6 +8663,29 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_3a76b66d232db1ca0cbd",
+    "name": "Caroline Coastal FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "community radio",
+      "local radio"
+    ],
+    "homepage": "https://www.carolinecoastal.co.uk/",
+    "favicon": "https://static.wixstatic.com/media/b89c3a_b3d97306ed854d378e83ecc216549541~mv2.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:42Z"
+  },
+  {
     "id": "awb_0eac5efa988a8627b193",
     "name": "Caroline Community Radio",
     "country": "GB",
@@ -7952,6 +8736,28 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
+    "id": "awb_4b34eb768f032abf99cf",
+    "name": "Castledown FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "wiltshire"
+    ],
+    "homepage": "https://castledownfm.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/castledown-fm.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:11:47Z"
+  },
+  {
     "id": "awb_a3684b4a7db4d5891702",
     "name": "Catamaran Radio",
     "country": "GB",
@@ -7978,6 +8784,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:04Z"
+  },
+  {
+    "id": "awb_01a4307b94e92feef942",
+    "name": "CCR 104.4 FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.chelmsfordcommunityradio.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/ccr-104-4-fm.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:41Z"
   },
   {
     "id": "awb_1734b99a0ee146bfd3ee",
@@ -8337,6 +9166,29 @@
     "updatedAt": "2026-12-13T18:53:39Z"
   },
   {
+    "id": "awb_df0dc580247cd78df555",
+    "name": "Cheshire's Silk 106.9",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "hot adult contemporary",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.silk1069.com/",
+    "favicon": "https://mm.aiircdn.com/438/5a824be03d0a1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T05:08:46Z"
+  },
+  {
     "id": "awb_c2db4e86b10c781291c8",
     "name": "CheshireONE",
     "country": "GB",
@@ -8359,6 +9211,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T01:51:59Z"
+  },
+  {
+    "id": "awb_cf32e1622efebeca3c76",
+    "name": "Chester's Dee Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.dee1063.com/",
+    "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/87/bb/9887bbaf-f498-7bc0-ab69-9210773437e5/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T05:08:44Z"
   },
   {
     "id": "awb_63327f6d19d88083eb50",
@@ -8732,6 +9606,29 @@
     "updatedAt": "2026-12-03T14:58:34Z"
   },
   {
+    "id": "awb_da93c8716675ccdd237f",
+    "name": "Classic FM Christmas",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "christmas",
+      "classical"
+    ],
+    "tags": [
+      "christmas",
+      "classical",
+      "seasonal"
+    ],
+    "homepage": "https://www.classicfm.com/discover-music/occasions/christmas/",
+    "favicon": "https://www.globalplayer.com/assets/track-placeholders/classicfmchristmas.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T23:19:53Z"
+  },
+  {
     "id": "awb_42ad5669d8b714777ead",
     "name": "Classic FM Essential Classical",
     "country": "GB",
@@ -9090,6 +9987,30 @@
     "updatedAt": "2026-12-11T21:08:29Z"
   },
   {
+    "id": "awb_8f67fac998e5ee667612",
+    "name": "Coast & County Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "adult hits",
+      "community radio",
+      "local news"
+    ],
+    "homepage": "https://coastandcountyradio.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s278762/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:38Z"
+  },
+  {
     "id": "awb_96d53140ae6027ed1776",
     "name": "Coast and County Radio",
     "country": "GB",
@@ -9173,6 +10094,29 @@
     "updatedAt": "2026-12-11T19:56:41Z"
   },
   {
+    "id": "awb_5a72eebf0cd4fe6d3ba7",
+    "name": "Colne Radio 106.6 FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://colneradio.net/",
+    "favicon": "https://colneradio.net/wp-content/uploads/2019/05/cropped-fav.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:44Z"
+  },
+  {
     "id": "awb_48a3312201c7f50aff6a",
     "name": "Colourful Radio",
     "country": "GB",
@@ -9216,6 +10160,29 @@
     "updatedAt": "2026-12-12T03:37:55Z"
   },
   {
+    "id": "awb_a7e79a9104a8596d4d1c",
+    "name": "Cool Old Skool",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "00s",
+      "90s",
+      "dance",
+      "old skool"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/cool-old-skool",
+    "favicon": "https://www.celsoazevedo.com/files/2026/cool-old-skool.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T05:09:04Z"
+  },
+  {
     "id": "awb_24d47cc88b4b485d4ad0",
     "name": "Copper Box Radio",
     "country": "GB",
@@ -9237,6 +10204,52 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-23T19:26:43Z"
+  },
+  {
+    "id": "awb_03c400a453fdba68e016",
+    "name": "Corby Radio 96.3",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "community radio",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://corbyradio963.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s104463/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:14Z"
+  },
+  {
+    "id": "awb_4b5a50605cc3d684edd4",
+    "name": "Cornwall's Rewind Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.rewindradio.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/cornwalls-rewind-radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T05:08:50Z"
   },
   {
     "id": "awb_bea96d89b4f5d6147b99",
@@ -9467,6 +10480,55 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_2ca244ff33974f90eee5",
+    "name": "Crescent Radio 97FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en",
+      "pa",
+      "ur"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "asian",
+      "community radio",
+      "punjabi",
+      "urdu"
+    ],
+    "homepage": "https://www.crescentradio.net/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/crescent-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:39Z"
+  },
+  {
+    "id": "awb_34af7782a8c406667bbf",
+    "name": "CRFM 102.7",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "pop"
+    ],
+    "homepage": "https://yourcrfm.co.uk/",
+    "favicon": "https://yourcrfm.co.uk/images/crfm-logo-flat-2026.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:32Z"
+  },
+  {
     "id": "awb_77aea2de32009e4594e8",
     "name": "Crime Incorporated - Pumpkin FM",
     "country": "GB",
@@ -9606,6 +10668,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-15T18:04:03Z"
+  },
+  {
+    "id": "awb_ef37950c07510fbf4adc",
+    "name": "Croydon FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "reggae"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "reggae",
+      "urban"
+    ],
+    "homepage": "https://www.croydonfm.com/",
+    "favicon": "https://lirp.cdn-website.com/b8987927/dms3rep/multi/opt/Croydon_97.8_99.4FM_2024_logo_v2-08-1920w.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:00Z"
   },
   {
     "id": "awb_7bb514a15b5ac18afe9b",
@@ -9971,7 +11057,7 @@
       "music",
       "the best dance music mix"
     ],
-    "homepage": "https://danceuk.danceradiouk.com/",
+    "homepage": "https://danceuk.danceradiouk.com/both-channels/",
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240224_044329769.jpg?alt=media&token=87304d76-106f-47e3-beb5-ea733ecba274",
     "type": null,
     "sourceCount": 2,
@@ -10171,6 +11257,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:06Z"
+  },
+  {
+    "id": "awb_c373ea0d345fcf072479",
+    "name": "DCR FM 104.9",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://dcrfm.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/dcr-fm.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:02Z"
   },
   {
     "id": "awb_0e1dec5e0a3f15990f0f",
@@ -10387,6 +11494,51 @@
     "updatedAt": "2026-07-07T06:15:54Z"
   },
   {
+    "id": "awb_129f138a31ec7c8a094c",
+    "name": "Deveron FM",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://deveron.fm/",
+    "favicon": "https://deveron.fm/wp-content/uploads/2020/09/Deveron-FM-600x600-1.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:14Z"
+  },
+  {
+    "id": "awb_189d2008e73ee6d313e2",
+    "name": "DevonAir Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "devon",
+      "local"
+    ],
+    "homepage": "https://www.devonairradio.com/",
+    "favicon": "https://mmo.aiircdn.com/113/68a1b22377350.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:11:50Z"
+  },
+  {
     "id": "awb_9cdefed4d668abee8aae",
     "name": "Devoncast Radio",
     "country": "GB",
@@ -10448,6 +11600,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T23:17:02Z"
+  },
+  {
+    "id": "awb_ec17c513629913441c82",
+    "name": "Dial FM",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "creative commons",
+      "free music",
+      "instrumental",
+      "various"
+    ],
+    "homepage": "https://radio.umar.app/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T17:29:13Z"
   },
   {
     "id": "awb_e81a3dfa27fdb83a1a61",
@@ -10657,6 +11828,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
+    "id": "awb_733abcdc32ced5131928",
+    "name": "Diverse FM 102.8",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en",
+      "pa",
+      "ur"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "asian",
+      "bollywood",
+      "community radio",
+      "multicultural"
+    ],
+    "homepage": "https://diversefm.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s67855/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:46Z"
   },
   {
     "id": "awb_73ef9fc978ad4e6fb070",
@@ -10934,6 +12130,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T11:04:51Z"
+  },
+  {
+    "id": "awb_bfbe645a5a0f0d8fed26",
+    "name": "Dragon Radio North",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "pop"
+    ],
+    "homepage": "https://www.nationplayer.com/dragon-radio/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/dragon-radio-north.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:19Z"
   },
   {
     "id": "awb_905699202b271b9d4f6b",
@@ -11215,6 +12432,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
+    "id": "awb_d0f322be200d0b83b320",
+    "name": "Dunoon Community Radio",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://dunooncommunityradio.org/",
+    "favicon": "https://dunooncommunityradio.org/wp-content/uploads/2018/01/cropped-icon1-2.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:16Z"
   },
   {
     "id": "awb_a306e924bcd91f434c66",
@@ -12150,6 +13390,29 @@
     "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
+    "id": "awb_8c2ddcda2d3722069750",
+    "name": "Felixstowe Radio 107.5",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://felixstoweradio.org.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/felixstowe-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:48Z"
+  },
+  {
     "id": "awb_62064afa5432dbbdc3da",
     "name": "Fenland Youth Radio",
     "country": "GB",
@@ -12168,6 +13431,32 @@
     "type": "community",
     "sourceCount": 1,
     "updatedAt": "2026-01-15T01:34:09Z"
+  },
+  {
+    "id": "awb_77d5e833e44dffb9cd01",
+    "name": "Fever 107.3 FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en",
+      "hi",
+      "pa",
+      "ur"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "asian",
+      "bhangra",
+      "bollywood",
+      "community radio"
+    ],
+    "homepage": "https://www.radioasianfever.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s116397/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:39:17Z"
   },
   {
     "id": "awb_e7a96bc52f2daef07084",
@@ -12346,6 +13635,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-18T13:45:32Z"
+  },
+  {
+    "id": "awb_4e56c6de61119d14e32c",
+    "name": "FM105 Down Community Radio",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "variety"
+    ],
+    "homepage": "https://www.fm105dcr.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/fm105-down-community-radio.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:48Z"
   },
   {
     "id": "awb_aac4ab672256d2acc069",
@@ -12855,7 +14166,7 @@
     "id": "awb_68097402bf7837197a08",
     "name": "Frome FM",
     "country": "GB",
-    "subdivision": "Somerset",
+    "subdivision": "England",
     "languages": [
       "en"
     ],
@@ -12864,13 +14175,14 @@
     ],
     "tags": [
       "community radio",
-      "local"
+      "local",
+      "somerset"
     ],
-    "homepage": "https://frome.fm/",
-    "favicon": null,
+    "homepage": "https://www.frome.fm/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/frome-fm.png",
     "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:13:26Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T07:11:52Z"
   },
   {
     "id": "awb_582bf533cd2d645e3268",
@@ -12924,6 +14236,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T07:03:15Z"
+  },
+  {
+    "id": "awb_9b6055d9dcd272a05fda",
+    "name": "Fun Kids Soundtracks",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "kids"
+    ],
+    "tags": [
+      "children",
+      "kids",
+      "soundtracks"
+    ],
+    "homepage": "https://www.funkidslive.com/stations/soundtracks/",
+    "favicon": "https://cdn-profiles.tunein.com/s309604/images/logog.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T05:09:06Z"
   },
   {
     "id": "awb_3267a0fe213434e19f58",
@@ -13012,6 +14346,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T03:10:25Z"
+  },
+  {
+    "id": "awb_f10bc890cf2dfa48bf32",
+    "name": "Fuse FM Ballymoney",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "ulster scots",
+      "variety"
+    ],
+    "homepage": "https://fuse.fm/",
+    "favicon": "https://cdn-profiles.tunein.com/s252075/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:49Z"
   },
   {
     "id": "awb_002ea2798ad25cde7f4e",
@@ -13194,6 +14550,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
+  },
+  {
+    "id": "awb_b53e646da4990a328ac7",
+    "name": "Gateway 97.8",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.gateway978.com/",
+    "favicon": "https://www.gateway978.com/wordpress/wp-content/uploads/2018/03/Gateway-App-Logo.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:49Z"
   },
   {
     "id": "awb_343d8db8d802eebab389",
@@ -13507,6 +14886,28 @@
     "updatedAt": "2026-12-11T20:37:32Z"
   },
   {
+    "id": "awb_2107e11b33bf88025aa2",
+    "name": "Get Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.getradio.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s323600/images/logog.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T05:08:48Z"
+  },
+  {
     "id": "awb_e10afeac5bd582a5e43d",
     "name": "Get Ready to Rock",
     "country": "GB",
@@ -13637,7 +15038,7 @@
       "pop"
     ],
     "homepage": "https://www.glitterbeam.co.uk/",
-    "favicon": "https://usercontent.one/wp/www.glitterbeam.co.uk/wp-content/uploads/2023/09/GBRECSMALL4.png",
+    "favicon": "https://www.glitterbeam.co.uk/wp-content/uploads/2023/09/G-flat-color-scaled.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T17:18:51Z"
@@ -13718,6 +15119,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T01:53:58Z"
+  },
+  {
+    "id": "awb_1e8fc61d6f0779410b4a",
+    "name": "Glow Radio 106.5",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://www.glowradio.co.uk/",
+    "favicon": "https://mmo.aiircdn.com/1649/66f9686f47c37.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:04Z"
   },
   {
     "id": "awb_adf0591a82fe5b3a5806",
@@ -14364,6 +15788,28 @@
     "updatedAt": "2026-08-25T20:49:37Z"
   },
   {
+    "id": "awb_a9f015e59e8ddf586642",
+    "name": "GWS Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "somerset"
+    ],
+    "homepage": "https://gwsradio.org.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/gws-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:11:54Z"
+  },
+  {
     "id": "awb_bf22e03d1d7055c32cc4",
     "name": "Hailsham FM",
     "country": "GB",
@@ -14949,21 +16395,24 @@
     "id": "awb_0f0cb2e5fda62c11a0b9",
     "name": "Heart 10s",
     "country": "GB",
-    "subdivision": null,
+    "subdivision": "England",
     "languages": [
       "en"
     ],
-    "categories": [],
+    "categories": [
+      "pop"
+    ],
     "tags": [
       "10s",
       "2010s",
-      "adult contemporary"
+      "adult contemporary",
+      "pop"
     ],
     "homepage": "https://www.heart.co.uk/10s/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-10s.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:52:50Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:24:40Z"
   },
   {
     "id": "awb_487c6152e42104c95b12",
@@ -15056,6 +16505,28 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_742c028e6d701f3fbe4f",
+    "name": "Heart Bath",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "bath",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/bath/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-bath.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:24:41Z"
+  },
+  {
     "id": "awb_bd536d028e098670b0f2",
     "name": "Heart Bath 103.0",
     "country": "GB",
@@ -15072,6 +16543,74 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:42:52Z"
+  },
+  {
+    "id": "awb_9e0e9d2b8c6861ce6a11",
+    "name": "Heart Bedford",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "bedford",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/bedford/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-bedford.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:24:42Z"
+  },
+  {
+    "id": "awb_8295969cc5a3d892f6dc",
+    "name": "Heart Beds/Bucks/Herts",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "bedfordshire",
+      "buckinghamshire",
+      "hertfordshire",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/dunstable/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-beds-bucks-herts.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:24:44Z"
+  },
+  {
+    "id": "awb_4a276f605b48e1a3c00d",
+    "name": "Heart Berkshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "berkshire",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/berkshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-berkshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:24:46Z"
   },
   {
     "id": "awb_04149fbced6e0f5e3497",
@@ -15095,19 +16634,24 @@
     "id": "awb_aae0dd6fcf4c09623e4e",
     "name": "Heart Bristol",
     "country": "GB",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
     "categories": [
       "pop"
     ],
     "tags": [
+      "adult contemporary",
+      "bristol",
+      "pop",
       "pop music"
     ],
     "homepage": "https://www.heart.co.uk/bristol/",
     "favicon": "https://www.heart.co.uk/assets_v4r/dist/combined/img/logos/bristol.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:24:47Z"
   },
   {
     "id": "awb_f3e5acb9f9464c9270d6",
@@ -15128,6 +16672,28 @@
     "updatedAt": "2026-01-15T07:15:00Z"
   },
   {
+    "id": "awb_dd6fc8e9b71a26eb2170",
+    "name": "Heart Cambridge",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "cambridge",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/cambridge/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-cambridge.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:24:49Z"
+  },
+  {
     "id": "awb_b9140e7a7970915fe43f",
     "name": "Heart Cambridge 103.0",
     "country": "GB",
@@ -15146,6 +16712,50 @@
     "updatedAt": "2026-12-13T14:50:00Z"
   },
   {
+    "id": "awb_693c1a28125aaaff2b3e",
+    "name": "Heart Colchester",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "colchester",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/colchester/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-colchester.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:24:50Z"
+  },
+  {
+    "id": "awb_8e8ef95b2734dd6667fa",
+    "name": "Heart Cornwall",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "cornwall",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/cornwall/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-cornwall.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:24:52Z"
+  },
+  {
     "id": "awb_76b02349ff044222cd72",
     "name": "Heart Cornwall 105.1 &107.0",
     "country": "GB",
@@ -15162,6 +16772,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T07:54:52Z"
+  },
+  {
+    "id": "awb_ec082a976ea74d144a43",
+    "name": "Heart Crawley",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "crawley",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/crawley/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-crawley.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:24:54Z"
   },
   {
     "id": "awb_4e92dd89d5b4858c5e6d",
@@ -15193,6 +16825,28 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_e7698eaf69f430b09361",
+    "name": "Heart Derbyshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "derbyshire",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/derbyshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-derbyshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:24:55Z"
+  },
+  {
     "id": "awb_96330427841c451c9b01",
     "name": "Heart Devon - Exeter",
     "country": "GB",
@@ -15207,6 +16861,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-07-24T16:34:21Z"
+  },
+  {
+    "id": "awb_f5fe2628ecae7e25d713",
+    "name": "Heart Dorset",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "dorset",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/dorset/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-dorset.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:24:57Z"
   },
   {
     "id": "awb_1cf41f6dfe5ddcded0d6",
@@ -15226,6 +16902,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T06:33:03Z"
+  },
+  {
+    "id": "awb_233e9ead906bfcddfde2",
+    "name": "Heart East Scotland",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "edinburgh",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/edinburgh/",
+    "favicon": "https://www.globalplayer.com/assets/track-placeholders/heartscotland.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:24:58Z"
   },
   {
     "id": "awb_8d067e09c9282979272c",
@@ -15279,7 +16977,7 @@
     "id": "awb_7a5841c3e4955db4ffec",
     "name": "Heart Gloucestershire",
     "country": "GB",
-    "subdivision": null,
+    "subdivision": "England",
     "languages": [
       "en"
     ],
@@ -15287,13 +16985,126 @@
       "pop"
     ],
     "tags": [
+      "adult contemporary",
+      "gloucestershire",
       "pop"
     ],
     "homepage": "https://www.heart.co.uk/gloucestershire/",
     "favicon": "https://i.imgur.com/edFiUtK.jpg",
     "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:25:00Z"
+  },
+  {
+    "id": "awb_439dc676e5681d871650",
+    "name": "Heart Hampshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "hampshire",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/southcoast/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-hampshire.png",
+    "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:29:57Z"
+    "updatedAt": "2026-12-17T00:25:02Z"
+  },
+  {
+    "id": "awb_07755ffb02a5ac8ab642",
+    "name": "Heart Harlow",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "harlow",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/harlow/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-harlow.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:04Z"
+  },
+  {
+    "id": "awb_cb18d962b6e3951da8ae",
+    "name": "Heart Hertfordshire North",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "hertfordshire",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/hertfordshirenorth/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-hertfordshire-north.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:05Z"
+  },
+  {
+    "id": "awb_bab8f55f147caccdcfef",
+    "name": "Heart Hertfordshire South",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "hertfordshire",
+      "pop",
+      "watford"
+    ],
+    "homepage": "https://www.heart.co.uk/hertfordshiresouth/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-hertfordshire-south.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:07Z"
+  },
+  {
+    "id": "awb_b5bd25e723e47c248580",
+    "name": "Heart Kent",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "kent",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/kent/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-kent.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:08Z"
   },
   {
     "id": "awb_bf70abde4006f74caeb4",
@@ -15312,6 +17123,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:56:23Z"
+  },
+  {
+    "id": "awb_4ae4d809642f145a6b06",
+    "name": "Heart Leicestershire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "leicestershire",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/leicestershire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-leicestershire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:10Z"
   },
   {
     "id": "awb_0d4a79474202af7a32ee",
@@ -15353,7 +17186,7 @@
     "id": "awb_484f750e5e09edca4e54",
     "name": "Heart Love",
     "country": "GB",
-    "subdivision": null,
+    "subdivision": "England",
     "languages": [
       "en"
     ],
@@ -15364,29 +17197,74 @@
       "middle of the road"
     ],
     "homepage": "https://www.heart.co.uk/love/",
-    "favicon": null,
+    "favicon": "https://www.globalplayer.com/assets/track-placeholders/heartlove.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:25:11Z"
+  },
+  {
+    "id": "awb_dd60babc7a4a92009d1b",
+    "name": "Heart Milton Keynes",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "milton keynes",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/miltonkeynes/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-milton-keynes.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:41:54Z"
+    "updatedAt": "2026-12-17T00:25:13Z"
   },
   {
     "id": "awb_0c272761c865cbfcfcfa",
     "name": "Heart Musicals",
     "country": "GB",
-    "subdivision": null,
+    "subdivision": "England",
     "languages": [
       "en"
     ],
     "categories": [],
     "tags": [
       "movies",
-      "musicals"
+      "musicals",
+      "show tunes"
     ],
     "homepage": "https://www.heart.co.uk/musicals/",
-    "favicon": null,
+    "favicon": "https://www.globalplayer.com/assets/track-placeholders/heartmusicals.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:25:14Z"
+  },
+  {
+    "id": "awb_62d5b584c6b60bcdbf5f",
+    "name": "Heart Norfolk",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "norfolk",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/norfolk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-norfolk.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:15:07Z"
+    "updatedAt": "2026-12-17T00:25:16Z"
   },
   {
     "id": "awb_b4d85f20583ba0f8a400",
@@ -15408,6 +17286,28 @@
     "updatedAt": "2026-12-11T20:18:03Z"
   },
   {
+    "id": "awb_362c702920ee673b22e1",
+    "name": "Heart North Devon",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "north devon",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/barnstaple/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-north-devon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:18Z"
+  },
+  {
     "id": "awb_76bb50bc45aa54bbe25f",
     "name": "Heart North Wales",
     "country": "GB",
@@ -15416,18 +17316,44 @@
       "en"
     ],
     "categories": [
-      "news"
+      "news",
+      "pop"
     ],
     "tags": [
+      "adult contemporary",
       "local news",
       "music",
+      "north wales",
+      "pop",
       "traffic"
     ],
     "homepage": "http://www.heart.co.uk/northwales/",
     "favicon": "http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
     "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:25:19Z"
+  },
+  {
+    "id": "awb_f79b020f184400a5259e",
+    "name": "Heart North West",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "north west",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/northwest/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-north-west.png",
+    "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:35:09Z"
+    "updatedAt": "2026-12-17T00:25:21Z"
   },
   {
     "id": "awb_b61af48cb511a68b1b45",
@@ -15448,6 +17374,28 @@
     "updatedAt": "2026-12-13T17:10:58Z"
   },
   {
+    "id": "awb_8f6d27cdb078c5fe85f7",
+    "name": "Heart Northamptonshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "northamptonshire",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/northants/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-northamptonshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:23Z"
+  },
+  {
     "id": "awb_16c550fdba8ec8c3990d",
     "name": "Heart Northants 96.6",
     "country": "GB",
@@ -15465,6 +17413,50 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T22:01:26Z"
+  },
+  {
+    "id": "awb_bd66a2a7a7633495a0bc",
+    "name": "Heart Nottinghamshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "nottinghamshire",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/nottinghamshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-nottinghamshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:24Z"
+  },
+  {
+    "id": "awb_4f81f27ae8a6dbad8d8f",
+    "name": "Heart Oxfordshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "oxfordshire",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/oxfordshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-oxfordshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:26Z"
   },
   {
     "id": "awb_ec8a5827e91d6ff571cc",
@@ -15498,15 +17490,39 @@
       "rock"
     ],
     "tags": [
+      "adult contemporary",
       "charts",
+      "peterborough",
       "pop",
       "rock"
     ],
     "homepage": "https://www.heart.co.uk/peterborough/",
     "favicon": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
     "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:25:28Z"
+  },
+  {
+    "id": "awb_5f3fb4d87b09d28ce4f3",
+    "name": "Heart Plymouth",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "plymouth",
+      "pop"
+    ],
+    "homepage": "https://www.heart.co.uk/plymouth/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-plymouth.png",
+    "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:32:47Z"
+    "updatedAt": "2026-12-17T00:25:29Z"
   },
   {
     "id": "awb_1a165e7d855f3e595ca0",
@@ -15526,6 +17542,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:31:56Z"
+  },
+  {
+    "id": "awb_4762e0715571fe776728",
+    "name": "Heart Somerset",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "pop",
+      "somerset"
+    ],
+    "homepage": "https://www.heart.co.uk/somerset/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-somerset.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:31Z"
   },
   {
     "id": "awb_101da5c3cd32eaf4925f",
@@ -15549,20 +17587,24 @@
     "id": "awb_eefdce504787ab448db5",
     "name": "Heart South Hams",
     "country": "GB",
-    "subdivision": null,
+    "subdivision": "England",
     "languages": [
       "en"
     ],
-    "categories": [],
+    "categories": [
+      "pop"
+    ],
     "tags": [
       "adult contemporary",
-      "commercial"
+      "commercial",
+      "pop",
+      "south hams"
     ],
     "homepage": "http://www.heart.co.uk/southhams/",
     "favicon": "http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:11:51Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:25:33Z"
   },
   {
     "id": "awb_2745ff91415afbe0a2cb",
@@ -15629,6 +17671,28 @@
     "updatedAt": "2026-12-13T17:12:13Z"
   },
   {
+    "id": "awb_5d9d2ca2f6b8ce21028c",
+    "name": "Heart Sussex",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "pop",
+      "sussex"
+    ],
+    "homepage": "https://www.heart.co.uk/sussex/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-sussex.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:35Z"
+  },
+  {
     "id": "awb_6a84eb6e7f16b5bc129b",
     "name": "Heart Sussex 102.4 &103.5",
     "country": "GB",
@@ -15648,6 +17712,50 @@
     "updatedAt": "2026-12-12T00:36:48Z"
   },
   {
+    "id": "awb_847939a62dcbdd4e7a4f",
+    "name": "Heart Teesside",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "pop",
+      "teesside"
+    ],
+    "homepage": "https://www.heart.co.uk/teesside/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-teesside.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:37Z"
+  },
+  {
+    "id": "awb_288b942e0a81a7345738",
+    "name": "Heart Torbay",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "pop",
+      "torbay"
+    ],
+    "homepage": "https://www.heart.co.uk/torbay/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-torbay.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:38Z"
+  },
+  {
     "id": "awb_17f8cd1ac7c5a2fd05b6",
     "name": "Heart Torbay 96.4",
     "country": "GB",
@@ -15665,6 +17773,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:27:18Z"
+  },
+  {
+    "id": "awb_119194de1c5b22abb212",
+    "name": "Heart Tyne & Wear",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "newcastle",
+      "pop",
+      "tyne and wear"
+    ],
+    "homepage": "https://www.heart.co.uk/tynewear/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-tyne-and-wear.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:25:40Z"
   },
   {
     "id": "awb_7186615eded587fc6610",
@@ -15696,20 +17827,24 @@
     "name": "Heart West Midlands",
     "country": "GB",
     "subdivision": "England",
-    "languages": [],
+    "languages": [
+      "en"
+    ],
     "categories": [
       "pop",
       "rock"
     ],
     "tags": [
+      "adult contemporary",
       "pop",
-      "rock"
+      "rock",
+      "west midlands"
     ],
     "homepage": "https://www.heart.co.uk/westmids/",
     "favicon": "http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:10:28Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:25:41Z"
   },
   {
     "id": "awb_37362097b09a625cde10",
@@ -15723,15 +17858,17 @@
       "pop"
     ],
     "tags": [
+      "adult contemporary",
       "commercial",
       "pop",
-      "top 40"
+      "top 40",
+      "west wales"
     ],
     "homepage": "http://heart.co.uk/",
     "favicon": "http://heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:01:13Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:25:43Z"
   },
   {
     "id": "awb_88f24aa2a838d958ed9c",
@@ -15781,7 +17918,7 @@
     "id": "awb_45b759b7bb0814c91f22",
     "name": "Heart Yorkshire",
     "country": "GB",
-    "subdivision": null,
+    "subdivision": "England",
     "languages": [
       "en"
     ],
@@ -15789,13 +17926,15 @@
       "pop"
     ],
     "tags": [
-      "pop"
+      "adult contemporary",
+      "pop",
+      "yorkshire"
     ],
     "homepage": "https://www.heart.co.uk/yorkshire/radio/player/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-yorkshire.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:55:29Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T00:25:45Z"
   },
   {
     "id": "awb_059f771638e96f7d7341",
@@ -15950,10 +18089,10 @@
       "pop"
     ],
     "homepage": "https://harboroughfm.co.uk/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/hfm-102-3.jpg",
     "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:07:55Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T07:04:20Z"
   },
   {
     "id": "awb_ea8436f68d5add030ef2",
@@ -16042,6 +18181,51 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
+  },
+  {
+    "id": "awb_24758f9fa9f258f0e368",
+    "name": "Hits Radio 00s",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "00s",
+      "pop",
+      "r&b"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio-00s",
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1743072699/brand_manager/stations/tuxncoynsapk2niqtcfk.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:27:38Z"
+  },
+  {
+    "id": "awb_0539b8e52f594014d2cd",
+    "name": "Hits Radio 90s",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "90s",
+      "dance",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio-90s",
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1743072376/brand_manager/stations/jgcgxfbm9lcjbiryc5rg.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:27:27Z"
   },
   {
     "id": "awb_97b38919a438a1435a26",
@@ -16735,6 +18919,55 @@
     "updatedAt": "2026-12-13T13:36:36Z"
   },
   {
+    "id": "awb_20b8f4f7550a3b777850",
+    "name": "Hull's 107FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "pop"
+    ],
+    "homepage": "https://107fm.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hulls-107fm.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:41Z"
+  },
+  {
+    "id": "awb_055d8b7c812eefdac910",
+    "name": "Humber Wave Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "oldies"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "oldies",
+      "variety"
+    ],
+    "homepage": "https://humberwave.com/",
+    "favicon": "https://humberwave.com/wp-content/uploads/2024/04/cropped-HWR_Logo_SQ.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:43Z"
+  },
+  {
     "id": "awb_2df493bff5f21358cb81",
     "name": "Huntingdon Community Radio - HCR FM",
     "country": "GB",
@@ -17121,6 +19354,29 @@
     "updatedAt": "2026-12-13T18:47:41Z"
   },
   {
+    "id": "awb_6e3ca7ac488112db8731",
+    "name": "Insanity Radio 103.2FM (MP3 128)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "college",
+      "community"
+    ],
+    "tags": [
+      "college radio",
+      "community radio",
+      "student radio"
+    ],
+    "homepage": "https://insanityradio.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/insanity-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:05Z"
+  },
+  {
     "id": "awb_1e31a5a1c570be27aaee",
     "name": "Inside The Gates Radio",
     "country": "GB",
@@ -17133,6 +19389,53 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:09Z"
+  },
+  {
+    "id": "awb_d2bdaf148d37c6affff0",
+    "name": "Inspiration FM 107.8",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "reggae"
+    ],
+    "tags": [
+      "community radio",
+      "multicultural",
+      "reggae",
+      "soul"
+    ],
+    "homepage": "https://inspirationfm.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s138070/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:24Z"
+  },
+  {
+    "id": "awb_11e3137eea564b9c0140",
+    "name": "Inspire FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "religious"
+    ],
+    "tags": [
+      "community radio",
+      "islamic",
+      "multicultural"
+    ],
+    "homepage": "https://inspirefm.org/",
+    "favicon": "https://cdn-profiles.tunein.com/s138069/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:51Z"
   },
   {
     "id": "awb_e239b5477c888e26b75f",
@@ -17267,6 +19570,53 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
+    "id": "awb_3f1073128ab8b4adf5db",
+    "name": "Ipswich Community Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.ipswichcommunityradio.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/ipswich-community-radio.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:53Z"
+  },
+  {
+    "id": "awb_98f5df8eb4fd6fbc52c6",
+    "name": "Irvine Beat FM",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "pop"
+    ],
+    "homepage": "https://irvinebeatfm.com/",
+    "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/d7/c8/b1d7c821-3288-9af4-97d0-90c618c3ff36/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/800x800bb.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:17Z"
+  },
+  {
     "id": "awb_8b84530aa916439464b0",
     "name": "Island Time - Infinite Mixtapes | NTS",
     "country": "GB",
@@ -17284,6 +19634,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_47139c962f0cf2a16c89",
+    "name": "Islands FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "isles of scilly",
+      "local"
+    ],
+    "homepage": "https://www.islandsfm.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/islands-fm.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:11:56Z"
   },
   {
     "id": "awb_4784bf9b8222f0baae1b",
@@ -17316,6 +19688,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:25:27Z"
+  },
+  {
+    "id": "awb_abb9f395ebb5dd2dfac5",
+    "name": "Isles FM",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en",
+      "gd"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "gaelic",
+      "local news"
+    ],
+    "homepage": "http://www.islesfm.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/isles-fm.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T05:08:58Z"
   },
   {
     "id": "awb_636b63cd1dfff4718b63",
@@ -17380,6 +19776,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-02-01T20:09:56Z"
+  },
+  {
+    "id": "awb_620f7ec09b736e17d4d2",
+    "name": "IÚR FM",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "adult contemporary",
+      "community radio"
+    ],
+    "homepage": "https://www.facebook.com/iurfm/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/iur-fm.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:51Z"
   },
   {
     "id": "awb_e600ef7df1f6c16f88ce",
@@ -17775,6 +20192,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-09T02:04:47Z"
+  },
+  {
+    "id": "awb_425931fc2eca9276a5ed",
+    "name": "K107FM",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://www.k107.co.uk/",
+    "favicon": "https://mmo.aiircdn.com/2663/6abd4445b064e1ead47.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:19Z"
   },
   {
     "id": "awb_1fdfed752580f2b8f99b",
@@ -18612,6 +21052,28 @@
     "updatedAt": "2026-11-28T17:23:21Z"
   },
   {
+    "id": "awb_1da5a9ee730fc5f12aae",
+    "name": "KTCRfm",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "somerset"
+    ],
+    "homepage": "https://ktcrfm.com/",
+    "favicon": "https://ktcrfm.com/wp-content/uploads/2026/04/cropped-KTCR-fm-logo.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:11:58Z"
+  },
+  {
     "id": "awb_8c98d56fc372ac103dd2",
     "name": "Kulture Radio",
     "country": "GB",
@@ -19056,6 +21518,30 @@
     "updatedAt": "2026-01-14T22:54:09Z"
   },
   {
+    "id": "awb_29a896b5d6fd7e8aed2c",
+    "name": "LDC Radio 97.8FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "electronic"
+    ],
+    "tags": [
+      "community radio",
+      "dance",
+      "drum and bass",
+      "house"
+    ],
+    "homepage": "https://ldcradio.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/ldc-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:45Z"
+  },
+  {
     "id": "awb_c11b8bf6d85dbf225374",
     "name": "Leandra's Grooves Radio",
     "country": "GB",
@@ -19123,6 +21609,30 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-18T18:02:10Z"
+  },
+  {
+    "id": "awb_610c06188abdabf35060",
+    "name": "Legacy 90.1FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "reggae"
+    ],
+    "tags": [
+      "african-caribbean",
+      "community radio",
+      "reggae",
+      "soul"
+    ],
+    "homepage": "https://legacy901.com/",
+    "favicon": "https://legacy901.com/wp-content/uploads/2026/02/cropped-favicon.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:47Z"
   },
   {
     "id": "awb_f9ca0b0def7e09f08133",
@@ -19743,6 +22253,31 @@
     "updatedAt": "2026-01-14T22:54:06Z"
   },
   {
+    "id": "awb_a86a6283b2261560a08e",
+    "name": "Link FM 96.7",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en",
+      "pa",
+      "ur"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "asian",
+      "community radio",
+      "punjabi",
+      "urdu"
+    ],
+    "homepage": "https://linkfm.org/",
+    "favicon": "https://cdn-profiles.tunein.com/s265075/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:49Z"
+  },
+  {
     "id": "awb_857e3382ce188c87dc89",
     "name": "Linn Classical",
     "country": "GB",
@@ -19842,6 +22377,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T23:51:16Z"
+  },
+  {
+    "id": "awb_0a4fe95adb2cd910a4ba",
+    "name": "Listen Lanarkshire",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://listenlanarkshire.co.uk/",
+    "favicon": "https://listenlanarkshire.co.uk/ogimage.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:21Z"
   },
   {
     "id": "awb_b0f29cc45475ebde9f6f",
@@ -20623,6 +23181,28 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_e30ea315bca9c28475d6",
+    "name": "Lyca Gold 1035",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "hi",
+      "ur"
+    ],
+    "categories": [],
+    "tags": [
+      "asian",
+      "bollywood",
+      "classics",
+      "retro"
+    ],
+    "homepage": "https://lycaradio.com/lyca-gold-greater-london/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/lyca-gold.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T02:14:18Z"
+  },
+  {
     "id": "awb_54b486969840d823c54b",
     "name": "Lyca Gold 2",
     "country": "GB",
@@ -20653,6 +23233,131 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T06:50:58Z"
+  },
+  {
+    "id": "awb_2312925d6e94d9727cfe",
+    "name": "Lyca Radio 1458",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en",
+      "hi",
+      "ur"
+    ],
+    "categories": [],
+    "tags": [
+      "asian",
+      "bhangra",
+      "bollywood"
+    ],
+    "homepage": "https://lycaradio.com/lyca-radio-greater-london/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/lyca-radio-london.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T02:12:29Z"
+  },
+  {
+    "id": "awb_76fda340d5da1012979e",
+    "name": "Lyca Radio 90s",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "hi"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "90s",
+      "asian",
+      "bollywood"
+    ],
+    "homepage": "https://lycaradio.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/lyca-radio-90s.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T02:12:34Z"
+  },
+  {
+    "id": "awb_160374815f3e35bfd85f",
+    "name": "Lyca Radio Ghazals",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "hi",
+      "ur"
+    ],
+    "categories": [],
+    "tags": [
+      "asian",
+      "bollywood",
+      "ghazals"
+    ],
+    "homepage": "https://lycaradio.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/lyca-radio-ghazals.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T02:14:20Z"
+  },
+  {
+    "id": "awb_4e4dd911e8bb3feb4225",
+    "name": "Lyca Radio Greater Manchester",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "hi",
+      "ur"
+    ],
+    "categories": [],
+    "tags": [
+      "asian",
+      "bollywood"
+    ],
+    "homepage": "https://lycaradio.com/lyca-radio-greater-manchester/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/lyca-radio-manchester.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T02:12:30Z"
+  },
+  {
+    "id": "awb_73b00ead401c81a62cfc",
+    "name": "Lyca Radio Midlands",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "hi",
+      "ur"
+    ],
+    "categories": [],
+    "tags": [
+      "asian",
+      "bollywood"
+    ],
+    "homepage": "https://lycaradio.com/lyca-radio-dab-midlands/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/lyca-radio-midlands.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T02:12:32Z"
+  },
+  {
+    "id": "awb_e66e4b45ec565c89998f",
+    "name": "Lyca Radio Punjabi",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "pa"
+    ],
+    "categories": [],
+    "tags": [
+      "asian",
+      "bhangra",
+      "punjabi"
+    ],
+    "homepage": "https://lycaradio.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/lyca-radio-punjabi.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T02:12:36Z"
   },
   {
     "id": "awb_fbd0f9e46c884d5c1fec",
@@ -21047,6 +23752,27 @@
     "updatedAt": "2026-01-14T23:34:43Z"
   },
   {
+    "id": "awb_0ceadb96fc5d234c2d11",
+    "name": "Marlow FM 97.5",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://www.marlowfm.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s95889/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:09Z"
+  },
+  {
     "id": "awb_aa9fe4b5e9c167b574d4",
     "name": "Masjid E Salaam Bolton",
     "country": "GB",
@@ -21116,6 +23842,30 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-06-28T13:32:35Z"
+  },
+  {
+    "id": "awb_8394288eabc9b2b483a3",
+    "name": "MCR 106.6",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "pop"
+    ],
+    "homepage": "https://www.mcr1066.co.uk/",
+    "favicon": "https://www.mcr1066.co.uk/favicon/web-app-manifest-512x512.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:51Z"
   },
   {
     "id": "awb_29df224e8052c534ba2e",
@@ -21416,6 +24166,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:01:22Z"
+  },
+  {
+    "id": "awb_a278267f47d3c6a61a22",
+    "name": "Mid Sussex Radio 103.8FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://www.midsussexradio.co.uk/",
+    "favicon": "https://api.broadcast.radio/api/image/1e55d84a-4285-4619-90cb-d5e4d51628ab.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:11Z"
   },
   {
     "id": "awb_5f7f1b2a0e5449d57985",
@@ -21719,6 +24490,31 @@
     "updatedAt": "2026-10-18T10:51:56Z"
   },
   {
+    "id": "awb_b81883c912f4e33664ae",
+    "name": "Môn FM",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "cy",
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "pop",
+      "welsh"
+    ],
+    "homepage": "https://www.monfm.co.uk/",
+    "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/8e/57/228e57af-06f9-79dd-18f8-b4ec19832bd3/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/800x800bb.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:37Z"
+  },
+  {
     "id": "awb_36f7ec6bcb0b9acd956f",
     "name": "Mondo Radio",
     "country": "GB",
@@ -21819,6 +24615,90 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T11:50:31Z"
+  },
+  {
+    "id": "awb_449b3368c3b619b87b95",
+    "name": "More Radio Hastings",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.nationplayer.com/more-radio-sussex/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/more-radio-hastings.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:33Z"
+  },
+  {
+    "id": "awb_405828c5d634c1041cc7",
+    "name": "More Radio Mid Sussex",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.nationplayer.com/more-radio-sussex/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/more-radio-mid-sussex.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:31Z"
+  },
+  {
+    "id": "awb_4ae8032dfb28327f752a",
+    "name": "More Radio Sussex",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.nationplayer.com/more-radio-sussex/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/more-radio-sussex.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:29Z"
+  },
+  {
+    "id": "awb_c292a1de1606b7571182",
+    "name": "More Radio Worthing",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.nationplayer.com/more-radio-sussex/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/more-radio-worthing.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:35Z"
   },
   {
     "id": "awb_26a0920c5c10f9e202d6",
@@ -21970,6 +24850,29 @@
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_6327790e43e46489f24a",
+    "name": "Nagrecha Radio 92FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "asian",
+      "bhangra",
+      "bollywood",
+      "community radio"
+    ],
+    "homepage": "https://nagrecharadio.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nagrecha-radio.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:12Z"
   },
   {
     "id": "awb_665ae20d7d32b5cf395c",
@@ -22200,6 +25103,60 @@
     "updatedAt": "2026-01-15T00:05:08Z"
   },
   {
+    "id": "awb_ed53e3fc10749c31fe6e",
+    "name": "Nation Dance",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "dance"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-dance/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-dance.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:18Z"
+  },
+  {
+    "id": "awb_e8a4ee2c0f710874c78a",
+    "name": "Nation Easy Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "easy listening"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-easy/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-easy-radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:21Z"
+  },
+  {
+    "id": "awb_af15cbca3867da192cfc",
+    "name": "Nation Easy Radio Dorset",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "easy listening"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-easy/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-easy-radio-dorset.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:23Z"
+  },
+  {
     "id": "awb_ab982d1d76784566cf17",
     "name": "Nation Hits",
     "country": "GB",
@@ -22274,6 +25231,144 @@
     "updatedAt": "2026-01-15T05:41:36Z"
   },
   {
+    "id": "awb_8d266eeefe03250d31ed",
+    "name": "Nation Radio Devon",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-westcountry/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-devon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:14Z"
+  },
+  {
+    "id": "awb_2a35e22a58bdbc4557e2",
+    "name": "Nation Radio Hampshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-south/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-hampshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:09Z"
+  },
+  {
+    "id": "awb_2256fb791d38f3286c40",
+    "name": "Nation Radio London",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-london/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-london.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:30:58Z"
+  },
+  {
+    "id": "awb_11a66ef7a3cf0a073ce1",
+    "name": "Nation Radio North East",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-north-east/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-north-east.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:06Z"
+  },
+  {
+    "id": "awb_41259bb800b26a0959bf",
+    "name": "Nation Radio Scotland",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-scotland/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-scotland.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:04Z"
+  },
+  {
+    "id": "awb_defdea706e9386aec8d8",
+    "name": "Nation Radio Somerset",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-westcountry/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-somerset.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:12Z"
+  },
+  {
     "id": "awb_8a4dba3ae566d963b58d",
     "name": "Nation Radio South Coast Dorset",
     "country": "GB",
@@ -22286,6 +25381,121 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:04Z"
+  },
+  {
+    "id": "awb_736869dcd083cfd05aec",
+    "name": "Nation Radio South Wales",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-wales/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-south-wales.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:00Z"
+  },
+  {
+    "id": "awb_e06f0f7f3f7efdd8e56b",
+    "name": "Nation Radio Suffolk",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-suffolk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-suffolk.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:07Z"
+  },
+  {
+    "id": "awb_eae7a70c32d4a664b2b4",
+    "name": "Nation Radio Sussex",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-south/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-sussex.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:11Z"
+  },
+  {
+    "id": "awb_6b89b7364c96414da02a",
+    "name": "Nation Radio West Wales",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-wales/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-west-wales.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:02Z"
+  },
+  {
+    "id": "awb_49dd05e43208ec9fb53c",
+    "name": "Nation Radio Yorkshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-yorkshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-yorkshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:16Z"
   },
   {
     "id": "awb_c801eb9cc894ecabdc2c",
@@ -22486,6 +25696,29 @@
     "updatedAt": "2026-12-13T16:36:45Z"
   },
   {
+    "id": "awb_fc0c4bf29140d524db32",
+    "name": "Nevis Radio",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://www.nevisradio.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s45520/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:23Z"
+  },
+  {
     "id": "awb_713cb849e78fdf79a8cc",
     "name": "Newport City Radio",
     "country": "GB",
@@ -22535,6 +25768,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-04-17T07:48:37Z"
+  },
+  {
+    "id": "awb_ee99eb1330e4fff9eb69",
+    "name": "NLive Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://nliveradio.com/",
+    "favicon": "https://nliveradio.com/uploads/site-XCNUAYKBERQVBBAETJNH.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:26Z"
   },
   {
     "id": "awb_08df9d310940546bf2db",
@@ -22631,6 +25889,29 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:09Z"
+  },
+  {
+    "id": "awb_13c2293bce4ff176dde7",
+    "name": "Nomad Radio 92.2FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en",
+      "so"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "african",
+      "community radio",
+      "somali"
+    ],
+    "homepage": "https://www.nomadradio.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nomad-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:14Z"
   },
   {
     "id": "awb_420c20b3900dd2c5e4a2",
@@ -22834,6 +26115,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T08:36:02Z"
+  },
+  {
+    "id": "awb_80d02a9434cd4f96f3ee",
+    "name": "Nova Radio North East",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "pop"
+    ],
+    "homepage": "https://www.novaradio.co.uk/",
+    "favicon": "https://static.wixstatic.com/media/604c39_fd468b1b81ae417c8968ea6b66968efd~mv2.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:53Z"
   },
   {
     "id": "awb_195b6c04cb572372513c",
@@ -23337,6 +26642,29 @@
     "updatedAt": "2026-11-12T05:48:49Z"
   },
   {
+    "id": "awb_541aa0b780bcdc6cfa2a",
+    "name": "Oldham Community Radio 99.7FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://www.oldhamcommunityradio.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/oldham-community-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:54Z"
+  },
+  {
     "id": "awb_905d17193de716f091c7",
     "name": "Oldskool UK",
     "country": "GB",
@@ -23638,6 +26966,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_e612bd297170816ebc8e",
+    "name": "Ouse Valley Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.ousevalleyradio.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/ouse-valley-radio.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:55Z"
   },
   {
     "id": "awb_4f409bab6dadd9b5e3cd",
@@ -24380,6 +27731,29 @@
     "updatedAt": "2026-12-11T19:53:54Z"
   },
   {
+    "id": "awb_9ccdcec291b370adb681",
+    "name": "Platform B",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "alternative",
+      "community radio",
+      "new music",
+      "youth"
+    ],
+    "homepage": "https://www.platformb.org.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s269393/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:16Z"
+  },
+  {
     "id": "awb_789a3f967228169f5551",
     "name": "Platinum Gold Radio",
     "country": "GB",
@@ -24718,6 +28092,29 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
+    "id": "awb_d4523178f4b9e41e93b1",
+    "name": "Premier Christmas Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "christmas",
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "christmas",
+      "christmas music"
+    ],
+    "homepage": "https://www.premier.plus/stations/premier-christmas-radio",
+    "favicon": "https://www.premier.plus/images/stations/radio-christmas-2026.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T02:24:18Z"
+  },
+  {
     "id": "awb_1131e896e48530070903",
     "name": "Premier Gospel",
     "country": "GB",
@@ -24781,6 +28178,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-04-24T07:19:08Z"
+  },
+  {
+    "id": "awb_5b5fddb0e2ae16d3d182",
+    "name": "Premier Teaching",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "religious",
+      "talk"
+    ],
+    "tags": [
+      "bible teaching",
+      "christian",
+      "sermons",
+      "talk"
+    ],
+    "homepage": "https://www.premier.plus/stations/premier-teaching",
+    "favicon": "https://www.premier.plus/images/stations/radio-teaching.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T02:24:16Z"
   },
   {
     "id": "awb_a6eb5dc88ad21e95120b",
@@ -25188,6 +28609,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:01:35Z"
+  },
+  {
+    "id": "awb_1d409d8c6781da82dd02",
+    "name": "Q Radio North Coast",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://www.qradio.com/northcoast/",
+    "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/ca/c8/54cac89f-7a62-a4bb-bd04-54ad6e0c4c15/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T05:09:02Z"
   },
   {
     "id": "awb_89df47661bdfa56ea3f1",
@@ -25863,6 +29306,33 @@
     "updatedAt": "2026-12-11T21:58:19Z"
   },
   {
+    "id": "awb_0705a39024c523637742",
+    "name": "Radio Dawn 107.6 FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "ar",
+      "en",
+      "pa",
+      "ur",
+      "yo"
+    ],
+    "categories": [
+      "community",
+      "religious"
+    ],
+    "tags": [
+      "community radio",
+      "islamic",
+      "multicultural"
+    ],
+    "homepage": "https://www.radiodawn.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-dawn-orange.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:28Z"
+  },
+  {
     "id": "awb_8e7abebbf7b94cbc44fd",
     "name": "Radio Drake UK",
     "country": "GB",
@@ -26478,6 +29948,29 @@
     "updatedAt": "2026-12-13T13:00:07Z"
   },
   {
+    "id": "awb_25a6d530b8286441e731",
+    "name": "Radio LaB 97.1FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "pop",
+      "student radio"
+    ],
+    "homepage": "https://radiolab.beds.ac.uk/",
+    "favicon": "https://radiolab.beds.ac.uk/wp-content/uploads/2017/10/cropped-cropped-radiolab-text-favicon1-55c4df4cv1_site_icon.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:05:00Z"
+  },
+  {
     "id": "awb_3e8c58eed9a10e5b9ea0",
     "name": "Radio Le Mans",
     "country": "GB",
@@ -26682,6 +30175,29 @@
     "updatedAt": "2026-12-11T21:19:27Z"
   },
   {
+    "id": "awb_83a5f59f626dc65a23d6",
+    "name": "Radio Newark",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.radionewark.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s193516/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:31Z"
+  },
+  {
     "id": "awb_ded2f998ea88821e208b",
     "name": "Radio Newquay",
     "country": "GB",
@@ -26823,6 +30339,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:59:39Z"
+  },
+  {
+    "id": "awb_3a1dfa0307ac81f15c3c",
+    "name": "Radio Pembrokeshire",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.nationplayer.com/radio-pembrokeshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-pembrokeshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:27Z"
   },
   {
     "id": "awb_ce0acc947199e389519f",
@@ -26985,6 +30522,29 @@
     "updatedAt": "2026-12-11T22:52:11Z"
   },
   {
+    "id": "awb_8dc0e84638c0a922bbf9",
+    "name": "Radio Saltire",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://www.radiosaltire.com/",
+    "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/05/fc/6f05fc86-f5ea-ed9f-8edc-c8a16157b7af/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/800x800bb.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:25Z"
+  },
+  {
     "id": "awb_72839d59dac6e6423367",
     "name": "Radio Santa - London (MP3)",
     "country": "GB",
@@ -27064,6 +30624,28 @@
     "updatedAt": "2026-12-12T01:15:17Z"
   },
   {
+    "id": "awb_a8e302fe41ed4d60d0fa",
+    "name": "Radio Skye",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news"
+    ],
+    "homepage": "https://www.radioskye.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s45591/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T05:08:56Z"
+  },
+  {
     "id": "awb_6d5e34dc22b7a97944a5",
     "name": "Radio Sudd",
     "country": "GB",
@@ -27076,6 +30658,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T22:21:23Z"
+  },
+  {
+    "id": "awb_f0717b9a6ac0832422d5",
+    "name": "Radio Tamworth",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.radiotamworth.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-tamworth.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:33Z"
   },
   {
     "id": "awb_7702a5a7548b770cde27",
@@ -27350,6 +30955,28 @@
     "updatedAt": "2026-11-12T10:13:23Z"
   },
   {
+    "id": "awb_e899a479f4e57e6c7089",
+    "name": "Radio Winchcombe",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "gloucestershire",
+      "local"
+    ],
+    "homepage": "https://radiowinchcombe.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s153611/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:12:00Z"
+  },
+  {
     "id": "awb_798f0822949f00203611",
     "name": "Radio Woking",
     "country": "GB",
@@ -27548,6 +31175,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T03:00:14Z"
+  },
+  {
+    "id": "awb_c7a85bff07051a35fb42",
+    "name": "Radio X Manchester (MP3)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "alternative",
+      "indie rock",
+      "manchester"
+    ],
+    "homepage": "https://www.radiox.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-x-manchester.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:08:02Z"
   },
   {
     "id": "awb_028d9fe7d10702c97d5f",
@@ -27903,6 +31552,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
+    "id": "awb_97d0741eb9af0af01632",
+    "name": "RadioReverb 97.2FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "eclectic",
+      "local"
+    ],
+    "homepage": "https://www.radioreverb.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s80763/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:18Z"
   },
   {
     "id": "awb_d458feecd5473ed78e6b",
@@ -28732,6 +32403,52 @@
     "updatedAt": "2026-12-11T22:33:30Z"
   },
   {
+    "id": "awb_68eb6976eb1770f89919",
+    "name": "Rewind Radio Retro",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "60s",
+      "70s",
+      "80s",
+      "oldies"
+    ],
+    "homepage": "https://www.rewindradioretro.co.uk/",
+    "favicon": "https://mmo.aiircdn.com/734/6a9fde24a69e2242a54.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T05:08:52Z"
+  },
+  {
+    "id": "awb_d914615493c9be03b312",
+    "name": "Rhondda Radio",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "oldies"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "oldies"
+    ],
+    "homepage": "https://www.rhonddaradio.com/",
+    "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/5d/37/5f5d3783-0adb-4929-4008-88c1b33ab15c/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/800x800bb.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:38Z"
+  },
+  {
     "id": "awb_cb7fd27eda05b3b259e1",
     "name": "Rhubarb Radio",
     "country": "GB",
@@ -28752,6 +32469,30 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T00:34:10Z"
+  },
+  {
+    "id": "awb_aeca6623d8e5c93f30cd",
+    "name": "Ribble FM 106.7",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "pop"
+    ],
+    "homepage": "https://ribblefm.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s206619/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:39:20Z"
   },
   {
     "id": "awb_a71d6c595d62d2e1fa02",
@@ -29567,6 +33308,29 @@
     "updatedAt": "2026-01-16T03:08:04Z"
   },
   {
+    "id": "awb_656f9b21f3f0dc2d31e4",
+    "name": "RWSfm 103.3",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://rwsfm.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rwsfm.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:57Z"
+  },
+  {
     "id": "awb_6a1518e55e99f26eee32",
     "name": "Sabotage",
     "country": "GB",
@@ -29663,6 +33427,28 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-12T05:42:55Z"
+  },
+  {
+    "id": "awb_4ed2b43ddf64a01d2001",
+    "name": "Sami Swoi Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "polish",
+      "pop"
+    ],
+    "homepage": "https://www.samiswoiradio.co.uk/",
+    "favicon": "https://static.wixstatic.com/media/debb69_5a59f6ec5ff648a49844a1ff59a5d470~mv2.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T05:08:54Z"
   },
   {
     "id": "awb_44a898164f0c21ef9577",
@@ -29784,6 +33570,52 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
+  },
+  {
+    "id": "awb_39b9c9b43023d49e30e5",
+    "name": "Seaside FM 105.3",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "pop"
+    ],
+    "homepage": "https://seasideradio.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s208841/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:39:23Z"
+  },
+  {
+    "id": "awb_421c56dd6f092829eec3",
+    "name": "Sedgemoor FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "somerset"
+    ],
+    "homepage": "https://sedgemoorfm.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s199162/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:12:04Z"
   },
   {
     "id": "awb_0c384acb3096ce5db442",
@@ -29976,6 +33808,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_b79b7545acdc60ff22ba",
+    "name": "shmuFM",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://www.shmu.org.uk/fm",
+    "favicon": "https://www.celsoazevedo.com/files/2026/shmufm.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:26Z"
   },
   {
     "id": "awb_e40cd3392129e3cf543e",
@@ -30345,6 +34200,28 @@
     "updatedAt": "2026-12-11T21:44:58Z"
   },
   {
+    "id": "awb_07fe8026d49928cfbed1",
+    "name": "Smooth 70s",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "70s",
+      "easy listening",
+      "oldies"
+    ],
+    "homepage": "https://www.smoothradio.com/70s/",
+    "favicon": "https://www.globalplayer.com/assets/track-placeholders/smooth70s.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:39:10Z"
+  },
+  {
     "id": "awb_776d65db78f9e0d90c59",
     "name": "Smooth 80s",
     "country": "GB",
@@ -30374,13 +34251,17 @@
     ],
     "categories": [],
     "tags": [
+      "adult contemporary",
+      "bath",
+      "bristol",
+      "easy listening",
       "smooth"
     ],
     "homepage": "https://www.smoothradio.com/bristol/",
     "favicon": "http://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:13:11Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T22:39:02Z"
   },
   {
     "id": "awb_10059d8a5f6e40f4cc7c",
@@ -30525,18 +34406,124 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_552125c22ab950f063e8",
+    "name": "Smooth Derby",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "derby",
+      "easy listening"
+    ],
+    "homepage": "https://www.smoothradio.com/derbyshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-derby.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:41Z"
+  },
+  {
+    "id": "awb_38d520a846c8e8f4f274",
+    "name": "Smooth Devon",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "devon",
+      "easy listening"
+    ],
+    "homepage": "https://www.smoothradio.com/plymouth/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-devon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:42Z"
+  },
+  {
     "id": "awb_e264b64fd2aba02a8ab1",
     "name": "Smooth Dorset",
     "country": "GB",
     "subdivision": "Dorset",
-    "languages": [],
+    "languages": [
+      "en"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "adult contemporary",
+      "dorset",
+      "easy listening"
+    ],
     "homepage": "https://www.smoothradio.com/dorset/",
     "favicon": "https://www.globalplayer.com/assets/track-placeholders/smooth.jpg",
     "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T22:39:03Z"
+  },
+  {
+    "id": "awb_ed6975a826899f45ae07",
+    "name": "Smooth East Midlands",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "east midlands",
+      "easy listening"
+    ],
+    "homepage": "https://www.smoothradio.com/eastmids/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-east-midlands.png",
+    "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:18:20Z"
+    "updatedAt": "2026-12-16T22:39:05Z"
+  },
+  {
+    "id": "awb_20f2d38af5df4eeae9b2",
+    "name": "Smooth Essex",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "essex"
+    ],
+    "homepage": "https://www.smoothradio.com/essex/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-essex.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:43Z"
+  },
+  {
+    "id": "awb_88bec4fd410d146e88b2",
+    "name": "Smooth Gloucester",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "gloucester"
+    ],
+    "homepage": "https://www.smoothradio.com/gloucester/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-gloucester.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:44Z"
   },
   {
     "id": "awb_9dd9a69764ce6b487c1a",
@@ -30553,6 +34540,48 @@
     "updatedAt": "2026-01-27T13:54:40Z"
   },
   {
+    "id": "awb_1119a81a483cb7b41b91",
+    "name": "Smooth Hampshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "hampshire"
+    ],
+    "homepage": "https://www.smoothradio.com/hampshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-hampshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:46Z"
+  },
+  {
+    "id": "awb_0cc2abe8734b2d7f4b88",
+    "name": "Smooth Herts, Beds and Bucks",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "bedfordshire",
+      "buckinghamshire",
+      "easy listening",
+      "hertfordshire"
+    ],
+    "homepage": "https://www.smoothradio.com/hertsbedsbucks/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-herts-beds-bucks.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:47Z"
+  },
+  {
     "id": "awb_ac699ba548e216451aaa",
     "name": "SMOOTH JAZZ 24/7 UK",
     "country": "GB",
@@ -30565,6 +34594,128 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:28:49Z"
+  },
+  {
+    "id": "awb_fb5d9c814eb1d994f020",
+    "name": "Smooth Kent",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "kent"
+    ],
+    "homepage": "https://www.smoothradio.com/kent/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-kent.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:48Z"
+  },
+  {
+    "id": "awb_ba5a1531e7826786fc32",
+    "name": "Smooth Lake District",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "lake district"
+    ],
+    "homepage": "https://www.smoothradio.com/lakes/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-lake-district.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:49Z"
+  },
+  {
+    "id": "awb_70702e265d80e728e29f",
+    "name": "Smooth Norfolk",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "norfolk"
+    ],
+    "homepage": "https://www.smoothradio.com/norfolk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-norfolk.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:51Z"
+  },
+  {
+    "id": "awb_b511e0c5001d0deb91ce",
+    "name": "Smooth North Wales and Cheshire",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "cheshire",
+      "easy listening",
+      "north wales"
+    ],
+    "homepage": "https://www.smoothradio.com/northwales/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-north-wales.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:54Z"
+  },
+  {
+    "id": "awb_fc254b4e354eb982a303",
+    "name": "Smooth North West",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "north west"
+    ],
+    "homepage": "https://www.smoothradio.com/northwest/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-north-west.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:55Z"
+  },
+  {
+    "id": "awb_cd83237c0f9cf2f4f588",
+    "name": "Smooth Northants & Peterborough",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "northamptonshire",
+      "peterborough"
+    ],
+    "homepage": "https://www.smoothradio.com/northamptonshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-northants.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:52Z"
   },
   {
     "id": "awb_0f8e948deb2a49587b85",
@@ -30666,6 +34817,87 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_d167a5345da16063fc7c",
+    "name": "Smooth South Wales",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "south wales"
+    ],
+    "homepage": "https://www.smoothradio.com/southwales/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-south-wales.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:57Z"
+  },
+  {
+    "id": "awb_33d84e81f900ea559b9c",
+    "name": "Smooth Sussex",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "sussex"
+    ],
+    "homepage": "https://www.smoothradio.com/sussex/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-sussex.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:58Z"
+  },
+  {
+    "id": "awb_6a0bcc52728b7f96553a",
+    "name": "Smooth Teesside",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "teesside"
+    ],
+    "homepage": "https://www.smoothradio.com/teesside/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-teesside.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:38:59Z"
+  },
+  {
+    "id": "awb_5679432ff7dc9709fd5b",
+    "name": "Smooth Thames Valley",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "berkshire",
+      "easy listening",
+      "thames valley"
+    ],
+    "homepage": "https://www.smoothradio.com/berkshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-thames-valley.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:39:01Z"
+  },
+  {
     "id": "awb_896d1be4c13d23f6dfe3",
     "name": "Smooth Tyne & Wear",
     "country": "GB",
@@ -30686,18 +34918,45 @@
     "updatedAt": "2026-12-13T17:37:40Z"
   },
   {
+    "id": "awb_bc0b0c3b8c2ca4b7c6ce",
+    "name": "Smooth Tyne and Wear",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "newcastle",
+      "tyne and wear"
+    ],
+    "homepage": "https://www.smoothradio.com/tyneandwear/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-tyne-and-wear.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:39:06Z"
+  },
+  {
     "id": "awb_c341e2d161f1413d576e",
     "name": "Smooth West Midlands",
     "country": "GB",
     "subdivision": "England",
-    "languages": [],
+    "languages": [
+      "en"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "west midlands"
+    ],
     "homepage": "https://www.smoothradio.com/westmids/",
     "favicon": "https://www.smoothradio.com/westmids/assets_v4r/smooth/img/favicon32x32.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:56:23Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T22:39:08Z"
   },
   {
     "id": "awb_c67067fd55a1f498001e",
@@ -30718,6 +34977,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T08:27:11Z"
+  },
+  {
+    "id": "awb_ded04a7dec6a4eae29e6",
+    "name": "Smooth Wiltshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "wiltshire"
+    ],
+    "homepage": "https://www.smoothradio.com/wiltshire/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-wiltshire.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:39:09Z"
   },
   {
     "id": "awb_04c1eafe9ef1ecad1fb1",
@@ -30898,6 +35177,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T12:46:53Z"
+  },
+  {
+    "id": "awb_d44e7f0ba7b167235f0f",
+    "name": "Somer Valley FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "somerset"
+    ],
+    "homepage": "https://somervalleyfm.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/somer-valley-fm.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:12:06Z"
   },
   {
     "id": "awb_fda87080befbfedd6c48",
@@ -31526,6 +35827,29 @@
     "updatedAt": "2026-03-26T11:30:35Z"
   },
   {
+    "id": "awb_7380fba41826c7e96e8a",
+    "name": "Spark Sunderland",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "pop",
+      "student radio"
+    ],
+    "homepage": "https://www.sparksunderland.com/",
+    "favicon": "https://www.sparksunderland.com/wp-content/uploads/2025/02/cropped-Spark-Orange-Transparent-Square-Logo.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:39:25Z"
+  },
+  {
     "id": "awb_10283da227c91b5355c9",
     "name": "Spectrum Radio International 558 AM",
     "country": "GB",
@@ -31546,6 +35870,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T15:24:05Z"
+  },
+  {
+    "id": "awb_a313f5c53ed17d4b09c2",
+    "name": "Speysound Radio",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "http://www.speysound.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/speysound-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:33Z"
   },
   {
     "id": "awb_1742f20fc845470918e9",
@@ -32254,6 +36601,50 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
+    "id": "awb_d44498362a2fe37f478f",
+    "name": "SUSY Radio 103.4FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "oldies"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "oldies"
+    ],
+    "homepage": "https://www.susyradio.com/",
+    "favicon": "https://www.susyradio.com/wp-content/uploads/2017/11/cropped-susy_radio_site_icon.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:20Z"
+  },
+  {
+    "id": "awb_cacb32a9e30e0fa5eedf",
+    "name": "Swansea Bay Radio",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.nationplayer.com/swansea-bay-radio/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/swansea-bay-radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:31:25Z"
+  },
+  {
     "id": "awb_0dfa7885d5afd98247da",
     "name": "SwatFMUK",
     "country": "GB",
@@ -32292,6 +36683,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
+  },
+  {
+    "id": "awb_6e187946c54ec6b02b4f",
+    "name": "Swindon 105.5",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "wiltshire"
+    ],
+    "homepage": "https://www.swindon1055.co.uk/",
+    "favicon": "https://static.wixstatic.com/media/77d9c0_2701ec19b3e9474cad8b2b747e386cfa~mv2.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:12:08Z"
   },
   {
     "id": "awb_a093632da4ab46cb0af0",
@@ -32400,6 +36813,30 @@
     "updatedAt": "2026-12-12T02:29:57Z"
   },
   {
+    "id": "awb_7884fb392c6c128f1cbd",
+    "name": "Takeover Radio 106.9",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "pop",
+      "top 40",
+      "youth"
+    ],
+    "homepage": "https://www.takeoverradiosutton.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s344725/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:35Z"
+  },
+  {
     "id": "awb_dd0d4610fd876ccd1af0",
     "name": "Talk Radio",
     "country": "GB",
@@ -32459,6 +36896,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:20:20Z"
+  },
+  {
+    "id": "awb_1d3022384df56a8211bf",
+    "name": "Tameside Radio 103.6FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "pop"
+    ],
+    "homepage": "https://www.notreallyheremedia.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/tameside-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:39:27Z"
   },
   {
     "id": "awb_38fcd490ac38e7b59f80",
@@ -32840,8 +37301,8 @@
     "homepage": "https://thecat.radio/",
     "favicon": "https://thecat.radio/favicon.ico?i=5365",
     "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:18:24Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T07:39:29Z"
   },
   {
     "id": "awb_02d3755b47b9c31cb631",
@@ -32949,6 +37410,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T07:56:58Z"
+  },
+  {
+    "id": "awb_7c351bb368e5dd528e48",
+    "name": "The Hitmix 107.5",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local radio",
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://www.thehitmix.co.uk/",
+    "favicon": "https://www.thehitmix.co.uk/wp-content/uploads/2026/11/hitmix-app-icon.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:22Z"
   },
   {
     "id": "awb_7db6b0ef09a10ee6c690",
@@ -33220,6 +37706,51 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T15:04:25Z"
+  },
+  {
+    "id": "awb_967a927e18f0d14d207c",
+    "name": "The Voice",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "devon",
+      "local"
+    ],
+    "homepage": "https://www.thevoicefm.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s127704/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:12:10Z"
+  },
+  {
+    "id": "awb_d3170d4aae8aa5dd032f",
+    "name": "The Voice 2",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "oldies"
+    ],
+    "tags": [
+      "community radio",
+      "devon",
+      "oldies"
+    ],
+    "homepage": "https://www.thevoicefm.co.uk/the-voice-2/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/the-voice-2.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:12:13Z"
   },
   {
     "id": "awb_d978d9e6e845caccd0cc",
@@ -33715,6 +38246,28 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_d1de726141c9f4ecb532",
+    "name": "Torbay Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "devon",
+      "local"
+    ],
+    "homepage": "https://www.torbayradio.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/torbay-radio.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:12:02Z"
+  },
+  {
     "id": "awb_bf8570905060c6c06edf",
     "name": "Total Soul (UK) 192kb mp3",
     "country": "GB",
@@ -34162,6 +38715,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:33:40Z"
+  },
+  {
+    "id": "awb_72e2d75c95256fb4d7df",
+    "name": "U105",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult contemporary",
+      "local radio"
+    ],
+    "homepage": "https://www.u105.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/u105.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T03:19:22Z"
   },
   {
     "id": "awb_b4fc9b0095d9ca2eaa33",
@@ -35017,6 +39589,54 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
+    "id": "awb_d298d223098c189cac5c",
+    "name": "Virgin Radio 80s Plus",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "80s",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://virginradio.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s320879/images/logog.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:34:13Z"
+  },
+  {
+    "id": "awb_f9623068a24de2bf2e14",
+    "name": "Virgin Radio 90s",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "90s",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://virginradio.co.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s353572/images/logog.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:34:16Z"
+  },
+  {
     "id": "awb_8dcfbac00254f01bcb36",
     "name": "Virgin Radio Anthems",
     "country": "GB",
@@ -35273,6 +39893,49 @@
     "updatedAt": "2026-01-14T22:54:09Z"
   },
   {
+    "id": "awb_1a6546f53dc4e7075481",
+    "name": "Wallingford Radio 107.3FM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://wallingfordradio.co.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/wallingford-radio.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:23Z"
+  },
+  {
+    "id": "awb_c378512a62f6a56d4584",
+    "name": "Warminster Community Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "wiltshire"
+    ],
+    "homepage": "https://www.wcrfm.org.uk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/warminster-community-radio.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:12:15Z"
+  },
+  {
     "id": "awb_5dd13f9b69a7495d6cd1",
     "name": "Wave Community Radio",
     "country": "GB",
@@ -35334,6 +39997,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:09:17Z"
+  },
+  {
+    "id": "awb_9e0fd76f148f4166b9a7",
+    "name": "WCR FM 101.8",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.wcrfm.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/wcr-fm.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:04:37Z"
   },
   {
     "id": "awb_e51da6b4c7dab8565646",
@@ -35399,6 +40085,28 @@
     "updatedAt": "2026-12-13T14:34:10Z"
   },
   {
+    "id": "awb_57752702f1f7e2072fd5",
+    "name": "Welsh Coast Radio",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "adult contemporary",
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://www.welshcoastradio.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s86703/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:40Z"
+  },
+  {
     "id": "awb_a559030fb20fff6a8bd3",
     "name": "Welwyn Hatfield Radio",
     "country": "GB",
@@ -35432,6 +40140,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T01:57:03Z"
+  },
+  {
+    "id": "awb_c451ab9253ce8c19f520",
+    "name": "West Somerset Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "somerset"
+    ],
+    "homepage": "https://westsomersetradio.co.uk/",
+    "favicon": "https://westsomersetradio.co.uk/favImage.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:12:17Z"
   },
   {
     "id": "awb_850765ab45861d3f5c5a",
@@ -35483,6 +40213,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T12:41:11Z"
+  },
+  {
+    "id": "awb_b5437317ebcfa1a74ba2",
+    "name": "Wey Valley Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://weyvalleyradio.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s158209/images/logog.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:25Z"
   },
   {
     "id": "awb_6035a357384bfba84a45",
@@ -35656,6 +40407,29 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
+    "id": "awb_71014327cf6fc5203642",
+    "name": "Wrexham City Radio",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "local",
+      "pop"
+    ],
+    "homepage": "https://wrexhamcityradio.com/",
+    "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/a7/ae/7fa7ae94-25e7-a37c-2adb-72b54e56b12f/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/800x800bb.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T06:04:42Z"
+  },
+  {
     "id": "awb_50604219c53b5aa989c8",
     "name": "Wrexham Premier Radio",
     "country": "GB",
@@ -35668,6 +40442,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_5daa31448c41b1da4249",
+    "name": "WRFM",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "adult contemporary",
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://www.wrfm.co.uk/",
+    "favicon": "https://mmo.aiircdn.com/1383/69a4357983b29.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:22Z"
   },
   {
     "id": "awb_b0e27915629c7cbfb912",
@@ -35690,6 +40486,50 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T03:27:43Z"
+  },
+  {
+    "id": "awb_6bf286298f16117b19bf",
+    "name": "Wycombe Sound",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://wycombesound.org.uk/",
+    "favicon": "https://cdn-profiles.tunein.com/s257718/images/logog.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:38:27Z"
+  },
+  {
+    "id": "awb_cc7f50af070756dd2c86",
+    "name": "Wythenshawe FM 97.2",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "variety"
+    ],
+    "homepage": "https://wfmradio.org/",
+    "favicon": "https://wfmradio.org/assets/icons/apple-touch-icon.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T07:39:30Z"
   },
   {
     "id": "awb_300b9bfdeb1e47c378e2",

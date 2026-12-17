@@ -63,6 +63,24 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_9a7ee40ae88d19608a7d",
+    "name": "Cultura Musical CV",
+    "country": "CV",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "music"
+    ],
+    "homepage": "https://zeno.fm/radio/web-radio-cm/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/cultura-musical-cv.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:46:04Z"
+  },
+  {
     "id": "awb_6d849eda2c62b536375c",
     "name": "Kriola",
     "country": "CV",
@@ -119,6 +137,64 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_a17e7a1c0d222a131926",
+    "name": "Rádio Atlântico Clássico",
+    "country": "CV",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "music"
+    ],
+    "homepage": "https://zeno.fm/radio/radio-atlantico-classico/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-atlantico-classico.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:46:03Z"
+  },
+  {
+    "id": "awb_cd0a105e1bd7dd23de45",
+    "name": "Radio Cabo Verde 80s90s00s",
+    "country": "CV",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "00s",
+      "80s",
+      "90s"
+    ],
+    "homepage": "https://zeno.fm/radio/web-radio-cabo-verde/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-cabo-verde-80s90s00s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:46:12Z"
+  },
+  {
+    "id": "awb_1da057634559d75325fc",
+    "name": "Radio Cabo Verde International",
+    "country": "CV",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "variety"
+    ],
+    "homepage": "https://www.radiocaboverdeinternational.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-cabo-verde-international.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:46:10Z"
+  },
+  {
     "id": "awb_0ef50b579be18a0b99be",
     "name": "Radio Comercial",
     "country": "CV",
@@ -133,6 +209,27 @@
     "updatedAt": "2026-05-31T10:59:52Z"
   },
   {
+    "id": "awb_a80d33cc1ddf36ea5f5e",
+    "name": "Rádio Comunitária Voz de Ponta d'Água 96.5",
+    "country": "CV",
+    "subdivision": "Praia",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "praia"
+    ],
+    "homepage": "https://zeno.fm/radio/web-rcvpa/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-voz-de-ponta-dagua.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:46:01Z"
+  },
+  {
     "id": "awb_622afbb86547e81ecae9",
     "name": "Radio de Santo Antao - RSA",
     "country": "CV",
@@ -145,6 +242,24 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_ba01467541a2b5413144",
+    "name": "Rádio Kardisantu",
+    "country": "CV",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "variety"
+    ],
+    "homepage": "https://zeno.fm/radio/radio-kardisantu/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-kardisantu.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:45:58Z"
   },
   {
     "id": "awb_20981556583ab4bf724e",
@@ -201,6 +316,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-06-10T10:15:15Z"
+  },
+  {
+    "id": "awb_06f61a2997a81b157e7f",
+    "name": "RCM - Rádio Comunitária para o Desenvolvimento da Mulher",
+    "country": "CV",
+    "subdivision": "Paul",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "paul",
+      "santo antão"
+    ],
+    "homepage": "https://zeno.fm/radio/radiorcmcaboverde/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rcm-paul.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:45:56Z"
   },
   {
     "id": "awb_ba3935568202561ab8f8",
@@ -271,5 +408,47 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_451dff018cd5fa055829",
+    "name": "RTV Memaia",
+    "country": "CV",
+    "subdivision": "Porto Novo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "porto novo",
+      "santo antão",
+      "variety"
+    ],
+    "homepage": "https://zeno.fm/radio/rtv-memaia-mi6f/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rtv-memaia.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:46:06Z"
+  },
+  {
+    "id": "awb_43645c0b49dbc22b00f3",
+    "name": "Web Rádio Uni-CV",
+    "country": "CV",
+    "subdivision": "Praia",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "college"
+    ],
+    "tags": [
+      "college radio",
+      "praia",
+      "university"
+    ],
+    "homepage": "https://unicv.edu.cv/pt/sobre-radio",
+    "favicon": "https://www.celsoazevedo.com/files/2026/web-radio-uni-cv.png",
+    "type": "college",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T01:45:59Z"
   }
 ]

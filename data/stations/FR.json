@@ -5253,7 +5253,7 @@
   },
   {
     "id": "awb_200891c5235ae1cf1f57",
-    "name": "Boombox radio",
+    "name": "Boombox Radio",
     "country": "FR",
     "subdivision": "Occitanie",
     "languages": [
@@ -21825,6 +21825,33 @@
     "updatedAt": "2026-12-12T01:49:18Z"
   },
   {
+    "id": "awb_496caf0c3fc03d30a8bc",
+    "name": "iRadio24",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "sports",
+      "talk"
+    ],
+    "tags": [
+      "celebrity",
+      "entertainment",
+      "football",
+      "movies",
+      "music",
+      "sports",
+      "talk"
+    ],
+    "homepage": "https://iradio24.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T13:29:21Z"
+  },
+  {
     "id": "awb_fadb56bc22563a2829ff",
     "name": "Iroise FM",
     "country": "FR",
@@ -23456,6 +23483,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T18:00:16Z"
+  },
+  {
+    "id": "awb_7d6e43fad6751e87af20",
+    "name": "Kiss FM 80",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "80s",
+      "classic rock",
+      "disco",
+      "pop"
+    ],
+    "homepage": "https://kissfm.fr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T19:42:58Z"
   },
   {
     "id": "awb_a8ebee6a144bc578bcc9",
@@ -38484,6 +38536,31 @@
     "updatedAt": "2026-01-15T00:50:24Z"
   },
   {
+    "id": "awb_24650698ce1cac2fd1f7",
+    "name": "Quartier Parisien",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hip-hop",
+      "libre antenne",
+      "musique",
+      "paris",
+      "rap",
+      "rap français"
+    ],
+    "homepage": "https://linterviewstreet.net/direct/?radio=libre",
+    "favicon": "https://linterviewstreet.net/assets/logo-quartier-parisien.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:54:26Z"
+  },
+  {
     "id": "awb_78fc254ac54fc9c287bf",
     "name": "R D’Autan",
     "country": "FR",
@@ -46172,6 +46249,25 @@
     "updatedAt": "2026-12-08T22:57:40Z"
   },
   {
+    "id": "awb_fdb9be56e9c56d7f3bdc",
+    "name": "Radio Tintouin",
+    "country": "FR",
+    "subdivision": "Cher",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "france",
+      "french",
+      "local radio",
+      "vierzon"
+    ],
+    "homepage": "https://www.radiotintouin.org/",
+    "favicon": "https://www.radiotintouin.org/wp-content/uploads/2025/03/logo-radio-tintouin-fond-cercle.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T22:23:19Z"
+  },
+  {
     "id": "awb_a58cb07facd55c2ad063",
     "name": "Radio Titine",
     "country": "FR",
@@ -48427,6 +48523,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T02:11:33Z"
+  },
+  {
+    "id": "awb_3af7b090cff253539e57",
+    "name": "Ré-dio",
+    "country": "FR",
+    "subdivision": "Nouvelle-Aquitaine",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "disco",
+      "funk",
+      "ile de re",
+      "jazz",
+      "rnb",
+      "soul"
+    ],
+    "homepage": "https://re-dio.com/",
+    "favicon": "https://re-dio.com/static/uploads/app/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T13:55:02Z"
   },
   {
     "id": "awb_0438be3bd514dadc71e4",

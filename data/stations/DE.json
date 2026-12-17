@@ -15694,6 +15694,44 @@
     "updatedAt": "2026-12-16T01:51:05Z"
   },
   {
+    "id": "awb_ac475a99aff45841530c",
+    "name": "AI Slop Radio",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "pop",
+      "punk",
+      "rock",
+      "talk"
+    ],
+    "tags": [
+      "ai",
+      "ambient",
+      "downtempo",
+      "electro",
+      "electropop",
+      "funk",
+      "indie pop",
+      "indie rock",
+      "pop",
+      "punk",
+      "rock",
+      "soft rock",
+      "synthwave",
+      "talk"
+    ],
+    "homepage": "https://radio.node-io.dev/",
+    "favicon": "https://radio.node-io.dev/static/logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T17:57:19Z"
+  },
+  {
     "id": "awb_22dede5c8fbe230c9659",
     "name": "AI.OnAir",
     "country": "DE",
@@ -17106,7 +17144,7 @@
       "pop music"
     ],
     "homepage": "https://www.antenneac.de/",
-    "favicon": "https://stream.antenneac.de/aac",
+    "favicon": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0172-36-13.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T16:46:37Z"
@@ -28289,6 +28327,30 @@
     "updatedAt": "2026-01-15T00:34:09Z"
   },
   {
+    "id": "awb_3e1a8f6a63f3e6b61b88",
+    "name": "Chillout Area on laut.fm",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "ambient",
+      "reggae"
+    ],
+    "tags": [
+      "ambient",
+      "dub and chillout sounds",
+      "experimental",
+      "psychedelic"
+    ],
+    "homepage": "https://laut.fm/chillout-area",
+    "favicon": "https://assets.laut.fm/106b7447d9d6a7c028995bfc05322526?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T00:04:03Z"
+  },
+  {
     "id": "awb_8c00e9ef6452198305df",
     "name": "Chillout Beats",
     "country": "DE",
@@ -28538,6 +28600,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:04Z"
+  },
+  {
+    "id": "awb_1ec46a1b1e475c1d7d58",
+    "name": "Christmas MOVIE HITS",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "adult contemporary",
+      "christmas",
+      "holiday"
+    ],
+    "homepage": "https://www.rm.fm/",
+    "favicon": "https://i.ibb.co/MyLrMRxP/CH-Movie.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T14:55:31Z"
   },
   {
     "id": "awb_6a03231f976bf8bf714f",
@@ -29238,7 +29322,7 @@
     "id": "awb_4d93db1f5602c64a3ae1",
     "name": "Club85",
     "country": "DE",
-    "subdivision": "Hessen",
+    "subdivision": "Baden-Württemberg",
     "languages": [
       "de"
     ],
@@ -30882,15 +30966,20 @@
     "id": "awb_2cda0b9ceb6b72e47b23",
     "name": "Dani's Kulthitradio",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "kult",
+      "music"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/tower-town-radio",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/d95c57582fa7800f6afd3acb56218bde?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T15:45:10Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:15:37Z"
   },
   {
     "id": "awb_96e598fd996082d5a1c1",
@@ -34557,6 +34646,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T19:55:15Z"
+  },
+  {
+    "id": "awb_86016bde2d554f91d03c",
+    "name": "Disneyland 360",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "disney",
+      "disneyland"
+    ],
+    "homepage": "https://www.disneyland-360.de/",
+    "favicon": "https://res.cloudinary.com/dfuxhgkej/image/upload/ar_1:1,c_auto/f_auto/q_auto/lautfm-disneyland-360_upscayl_2x_digital-art-4x_zre44m.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T17:54:24Z"
   },
   {
     "id": "awb_102aa46d400acc08e132",
@@ -87304,7 +87412,7 @@
   },
   {
     "id": "awb_acaa766db7c44ffe081f",
-    "name": "Radio FFN",
+    "name": "radio ffn",
     "country": "DE",
     "subdivision": "Niedersachsen",
     "languages": [
@@ -87316,7 +87424,7 @@
     "tags": [
       "pop"
     ],
-    "homepage": "http://www.ffn.de/",
+    "homepage": "https://www.ffn.de/",
     "favicon": "https://www.ffn.de/fileadmin/ffn.de/musik/streams/ffn.png",
     "type": null,
     "sourceCount": 3,
@@ -88659,6 +88767,24 @@
     "updatedAt": "2026-07-24T06:15:42Z"
   },
   {
+    "id": "awb_490dac3cf025d68e4867",
+    "name": "Radio Gong Old School",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "oldies"
+    ],
+    "homepage": "https://www.radiogong.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T05:11:42Z"
+  },
+  {
     "id": "awb_1410b657c852d3bfc0c0",
     "name": "Radio Gong Schweinfurt",
     "country": "DE",
@@ -89089,6 +89215,294 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-15T10:03:32Z"
+  },
+  {
+    "id": "awb_03d9f9e4737626fb1101",
+    "name": "Radio Grafenwöhr – charthits",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "music"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/fd52d671ea7368cb5359445494012125?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:13:57Z"
+  },
+  {
+    "id": "awb_b76a550225d559ad4dc6",
+    "name": "Radio Grafenwöhr – Classics",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "classics",
+      "music"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/92f2c1a162a1a1ca0a413018fb273853?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:13:50Z"
+  },
+  {
+    "id": "awb_282c3b6c9aae4302ac5b",
+    "name": "Radio Grafenwöhr – EXTRA",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "music"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/240f56c3c30ab2c52bb9ebf710537c5e?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:13:52Z"
+  },
+  {
+    "id": "awb_0abfa323cc7291679d38",
+    "name": "Radio Grafenwöhr – Kulthits",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "kult",
+      "music"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/cfead1a982f182b50a0a10316baa3bf4?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:13:54Z"
+  },
+  {
+    "id": "awb_4b2ee9be61a2192ae93f",
+    "name": "Radio Grafenwöhr – oberpfalzclassics",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "classics",
+      "music",
+      "oberpfalz"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/4de2a265b5ef50703d12f2e008e0e558?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:14:11Z"
+  },
+  {
+    "id": "awb_ca0c80447db0e00305ef",
+    "name": "Radio Grafenwöhr – oberpfalzextra",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "music",
+      "oberpfalz"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/c59b3a549f67ae412d91a8b2200e4592?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:13:59Z"
+  },
+  {
+    "id": "awb_c19bf30dbef63731fa2e",
+    "name": "Radio Grafenwöhr – oberpfalzhiphop",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hiphop",
+      "music",
+      "oberpfalz"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/4bc330a6315d018f892f4721b5441005?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:14:06Z"
+  },
+  {
+    "id": "awb_1f48905b37a99deb5d69",
+    "name": "Radio Grafenwöhr – oberpfalzhits",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "music",
+      "oberpfalz"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/d0b31337ca4b2817efa9fb56d4749a72?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:14:07Z"
+  },
+  {
+    "id": "awb_df07bb1c7b0f457eac6b",
+    "name": "Radio Grafenwöhr – oberpfalzoldies",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "music",
+      "oberpfalz",
+      "oldies"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/6fd92c9c4b1961e538f284f1e0236f31?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:14:09Z"
+  },
+  {
+    "id": "awb_c4d4d7a8511bd2a003d3",
+    "name": "Radio Grafenwöhr – oberpfalzplus",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "music",
+      "oberpfalz"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/27ec9146976cd95044b30c622e07264b?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:14:01Z"
+  },
+  {
+    "id": "awb_a5b90b7acb1eafabb80f",
+    "name": "Radio Grafenwöhr – oberpfalzpop",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "music",
+      "oberpfalz",
+      "pop"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/361227286e39e59c10b65563474f3a59?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:14:02Z"
+  },
+  {
+    "id": "awb_3e090188d7f51fbbb4d6",
+    "name": "Radio Grafenwöhr – oberpfalzradio",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "music",
+      "oberpfalz"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/781ba99497b43db8043cb4259cb16b34?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:14:12Z"
+  },
+  {
+    "id": "awb_66fd5726b9fe61265886",
+    "name": "Radio Grafenwöhr – oberpfalzrock",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "music",
+      "oberpfalz",
+      "rock"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/2aa3d51ee22043e32b8e9cea6a1a26cf?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:14:04Z"
+  },
+  {
+    "id": "awb_4e9ab285789ebc2f4c8d",
+    "name": "Radio Grafenwöhr – Party",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "party",
+      "pop"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/a9bcac7fd4a49573e8adeee50a6fd5f1?t=_640x640",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T18:59:44Z"
   },
   {
     "id": "awb_c513f89959c1017df056",
@@ -92748,7 +93162,7 @@
   },
   {
     "id": "awb_111b51398f4845819796",
-    "name": "Radio PARALAX",
+    "name": "Radio Paralax",
     "country": "DE",
     "subdivision": "Nordrhein-Westfalen",
     "languages": [
@@ -120251,17 +120665,21 @@
   },
   {
     "id": "awb_23822044abefc5252a23",
-    "name": "TOWER TOWN Brand:new",
+    "name": "TOWER TOWN brand:new",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "music"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/a6b874acd8b3e57756dd52ca827489f5?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T16:20:31Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:12:33Z"
   },
   {
     "id": "awb_49db5d8f33f2cb035ef8",
@@ -120287,29 +120705,45 @@
     "id": "awb_fc9512705458842069a3",
     "name": "TOWER TOWN Classic Pop",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classics",
+      "music",
+      "pop"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/2ce29f4e9ad26fa93c81222439a916a8?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T15:58:20Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:11:43Z"
   },
   {
     "id": "awb_5545218fa2df999b6f07",
     "name": "TOWER TOWN Classic Rock",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "classics",
+      "music",
+      "rock"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/772d02ea00711241ae14bf0887acb22a?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T15:54:04Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:11:52Z"
   },
   {
     "id": "awb_315e36ab706979059385",
@@ -120356,15 +120790,19 @@
     "id": "awb_a20875a8eb8876fedd15",
     "name": "TOWER TOWN fresh",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "music"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/9cda6e5e95e934ded8b7a1ca24d8e8ed?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T15:53:03Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:12:36Z"
   },
   {
     "id": "awb_9e32a8142e91d42a5e33",
@@ -120395,46 +120833,105 @@
     "updatedAt": "2026-02-10T16:19:41Z"
   },
   {
+    "id": "awb_273f7354110e70105976",
+    "name": "TOWER TOWN HipHop",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hiphop",
+      "music"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/69a57308daedb02be933a2555cf77868?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:11:59Z"
+  },
+  {
+    "id": "awb_8a9a872dfa6cbd8eb106",
+    "name": "TOWER TOWN HipHop Classics",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "classics",
+      "hiphop",
+      "music"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/df0d6f65a8964e360d1d33add963867c?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:12:14Z"
+  },
+  {
     "id": "awb_97d78536d23f4d7c19ea",
     "name": "TOWER TOWN Hits",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "music"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/d06843e1cfa241e5e434fd853ecb0837?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T16:27:10Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:12:16Z"
   },
   {
     "id": "awb_c2b5835e87736c5efd68",
     "name": "TOWER TOWN HOT",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "music"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/36fd6b63eaa36ac32f5b394b626e03ca?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T15:52:20Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:11:57Z"
   },
   {
     "id": "awb_b986eead213ecf4be2a9",
     "name": "TOWER TOWN Kult",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "kult",
+      "music"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/2a11587f508012206eb60624227d4a15?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T16:25:28Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:12:18Z"
   },
   {
     "id": "awb_0ecd623c00f5a40ed9ca",
@@ -120460,15 +120957,19 @@
     "id": "awb_ba6e870e040d2da3a63b",
     "name": "TOWER TOWN music mix",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "music"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/8ed9766517539a87fdbb765c4db8c037?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T16:26:31Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:12:38Z"
   },
   {
     "id": "awb_87c1c5b90374e4a49d26",
@@ -120485,18 +120986,46 @@
     "updatedAt": "2026-02-10T16:23:53Z"
   },
   {
+    "id": "awb_178ec5814197e9c105d7",
+    "name": "TOWER TOWN New HipHop",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hiphop",
+      "music"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/85a74038d56396c0ba6eef20d548e320?t=_640x640",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T15:12:21Z"
+  },
+  {
     "id": "awb_b70fbd40950271517aef",
     "name": "TOWER TOWN New Pop",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "music",
+      "pop"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/bc79b9f7a4e6a3793e9925e76c89db58?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T16:22:26Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:12:23Z"
   },
   {
     "id": "awb_b03eea428fb8c6400d15",
@@ -120648,15 +121177,20 @@
     "id": "awb_33a8ba3896f2201164cf",
     "name": "TOWER TOWN oberpfalzplus",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "music",
+      "oberpfalz"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/bf69fe4060909f1e61b9f7a38ff90743?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T16:28:27Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:12:49Z"
   },
   {
     "id": "awb_5cbd491aca6a9f78eb3f",
@@ -120682,15 +121216,20 @@
     "id": "awb_0f33f235e74d6c25c81f",
     "name": "TOWER TOWN oberpfalzradio",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "music",
+      "oberpfalz"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/8cdc51809af29f259ea966da4fde1141?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T16:27:47Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:13:11Z"
   },
   {
     "id": "awb_06515dc0e4956fdb79bf",
@@ -120716,15 +121255,22 @@
     "id": "awb_07d94e8221bb2b03bdc2",
     "name": "TOWER TOWN Oldies",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "music",
+      "oldies"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/20d394b763da0832674fa60e4ec4e321?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T15:50:52Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:12:24Z"
   },
   {
     "id": "awb_a9ce1fd6a1b1fec14f7f",
@@ -120748,73 +121294,97 @@
     "id": "awb_e22b7d787c584e6a4b47",
     "name": "TOWER TOWN plus",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "music"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/3147a56689feb170a2f82d3756c68a9c?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T16:24:52Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:13:15Z"
   },
   {
     "id": "awb_1561f721ab057b571251",
     "name": "TOWER TOWN Pop",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "music",
+      "pop"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/027c5dea8e7acbb304c157d4283bf197?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T15:48:57Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:12:28Z"
   },
   {
     "id": "awb_a03f1c9c2e08837cf830",
     "name": "TOWER TOWN Radio",
     "country": "DE",
-    "subdivision": null,
+    "subdivision": "Bayern",
     "languages": [
       "de"
     ],
     "categories": [],
-    "tags": [],
-    "homepage": "https://sites.google.com/view/radio-grafenwoehr/tower-town-radio",
-    "favicon": null,
+    "tags": [
+      "music"
+    ],
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "favicon": "https://assets.laut.fm/c4a03994aa4c72c225b62cde040d05db?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T15:44:24Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:11:31Z"
   },
   {
     "id": "awb_0fee3fb273b3bbbe63ee",
     "name": "TOWER TOWN Rock",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "music",
+      "rock"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/0af108436a0cad89fbfc43c994e287d0?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T15:47:54Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:12:29Z"
   },
   {
     "id": "awb_55aaec71a8281b810c38",
     "name": "TOWER TOWN Street",
     "country": "DE",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "music"
+    ],
     "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
-    "favicon": null,
+    "favicon": "https://assets.laut.fm/8d4797c517dedd6daf72b9270ac63b52?t=_640x640",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-10T16:18:21Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T15:12:31Z"
   },
   {
     "id": "awb_9e03020fba9ded0a206f",
