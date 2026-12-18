@@ -1765,17 +1765,15 @@
       "pop"
     ],
     "tags": [
-      "00s",
-      "10s",
       "80s",
       "90s",
       "hits",
       "pop"
     ],
     "homepage": "https://lunar.citrus3.com:2020/public/90s2000sandmore",
-    "favicon": "https://lunar.citrus3.com:2020/pub/90s2000sandmore/background.jpg",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -1962,13 +1960,14 @@
       "rock"
     ],
     "tags": [
+      "classic rock",
       "rock"
     ],
     "homepage": "https://www.hellorayo.co.uk/absolute-classic-rock",
-    "favicon": null,
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1700838146/brand_manager/stations/rk7ac6j9kepghlqvk1ny.jpg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-12T05:35:41Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T08:28:54Z"
   },
   {
     "id": "awb_6e93ca9e31dc66823c9c",
@@ -2031,6 +2030,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-05-21T13:12:41Z"
+  },
+  {
+    "id": "awb_77ded113ce9aa5c10480",
+    "name": "Absolute Radio 10s",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "10s",
+      "indie",
+      "pop rock"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/absolute-radio-10s",
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1697796032/brand_manager/stations/etrcyoazqadrjrnjtrlr.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:28:43Z"
   },
   {
     "id": "awb_f02739cbe72ab5826094",
@@ -3508,6 +3530,31 @@
     "updatedAt": "2026-12-13T19:24:55Z"
   },
   {
+    "id": "awb_8087d4d264b0474da889",
+    "name": "Bass Rock Radio",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "1960's",
+      "1970's",
+      "1980's",
+      "45's",
+      "album flip sides",
+      "classic albums",
+      "classic tv comedy",
+      "one's that got away",
+      "retro tv ad's",
+      "vintage vinyl"
+    ],
+    "homepage": "http://https//www.facebook.com/BRR1066/",
+    "favicon": "https://lens.usercontent.google.com/banana?agsi=CqwBL2Zvb3RwcmludHMtcHJvZC1zZWFyY2gtbXVsdGltb2RhbC11c2VyLXVwbG9hZHMtZXBoZW1lcmFsLWdhaWEtY2xvbmUvZ2xvYmFsOjowMDAwNTVjZmVjNzAwMjZkOjAwMDAwMTY3OjE6MGVmZmQ5OWY2Yzc3MzY4ZjowMDAwNTVjZmVjNzAwMjZkOjAwMDAwNTVmMGFhMDMzNjg6MDAwNjYyZDhiM2Q5ZjFhZhACGAEiCWltYWdlL3BuZyojYmFzc19yb2NrX3JhZGlvX2Zhdmljb25fMzYweDM2MC5wbmc=",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T18:39:45Z"
+  },
+  {
     "id": "awb_f673d574f9c0101781a2",
     "name": "Bath Sound",
     "country": "GB",
@@ -3726,6 +3773,30 @@
     "updatedAt": "2026-01-14T23:42:14Z"
   },
   {
+    "id": "awb_7a1b2efc8b2331f53a11",
+    "name": "BBC Asian Network (320k)",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "bhangra",
+      "bollywood",
+      "public radio",
+      "south asian music"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_asian_network",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-asian-network.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:28:46Z"
+  },
+  {
     "id": "awb_b96176c855fe2ed826b8",
     "name": "BBC CWR",
     "country": "GB",
@@ -3740,6 +3811,30 @@
     "updatedAt": "2026-12-13T11:09:44Z"
   },
   {
+    "id": "awb_89e98ae156db87e043dc",
+    "name": "BBC CWR (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_coventry_warwickshire",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-cwr.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:30:40Z"
+  },
+  {
     "id": "awb_7828cc697d2434e59c6b",
     "name": "BBC Essex",
     "country": "GB",
@@ -3752,6 +3847,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:17:55Z"
+  },
+  {
+    "id": "awb_66a08c121a0772c142e7",
+    "name": "BBC Essex (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_essex",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-essex.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:31:59Z"
   },
   {
     "id": "awb_4db25f6a89c3b256266b",
@@ -3770,6 +3889,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:04Z"
+  },
+  {
+    "id": "awb_fc6ba63b2e392873b36b",
+    "name": "BBC Hereford & Worcester (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_hereford_worcester",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-hereford-worcester.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:33:14Z"
   },
   {
     "id": "awb_c888ccbf33cf9d20a0d5",
@@ -3918,6 +4061,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T11:32:49Z"
+  },
+  {
+    "id": "awb_5a2271d21594b4f549f9",
+    "name": "BBC Radio 1 Anthems (320k)",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "public"
+    ],
+    "tags": [
+      "2000s",
+      "2010s",
+      "anthems",
+      "bbc",
+      "pop",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_one_anthems",
+    "favicon": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_one_anthems/colour_450x450.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:00:18Z"
   },
   {
     "id": "awb_e0bdf1dc7c28930a98c9",
@@ -4224,6 +4393,32 @@
     "updatedAt": "2026-01-15T11:45:16Z"
   },
   {
+    "id": "awb_c6469e8341f602b0a7ac",
+    "name": "BBC Radio 3 Unwind (320k)",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "classical",
+      "public"
+    ],
+    "tags": [
+      "ambient",
+      "bbc",
+      "classical",
+      "public radio",
+      "relaxing"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_three_unwind",
+    "favicon": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_three_unwind/colour_450x450.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:04:17Z"
+  },
+  {
     "id": "awb_49df5b022639da01a13d",
     "name": "BBC Radio 4",
     "country": "GB",
@@ -4350,6 +4545,33 @@
     "updatedAt": "2026-01-15T07:11:09Z"
   },
   {
+    "id": "awb_2f7313d054f72fe7c505",
+    "name": "BBC Radio 5 Live (320k)",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "sports",
+      "talk"
+    ],
+    "tags": [
+      "bbc",
+      "news",
+      "public radio",
+      "sport",
+      "talk"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_five_live",
+    "favicon": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_five_live/colour_450x450.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:32:10Z"
+  },
+  {
     "id": "awb_95b83e2f9ceb5e233853",
     "name": "BBC Radio 5 Live (UK-HLS-Akamai)",
     "country": "GB",
@@ -4388,6 +4610,29 @@
     "updatedAt": "2026-10-13T19:55:18Z"
   },
   {
+    "id": "awb_a372148e06a36c517094",
+    "name": "BBC Radio 5 Sports Extra (UK only, 320k)",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "public",
+      "sports"
+    ],
+    "tags": [
+      "bbc",
+      "public radio",
+      "sport"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_five_live_sports_extra",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-5-sports-extra.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:32:21Z"
+  },
+  {
     "id": "awb_963a01033105c28f45fc",
     "name": "BBC Radio 5 Sports Extra (UK only)",
     "country": "GB",
@@ -4408,6 +4653,29 @@
     "updatedAt": "2026-10-13T10:56:48Z"
   },
   {
+    "id": "awb_04bc1e8eeeaa8043de5b",
+    "name": "BBC Radio 5 Sports Extra 2 (UK only, 320k)",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "public",
+      "sports"
+    ],
+    "tags": [
+      "bbc",
+      "public radio",
+      "sport"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_five_sports_extra_2",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-5-sports-extra-2.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:32:31Z"
+  },
+  {
     "id": "awb_d7848c3eeca8b2c67603",
     "name": "BBC Radio 5 Sports Extra 2 (UK only)",
     "country": "GB",
@@ -4426,6 +4694,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-13T16:58:37Z"
+  },
+  {
+    "id": "awb_c2f52d3c1229dd49254f",
+    "name": "BBC Radio 5 Sports Extra 3 (UK only, 320k)",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "public",
+      "sports"
+    ],
+    "tags": [
+      "bbc",
+      "public radio",
+      "sport"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_five_sports_extra_3",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-5-sports-extra-3.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:32:42Z"
   },
   {
     "id": "awb_4a2d6934df1aca9d9e85",
@@ -4535,6 +4826,30 @@
     "updatedAt": "2026-12-13T18:23:44Z"
   },
   {
+    "id": "awb_0046ab6002100cb96fdd",
+    "name": "BBC Radio Berkshire (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_berkshire",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-berkshire.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:29:58Z"
+  },
+  {
     "id": "awb_0174459e305aca97a5c9",
     "name": "BBC Radio Bristol",
     "country": "GB",
@@ -4552,6 +4867,30 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T17:35:11Z"
+  },
+  {
+    "id": "awb_b14e2d10362d26de2f72",
+    "name": "BBC Radio Bristol (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_bristol",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-bristol.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:30:09Z"
   },
   {
     "id": "awb_6f4c7ac4c45f04450515",
@@ -4588,6 +4927,30 @@
     "updatedAt": "2026-08-29T10:03:50Z"
   },
   {
+    "id": "awb_7da6d4928b27ffa7172f",
+    "name": "BBC Radio Cambridgeshire (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_cambridge",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-cambridgeshire.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:30:19Z"
+  },
+  {
     "id": "awb_dfacf7049b1ed2e471be",
     "name": "BBC Radio Cornwall",
     "country": "GB",
@@ -4600,6 +4963,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T10:24:18Z"
+  },
+  {
+    "id": "awb_8422963138001280ab6b",
+    "name": "BBC Radio Cornwall (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_cornwall",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-cornwall.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:30:30Z"
   },
   {
     "id": "awb_5f7ae5ec2b5a72a79a3d",
@@ -4628,6 +5015,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T13:15:25Z"
+  },
+  {
+    "id": "awb_e0daca47f16cb0d90fe3",
+    "name": "BBC Radio Cumbria (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_cumbria",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-cumbria.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:31:06Z"
   },
   {
     "id": "awb_3ec05301012968dc07df",
@@ -4670,6 +5081,31 @@
     "updatedAt": "2026-12-13T19:16:39Z"
   },
   {
+    "id": "awb_0f39bd2908a9814409cb",
+    "name": "BBC Radio Cymru (320k)",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "cy"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "music",
+      "news",
+      "public radio",
+      "welsh"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_cymru",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-cymru.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:31:17Z"
+  },
+  {
     "id": "awb_6bda69222755f1ebb9b2",
     "name": "BBC Radio Cymru 2",
     "country": "GB",
@@ -4705,6 +5141,31 @@
     "updatedAt": "2026-12-11T22:24:46Z"
   },
   {
+    "id": "awb_647d28829e9ff494cd97",
+    "name": "BBC Radio Cymru 2 (320k)",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "cy"
+    ],
+    "categories": [
+      "pop",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "music",
+      "pop",
+      "public radio",
+      "welsh"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_cymru_2",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-cymru-2.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:31:27Z"
+  },
+  {
     "id": "awb_13ec022dcaf5e7f61734",
     "name": "BBC Radio Derby",
     "country": "GB",
@@ -4719,6 +5180,30 @@
     "updatedAt": "2026-12-11T19:48:35Z"
   },
   {
+    "id": "awb_0538b29135547c5013bb",
+    "name": "BBC Radio Derby (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_derby",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-derby.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:31:38Z"
+  },
+  {
     "id": "awb_b6ad8ba108cecb500c03",
     "name": "BBC Radio Devon",
     "country": "GB",
@@ -4731,6 +5216,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T18:49:57Z"
+  },
+  {
+    "id": "awb_b351e064c6b2fd6dbb5e",
+    "name": "BBC Radio Devon (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_devon",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-devon.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:31:49Z"
   },
   {
     "id": "awb_8ab6995918b8e6e0daf9",
@@ -4758,6 +5267,32 @@
     "updatedAt": "2026-12-12T02:16:31Z"
   },
   {
+    "id": "awb_996464222109f33ca806",
+    "name": "BBC Radio Foyle (320k)",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "bbc",
+      "music",
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_foyle",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-foyle.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:32:53Z"
+  },
+  {
     "id": "awb_b6683c0ac1dc31bec73e",
     "name": "BBC Radio Gloucestershire",
     "country": "GB",
@@ -4770,6 +5305,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:43:43Z"
+  },
+  {
+    "id": "awb_6767b9d5ac0fe26f18e0",
+    "name": "BBC Radio Gloucestershire (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_gloucestershire",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-gloucestershire.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:33:03Z"
   },
   {
     "id": "awb_decfef2e07439443c8aa",
@@ -4814,6 +5373,30 @@
     "updatedAt": "2026-12-13T18:36:55Z"
   },
   {
+    "id": "awb_7a3edced4a526ea52d07",
+    "name": "BBC Radio Humberside (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_humberside",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-humberside.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:33:25Z"
+  },
+  {
     "id": "awb_cd88a94c3bb1f9571df2",
     "name": "BBC Radio Jersey",
     "country": "GB",
@@ -4842,6 +5425,30 @@
     "updatedAt": "2026-12-11T20:55:52Z"
   },
   {
+    "id": "awb_12af2c8add7fa44fd587",
+    "name": "BBC Radio Kent (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_kent",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-kent.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:33:35Z"
+  },
+  {
     "id": "awb_2a575d4ab97b3d5f6df6",
     "name": "BBC Radio Lancashire",
     "country": "GB",
@@ -4854,6 +5461,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T18:20:15Z"
+  },
+  {
+    "id": "awb_965afb888a93a27dd621",
+    "name": "BBC Radio Lancashire (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_lancashire",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-lancashire.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:33:46Z"
   },
   {
     "id": "awb_87bfedbf47d792210fe1",
@@ -4872,6 +5503,30 @@
     "updatedAt": "2026-11-12T01:44:57Z"
   },
   {
+    "id": "awb_e10ae08ab60f8ffde907",
+    "name": "BBC Radio Leeds (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_leeds",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-leeds.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:33:57Z"
+  },
+  {
     "id": "awb_409276359996def13c81",
     "name": "BBC Radio Leicester",
     "country": "GB",
@@ -4886,6 +5541,30 @@
     "updatedAt": "2026-12-13T17:29:20Z"
   },
   {
+    "id": "awb_71dfd15b00280750cb07",
+    "name": "BBC Radio Leicester (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_leicester",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-leicester.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:34:08Z"
+  },
+  {
     "id": "awb_4f9176e5cb6ce85ec455",
     "name": "BBC Radio Lincolnshire",
     "country": "GB",
@@ -4898,6 +5577,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:16:27Z"
+  },
+  {
+    "id": "awb_bd9c2a1e0cd15217ac4b",
+    "name": "BBC Radio Lincolnshire (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_lincolnshire",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-lincolnshire.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:34:19Z"
   },
   {
     "id": "awb_a59cd83c24a567d505c1",
@@ -4941,6 +5644,30 @@
     "updatedAt": "2026-12-13T13:13:08Z"
   },
   {
+    "id": "awb_ce3a647d9a3e15bafad4",
+    "name": "BBC Radio London (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_london",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-london.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:28:57Z"
+  },
+  {
     "id": "awb_89f326ba2b061fdf44d4",
     "name": "BBC Radio London (96k nonuk)",
     "country": "GB",
@@ -4982,6 +5709,30 @@
     "updatedAt": "2026-12-12T00:30:09Z"
   },
   {
+    "id": "awb_bd5ebfa0e26ea3e508d8",
+    "name": "BBC Radio Manchester (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_manchester",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-manchester.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:34:30Z"
+  },
+  {
     "id": "awb_289981494448e3c70098",
     "name": "BBC Radio Merseyside",
     "country": "GB",
@@ -4994,6 +5745,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:54:54Z"
+  },
+  {
+    "id": "awb_a897c0f4fb9890006c5f",
+    "name": "BBC Radio Merseyside (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_merseyside",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-merseyside.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:34:40Z"
   },
   {
     "id": "awb_2cfdd524684b98d2ed2a",
@@ -5023,6 +5798,32 @@
     "updatedAt": "2026-12-13T18:01:24Z"
   },
   {
+    "id": "awb_741c2487853d42d5a8a1",
+    "name": "BBC Radio nan Gàidheal (320k)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en",
+      "gd"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "gaelic",
+      "music",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_nan_gaidheal",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-nan-gaidheal.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:35:36Z"
+  },
+  {
     "id": "awb_a3a04bfa97172f58b8bf",
     "name": "BBC Radio Newcastle",
     "country": "GB",
@@ -5035,6 +5836,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T19:35:12Z"
+  },
+  {
+    "id": "awb_a8c6571a26f69f639edd",
+    "name": "BBC Radio Newcastle (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_newcastle",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-newcastle.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:59:33Z"
   },
   {
     "id": "awb_ea703f1801f79af15152",
@@ -5051,6 +5876,30 @@
     "updatedAt": "2026-12-11T20:45:06Z"
   },
   {
+    "id": "awb_db2fa9afe7f734c65ca3",
+    "name": "BBC Radio Norfolk (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_norfolk",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-norfolk.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:59:44Z"
+  },
+  {
     "id": "awb_05cb49d693b7049760c3",
     "name": "BBC Radio Northampton",
     "country": "GB",
@@ -5063,6 +5912,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:19:46Z"
+  },
+  {
+    "id": "awb_2336961dcb7966d5a056",
+    "name": "BBC Radio Northampton (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_northampton",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-northampton.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T20:59:55Z"
   },
   {
     "id": "awb_f30ac8f0a23301360c83",
@@ -5137,6 +6010,30 @@
     "updatedAt": "2026-01-14T22:54:06Z"
   },
   {
+    "id": "awb_dfb51e1483cad5a5c42c",
+    "name": "BBC Radio Nottingham (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_nottingham",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-nottingham.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:00:06Z"
+  },
+  {
     "id": "awb_43d02aff2bfc8d39cded",
     "name": "BBC Radio One",
     "country": "GB",
@@ -5191,6 +6088,29 @@
     "updatedAt": "2026-05-21T12:36:12Z"
   },
   {
+    "id": "awb_6cded1754c009e6feabf",
+    "name": "BBC Radio Orkney (320k)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_orkney",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-orkney.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:00:29Z"
+  },
+  {
     "id": "awb_bec17d4814bd74af5ed2",
     "name": "BBC Radio Orkney (96k)",
     "country": "GB",
@@ -5227,6 +6147,30 @@
     "updatedAt": "2026-11-22T12:28:08Z"
   },
   {
+    "id": "awb_6ec4c7bac186d4bdc12b",
+    "name": "BBC Radio Oxford (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_oxford",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-oxford.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:00:40Z"
+  },
+  {
     "id": "awb_8de95e71b142921b9573",
     "name": "BBC Radio Scotland (128k)",
     "country": "GB",
@@ -5250,6 +6194,59 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-03T20:42:56Z"
+  },
+  {
+    "id": "awb_2606db743509e564d42e",
+    "name": "BBC Radio Scotland (320k)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "sports",
+      "talk"
+    ],
+    "tags": [
+      "bbc",
+      "music",
+      "news",
+      "public radio",
+      "sport",
+      "talk"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_scotland_fm",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-scotland.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:00:52Z"
+  },
+  {
+    "id": "awb_3a04a9f3f798bdadf63c",
+    "name": "BBC Radio Scotland Extra (320k)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "sports"
+    ],
+    "tags": [
+      "bbc",
+      "news",
+      "public radio",
+      "sport"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_scotland_mw",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-scotland-extra.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:01:05Z"
   },
   {
     "id": "awb_b66788b03668a25085a0",
@@ -5277,6 +6274,53 @@
     "updatedAt": "2026-05-21T13:06:07Z"
   },
   {
+    "id": "awb_a52348ace97232c5be2c",
+    "name": "BBC Radio Sheffield",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_sheffield",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-sheffield.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:01:16Z"
+  },
+  {
+    "id": "awb_4fcc7c5fc705844a9eec",
+    "name": "BBC Radio Shetland (320k)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_shetland",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-shetland.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:01:27Z"
+  },
+  {
     "id": "awb_89093b8239de8dc01a08",
     "name": "BBC Radio Shetland (96k)",
     "country": "GB",
@@ -5299,6 +6343,30 @@
     "updatedAt": "2026-05-21T12:47:43Z"
   },
   {
+    "id": "awb_8e93d15c18bfa6623b78",
+    "name": "BBC Radio Shropshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_shropshire",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-shropshire.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:01:39Z"
+  },
+  {
     "id": "awb_4d29aacad93e62a4e8ea",
     "name": "BBC Radio Solent",
     "country": "GB",
@@ -5315,6 +6383,174 @@
     "updatedAt": "2026-01-15T06:54:30Z"
   },
   {
+    "id": "awb_5d11b0fc80fe84a67051",
+    "name": "BBC Radio Solent (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_solent",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-solent.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:01:50Z"
+  },
+  {
+    "id": "awb_ceaeb8f2f0e7e6dc260b",
+    "name": "BBC Radio Solent Dorset",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_solent_west_dorset",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-solent-dorset.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:02:01Z"
+  },
+  {
+    "id": "awb_b6ec7aaf9a08311edff7",
+    "name": "BBC Radio Somerset",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_somerset_sound",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-somerset.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:02:13Z"
+  },
+  {
+    "id": "awb_079c6ccaeb21d0f89e91",
+    "name": "BBC Radio Stoke",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_stoke",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-stoke.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:02:23Z"
+  },
+  {
+    "id": "awb_cf69fed2842e27102d3e",
+    "name": "BBC Radio Suffolk",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_suffolk",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-suffolk.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:03:42Z"
+  },
+  {
+    "id": "awb_13bba02f6ccceacaea86",
+    "name": "BBC Radio Surrey",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_surrey",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-surrey.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:03:53Z"
+  },
+  {
+    "id": "awb_f760a1971077dfeb3738",
+    "name": "BBC Radio Sussex",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_sussex",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-sussex.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:04:04Z"
+  },
+  {
     "id": "awb_87490635f356801a8989",
     "name": "BBC Radio Tees",
     "country": "GB",
@@ -5327,6 +6563,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
+    "id": "awb_162a242298a27722d8dd",
+    "name": "BBC Radio Tees (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_tees",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-tees.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:05:01Z"
   },
   {
     "id": "awb_09f4a7d466aa63e26cb4",
@@ -5368,6 +6628,34 @@
     "updatedAt": "2026-12-13T16:39:39Z"
   },
   {
+    "id": "awb_c2badd4fb3aaea4bf82a",
+    "name": "BBC Radio Ulster (320k)",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "sports",
+      "talk"
+    ],
+    "tags": [
+      "bbc",
+      "music",
+      "news",
+      "public radio",
+      "sport",
+      "talk"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_ulster",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-ulster.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:04:28Z"
+  },
+  {
     "id": "awb_6ee20a93411a642eeaee",
     "name": "BBC Radio Wales (128k)",
     "country": "GB",
@@ -5391,6 +6679,78 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-04T00:21:04Z"
+  },
+  {
+    "id": "awb_0ee1a4aae972aadf4906",
+    "name": "BBC Radio Wiltshire",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_wiltshire",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-wiltshire.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:04:38Z"
+  },
+  {
+    "id": "awb_3595462371da165fb588",
+    "name": "BBC Radio WM (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_wm",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-wm.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:05:22Z"
+  },
+  {
+    "id": "awb_7766dcf943d5dbcdca3b",
+    "name": "BBC Radio York",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_york",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-radio-york.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:04:50Z"
   },
   {
     "id": "awb_37f3e10aa58a95c48e59",
@@ -5487,6 +6847,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:11:23Z"
+  },
+  {
+    "id": "awb_fb651c693310a898a340",
+    "name": "BBC Three Counties Radio (320k)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "bbc",
+      "local radio",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_three_counties_radio",
+    "favicon": "https://www.celsoazevedo.com/files/2026/bbc-three-counties-radio.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:05:12Z"
   },
   {
     "id": "awb_dbd7f722b7964d413cf1",
@@ -8993,71 +10377,6 @@
     "updatedAt": "2026-12-11T19:30:44Z"
   },
   {
-    "id": "awb_5eb7ccb13d583c03c141",
-    "name": "Chaos FM",
-    "country": "GB",
-    "subdivision": "England",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "ambient",
-      "blues",
-      "country",
-      "electronic",
-      "hip-hop",
-      "jazz",
-      "latin",
-      "pop",
-      "punk",
-      "reggae",
-      "religious",
-      "rock"
-    ],
-    "tags": [
-      "78s",
-      "accoustic",
-      "african",
-      "all genres",
-      "ambient",
-      "avant-garde",
-      "blues",
-      "buskers",
-      "chillout",
-      "christian",
-      "country",
-      "dancehall",
-      "dnb",
-      "dub",
-      "funk",
-      "gospel",
-      "house",
-      "jazz",
-      "jungle",
-      "latin",
-      "live",
-      "novelty",
-      "pop",
-      "punk",
-      "rap",
-      "reggae",
-      "rnb",
-      "rock",
-      "rock n roll",
-      "soul",
-      "swing",
-      "synthwave",
-      "techno",
-      "thrash",
-      "western swing"
-    ],
-    "homepage": "https://chaosfm.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:29:30Z"
-  },
-  {
     "id": "awb_535279a6680da5b3d64f",
     "name": "Charlie Mason Radio",
     "country": "GB",
@@ -9919,6 +11238,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-06-14T07:22:27Z"
+  },
+  {
+    "id": "awb_7cc0b1f73ec455a8c1a6",
+    "name": "Clyde 1 (Ayrshire)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/clyde/ayrshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1077.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:31:01Z"
   },
   {
     "id": "awb_72da72eb9e7f7b89dcf2",
@@ -12094,6 +13435,49 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_451ae5c37e1479fb5eaf",
+    "name": "Downtown Country",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "country",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/downtown-country",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/16.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:31:12Z"
+  },
+  {
+    "id": "awb_f7edfad1e9d477769435",
+    "name": "Downtown Radio",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/downtown",
+    "favicon": "https://www.celsoazevedo.com/files/2026/downtown-radio-wide.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:57:57Z"
   },
   {
     "id": "awb_a3baa5449983d8327673",
@@ -15444,14 +16828,265 @@
     "name": "Greatest Hits Radio",
     "country": "GB",
     "subdivision": "England",
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "70s",
+      "80s",
+      "90s",
+      "classic hits",
+      "pop"
+    ],
     "homepage": "https://www.hellorayo.co.uk/greatest-hits/west-midlands",
     "favicon": "https://assets.planetradio.co.uk/img/ConfigWebHeaderLogoSVGImageUrl/381.svg?ver=1545132394",
     "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T08:30:40Z"
+  },
+  {
+    "id": "awb_f9bc6421713f9ac3b865",
+    "name": "Greatest Hits Radio (Ayrshire)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/ayrshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/941.jpg",
+    "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:43:18Z"
+    "updatedAt": "2026-12-17T08:40:38Z"
+  },
+  {
+    "id": "awb_dca30567ed9deb24ddc3",
+    "name": "Greatest Hits Radio (Berkshire & North Hampshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/berkshire-north-hampshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/524.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:40:49Z"
+  },
+  {
+    "id": "awb_878d212563e7f040992c",
+    "name": "Greatest Hits Radio (Birmingham & the West Midlands)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/west-midlands",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/392.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:41:00Z"
+  },
+  {
+    "id": "awb_f979b5674aa0100e427c",
+    "name": "Greatest Hits Radio (Black Country & Shropshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/black-country-shropshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/529.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:41:11Z"
+  },
+  {
+    "id": "awb_02aea3df309c8a7e4df4",
+    "name": "Greatest Hits Radio (Bristol & The South West)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/bristol",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/507.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:41:22Z"
+  },
+  {
+    "id": "awb_c313814cca78bbf8cd42",
+    "name": "Greatest Hits Radio (Bucks, Beds & Herts)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/beds-bucks-herts",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/512.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:41:33Z"
+  },
+  {
+    "id": "awb_37b7e112c34225e49f7d",
+    "name": "Greatest Hits Radio (Cambridge)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/cambridgeshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/944.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:41:44Z"
+  },
+  {
+    "id": "awb_63d45c7cde86cedf377a",
+    "name": "Greatest Hits Radio (Cornwall)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/cornwall",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/534.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:41:55Z"
+  },
+  {
+    "id": "awb_1276965add3d23ef33b6",
+    "name": "Greatest Hits Radio (Coventry & Warwickshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/coventry-warwickshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/390.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:42:07Z"
+  },
+  {
+    "id": "awb_0cc99a4d80760adc44ed",
+    "name": "Greatest Hits Radio (Cumbria & South West Scotland)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/cumbria",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/722.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:42:18Z"
   },
   {
     "id": "awb_59d765fcbad8b2085760",
@@ -15474,6 +17109,1086 @@
     "updatedAt": "2026-11-21T18:03:13Z"
   },
   {
+    "id": "awb_2f6a4f7863be439e1df5",
+    "name": "Greatest Hits Radio (Dumfries & Galloway)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/dumfries",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/699.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:42:29Z"
+  },
+  {
+    "id": "awb_9ee1dcd03d962bb428b0",
+    "name": "Greatest Hits Radio (East Dorset)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/dorset-east",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/869.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:42:40Z"
+  },
+  {
+    "id": "awb_e0889f4c606570398d06",
+    "name": "Greatest Hits Radio (East Midlands)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/east-midlands",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/533.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:42:51Z"
+  },
+  {
+    "id": "awb_abed7196c501ebd1d50e",
+    "name": "Greatest Hits Radio (East Yorkshire and Northern Lincolnshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/east-yorkshire-north-lincolnshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/389.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:43:26Z"
+  },
+  {
+    "id": "awb_58725b0ff9486c6a0bde",
+    "name": "Greatest Hits Radio (Edinburgh, the Lothians, Fife & Falkirk)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/edinburgh",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/945.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:43:37Z"
+  },
+  {
+    "id": "awb_ce216f6793de31a7fb19",
+    "name": "Greatest Hits Radio (Essex)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/essex",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/514.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:43:48Z"
+  },
+  {
+    "id": "awb_4e4b11ba0e97e8b42a5a",
+    "name": "Greatest Hits Radio (Glasgow & the West)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/glasgow",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/937.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:43:59Z"
+  },
+  {
+    "id": "awb_f01a76b65d58fbb816fa",
+    "name": "Greatest Hits Radio (Gloucestershire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/gloucestershire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/509.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:44:10Z"
+  },
+  {
+    "id": "awb_6c90d10596b14460fee8",
+    "name": "Greatest Hits Radio (Harrogate & The Yorkshire Dales)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/harrogate-yorkshire-dales",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/519.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:44:21Z"
+  },
+  {
+    "id": "awb_144f3116b4ff02a08ab7",
+    "name": "Greatest Hits Radio (Hereford & Worcester)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/hereford-worcester",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/391.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:44:32Z"
+  },
+  {
+    "id": "awb_bef33768f358c93619e0",
+    "name": "Greatest Hits Radio (Ipswich & Suffolk)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/suffolk",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/515.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:44:43Z"
+  },
+  {
+    "id": "awb_7318440ab718a6565cc0",
+    "name": "Greatest Hits Radio (Kent)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/kent",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1009.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:44:54Z"
+  },
+  {
+    "id": "awb_b88d3f4e0497f8655a4f",
+    "name": "Greatest Hits Radio (Lancashire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/lancashire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/387.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:45:05Z"
+  },
+  {
+    "id": "awb_14bb3db88102cef4d856",
+    "name": "Greatest Hits Radio (Lincolnshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/lincolnshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/532.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:53:45Z"
+  },
+  {
+    "id": "awb_e82cd3e403a2d463ea4d",
+    "name": "Greatest Hits Radio (Liverpool & the North West)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/liverpool-north-west-north-wales",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/384.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:45:16Z"
+  },
+  {
+    "id": "awb_788809e2b56ce990e86c",
+    "name": "Greatest Hits Radio (London)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/london",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/531.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:45:27Z"
+  },
+  {
+    "id": "awb_ffd5c540642edbbcf1cd",
+    "name": "Greatest Hits Radio (Manchester and the North West)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/manchester",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/382.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:45:39Z"
+  },
+  {
+    "id": "awb_56d0578c3408e734407a",
+    "name": "Greatest Hits Radio (Norfolk and North Suffolk)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/norfolk",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/516.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:45:50Z"
+  },
+  {
+    "id": "awb_c80ffb35a7b1e2632e3c",
+    "name": "Greatest Hits Radio (North Derbyshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/derbyshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/528.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:46:01Z"
+  },
+  {
+    "id": "awb_5f018b9a4849c77774d9",
+    "name": "Greatest Hits Radio (North East Scotland)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/aberdeen",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/940.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:46:12Z"
+  },
+  {
+    "id": "awb_001cefaa2d336508d90b",
+    "name": "Greatest Hits Radio (North East)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/north-east",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/386.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:46:24Z"
+  },
+  {
+    "id": "awb_443b645e1229a1ff064d",
+    "name": "Greatest Hits Radio (North Wales)",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/northwales",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1289.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:47:04Z"
+  },
+  {
+    "id": "awb_98ba88ccdee05338bcc3",
+    "name": "Greatest Hits Radio (Northamptonshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/northamptonshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1023.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:47:15Z"
+  },
+  {
+    "id": "awb_118d556a02ab9e8ce80e",
+    "name": "Greatest Hits Radio (Northern Ireland)",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/northern-ireland",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1008.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:47:27Z"
+  },
+  {
+    "id": "awb_e7f7258bedc055552cfd",
+    "name": "Greatest Hits Radio (Oxfordshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/oxfordshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1017.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:47:38Z"
+  },
+  {
+    "id": "awb_27b7ff2a56980b50f89d",
+    "name": "Greatest Hits Radio (Peterborough, Stamford & Rutland)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/rutland",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/517.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:47:49Z"
+  },
+  {
+    "id": "awb_9e3ff607884a762eca0e",
+    "name": "Greatest Hits Radio (Plymouth)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/plymouth",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/549.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:48:00Z"
+  },
+  {
+    "id": "awb_0c06ed5649f64ba4a685",
+    "name": "Greatest Hits Radio (Salisbury)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/salisbury",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/536.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:48:12Z"
+  },
+  {
+    "id": "awb_0232bd121ea7bf51fe61",
+    "name": "Greatest Hits Radio (Somerset)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/somerset",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/511.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:48:23Z"
+  },
+  {
+    "id": "awb_92ce25d774e9437c5dfa",
+    "name": "Greatest Hits Radio (South Coast)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/south-coast",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/535.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:48:34Z"
+  },
+  {
+    "id": "awb_47a01d48e623a5927c57",
+    "name": "Greatest Hits Radio (South Wales)",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/south-wales",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/525.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:48:45Z"
+  },
+  {
+    "id": "awb_71d8d9a8bf6725f9c3fc",
+    "name": "Greatest Hits Radio (South Yorkshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/south-yorkshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/385.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:48:57Z"
+  },
+  {
+    "id": "awb_c1207ab85017de6dc3a7",
+    "name": "Greatest Hits Radio (Staffordshire & Cheshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/staffordshire-cheshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/530.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:49:08Z"
+  },
+  {
+    "id": "awb_dc012967414797e49c3b",
+    "name": "Greatest Hits Radio (Surrey & East Hampshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/surrey-east-hampshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/523.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:49:19Z"
+  },
+  {
+    "id": "awb_a30eea385af493a7fb9e",
+    "name": "Greatest Hits Radio (Sussex)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/sussex",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/522.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:49:30Z"
+  },
+  {
+    "id": "awb_ea637ad63930c6ce466d",
+    "name": "Greatest Hits Radio (Swindon)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/swindon",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/508.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:49:41Z"
+  },
+  {
+    "id": "awb_ef0f7a26c7774ff5e073",
+    "name": "Greatest Hits Radio (Tayside & Fife)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/tayside",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/938.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:49:53Z"
+  },
+  {
+    "id": "awb_1227e777410026dceb76",
+    "name": "Greatest Hits Radio (Teesside)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/teesside",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/388.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:50:05Z"
+  },
+  {
+    "id": "awb_1b3fbc5a4e665872c577",
+    "name": "Greatest Hits Radio (The North of Scotland)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/inverness",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/939.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:50:24Z"
+  },
+  {
+    "id": "awb_d33d8d500104ff211018",
+    "name": "Greatest Hits Radio (The Scottish Borders & North Northumberland)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/borders",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/942.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:50:35Z"
+  },
+  {
+    "id": "awb_c3514e2a22bbf4125134",
+    "name": "Greatest Hits Radio (West Norfolk)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/west-norfolk",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/521.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:50:59Z"
+  },
+  {
+    "id": "awb_1227f1f1982683115ddd",
+    "name": "Greatest Hits Radio (West Yorkshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/west-yorkshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/383.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:51:10Z"
+  },
+  {
+    "id": "awb_9cd93ae5825c0ee26e27",
+    "name": "Greatest Hits Radio (Wiltshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/bath",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/506.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:51:21Z"
+  },
+  {
+    "id": "awb_8ef73add2dd317a42c9e",
+    "name": "Greatest Hits Radio (York and North Yorkshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/york-north-yorkshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/520.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:51:32Z"
+  },
+  {
+    "id": "awb_f6bcd788e6864bc73bda",
+    "name": "Greatest Hits Radio (Yorkshire Coast)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/yorkshire-coast",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/526.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:51:43Z"
+  },
+  {
     "id": "awb_ba7d4b610d37ff3ae377",
     "name": "Greatest Hits Radio 60s",
     "country": "GB",
@@ -15482,16 +18197,20 @@
       "en"
     ],
     "categories": [
+      "oldies",
       "pop"
     ],
     "tags": [
-      "greatest hits"
+      "60s",
+      "classic hits",
+      "greatest hits",
+      "oldies"
     ],
     "homepage": "https://www.hellorayo.co.uk/greatest-hits-60s",
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1725015216/brand_manager/stations/pqnbvpmvgj7jnsopgpix.svg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:13:08Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T08:29:05Z"
   },
   {
     "id": "awb_10c253e1366e17f6a00c",
@@ -15502,16 +18221,19 @@
       "en"
     ],
     "categories": [
-      "oldies"
+      "oldies",
+      "pop"
     ],
     "tags": [
-      "70s"
+      "70s",
+      "classic hits",
+      "pop"
     ],
     "homepage": "https://www.hellorayo.co.uk/greatest-hits-radio-70s",
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1742817230/brand_manager/stations/vpgvlb3s5roqkyo6cxvf.svg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:58:56Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T08:29:16Z"
   },
   {
     "id": "awb_b6f9cb2b50802fee917b",
@@ -15527,13 +18249,15 @@
     ],
     "tags": [
       "80s",
-      "greatest hits"
+      "classic hits",
+      "greatest hits",
+      "pop"
     ],
     "homepage": "https://www.hellorayo.co.uk/greatest-hits-radio-80s",
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1741162714/brand_manager/stations/tmeuw7bt9gwnbkuxpjab.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T13:03:03Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T08:29:26Z"
   },
   {
     "id": "awb_2ba3457b07b7dcb9cdd1",
@@ -17960,6 +20684,28 @@
     "updatedAt": "2026-12-12T01:58:39Z"
   },
   {
+    "id": "awb_44f833de2a56437aa6fa",
+    "name": "heat Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/heat",
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1690895317/brand_manager/stations/h89rlqntals0lye0u5wu.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:28:11Z"
+  },
+  {
     "id": "awb_251ce2346a11b0a60800",
     "name": "Heaven and Heaven radio",
     "country": "GB",
@@ -18183,6 +20929,996 @@
     "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
+    "id": "awb_7ebc49a56da3add9f334",
+    "name": "Hits Radio (Ayrshire)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/ayrshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1403.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:31:56Z"
+  },
+  {
+    "id": "awb_47b4ba3659819c7dd839",
+    "name": "Hits Radio (Berkshire & North Hampshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/berkshire-north-hampshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1059.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:32:07Z"
+  },
+  {
+    "id": "awb_2843e480c304fbe0d52c",
+    "name": "Hits Radio (Birmingham)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/birmingham",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1041.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:32:17Z"
+  },
+  {
+    "id": "awb_7a09c6faa75f0b7a2726",
+    "name": "Hits Radio (Black Country & Shropshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/shropshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1044.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:32:28Z"
+  },
+  {
+    "id": "awb_099da872015d5e2640d3",
+    "name": "Hits Radio (Bucks, Beds & Herts)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/beds-bucks-herts",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1056.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:32:39Z"
+  },
+  {
+    "id": "awb_5a6079d89ab2695270d0",
+    "name": "Hits Radio (Cambridgeshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/cambridgeshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1055.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:33:01Z"
+  },
+  {
+    "id": "awb_035172e3912bbc88017a",
+    "name": "Hits Radio (Cornwall)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/cornwall",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1066.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:33:11Z"
+  },
+  {
+    "id": "awb_0ebbcaf7d8f3201f64c3",
+    "name": "Hits Radio (Coventry & Warwickshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/coventry",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1042.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:33:22Z"
+  },
+  {
+    "id": "awb_41d25857d4801f57cb02",
+    "name": "Hits Radio (Cumbria)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/cumbria",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/674.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:33:33Z"
+  },
+  {
+    "id": "awb_647be46090bd8f41f783",
+    "name": "Hits Radio (Devon)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/devon",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1062.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:33:43Z"
+  },
+  {
+    "id": "awb_adc11d021f47705851ad",
+    "name": "Hits Radio (Dorset)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/dorset",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/685.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:33:54Z"
+  },
+  {
+    "id": "awb_c574273bb827a8d1cb0d",
+    "name": "Hits Radio (East Midlands)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/east-midlands",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1045.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:34:05Z"
+  },
+  {
+    "id": "awb_9fb473618153e20a763a",
+    "name": "Hits Radio (East Yorkshire and Northern Lincolnshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/east-yorkshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1037.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:34:15Z"
+  },
+  {
+    "id": "awb_2fdc8f1c779e65c301a4",
+    "name": "Hits Radio (Edinburgh)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/edinburgh",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1373.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:34:31Z"
+  },
+  {
+    "id": "awb_d638fd3f86f892ee33f9",
+    "name": "Hits Radio (Essex)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/essex",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1061.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:34:42Z"
+  },
+  {
+    "id": "awb_4787206d0380c9d57f75",
+    "name": "Hits Radio (Glasgow)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/glasgow",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1372.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:34:53Z"
+  },
+  {
+    "id": "awb_a9e888d2fd8eddbeebfb",
+    "name": "Hits Radio (Gloucestershire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/gloucestershire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1089.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:35:04Z"
+  },
+  {
+    "id": "awb_6b692ea101c1ced57f57",
+    "name": "Hits Radio (Herefordshire and Worcestershire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/herefordshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1043.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:35:15Z"
+  },
+  {
+    "id": "awb_7b594ae10c43a39085b5",
+    "name": "Hits Radio (Kent)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/kent",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1063.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:35:25Z"
+  },
+  {
+    "id": "awb_fddefae8c506f2114302",
+    "name": "Hits Radio (Lancashire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/lancashire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1039.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:35:36Z"
+  },
+  {
+    "id": "awb_168d5a738bb4e08c9f53",
+    "name": "Hits Radio (Lincolnshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/lincolnshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/683.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:35:47Z"
+  },
+  {
+    "id": "awb_ad7fa50c99c2b01f74f4",
+    "name": "Hits Radio (Liverpool)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/liverpool",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1038.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:35:58Z"
+  },
+  {
+    "id": "awb_ab8f23eda182d72b836f",
+    "name": "Hits Radio (Manchester)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/manchester",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/354.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:36:19Z"
+  },
+  {
+    "id": "awb_faf2d6cb4ab68bb872d7",
+    "name": "Hits Radio (Norfolk)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/norfolk",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/672.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:36:31Z"
+  },
+  {
+    "id": "awb_b3bf31ff14a681d17bea",
+    "name": "Hits Radio (North East Scotland)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/aberdeen",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1402.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:36:42Z"
+  },
+  {
+    "id": "awb_7e9dbc0220d14966a735",
+    "name": "Hits Radio (North East)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/newcastle",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/668.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:36:53Z"
+  },
+  {
+    "id": "awb_bbf22208248f06e5dbf5",
+    "name": "Hits Radio (North Scotland)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/north-scotland",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1374.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:37:04Z"
+  },
+  {
+    "id": "awb_fd7060a382b39c8f00af",
+    "name": "Hits Radio (North Wales)",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/northwales",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/679.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:37:15Z"
+  },
+  {
+    "id": "awb_39c8b281a01bf7f617d9",
+    "name": "Hits Radio (North Yorkshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/north-yorkshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/537.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:37:26Z"
+  },
+  {
+    "id": "awb_efc6f22f0b0063646a6c",
+    "name": "Hits Radio (Northamptonshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/northamptonshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1053.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:37:37Z"
+  },
+  {
+    "id": "awb_aadbf22bbac7f9886f09",
+    "name": "Hits Radio (Northern Ireland)",
+    "country": "GB",
+    "subdivision": "Northern Ireland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/northern-ireland",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/682.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:37:48Z"
+  },
+  {
+    "id": "awb_9e07d75d21b03471bdb6",
+    "name": "Hits Radio (Oxfordshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/oxfordshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1018.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:37:59Z"
+  },
+  {
+    "id": "awb_6a6b803d46a8c98684ca",
+    "name": "Hits Radio (Peterborough, Stamford & Rutland)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/rutland",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1054.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:38:10Z"
+  },
+  {
+    "id": "awb_852863524b456459875b",
+    "name": "Hits Radio (South Coast)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/south-coast",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/538.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:38:22Z"
+  },
+  {
+    "id": "awb_78ccda717f693ca24dff",
+    "name": "Hits Radio (South Wales)",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/south-wales",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1046.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:38:33Z"
+  },
+  {
+    "id": "awb_65036c84bc515728fe19",
+    "name": "Hits Radio (South Yorkshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/south-yorkshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1036.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:38:43Z"
+  },
+  {
+    "id": "awb_b7e03d9a5ab3c69d2084",
+    "name": "Hits Radio (Staffordshire & Cheshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/staffordshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/670.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:38:54Z"
+  },
+  {
+    "id": "awb_0c69e01ee81e0aa9836a",
+    "name": "Hits Radio (Suffolk)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/suffolk",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/548.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:39:05Z"
+  },
+  {
+    "id": "awb_17b913aa1fb4daff6cd2",
+    "name": "Hits Radio (Surrey & East Hampshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/surrey-east-hampshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1090.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:39:16Z"
+  },
+  {
+    "id": "awb_687047ec40815877a4d9",
+    "name": "Hits Radio (Sussex)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/sussex",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1057.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:39:27Z"
+  },
+  {
+    "id": "awb_2490f0112fd779e2ca95",
+    "name": "Hits Radio (Swindon)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/swindon",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1058.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:39:38Z"
+  },
+  {
+    "id": "awb_e8d8f2ddbf8184e4da87",
+    "name": "Hits Radio (Tayside)",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/tayside",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1375.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:39:54Z"
+  },
+  {
+    "id": "awb_0465a432d00870715842",
+    "name": "Hits Radio (Teesside)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/teesside",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1035.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:40:05Z"
+  },
+  {
+    "id": "awb_00d1ed7f73ab0fc99719",
+    "name": "Hits Radio (West of England)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/bristol",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/665.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:40:27Z"
+  },
+  {
+    "id": "awb_27e16bc1eb0cc9f74ce7",
+    "name": "Hits Radio (West Yorkshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio/west-yorkshire",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1040.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:40:16Z"
+  },
+  {
     "id": "awb_24758f9fa9f258f0e368",
     "name": "Hits Radio 00s",
     "country": "GB",
@@ -18228,18 +21964,71 @@
     "updatedAt": "2026-12-17T08:27:27Z"
   },
   {
+    "id": "awb_863bd7fe26126624c536",
+    "name": "Hits Radio Chilled",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "pop"
+    ],
+    "tags": [
+      "chill",
+      "chillout",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio-chilled",
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1726482163/brand_manager/stations/hcexb3k10vgdage5zxt5.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:27:49Z"
+  },
+  {
     "id": "awb_97b38919a438a1435a26",
     "name": "Hits Radio London",
     "country": "GB",
     "subdivision": "England",
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
     "homepage": "https://www.hellorayo.co.uk/hits-radio/london",
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1713275588/brand_manager/stations/nbcsqhgitwccojxtwfxn.svg",
     "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T08:36:08Z"
+  },
+  {
+    "id": "awb_b13155f638f8219f16b4",
+    "name": "Hits Radio Pride",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "lgbtq",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/hits-radio-pride",
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1713778310/brand_manager/stations/xbnexjcj9grcnjplazr2.jpg",
+    "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:01:22Z"
+    "updatedAt": "2026-12-17T08:28:00Z"
   },
   {
     "id": "awb_716e36d4ea5b19119cd4",
@@ -19892,6 +23681,29 @@
     "updatedAt": "2026-01-15T08:21:23Z"
   },
   {
+    "id": "awb_ff8249b0c60115cee776",
+    "name": "Jazz FM",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "blues",
+      "jazz"
+    ],
+    "tags": [
+      "blues",
+      "jazz",
+      "soul"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/jazz-fm",
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1611760753/brand_manager/stations/opvujcfdxb0moorzdjl6.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:28:21Z"
+  },
+  {
     "id": "awb_c49a21c89af709269036",
     "name": "Jazz London Radio",
     "country": "GB",
@@ -20403,14 +24215,25 @@
     "name": "Kerrang! Radio",
     "country": "GB",
     "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "metal",
+      "punk",
+      "rock"
+    ],
+    "tags": [
+      "alternative",
+      "metal",
+      "punk",
+      "rock"
+    ],
     "homepage": "https://www.hellorayo.co.uk/kerrang",
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1679564543/brand_manager/stations/dx4kf5ptwfycmb4fydxa.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-05-13T15:55:18Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T08:29:37Z"
   },
   {
     "id": "awb_5ddbf3f1afb7c94d0907",
@@ -21833,8 +25656,8 @@
     "homepage": "https://like.radio/",
     "favicon": "https://like.radio/wp-content/uploads/2025/11/Like-Radio-WB.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-16T02:53:36Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-18T05:48:49Z"
   },
   {
     "id": "awb_8e6cbdf9a1cff5a2c178",
@@ -23457,18 +27280,21 @@
     "name": "Magic Classical",
     "country": "GB",
     "subdivision": null,
-    "languages": [],
+    "languages": [
+      "en"
+    ],
     "categories": [
       "classical"
     ],
     "tags": [
+      "classical",
       "classical music"
     ],
     "homepage": "https://www.hellorayo.co.uk/magic-classical",
-    "favicon": null,
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1747289554/brand_manager/stations/vy5tedkupaq0ubzvogqz.jpg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-27T15:10:19Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T08:30:08Z"
   },
   {
     "id": "awb_7307d205d255981aad82",
@@ -23481,13 +27307,15 @@
     "categories": [],
     "tags": [
       "musical theatre",
-      "musicals"
+      "musicals",
+      "show tunes",
+      "soundtracks"
     ],
     "homepage": "https://www.hellorayo.co.uk/magic-musicals",
     "favicon": "https://static.wikia.nocookie.net/logopedia/images/b/b2/Magic_at_the_Musicals_2019.png/revision/latest?cb=20230228125731",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-05-11T13:21:21Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T08:30:18Z"
   },
   {
     "id": "awb_5a2a2dcac04d8cc50234",
@@ -23535,6 +27363,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-10T19:09:00Z"
+  },
+  {
+    "id": "awb_e73cefdb2f4c09ca9f30",
+    "name": "Magic Soul",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "motown",
+      "r&b",
+      "soul"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/magic-soul",
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1747286700/brand_manager/stations/kqrxg9ld3aoutvdzk8rt.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:30:29Z"
   },
   {
     "id": "awb_afcb0b54d5e9700cc703",
@@ -23928,6 +27776,29 @@
     "updatedAt": "2026-01-15T01:22:50Z"
   },
   {
+    "id": "awb_99dccdda1eedf691374a",
+    "name": "Mellow Magic",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "pop"
+    ],
+    "tags": [
+      "chill",
+      "easy listening",
+      "soft pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/mellow-magic",
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1747288581/brand_manager/stations/kwcw0a9jwceetysomhjr.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:28:32Z"
+  },
+  {
     "id": "awb_fe60fd17d5d624536545",
     "name": "Mellow Mountain Radio",
     "country": "GB",
@@ -24065,27 +27936,26 @@
     "updatedAt": "2026-12-11T21:15:23Z"
   },
   {
-    "id": "awb_01143636d65ce98feabd",
-    "name": "Metro Sound",
+    "id": "awb_be122a08730e4857fcab",
+    "name": "MFR",
     "country": "GB",
-    "subdivision": "England",
+    "subdivision": "Scotland",
     "languages": [
       "en"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "adult contemporary",
-      "oldies",
+      "hits",
+      "local radio",
       "pop"
     ],
-    "homepage": "https://metrosound.studio/",
-    "favicon": "https://metrosound.studio/wp-content/uploads/elementor/thumbs/Metro-Sound-roa5re73row9wgl8873h19lyjeggnkaqsefn1wyjm2.webp",
+    "homepage": "https://www.hellorayo.co.uk/mfr",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/28.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:53:01Z"
+    "updatedAt": "2026-12-17T08:31:23Z"
   },
   {
     "id": "awb_237d25b8cbbb9debc7b8",
@@ -25231,6 +29101,29 @@
     "updatedAt": "2026-01-15T05:41:36Z"
   },
   {
+    "id": "awb_d9a9be7628fa282123b4",
+    "name": "Nation Radio Cornwall",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-westcountry/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-cornwall.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:58:15Z"
+  },
+  {
     "id": "awb_8d266eeefe03250d31ed",
     "name": "Nation Radio Devon",
     "country": "GB",
@@ -25321,6 +29214,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-17T07:31:06Z"
+  },
+  {
+    "id": "awb_5707f8b90b5205d11434",
+    "name": "Nation Radio North Wales",
+    "country": "GB",
+    "subdivision": "Wales [Cymru GB-CYM]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nationplayer.com/nation-radio-wales/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nation-radio-north-wales.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:29:03Z"
   },
   {
     "id": "awb_41259bb800b26a0959bf",
@@ -26031,6 +29947,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T11:54:01Z"
+  },
+  {
+    "id": "awb_54a958705d5f65bcc292",
+    "name": "Northsound 1",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/northsound",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/34.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:31:34Z"
   },
   {
     "id": "awb_867b9e299223d24fb5ab",
@@ -27694,6 +31632,28 @@
     "updatedAt": "2026-10-20T22:56:07Z"
   },
   {
+    "id": "awb_67b5f51e60dff1e3f9e9",
+    "name": "Planet Rock",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "classic rock",
+      "hard rock",
+      "rock"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/planet-rock",
+    "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1700838934/brand_manager/stations/idtnhwqk30qkvbvqmeaz.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:29:48Z"
+  },
+  {
     "id": "awb_e325a6fd315882518fbd",
     "name": "PLANET ROCK: Where Rock Lives",
     "country": "GB",
@@ -27905,6 +31865,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-03-19T22:20:17Z"
+  },
+  {
+    "id": "awb_dacf08d3cf7d62ddcebb",
+    "name": "Polo Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "disco polo",
+      "golden hits",
+      "news",
+      "polish pop"
+    ],
+    "homepage": "https://polo.radio/",
+    "favicon": "https://polo.radio/wp-content/uploads/2026/08/polo-radio-logo-oryginal-e1795531332763.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T18:29:04Z"
   },
   {
     "id": "awb_cd1d9f91d4bccc9b67db",
@@ -28237,20 +32221,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T01:24:48Z"
-  },
-  {
-    "id": "awb_b2798aa3c7f4524116b0",
-    "name": "Pride Radio NRG",
-    "country": "GB",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.prideworldmedia.com/stations/pride-world-radio-main-station/",
-    "favicon": "https://www.prideworldmedia.com/wp-content/uploads/2022/08/NRG.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-05-04T13:03:37Z"
   },
   {
     "id": "awb_f21eef94ace37b3f9139",
@@ -33879,24 +37849,6 @@
     "updatedAt": "2026-12-13T17:26:57Z"
   },
   {
-    "id": "awb_7a9c118807bf4df41708",
-    "name": "Sid Valley Radio",
-    "country": "GB",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "local radio"
-    ],
-    "homepage": "http://sidvalleyradio.co.uk/",
-    "favicon": "http://sidvalleyradio.co.uk/images/SVRTranparent.gif",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:23:20Z"
-  },
-  {
     "id": "awb_16768c89f1adead40be9",
     "name": "Signature Radio",
     "country": "GB",
@@ -36936,6 +40888,28 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
+    "id": "awb_6d9bc003905389529789",
+    "name": "Tay FM",
+    "country": "GB",
+    "subdivision": "Scotland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/tay",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/46.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T08:31:45Z"
+  },
+  {
     "id": "awb_25b6f5882d8ce55e10dd",
     "name": "TCMR",
     "country": "GB",
@@ -37204,13 +41178,13 @@
   },
   {
     "id": "awb_46964fa6e794ea54acd2",
-    "name": "The Bottom Line Liberia",
+    "name": "THE BOTTOM LINE LIBERIA",
     "country": "GB",
     "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.bottomlineliberia.com/",
+    "homepage": "http://bottomlineliberia.com/",
     "favicon": "https://www.bottomlineliberia.com/sitepad-data/uploads/2025/11/WhatsApp-Image-2025-11-20-at-23.24.42_9d5a4ac1.jpg",
     "type": null,
     "sourceCount": 2,
@@ -38392,6 +42366,30 @@
     "updatedAt": "2026-12-13T10:38:34Z"
   },
   {
+    "id": "awb_c2d3c495d21a8dcd4b09",
+    "name": "Towerblock Radio",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "bass music",
+      "drum and bass",
+      "dubstep",
+      "grime",
+      "jungle",
+      "uk garage",
+      "underground"
+    ],
+    "homepage": "https://towerblock.radio/",
+    "favicon": "https://towerblock.radio/icons/towerblock-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T17:54:04Z"
+  },
+  {
     "id": "awb_cf45195e59bc315e1ae3",
     "name": "Toxic Sickeness Radio",
     "country": "GB",
@@ -38681,6 +42679,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-02-23T07:36:41Z"
+  },
+  {
+    "id": "awb_bc4b262233717b4ded97",
+    "name": "Tuffbong Reggae Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "reggae"
+    ],
+    "tags": [
+      "dancehall",
+      "dub",
+      "reggae",
+      "rocksteady",
+      "roots reggae",
+      "ska"
+    ],
+    "homepage": "https://tuffbong-reggae-radio.web.app/",
+    "favicon": "https://tuffbong-reggae-radio.web.app/apple-touch-icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T03:20:19Z"
   },
   {
     "id": "awb_572a831efbc740af54eb",

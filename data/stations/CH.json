@@ -5398,6 +5398,183 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_adcc36001eb861f9bfb8",
+    "name": "Photeo Chill, Lo-Fi & Classical FM",
+    "country": "CH",
+    "subdivision": "Zug",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "classical",
+      "jazz"
+    ],
+    "tags": [
+      "acoustic",
+      "ambient",
+      "chill",
+      "classical",
+      "jazz",
+      "lofi",
+      "photeo",
+      "soul",
+      "study"
+    ],
+    "homepage": "https://photeo.fm/radio",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:16:55Z"
+  },
+  {
+    "id": "awb_c5290cd1fc06d6ef53ea",
+    "name": "Photeo Christmas FM",
+    "country": "CH",
+    "subdivision": "Zug",
+    "languages": [
+      "de",
+      "en"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "acoustic",
+      "christmas",
+      "festive",
+      "holiday",
+      "photeo",
+      "switzerland",
+      "winter"
+    ],
+    "homepage": "https://photeo.fm/radio",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:16:54Z"
+  },
+  {
+    "id": "awb_6fdd71c50958b953461a",
+    "name": "Photeo Club & Deep House FM",
+    "country": "CH",
+    "subdivision": "Zug",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "club",
+      "dance",
+      "deep house",
+      "disco",
+      "drum and bass",
+      "edm",
+      "house",
+      "photeo",
+      "techno"
+    ],
+    "homepage": "https://photeo.fm/radio",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:16:55Z"
+  },
+  {
+    "id": "awb_ae62d16a55df69abf0eb",
+    "name": "Photeo FM - Main",
+    "country": "CH",
+    "subdivision": "Zug",
+    "languages": [
+      "de",
+      "en"
+    ],
+    "categories": [
+      "christmas",
+      "pop"
+    ],
+    "tags": [
+      "ai music",
+      "christmas",
+      "hits",
+      "holiday",
+      "photeo",
+      "pop",
+      "switzerland"
+    ],
+    "homepage": "https://photeo.fm/radio",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:16:54Z"
+  },
+  {
+    "id": "awb_348d62057039fc531f7f",
+    "name": "Photeo Global Beats FM",
+    "country": "CH",
+    "subdivision": "Zug",
+    "languages": [
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt"
+    ],
+    "categories": [
+      "anime",
+      "latin",
+      "pop"
+    ],
+    "tags": [
+      "afrobeats",
+      "global",
+      "jpop",
+      "kpop",
+      "latin",
+      "photeo",
+      "pop",
+      "reggaeton",
+      "world"
+    ],
+    "homepage": "https://photeo.fm/radio",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:17:15Z"
+  },
+  {
+    "id": "awb_418fe1985f8d37716bd4",
+    "name": "Photeo Swiss & Alpine FM",
+    "country": "CH",
+    "subdivision": "Zug",
+    "languages": [
+      "de",
+      "gsw"
+    ],
+    "categories": [
+      "folk",
+      "pop"
+    ],
+    "tags": [
+      "alpine",
+      "folk",
+      "photeo",
+      "pop",
+      "schlager",
+      "swiss",
+      "swiss german",
+      "switzerland"
+    ],
+    "homepage": "https://photeo.fm/radio",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:16:55Z"
+  },
+  {
     "id": "awb_f63bd06c9a753ad3561d",
     "name": "Pineapple Juice",
     "country": "CH",
@@ -7642,28 +7819,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T17:53:24Z"
-  },
-  {
-    "id": "awb_b97d3787d62c5be51313",
-    "name": "Radio HR",
-    "country": "CH",
-    "subdivision": null,
-    "languages": [
-      "de",
-      "fr",
-      "it"
-    ],
-    "categories": [],
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T13:00:53Z"
   },
   {
     "id": "awb_effb4f1260cfcf9d7f4a",
@@ -11635,17 +11790,23 @@
       "fr",
       "it"
     ],
-    "categories": [],
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
+    "categories": [
+      "pop",
+      "rock"
     ],
-    "homepage": null,
-    "favicon": null,
+    "tags": [
+      "evergreens",
+      "pop",
+      "rock",
+      "schlager",
+      "soft rock",
+      "world music"
+    ],
+    "homepage": "https://www.sunradio.ch/",
+    "favicon": "https://www.sunradio.ch/Startseite/sunradio-sonne-gelb-klein.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:56:47Z"
+    "updatedAt": "2026-12-17T11:17:24Z"
   },
   {
     "id": "awb_2045f6c826d825c9e14c",

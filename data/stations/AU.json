@@ -394,26 +394,6 @@
     "updatedAt": "2026-12-13T15:29:29Z"
   },
   {
-    "id": "awb_39d9287d83a444c8ad50",
-    "name": "2 Oceans FM Augusta",
-    "country": "AU",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "community"
-    ],
-    "tags": [
-      "community"
-    ],
-    "homepage": "https://www.2oceansfm.com.au/",
-    "favicon": "https://www.2oceansfm.com.au/favicon.ico",
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:42:26Z"
-  },
-  {
     "id": "awb_64e6d3d880556e58dbb4",
     "name": "2 Triple B - Bellingen - 107.3 FM (AAC+)",
     "country": "AU",
@@ -4172,6 +4152,20 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_6c58e65e5f5db97c5c72",
+    "name": "88.9 Richmond Valley Radio",
+    "country": "AU",
+    "subdivision": "New South Wales",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.radio889.org.au/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T05:02:12Z"
+  },
+  {
     "id": "awb_5422a1f2506afceba168",
     "name": "89.3 Gulf FM",
     "country": "AU",
@@ -4204,6 +4198,20 @@
     "type": "community",
     "sourceCount": 1,
     "updatedAt": "2026-01-15T02:32:41Z"
+  },
+  {
+    "id": "awb_eda95c2a6b8a6071c544",
+    "name": "89.9 4DDD Dalby",
+    "country": "AU",
+    "subdivision": "Queensland",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.radio4ddd.com.au/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T05:00:37Z"
   },
   {
     "id": "awb_f767edcd7605376431ff",
@@ -5064,29 +5072,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:01:15Z"
-  },
-  {
-    "id": "awb_7d61d1522e5b1c4db2ca",
-    "name": "A.i.R Station - Hip Hop, Rap, Trap & Grime",
-    "country": "AU",
-    "subdivision": "Queensland",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "hip-hop"
-    ],
-    "tags": [
-      "grime",
-      "hip hop",
-      "rap",
-      "trap"
-    ],
-    "homepage": "https://air.autismo.biz/",
-    "favicon": "https://i.imgur.com/6kUdBpT.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:50:05Z"
   },
   {
     "id": "awb_f67353ea30104191c4b5",
@@ -16825,6 +16810,26 @@
     "updatedAt": "2026-12-11T23:03:52Z"
   },
   {
+    "id": "awb_f5265bb30db4922db0ed",
+    "name": "Classic Hits 4BH 1116",
+    "country": "AU",
+    "subdivision": "Queensland",
+    "languages": [],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "60s",
+      "70s",
+      "80s"
+    ],
+    "homepage": "https://www.radioemu.com/4bh/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T18:16:10Z"
+  },
+  {
     "id": "awb_51105d82a98bab035f4d",
     "name": "Classic Radio NSW",
     "country": "AU",
@@ -17749,20 +17754,6 @@
     "updatedAt": "2026-01-14T22:54:45Z"
   },
   {
-    "id": "awb_515e6e32cf6122638255",
-    "name": "DBCR Donnybrook Balingup Community Radio 102.1",
-    "country": "AU",
-    "subdivision": "Western Australia",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://dbcr.com.au/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-26T08:36:35Z"
-  },
-  {
     "id": "awb_d50775e185f7b6cb5bad",
     "name": "DCFM 88.9 - Dubbo - 88.9 FM (AAC)",
     "country": "AU",
@@ -18130,18 +18121,13 @@
     "languages": [
       "en"
     ],
-    "categories": [
-      "community"
-    ],
-    "tags": [
-      "community radio",
-      "miscellaneous"
-    ],
+    "categories": [],
+    "tags": [],
     "homepage": "https://radioemfm.org.au/",
-    "favicon": "https://i.ibb.co/zbCvHPW/308595386-785139199540201-8510318253783965490-n.jpg",
-    "type": "community",
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T12:03:15Z"
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-08-24"
   },
   {
     "id": "awb_3336883ea20969943da9",
@@ -19792,10 +19778,10 @@
       "sikh"
     ],
     "homepage": "http://harmanradio.com/",
-    "favicon": "https://harmanradio.com/webradio/harman_cover.jpg",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-27T07:17:54Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-01-15T02:27:20Z"
   },
   {
     "id": "awb_c22f62c501ed91af5974",
@@ -20472,24 +20458,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T20:25:05Z"
-  },
-  {
-    "id": "awb_80755011005eb407fd5c",
-    "name": "Indian link radio",
-    "country": "AU",
-    "subdivision": null,
-    "languages": [
-      "hi"
-    ],
-    "categories": [],
-    "tags": [
-      "music"
-    ],
-    "homepage": "https://indianlink1.radioca.st/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:32:40Z"
   },
   {
     "id": "awb_32e699153e55aa97a5b7",
@@ -27845,26 +27813,6 @@
     "updatedAt": "2026-12-11T22:37:28Z"
   },
   {
-    "id": "awb_e31b37f9bb619f912acd",
-    "name": "Radio Five-O-Plus",
-    "country": "AU",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "au",
-      "australia",
-      "oceania"
-    ],
-    "homepage": "https://a1.asurahosting.com/",
-    "favicon": "https://ui-avatars.com/api/?name=Radio+Five-O-Plus&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:05:22Z"
-  },
-  {
     "id": "awb_80d8e2d7e0b5b8eb3820",
     "name": "Radio FM 88 Australia",
     "country": "AU",
@@ -34719,6 +34667,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T17:34:09Z"
+  },
+  {
+    "id": "awb_970a4190ca16f4622ec7",
+    "name": "新西兰中文广播电台",
+    "country": "AU",
+    "subdivision": null,
+    "languages": [
+      "zh"
+    ],
+    "categories": [],
+    "tags": [
+      "full service"
+    ],
+    "homepage": "https://www.fm906.co.nz/",
+    "favicon": "https://www.fm906.co.nz/images/d-02.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T13:13:19Z"
   },
   {
     "id": "awb_b7145ca9ff3cbdf87cb7",

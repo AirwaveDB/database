@@ -2220,6 +2220,30 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
+    "id": "awb_51f0c9911b20c2642531",
+    "name": "Bromsnor Radio",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "golden oldies",
+      "nederlandstalig",
+      "piratenmuziek",
+      "polka",
+      "schlager"
+    ],
+    "homepage": "https://www.bromsnorradio.nl/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T16:46:57Z"
+  },
+  {
     "id": "awb_b0b758a294ba2aac1241",
     "name": "C-Dance",
     "country": "NL",
@@ -3828,6 +3852,25 @@
     "updatedAt": "2026-12-13T18:26:17Z"
   },
   {
+    "id": "awb_f124b135483457003fdb",
+    "name": "De Vrije Piraten",
+    "country": "NL",
+    "subdivision": "Fryslân",
+    "languages": [
+      "nl"
+    ],
+    "categories": [],
+    "tags": [
+      "piraten",
+      "piratenhits"
+    ],
+    "homepage": "https://devrijepiraten.nl/",
+    "favicon": "https://devrijepiraten.nl/wp-content/themes/vrije-piraten-winter/assets/startscherm-192.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T18:11:49Z"
+  },
+  {
     "id": "awb_b45d5211125ca8701f9c",
     "name": "De Vrolijke Snuiters",
     "country": "NL",
@@ -3845,6 +3888,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:35:31Z"
+  },
+  {
+    "id": "awb_ab86cf5e0738f435991e",
+    "name": "De Vrolijke Strijders",
+    "country": "NL",
+    "subdivision": "Fryslân",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "lokaal",
+      "piraten",
+      "piratenhits"
+    ],
+    "homepage": "https://devrolijkestrijders.nl/",
+    "favicon": "https://devrolijkestrijders.nl/wp-content/uploads/2026/08/cropped-Mini-logo-192x192.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T17:53:11Z"
   },
   {
     "id": "awb_5e717ba7a5d0aa47b441",
@@ -6051,29 +6112,15 @@
     "id": "awb_7ea4670a472cfaef4c4d",
     "name": "Haarlem105",
     "country": "NL",
-    "subdivision": "Noord-Holland",
-    "languages": [
-      "en",
-      "nl"
-    ],
-    "categories": [
-      "electronic",
-      "jazz",
-      "news",
-      "pop"
-    ],
-    "tags": [
-      "adult contemporary",
-      "house",
-      "jazz",
-      "local news",
-      "pop"
-    ],
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
     "homepage": "https://haarlem105.nl/",
     "favicon": "https://i0.wp.com/haarlem105.nl/wp-content/uploads/2020/02/cropped-h105-fav.png?fit=180%2c180&#038;ssl=1",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T09:57:57Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
     "id": "awb_447591ada405e66a4443",
@@ -7129,7 +7176,7 @@
       "soul"
     ],
     "homepage": "http://i-turnradio.nl/",
-    "favicon": "https://i-turnradio.nl/images/icon-192x192.webp",
+    "favicon": "https://liveonlineradio.net/wp-content/uploads/2015/11/i-turn-Radio-100x47.jpg",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-07-18T14:36:53Z"
@@ -10037,7 +10084,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://mixperfectradio.nl/",
-    "favicon": "https://mixperfectradio.nl/mixperfect-radio-logo-transparant.png",
+    "favicon": "https://mixperfectradio.nl/img/mixperfect-radio-italo-euro-disco-dj-mix-stream.jpg",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-06-29T06:24:25Z"
@@ -23282,7 +23329,10 @@
     "name": "ZILTradio",
     "country": "NL",
     "subdivision": "Zeeland",
-    "languages": [],
+    "languages": [
+      "en",
+      "nl"
+    ],
     "categories": [
       "oldies",
       "pop"
@@ -23294,7 +23344,7 @@
     "favicon": "https://ziltradio.nl/wp-content/uploads/2023/03/ZILT-radio-e1723367427586.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:02:10Z"
+    "updatedAt": "2026-12-18T02:54:12Z"
   },
   {
     "id": "awb_63ec72d73f31a3d947c5",

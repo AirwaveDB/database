@@ -512,15 +512,15 @@
     "id": "awb_d5bab67610413ecb3aa7",
     "name": "BEST OLDIES RADIO (BOR)",
     "country": "BE",
-    "subdivision": "Oost-Vlaanderen",
+    "subdivision": "Oost Vlaanderen",
     "languages": [],
     "categories": [],
     "tags": [],
     "homepage": "https://www.bestoldiesstation.com/",
-    "favicon": "https://impro.usercontent.one/appid/oneComWsb/domain/bestoldiesstation.com/media/bestoldiesstation.com/onewebmedia/BOR%20radio%20%20transparant%20favicon.png?etag=%222260-66d60cec%22&sourceContentType=image%2Fpng",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-11T19:26:19Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-08-24"
   },
   {
     "id": "awb_5d4d1ba46145a5b5848c",
@@ -2005,20 +2005,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:29:25Z"
-  },
-  {
-    "id": "awb_30ca1c5b989a8a1b2895",
-    "name": "galaxiebelgium.com",
-    "country": "BE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://galaxiebelgium.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-07-29T22:15:57Z"
   },
   {
     "id": "awb_a231f0ed8a82800ecb6a",
@@ -4506,9 +4492,9 @@
     "categories": [],
     "tags": [],
     "homepage": "https://onibradio.com/",
-    "favicon": "https://onibradio.com/favicon.ico",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -6218,20 +6204,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T03:23:40Z"
-  },
-  {
-    "id": "awb_09c76a11eaa74abc4e94",
-    "name": "Radio Les Murmures",
-    "country": "BE",
-    "subdivision": "Hainaut",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.depooterolivier.be/radio",
-    "favicon": "https://c16.radioboss.fm/stationlogo/486.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:42:39Z"
   },
   {
     "id": "awb_1cd76cecb4e4223b4cac",
@@ -7968,24 +7940,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T17:48:55Z"
-  },
-  {
-    "id": "awb_18128afb10802efb7d42",
-    "name": "Radio1 Lage Landenlijst",
-    "country": "BE",
-    "subdivision": "Vlaams Gewest",
-    "languages": [
-      "nl"
-    ],
-    "categories": [],
-    "tags": [
-      "nederlandstalig"
-    ],
-    "homepage": "https://radio1.be/",
-    "favicon": "https://radio1.be/resources/favicon-radio1/favicon-32x32.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:52:58Z"
   },
   {
     "id": "awb_3213bc1b296533b8ee89",
@@ -9962,22 +9916,6 @@
     "updatedAt": "2026-08-24"
   },
   {
-    "id": "awb_54618a5026f70dff9e16",
-    "name": "TOPradio TOPschaamteloos",
-    "country": "BE",
-    "subdivision": null,
-    "languages": [
-      "nl"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://topradio.be/",
-    "favicon": "https://topradio.be/_next/image?url=https%3A%2F%2Fapi.topradio.be%2Fimages%2F7251.cd99757.1-1.128.90.webp&w=64&q=75",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-09-08T09:27:08Z"
-  },
-  {
     "id": "awb_8b375326e69b482896ae",
     "name": "TOPschaamteloos",
     "country": "BE",
@@ -10302,32 +10240,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T10:18:26Z"
-  },
-  {
-    "id": "awb_6044cb1d4862ceb35ad3",
-    "name": "Vienna FM",
-    "country": "BE",
-    "subdivision": null,
-    "languages": [
-      "en",
-      "fr"
-    ],
-    "categories": [
-      "ambient",
-      "jazz",
-      "oldies"
-    ],
-    "tags": [
-      "jazz",
-      "lounge",
-      "oldies",
-      "smooth jazz"
-    ],
-    "homepage": "https://vienna.fr/",
-    "favicon": "https://radio.ministry.fr/static/uploads/vienna/album_art.1788600534.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-09-06T09:18:50Z"
   },
   {
     "id": "awb_c35de944927cf19b5fa4",
@@ -11162,7 +11074,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://mynoise.net/",
+    "homepage": "https://mynoise.net/radios.php",
     "favicon": "https://mynoise.net/apple-touch-icon.png",
     "type": null,
     "sourceCount": 3,

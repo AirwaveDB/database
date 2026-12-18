@@ -1467,6 +1467,32 @@
     "updatedAt": "2026-12-13T15:53:12Z"
   },
   {
+    "id": "awb_2e772042905b905ec586",
+    "name": "Centro Italia Radio",
+    "country": "IT",
+    "subdivision": "Lazio",
+    "languages": [
+      "it"
+    ],
+    "categories": [
+      "jazz",
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "90s",
+      "hits",
+      "italia",
+      "pop",
+      "smooth jazz"
+    ],
+    "homepage": "https://centroitaliaradio.com/",
+    "favicon": "https://centroitaliaradio.com/content/uploads/sites/22/rsn-app/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T01:15:41Z"
+  },
+  {
     "id": "awb_569322b8a96915e9f94d",
     "name": "Centro Mare Radio",
     "country": "IT",
@@ -11697,13 +11723,27 @@
     "languages": [
       "it"
     ],
-    "categories": [],
-    "tags": [],
+    "categories": [
+      "news",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "70's",
+      "80's",
+      "90's",
+      "adult contemporary",
+      "adult hits",
+      "music",
+      "news",
+      "pop",
+      "soft rock"
+    ],
     "homepage": "https://www.capital.it/",
     "favicon": "https://www.capital.it/wp-content/themes/network-capital/favicon.ico",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:10:24Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-18T06:01:41Z"
   },
   {
     "id": "awb_bb57a8ffb545d75b6c22",
@@ -12130,22 +12170,15 @@
       "it"
     ],
     "categories": [
-      "news",
-      "pop",
-      "sports"
+      "pop"
     ],
     "tags": [
-      "classic italian pop",
-      "italian pop",
-      "local news",
-      "musica italiana",
-      "pop",
-      "sports news"
+      "pop"
     ],
     "homepage": "http://offline.radiocentrale.info/",
-    "favicon": "http://offline.radiocentrale.info/streaming/base_streaming.png",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -12329,30 +12362,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:05:41Z"
-  },
-  {
-    "id": "awb_149a3e508001f36b8fab",
-    "name": "Radio Cheri",
-    "country": "IT",
-    "subdivision": "Piemonte",
-    "languages": [
-      "it"
-    ],
-    "categories": [
-      "jazz",
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "jazz",
-      "pop",
-      "pop rock"
-    ],
-    "homepage": "https://radiocheri.altervista.org/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:34:09Z"
   },
   {
     "id": "awb_fe321f00c0f63391806d",
@@ -13596,6 +13605,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T01:57:12Z"
+  },
+  {
+    "id": "awb_47b6ac207bca2b885363",
+    "name": "Radio Dance Roma",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.rdrradiodanceroma.it/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T06:02:02Z"
   },
   {
     "id": "awb_69a13c00023837d46402",
@@ -16616,8 +16639,8 @@
     "homepage": "http://www.radioibiza.it/",
     "favicon": "https://radioibiza.it/wp-content/uploads/2021/07/cropped-favicon-ibiza-180x180.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:57:35Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-17T16:07:09Z"
   },
   {
     "id": "awb_1f0bb5b3e4ae9624af5d",
@@ -17165,27 +17188,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-16T19:27:27Z"
-  },
-  {
-    "id": "awb_d485cb8c226f6e0d4eaf",
-    "name": "Radio Italia Cina TV 意大利中国电台电视频道",
-    "country": "IT",
-    "subdivision": null,
-    "languages": [
-      "zh"
-    ],
-    "categories": [
-      "oldies"
-    ],
-    "tags": [
-      "music",
-      "oldies"
-    ],
-    "homepage": "https://www.radioitaliacina.com/",
-    "favicon": "https://www.radioitaliacina.com/wp-content/uploads/radio-italia-cina-logo.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-08T02:46:35Z"
   },
   {
     "id": "awb_531cf401e54b784ce82e",

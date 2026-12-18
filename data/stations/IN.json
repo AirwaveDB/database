@@ -393,43 +393,6 @@
     "updatedAt": "2026-01-15T02:03:43Z"
   },
   {
-    "id": "awb_7fc1503a8157f1ce51c5",
-    "name": "ABC Tamil",
-    "country": "IN",
-    "subdivision": null,
-    "languages": [
-      "en",
-      "hi"
-    ],
-    "categories": [],
-    "tags": [
-      "in",
-      "india",
-      "rest-asia"
-    ],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=ABC+Tamil&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:53:21Z"
-  },
-  {
-    "id": "awb_643d6157f0f72ec0214e",
-    "name": "abctamil",
-    "country": "IN",
-    "subdivision": null,
-    "languages": [
-      "ta"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:32:40Z"
-  },
-  {
     "id": "awb_03549bdeb47bd5708552",
     "name": "Abee Radio",
     "country": "IN",
@@ -1630,29 +1593,6 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-12-13T12:08:01Z"
-  },
-  {
-    "id": "awb_5d15e8e1066773220faa",
-    "name": "Akashvani Warangal",
-    "country": "IN",
-    "subdivision": "Telangāna",
-    "languages": [
-      "te"
-    ],
-    "categories": [
-      "news",
-      "public",
-      "talk"
-    ],
-    "tags": [
-      "news talk",
-      "public radio"
-    ],
-    "homepage": "https://newsonair.gov.in/regional-units/hyderabad/",
-    "favicon": null,
-    "type": "public",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:56:22Z"
   },
   {
     "id": "awb_ced4e76b16bca59ca743",
@@ -4082,22 +4022,6 @@
     "updatedAt": "2026-01-15T07:51:28Z"
   },
   {
-    "id": "awb_d94c3e28274e8ca2cdb1",
-    "name": "Dil FM UK",
-    "country": "IN",
-    "subdivision": null,
-    "languages": [
-      "hi"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/08/dil-fm-uk.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:01:43Z"
-  },
-  {
     "id": "awb_006d381425a1bf985ac9",
     "name": "Dipak",
     "country": "IN",
@@ -4487,6 +4411,33 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
+    "id": "awb_eecd78b57136636f306e",
+    "name": "FM Rainbow 101.4 Chennai",
+    "country": "IN",
+    "subdivision": "Tamil Nādu",
+    "languages": [
+      "en",
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "air",
+      "akashvani",
+      "chennai",
+      "fm",
+      "india",
+      "kollywood",
+      "rainbow",
+      "tamil",
+      "tamil music"
+    ],
+    "homepage": "https://akashvani.gov.in/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T01:57:24Z"
   },
   {
     "id": "awb_92f2c6af7eb5d920616c",
@@ -5327,6 +5278,27 @@
     "updatedAt": "2026-01-15T01:03:21Z"
   },
   {
+    "id": "awb_113c80a658d30da4b48e",
+    "name": "Hello FM 106.4",
+    "country": "IN",
+    "subdivision": "Tamil Nādu",
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "chennai",
+      "india",
+      "kollywood",
+      "tamil"
+    ],
+    "homepage": "http://hellofm.in/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T01:49:30Z"
+  },
+  {
     "id": "awb_93e912a07493e3471c3f",
     "name": "Highrise Dedicated Audio Stream",
     "country": "IN",
@@ -5708,14 +5680,11 @@
       "ta"
     ],
     "categories": [],
-    "tags": [
-      "tamil cinema music",
-      "tamil music"
-    ],
+    "tags": [],
     "homepage": "https://southradios.com/",
-    "favicon": "https://southradios.com/assets/images/logo/logo90.webp",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -5829,9 +5798,9 @@
     "categories": [],
     "tags": [],
     "homepage": null,
-    "favicon": "https://radiosindia.com/images/indianlinkradio.jpg",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -8909,6 +8878,30 @@
     "updatedAt": "2026-04-12T07:59:25Z"
   },
   {
+    "id": "awb_33edf956e862e066205a",
+    "name": "Radio City 91.1 Chennai",
+    "country": "IN",
+    "subdivision": "Tamil Nādu",
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "chennai",
+      "fm",
+      "india",
+      "kollywood",
+      "radio city",
+      "tamil",
+      "tamil music"
+    ],
+    "homepage": "https://www.radiocity.in/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T01:54:56Z"
+  },
+  {
     "id": "awb_34b42ecf2c539bbc483f",
     "name": "Radio City chennai",
     "country": "IN",
@@ -9450,20 +9443,6 @@
     "updatedAt": "2026-08-24"
   },
   {
-    "id": "awb_f1e28556dd19db412f9d",
-    "name": "Radio Macfast",
-    "country": "IN",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radiomacfast.org/index",
-    "favicon": "https://radiomacfast.org/img/radiomacfast_logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-27T06:56:04Z"
-  },
-  {
     "id": "awb_4fdebaa706005a79333c",
     "name": "Radio Madhoshi",
     "country": "IN",
@@ -9680,6 +9659,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
+    "id": "awb_55186633cada9e64a73f",
+    "name": "Radio Mirchi 98.3 Chennai",
+    "country": "IN",
+    "subdivision": "Tamil Nādu",
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "chennai",
+      "india",
+      "kollywood",
+      "mirchi",
+      "tamil"
+    ],
+    "homepage": "https://mirchi.in/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T01:51:27Z"
   },
   {
     "id": "awb_b76c3dff129d034e2ca0",
@@ -10493,24 +10494,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:36:14Z"
-  },
-  {
-    "id": "awb_e1b996d41c6cd9978bf9",
-    "name": "Radio Sparsha",
-    "country": "IN",
-    "subdivision": null,
-    "languages": [
-      "or"
-    ],
-    "categories": [],
-    "tags": [
-      "odia"
-    ],
-    "homepage": "http://www.shoutcast.com/",
-    "favicon": "https://play-lh.googleusercontent.com/0eFvI8vOEH34zC5QCdr-rh_giddDQQ4Yd9kHewLcPs3NL5Ax8XSGtXoKcSLIey3Th9m6t2G3YlK0idV4VNLOjHs",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-12T05:10:58Z"
   },
   {
     "id": "awb_8a842d1b58192f1c225a",
@@ -12134,6 +12117,28 @@
     "updatedAt": "2026-01-15T08:31:18Z"
   },
   {
+    "id": "awb_c8a6402bd9a1db77d08f",
+    "name": "Suryan FM 93.5 Chennai",
+    "country": "IN",
+    "subdivision": "Tamil Nādu",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "chennai",
+      "fm",
+      "india",
+      "kollywood",
+      "suryan",
+      "tamil",
+      "tamil music"
+    ],
+    "homepage": "https://www.suryanfm.in/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T01:53:30Z"
+  },
+  {
     "id": "awb_bd4bafbe5bca1bc6991b",
     "name": "Suryan FM Chennai",
     "country": "IN",
@@ -13588,6 +13593,23 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-09-28T06:27:19Z"
+  },
+  {
+    "id": "awb_500f057d5498711d3d21",
+    "name": "Vividh Bharati Service (VBS)",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://akashvani.gov.in/radio/live.php",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T17:15:26Z"
   },
   {
     "id": "awb_de110af01012ef5baf89",

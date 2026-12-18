@@ -19366,7 +19366,7 @@
       "oldies"
     ],
     "homepage": "https://antenne.nrw/",
-    "favicon": "https://wikimedia.org/",
+    "favicon": "https://www.radio.de/100/antennenrw70erhits.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T23:20:22Z"
@@ -25328,7 +25328,7 @@
   },
   {
     "id": "awb_8190c9ddc390bf0a7507",
-    "name": "Blues Club - Laut.fm",
+    "name": "Blues Club - Laut.FM",
     "country": "DE",
     "subdivision": null,
     "languages": [
@@ -29322,7 +29322,7 @@
     "id": "awb_4d93db1f5602c64a3ae1",
     "name": "Club85",
     "country": "DE",
-    "subdivision": "Baden-Württemberg",
+    "subdivision": "Hessen",
     "languages": [
       "de"
     ],
@@ -29754,7 +29754,7 @@
     "homepage": "https://laut.fm/coolradio",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-01-15T04:30:45Z"
   },
   {
@@ -33962,6 +33962,27 @@
     "updatedAt": "2026-01-14T22:54:09Z"
   },
   {
+    "id": "awb_1363960bc57d333f0d23",
+    "name": "Deutschrock Gransier",
+    "country": "DE",
+    "subdivision": "Nordrhein-Westfalen",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "deutschrock",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/deutschrock-gransier",
+    "favicon": "https://assets.laut.fm/9f4a2cbec638a213ad437c243e4ffde4?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T11:24:37Z"
+  },
+  {
     "id": "awb_5eb0dbed4ecfe5428366",
     "name": "Deutschrock Station",
     "country": "DE",
@@ -34665,6 +34686,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-16T17:54:24Z"
+  },
+  {
+    "id": "awb_34458d5b33d08dfc55e3",
+    "name": "Distant Radio 33.05",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://distantworlds3.space/radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T04:48:03Z"
   },
   {
     "id": "awb_102aa46d400acc08e132",
@@ -38768,20 +38805,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:14:10Z"
-  },
-  {
-    "id": "awb_040c618223a5cc1b5198",
-    "name": "Electronic Beats by Tobias Hoermann",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://laut.fm/electronicbeats",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
     "id": "awb_9a645b36cfe6e89489a1",
@@ -43914,20 +43937,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:25:12Z"
-  },
-  {
-    "id": "awb_d075e5947f74b9ff4451",
-    "name": "Fire Radio",
-    "country": "DE",
-    "subdivision": "Nordrhein-Westfalen",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.fireradio.fm/",
-    "favicon": "https://www.fireradio.fm/favicon.ico",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:44:17Z"
   },
   {
     "id": "awb_e9ade36701044266c84c",
@@ -55182,8 +55191,8 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.irwradio.de/index.html",
-    "favicon": "https://www.irwradio.de/images/irw-wort-bildmarke-ice-radio-waldkraiburg4-kanal-zum-bearbeiten-Kopie.png",
+    "homepage": "https://www.irwradio.de/",
+    "favicon": "https://www.irwradio.de/apple-icon-120x120.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-04-24T15:42:11Z"
@@ -56243,7 +56252,7 @@
     "id": "awb_340ab0c4c6e975012130",
     "name": "Jahfari",
     "country": "DE",
-    "subdivision": "Bayern",
+    "subdivision": null,
     "languages": [
       "de"
     ],
@@ -56258,8 +56267,8 @@
     "homepage": "https://laut.fm/jahfari",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T19:16:38Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-01-15T07:52:11Z"
   },
   {
     "id": "awb_d1c6b13486c6a92e3576",
@@ -57417,24 +57426,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:43:36Z"
-  },
-  {
-    "id": "awb_153724de63428a9d2f4e",
-    "name": "Kaffeemitgott Radio",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "christian"
-    ],
-    "homepage": "https://www.aufeinenkaffeemitgott.de/",
-    "favicon": "https://static.wixstatic.com/media/f303db_a50e76b36b424050902c95bcdec573ed%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/f303db_a50e76b36b424050902c95bcdec573ed%7emv2.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:06Z"
   },
   {
     "id": "awb_defef7858964cdcbd1ed",
@@ -68520,6 +68511,29 @@
     "updatedAt": "2026-01-15T06:09:01Z"
   },
   {
+    "id": "awb_1c5a54bd05bc6ed77f7e",
+    "name": "Melodic Rock",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "classic rock",
+      "hardrock",
+      "melodic rock",
+      "rock"
+    ],
+    "homepage": "https://www.munichshardesthits.com/",
+    "favicon": "https://www.munichshardesthits.com/images/MHH-Logo_rund-gelb.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T07:34:23Z"
+  },
+  {
     "id": "awb_bd17495aec59da754fd8",
     "name": "MELODIC-ROCK-INSIDE",
     "country": "DE",
@@ -69523,28 +69537,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-04-05T00:28:45Z"
-  },
-  {
-    "id": "awb_282c478339686b2ea41b",
-    "name": "Modul303",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "de",
-      "en"
-    ],
-    "categories": [
-      "electronic"
-    ],
-    "tags": [
-      "berlin school",
-      "electronic"
-    ],
-    "homepage": "http://www.modul303.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:11:16Z"
   },
   {
     "id": "awb_3e8704d3718c8b57c9ed",
@@ -82045,6 +82037,20 @@
     "updatedAt": "2026-01-15T01:39:33Z"
   },
   {
+    "id": "awb_05bd518deaf56256cb2a",
+    "name": "Radio Berg DeutschPop",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T05:24:08Z"
+  },
+  {
     "id": "awb_88bb11f3b7ffa4c6465e",
     "name": "Radio Bergstadt",
     "country": "DE",
@@ -87138,28 +87144,6 @@
     "updatedAt": "2026-12-11T22:52:13Z"
   },
   {
-    "id": "awb_0a528d07b8d79469db14",
-    "name": "Radio Explosion",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "de"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "hits",
-      "pop",
-      "top40"
-    ],
-    "homepage": "http://radioexplosion.de/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:17:46Z"
-  },
-  {
     "id": "awb_d2cfe301c1f678fc5609",
     "name": "Radio F",
     "country": "DE",
@@ -89503,25 +89487,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-16T18:59:44Z"
-  },
-  {
-    "id": "awb_c513f89959c1017df056",
-    "name": "Radio Grammo",
-    "country": "DE",
-    "subdivision": "Berlin",
-    "languages": [],
-    "categories": [
-      "community"
-    ],
-    "tags": [
-      "community",
-      "greek"
-    ],
-    "homepage": "https://myonlineradio.de/radio-grammo",
-    "favicon": null,
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:43:19Z"
   },
   {
     "id": "awb_31f1737e986173c1926d",
@@ -92385,6 +92350,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T01:19:50Z"
+  },
+  {
+    "id": "awb_4ffb00536aa35122cece",
+    "name": "Radio Niederrhein",
+    "country": "DE",
+    "subdivision": "Nordrhein-Westfalen",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "schlager"
+    ],
+    "homepage": "https://laut.fm/radio-niederrhein",
+    "favicon": "https://assets.laut.fm/1530a138ad0fb992887d2d7bb1623454?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T11:25:37Z"
   },
   {
     "id": "awb_8b56319b43284b9729dd",
@@ -98689,24 +98675,30 @@
   },
   {
     "id": "awb_63f11c94b7285dd7f52c",
-    "name": "Radio UNiCC - einzig, nicht artig ... - www.radio-unicc.de",
+    "name": "Radio UNiCC",
     "country": "DE",
     "subdivision": "Sachsen",
     "languages": [
       "de"
     ],
     "categories": [
+      "college",
       "pop",
       "rock"
     ],
     "tags": [
-      "student radio (alternative rock pop mixed)"
+      "alternative",
+      "college radio",
+      "indie",
+      "mixed",
+      "pop",
+      "rock"
     ],
     "homepage": "http://www.radio-unicc.de/",
     "favicon": "https://stream.radio-unicc.de/images/Logo-Radio_UNiCC.png",
-    "type": null,
+    "type": "college",
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:43:23Z"
+    "updatedAt": "2026-12-18T05:23:13Z"
   },
   {
     "id": "awb_97f1c5bc25058992201d",
@@ -98725,26 +98717,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
-  },
-  {
-    "id": "awb_7f74ad27c962ff77a3cb",
-    "name": "Radio Vari",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "de"
-    ],
-    "categories": [],
-    "tags": [
-      "de",
-      "germany",
-      "western-europe"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:36:23Z"
   },
   {
     "id": "awb_ea545488c797fc7ede63",
@@ -99601,6 +99573,39 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:36:39Z"
+  },
+  {
+    "id": "awb_4c627e2e8e8d0050a752",
+    "name": "radio-charts.com",
+    "country": "DE",
+    "subdivision": "Baden-Württemberg",
+    "languages": [],
+    "categories": [
+      "hip-hop",
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "2000s",
+      "2010s",
+      "2020s",
+      "60s",
+      "70s",
+      "80s",
+      "90s",
+      "charts",
+      "radio-charts",
+      "radiocharts",
+      "rapnews",
+      "rcwn",
+      "top charts",
+      "worldnews rap"
+    ],
+    "homepage": "https://www.radio-charts.com/",
+    "favicon": "http://radio-charts.com/wp-content/uploads/2021/04/cropped-Radio-Charts-Thumb.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T01:46:01Z"
   },
   {
     "id": "awb_48807e9dde9364cbeee5",
@@ -101655,20 +101660,6 @@
     "updatedAt": "2026-01-15T02:17:46Z"
   },
   {
-    "id": "awb_0e5bf3af94e1ddb9d872",
-    "name": "radioSKW",
-    "country": "DE",
-    "subdivision": "Brandenburg",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.radioskw.de/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:12:50Z"
-  },
-  {
     "id": "awb_cc6424feb66ab31a270f",
     "name": "radiosr24",
     "country": "DE",
@@ -102784,6 +102775,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-12T21:40:12Z"
+  },
+  {
+    "id": "awb_1c98fc4f527a30b7ab66",
+    "name": "Ravewerk",
+    "country": "DE",
+    "subdivision": "Nordrhein-Westfalen",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "techno"
+    ],
+    "homepage": "https://laut.fm/ravewerk",
+    "favicon": "https://assets.laut.fm/940ea3abfef206d3ad70bab2999c62bb?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T11:26:53Z"
   },
   {
     "id": "awb_61af17617ac84e67825b",
@@ -117617,27 +117629,6 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
-    "id": "awb_cc07697ef5c75ccb2926",
-    "name": "SYSTEM CORRUPT / SYCO23",
-    "country": "DE",
-    "subdivision": "Sachsen",
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "drum and bass",
-      "freetekno",
-      "hardcore",
-      "mix sets",
-      "sound system",
-      "tekno"
-    ],
-    "homepage": "https://syco23.org/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-09-21T16:55:35Z"
-  },
-  {
     "id": "awb_f5d947229e642baaa507",
     "name": "tagesschau24 HD",
     "country": "DE",
@@ -119922,6 +119913,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T22:43:21Z"
+  },
+  {
+    "id": "awb_f0b92453d3b8cbf0bd17",
+    "name": "The WOLF • Schleswig-Holstein",
+    "country": "DE",
+    "subdivision": "Schleswig-Holstein",
+    "languages": [],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "country"
+    ],
+    "homepage": "https://play.radioplayer.org/de/live/Mjc2fjE5NTE",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:37:05Z"
   },
   {
     "id": "awb_763d1c3166f491064ed8",
@@ -122994,20 +123003,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T04:14:02Z"
-  },
-  {
-    "id": "awb_9ab3a445db71a6db1d73",
-    "name": "W RADIO FM",
-    "country": "DE",
-    "subdivision": "Bayern",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://wiedmanrecords.com/",
-    "favicon": "https://wiedmanrecords.com/logo-icono-w.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T09:47:05Z"
   },
   {
     "id": "awb_97446c638742f45e19fb",

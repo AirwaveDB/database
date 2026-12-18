@@ -356,7 +356,7 @@
       "music",
       "news"
     ],
-    "homepage": "https://www.fm87.com.br/",
+    "homepage": "http://www.fm87.com.br/v3/index.php",
     "favicon": "https://img.radios.com.br/radio/lg/radio17286_1549481915.jpg",
     "type": null,
     "sourceCount": 2,
@@ -3052,26 +3052,6 @@
     "updatedAt": "2026-12-13T13:45:12Z"
   },
   {
-    "id": "awb_ec0fe275f377e07449ef",
-    "name": "Boas Novas FM",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=Boas+Novas+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:54:11Z"
-  },
-  {
     "id": "awb_8ee16235d1d073cf75e3",
     "name": "Bons Tempos FM",
     "country": "BR",
@@ -3258,25 +3238,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T23:52:07Z"
-  },
-  {
-    "id": "awb_7d553406cdf4df9302d8",
-    "name": "Brune FM",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "brasil",
-      "highrise"
-    ],
-    "homepage": "https://derlei-radio.vanderlei-higinno2.chatgpt.site/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-07T22:15:28Z"
   },
   {
     "id": "awb_99c25e862ac7fd61bb70",
@@ -5225,6 +5186,28 @@
     "updatedAt": "2026-12-11T22:04:07Z"
   },
   {
+    "id": "awb_60c488f5c6521615e4d6",
+    "name": "Criativa Web Rádio",
+    "country": "BR",
+    "subdivision": "Pará",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://radiosnet.site/public/radiocriativagospel",
+    "favicon": "https://cdn.voxapps.app/emissoras/criativawebradio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:01:00Z"
+  },
+  {
     "id": "awb_2263a0ab07394322c585",
     "name": "CRUZEIRO FM",
     "country": "BR",
@@ -5529,28 +5512,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:06Z"
-  },
-  {
-    "id": "awb_7b96362d7d41e4a1acd0",
-    "name": "Derlei FM",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "brasil",
-      "highrise",
-      "pop"
-    ],
-    "homepage": "https://derlei-radio.vanderlei-higinno2.chatgpt.site/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-06T23:24:23Z"
   },
   {
     "id": "awb_cc35978c78218b246e35",
@@ -6237,26 +6198,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:16:11Z"
-  },
-  {
-    "id": "awb_68da818535968a512734",
-    "name": "Energy Brasil 98.FM",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": "https://s11.w3bserver.com/",
-    "favicon": "https://ui-avatars.com/api/?name=Energy+Brasil+98.FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:15:23Z"
   },
   {
     "id": "awb_ec36926b9a4652bef0d5",
@@ -7587,30 +7528,6 @@
     "updatedAt": "2026-12-13T15:55:58Z"
   },
   {
-    "id": "awb_7eac26a0f491641e59ba",
-    "name": "Full Radio",
-    "country": "BR",
-    "subdivision": "São Paulo",
-    "languages": [
-      "pt"
-    ],
-    "categories": [
-      "hip-hop"
-    ],
-    "tags": [
-      "brazilian music",
-      "hiphop",
-      "indie",
-      "mpb",
-      "podcast"
-    ],
-    "homepage": "https://referencias.xyz/radio/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:06:28Z"
-  },
-  {
     "id": "awb_127cd9a215a74495aa89",
     "name": "Fundo Musical",
     "country": "BR",
@@ -7731,26 +7648,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T10:09:47Z"
-  },
-  {
-    "id": "awb_988015ff62c26d73f81f",
-    "name": "Gazeta FM 95.3",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": "https://audio01.stmserver.com/",
-    "favicon": "https://ui-avatars.com/api/?name=Gazeta+FM+95.3&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:41:00Z"
   },
   {
     "id": "awb_0319433e444cfa4ae0ae",
@@ -8675,6 +8572,116 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T23:29:26Z"
+  },
+  {
+    "id": "awb_9039558a4985992ebd71",
+    "name": "Impacto Gospel Centro-Oeste",
+    "country": "BR",
+    "subdivision": "Mato Grosso",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://redeimpactogospel.com/?r=centro-oeste",
+    "favicon": "https://cdn.voxapps.app/emissoras/impactogospelcentrooeste-rt261109154101.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:01:15Z"
+  },
+  {
+    "id": "awb_ed8af7e260c03d43fd33",
+    "name": "Impacto Gospel Nordeste",
+    "country": "BR",
+    "subdivision": "Alagoas",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://redeimpactogospel.com/?r=nordeste",
+    "favicon": "https://cdn.voxapps.app/emissoras/impactogospelnordeste-rt261109153947.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:01:20Z"
+  },
+  {
+    "id": "awb_d60542f7771b2b9910b7",
+    "name": "Impacto Gospel Norte",
+    "country": "BR",
+    "subdivision": "Pará",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://redeimpactogospel.com/?r=norte",
+    "favicon": "https://cdn.voxapps.app/emissoras/impactogospelnorte-rt261109154124.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:01:24Z"
+  },
+  {
+    "id": "awb_3a468434d935a09311c1",
+    "name": "Impacto Gospel Sudeste",
+    "country": "BR",
+    "subdivision": "Minas Gerais",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://redeimpactogospel.com/?r=sudeste",
+    "favicon": "https://cdn.voxapps.app/emissoras/impactogospelsudeste-rt261109154038.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:01:29Z"
+  },
+  {
+    "id": "awb_a52a539aab16759768aa",
+    "name": "Impacto Gospel Sul",
+    "country": "BR",
+    "subdivision": "Santa Catarina",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://redeimpactogospel.com/?r=sul",
+    "favicon": "https://cdn.voxapps.app/emissoras/impactogospelsul-rt261109154011.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:01:34Z"
   },
   {
     "id": "awb_7a0b1d362a85882f0845",
@@ -12379,24 +12386,6 @@
     "updatedAt": "2026-12-11T21:31:09Z"
   },
   {
-    "id": "awb_b20f2fba433b08226eba",
-    "name": "Multisom Hits Cataguases",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "pop"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
-  },
-  {
     "id": "awb_7b9f508049289ef48719",
     "name": "Mundial (Ijuí)",
     "country": "BR",
@@ -12827,20 +12816,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:30:12Z"
-  },
-  {
-    "id": "awb_adafd0c0402889c9bf7c",
-    "name": "Nativa Web Rádio Marabá",
-    "country": "BR",
-    "subdivision": "Pará",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://america.jmservers.com.br:8040/radio",
-    "favicon": "https://america.jmservers.com.br:8040/radio",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:36:53Z"
   },
   {
     "id": "awb_79e9c0602d5c5f144389",
@@ -14084,25 +14059,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:34:44Z"
-  },
-  {
-    "id": "awb_a9cb01addc7e7dbd17ee",
-    "name": "Ostentação Radio",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "brasil",
-      "highrise"
-    ],
-    "homepage": "https://derlei-radio.vanderlei-higinno2.chatgpt.site/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-18T00:19:44Z"
   },
   {
     "id": "awb_26596fada3a5c8a473f9",
@@ -16947,26 +16903,6 @@
     "updatedAt": "2026-12-13T14:31:35Z"
   },
   {
-    "id": "awb_538722938cc9cd80287a",
-    "name": "Rádio Agita Planeta",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": "https://5cf4a2c2512a2.streamlock.net/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Agita+Planeta&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:34:32Z"
-  },
-  {
     "id": "awb_45686d4742e985fc2584",
     "name": "Rádio Agito Gospel",
     "country": "BR",
@@ -17123,6 +17059,33 @@
     "updatedAt": "2026-11-09T11:59:19Z"
   },
   {
+    "id": "awb_bb134b2fe0282370dd82",
+    "name": "Rádio Águas Virtuosas",
+    "country": "BR",
+    "subdivision": "Minas Gerais",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "adult contemporary",
+      "flashback",
+      "mpb",
+      "pop",
+      "sertanejo"
+    ],
+    "homepage": "https://radioaguasvirtuosas.com/",
+    "favicon": "https://platform-upload.cdn-brlogic.com/85359/mobileicon/fdf43d4ec2c2ade1f3ea974140fcb680.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T09:46:32Z"
+  },
+  {
     "id": "awb_eba60d377384702bf92a",
     "name": "Rádio Águia FM",
     "country": "BR",
@@ -17271,6 +17234,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T19:30:43Z"
+  },
+  {
+    "id": "awb_6738eb6c2f45a5245d8f",
+    "name": "Rádio Aliança Com O Céu",
+    "country": "BR",
+    "subdivision": "Piauí",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://radiosnet.site/public/radioaliancacomoceu",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:01:55Z"
   },
   {
     "id": "awb_6fa172c0dd4750ab3eed",
@@ -18264,6 +18249,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:17:17Z"
+  },
+  {
+    "id": "awb_e2ca719478eed716558d",
+    "name": "Rádio Aroeiras Gospel",
+    "country": "BR",
+    "subdivision": "Piauí",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://radioaroeirasgospel.suawebradio.com/",
+    "favicon": "https://cdn.voxapps.app/emissoras/radioaroeirasgospel.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:02:04Z"
   },
   {
     "id": "awb_c8fd3fb903d62057004e",
@@ -20699,26 +20706,6 @@
     "updatedAt": "2026-12-11T23:36:01Z"
   },
   {
-    "id": "awb_798c26075b7c53ef27cd",
-    "name": "Rádio CBN Campinas 99.1 FM",
-    "country": "BR",
-    "subdivision": "São Paulo",
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "debates & interviews",
-      "journalism",
-      "soccer"
-    ],
-    "homepage": "http://www.portalcbncampinas.com.br/",
-    "favicon": "https://img.radios.com.br/radio/lg/radio11233_1573682868.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:55:07Z"
-  },
-  {
     "id": "awb_a9c4212e62a2ca83efcd",
     "name": "Rádio CBN Vale 750 AM",
     "country": "BR",
@@ -20936,16 +20923,14 @@
     ],
     "tags": [
       "classic hip hop",
-      "hiphop",
       "neo soul",
-      "rnb",
-      "soul"
+      "rnb"
     ],
     "homepage": "https://radiocharme.com/",
     "favicon": "https://dc701.4shared.com/img/zh0QflM_ge/s24/1a20fdcb808/512x512__1_?async&rand=0.8732736673507576",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-12T02:42:15Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-11-24T23:23:50Z"
   },
   {
     "id": "awb_f8de2991db6d4e31e81c",
@@ -22825,6 +22810,28 @@
     "updatedAt": "2026-12-11T23:56:40Z"
   },
   {
+    "id": "awb_a55258e920e82711a133",
+    "name": "Rádio Curral Novo Gospel",
+    "country": "BR",
+    "subdivision": "Piauí",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://radioadcurralnovo.suawebradio.com/",
+    "favicon": "https://cdn.voxapps.app/emissoras/radiocurralnovogospel-rt261119124723.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:02:27Z"
+  },
+  {
     "id": "awb_c53b9ccb3f9dfae2b9eb",
     "name": "Radio Cursos Guerra",
     "country": "BR",
@@ -23268,6 +23275,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T12:37:17Z"
+  },
+  {
+    "id": "awb_2ea82bf28b9f52825ab9",
+    "name": "Rádio Difusora 97.1 FM",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://difusora.thathi.com.br/",
+    "favicon": "https://img.radios.com.br/radio/lg/radio12592_1769773147.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T13:13:25Z"
   },
   {
     "id": "awb_c1cf17fcf74123411ac8",
@@ -25385,26 +25410,6 @@
     "updatedAt": "2026-12-13T15:22:03Z"
   },
   {
-    "id": "awb_ecfd37abdc22f5eacd22",
-    "name": "Rádio Fonte",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Fonte&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:44:54Z"
-  },
-  {
     "id": "awb_710bae561e262a34b670",
     "name": "Rádio Fonte de Vida FM",
     "country": "BR",
@@ -25518,6 +25523,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-19T12:30:18Z"
+  },
+  {
+    "id": "awb_f9746c63588bb8556c22",
+    "name": "Rádio Forró Gospel Fortaleza",
+    "country": "BR",
+    "subdivision": "Ceará",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "forro",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://radioforrogospelfortaleza.site/",
+    "favicon": "https://cdn.voxapps.app/emissoras/radioforrogospelfortaleza.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:03:30Z"
   },
   {
     "id": "awb_829aafdf80211bd2cc82",
@@ -27338,26 +27366,6 @@
     "updatedAt": "2026-12-13T12:23:31Z"
   },
   {
-    "id": "awb_2fa88ab39adfad4e986d",
-    "name": "RÁDIO HOJE FM",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": "https://srv20.ipstm.net/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%81DIO+HOJE+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:04:41Z"
-  },
-  {
     "id": "awb_0e2c74b6e87d00f03851",
     "name": "Rádio Hora",
     "country": "BR",
@@ -27649,26 +27657,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:06Z"
-  },
-  {
-    "id": "awb_1ee8721239d156009ac8",
-    "name": "Rádio Imperatriz",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Imperatriz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:08:15Z"
   },
   {
     "id": "awb_0e7f9a69a9451ef024b1",
@@ -28325,26 +28313,6 @@
     "updatedAt": "2026-12-13T10:08:54Z"
   },
   {
-    "id": "awb_c520b07bcf204d1aba9b",
-    "name": "Rádio Jambalaia FM",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": "https://srvsh.com.br/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Jambalaia+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:14:50Z"
-  },
-  {
     "id": "awb_6f407122854b62e6e2c2",
     "name": "Rádio Jambeiro 104.9 FM",
     "country": "BR",
@@ -28535,6 +28503,28 @@
     "updatedAt": "2026-12-14T14:52:38Z"
   },
   {
+    "id": "awb_50086b2f9aa7e2b47aea",
+    "name": "Rádio Jenipapo Gospel",
+    "country": "BR",
+    "subdivision": "Pará",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://radiojenipapogospel.suawebradio.com/",
+    "favicon": "https://cdn.voxapps.app/emissoras/radiojenipapogospel-rt261119124639.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:04:14Z"
+  },
+  {
     "id": "awb_3e4c4c7ea78a3712a087",
     "name": "Rádio Jerumenha Gospel",
     "country": "BR",
@@ -28575,26 +28565,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:17:13Z"
-  },
-  {
-    "id": "awb_7b5ae9da7ca9cedf2ee9",
-    "name": "Radio JK",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": "https://radio.saopaulo01.com.br/",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.saopaulo01.com.br&size=128",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:18:10Z"
   },
   {
     "id": "awb_ed858975ebb278f1e7ec",
@@ -29632,20 +29602,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T15:43:14Z"
-  },
-  {
-    "id": "awb_734e700bf3cb270f3374",
-    "name": "Rádio Líder FM 93.5",
-    "country": "BR",
-    "subdivision": "Pernambuco",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.liderdovalefm.com.br/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:40:25Z"
   },
   {
     "id": "awb_b356a59370992720bb4a",
@@ -34545,26 +34501,6 @@
     "updatedAt": "2026-12-13T16:57:23Z"
   },
   {
-    "id": "awb_cfd53e080956adda6d7b",
-    "name": "Rádio Paróquia de São Vicente Férrer Web",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": "https://srvsh.com.br/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Par%C3%B3quia+de+S%C3%A3o+Vicente+F%C3%A9rrer+Web&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:56:01Z"
-  },
-  {
     "id": "awb_3ae981c8c36b8d26532b",
     "name": "Rádio Parque Regina",
     "country": "BR",
@@ -34583,6 +34519,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T14:15:35Z"
+  },
+  {
+    "id": "awb_5b9fdf825a52ab1f9964",
+    "name": "Rádio Pastor Besaleel",
+    "country": "BR",
+    "subdivision": "Piauí",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": null,
+    "favicon": "https://cdn.voxapps.app/emissoras/radiopastorbesaleel.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:04:50Z"
   },
   {
     "id": "awb_629363953d1ca5dea9eb",
@@ -34905,24 +34863,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:32:17Z"
-  },
-  {
-    "id": "awb_55786ecdd25d80506d17",
-    "name": "Radio Piratininga 1070 Jau",
-    "country": "BR",
-    "subdivision": "São Paulo",
-    "languages": [],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "local news"
-    ],
-    "homepage": "http://www.radiopiratininga.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:19:12Z"
   },
   {
     "id": "awb_c8e67254622837e1c7bc",
@@ -35674,6 +35614,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:18:32Z"
+  },
+  {
+    "id": "awb_72206e1f2e04b9e50a82",
+    "name": "Rádio Pregação Avivada",
+    "country": "BR",
+    "subdivision": "Piauí",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "pregacao",
+      "religioso"
+    ],
+    "homepage": "https://www.pastordelsonsilva.com.br/",
+    "favicon": "https://cdn.voxapps.app/emissoras/radiopregacaoavivada.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:05:05Z"
   },
   {
     "id": "awb_0041abfc5ddaedde4954",
@@ -37134,6 +37097,26 @@
     "updatedAt": "2026-12-13T12:57:46Z"
   },
   {
+    "id": "awb_6044b9cf9a9f92070ff6",
+    "name": "Rádio RS Pará de Minas",
+    "country": "BR",
+    "subdivision": "Minas Gerais",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "música brasileira",
+      "notícias locais",
+      "oração",
+      "pará de minas",
+      "sertanejo"
+    ],
+    "homepage": "https://railsorafael-cell.github.io/Radio-RS-/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T02:05:19Z"
+  },
+  {
     "id": "awb_0416b4ebd55294058d54",
     "name": "Rádio Rural",
     "country": "BR",
@@ -37926,23 +37909,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T23:42:46Z"
-  },
-  {
-    "id": "awb_2fe5206c0d89e2c199ac",
-    "name": "Rádio Serrana Mix",
-    "country": "BR",
-    "subdivision": "Espírito Santo",
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "ecletic",
-      "ecletica"
-    ],
-    "homepage": "https://www.radioserranamix.com.br/",
-    "favicon": "https://www.radioserranamix.com.br/public/24456-2024-06-25.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:19:27Z"
   },
   {
     "id": "awb_649f73e49cf01f5d0f6b",
@@ -41716,20 +41682,6 @@
     "updatedAt": "2026-12-12T03:41:05Z"
   },
   {
-    "id": "awb_9658ace089f0e8f9d6c9",
-    "name": "Rádio Vilabela 94.3 FM",
-    "country": "BR",
-    "subdivision": "Pernambuco",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://vilabelafm.com.br/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:10:34Z"
-  },
-  {
     "id": "awb_05ce3eba597454f28c64",
     "name": "Radio Villa",
     "country": "BR",
@@ -42058,6 +42010,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:50:20Z"
+  },
+  {
+    "id": "awb_dc79874086b312bc77e7",
+    "name": "Rádio Voz Que Clama",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://radiovozqueclama.com.br/",
+    "favicon": "https://cdn.voxapps.app/emissoras/radiovozqueclama-rt261026141727.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:05:40Z"
   },
   {
     "id": "awb_db59b723c1771c60424c",
@@ -42573,6 +42547,24 @@
     "updatedAt": "2026-12-13T09:51:48Z"
   },
   {
+    "id": "awb_ed86aa08603fe3a1eacc",
+    "name": "Rádio Youtube",
+    "country": "BR",
+    "subdivision": "Minas Gerais",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "eclética"
+    ],
+    "homepage": "http://www.radiojobs.com.br/",
+    "favicon": "https://images.zeno.fm/QtOXo1IsfYdrqkaracMer4GFCev5MWFIi9sJ-rNJxek/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNRNDhEcjNBZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURJMkliNDhnc01vZ0VFZW1WdWJ3L2ltYWdlLz91PTE3OTc1MTcwMTM4NDA.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:17:59Z"
+  },
+  {
     "id": "awb_b1cfb73e5da00a302e9c",
     "name": "Rádio Zé Ramalho",
     "country": "BR",
@@ -42992,26 +42984,6 @@
     "updatedAt": "2026-12-13T16:23:00Z"
   },
   {
-    "id": "awb_5cf12bb2360fcee73577",
-    "name": "RCW - Rádio Caconde Web",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": "https://voxhd.com.br/",
-    "favicon": "https://ui-avatars.com/api/?name=RCW+-+R%C3%A1dio+Caconde+Web&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:16:19Z"
-  },
-  {
     "id": "awb_957acd8d6e0130dd395d",
     "name": "RDR FM",
     "country": "BR",
@@ -43303,6 +43275,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T16:57:23Z"
+  },
+  {
+    "id": "awb_8d17ea240817d176082d",
+    "name": "Rede Gospel Brasil",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristao",
+      "gospel",
+      "religioso"
+    ],
+    "homepage": "https://www.redegospelbrasil.com/",
+    "favicon": "https://cdn.voxapps.app/emissoras/redegospelbrasil.jpg?v=1788957155",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T14:05:44Z"
   },
   {
     "id": "awb_130d53670a24908c1be6",
@@ -43714,29 +43708,6 @@
     "updatedAt": "2026-12-12T00:31:54Z"
   },
   {
-    "id": "awb_031ca4815c98074c8dce",
-    "name": "Rock Classic Bits",
-    "country": "BR",
-    "subdivision": "Santa Catarina",
-    "languages": [],
-    "categories": [
-      "blues",
-      "rock"
-    ],
-    "tags": [
-      "blues",
-      "blues rock",
-      "classic rock",
-      "rock en español",
-      "soft rock"
-    ],
-    "homepage": "https://gilbertohart.wixsite.com/rock-classic-bits",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:33:58Z"
-  },
-  {
     "id": "awb_08c5aead8ff29d4988fd",
     "name": "Rock na Granja",
     "country": "BR",
@@ -43886,25 +43857,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_baabf4309690ace2707e",
-    "name": "RUSTIK.PLAYLIST • HIGHRISE [BRASIL]",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "brasil",
-      "highrise"
-    ],
-    "homepage": "https://derlei-radio.vanderlei-higinno2.chatgpt.site/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-07T16:13:13Z"
   },
   {
     "id": "awb_b504b93fb6d7889a9147",
@@ -44820,34 +44772,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T22:09:53Z"
-  },
-  {
-    "id": "awb_3d23313f6e7b2c627927",
-    "name": "SomBR",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "metal",
-      "rock"
-    ],
-    "tags": [
-      "adult contemporary",
-      "bossa nova",
-      "dance",
-      "eclectic",
-      "eclectic programming",
-      "metal",
-      "mpb",
-      "rock"
-    ],
-    "homepage": "https://airadio.duckdns.org/",
-    "favicon": "https://airadio.duckdns.org/static/uploads/radio_sombr/album_art.1781113785.webp",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-07-06T11:54:51Z"
   },
   {
     "id": "awb_d6a51859443160135482",
@@ -46316,25 +46240,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-16T18:10:33Z"
-  },
-  {
-    "id": "awb_5f427747dc1c6dafc2c5",
-    "name": "Tropa da frança",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "brasil",
-      "highrise"
-    ],
-    "homepage": "https://derlei-radio.vanderlei-higinno2.chatgpt.site/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-07T18:14:14Z"
   },
   {
     "id": "awb_97c6f014e8128d91a93e",
@@ -50242,25 +50147,6 @@
     "updatedAt": "2026-12-12T01:54:00Z"
   },
   {
-    "id": "awb_8c193365ee1803f11e2b",
-    "name": "Vieira radio",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "brasil",
-      "highrise"
-    ],
-    "homepage": "https://derlei-radio.vanderlei-higinno2.chatgpt.site/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-16T21:46:07Z"
-  },
-  {
     "id": "awb_af1bb37d880032040be3",
     "name": "VINTAGE 70",
     "country": "BR",
@@ -51043,6 +50929,25 @@
     "updatedAt": "2026-12-12T02:11:25Z"
   },
   {
+    "id": "awb_c40889734bba3ad5aa35",
+    "name": "Web Rádio Juac",
+    "country": "BR",
+    "subdivision": "Pernambuco",
+    "languages": [],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "catholic",
+      "gospel"
+    ],
+    "homepage": "https://www.webradiojuac.com.br/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-17T21:54:17Z"
+  },
+  {
     "id": "awb_296c128ef6737ce2d09e",
     "name": "WEB Radio Laser Music Reggae",
     "country": "BR",
@@ -51371,26 +51276,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:09:35Z"
-  },
-  {
-    "id": "awb_fac59c92ed32048a74d6",
-    "name": "Web Radio Transformai",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": "https://srvsh.com.br/",
-    "favicon": "https://ui-avatars.com/api/?name=Web+Radio+Transformai&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:09:05Z"
   },
   {
     "id": "awb_5a64533e383fda41011e",
