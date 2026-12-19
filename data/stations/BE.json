@@ -9715,6 +9715,29 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_11c5d69ed138fdeff48f",
+    "name": "Top Radio",
+    "country": "BE",
+    "subdivision": "Vlaams Gewest",
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "electronic",
+      "electronic dance music",
+      "eurodance"
+    ],
+    "homepage": "https://topradio.be/",
+    "favicon": "https://topradio.be/favicons/favicon-196x196.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T15:38:19Z"
+  },
+  {
     "id": "awb_f88ebc5335a68a03d514",
     "name": "Top Radio Dance",
     "country": "BE",
@@ -10034,7 +10057,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://trudofm.be/",
+    "homepage": "http://www.trudofm.be/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -10638,6 +10661,22 @@
     "updatedAt": "2026-01-15T03:08:34Z"
   },
   {
+    "id": "awb_da0e77258f5c98d249bf",
+    "name": "VRT Radio 2 West-Vlaanderen",
+    "country": "BE",
+    "subdivision": "West-Vlaanderen",
+    "languages": [
+      "nl"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radio2.be/regios/west-vlaanderen",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T08:18:11Z"
+  },
+  {
     "id": "awb_fc0cd9196c5aa15efc6d",
     "name": "VRT Radio 2 West-Vlaanderen",
     "country": "BE",
@@ -11074,7 +11113,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://mynoise.net/radios.php",
+    "homepage": "https://mynoise.net/",
     "favicon": "https://mynoise.net/apple-touch-icon.png",
     "type": null,
     "sourceCount": 3,

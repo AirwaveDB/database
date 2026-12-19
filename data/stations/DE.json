@@ -12199,7 +12199,7 @@
       "live",
       "mp3"
     ],
-    "homepage": "https://www.80s80s.de/80s80s-live",
+    "homepage": "https://www.80s80s.de/home",
     "favicon": "https://cdn-profiles.tunein.com/s310337/images/logog.png?t=1",
     "type": null,
     "sourceCount": 2,
@@ -20742,6 +20742,31 @@
     "updatedAt": "2026-11-12T04:47:28Z"
   },
   {
+    "id": "awb_d44ce760907e0770348f",
+    "name": "Aspasia P Music",
+    "country": "DE",
+    "subdivision": "Rheinland-Pfalz",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance & electronic",
+      "house",
+      "melodic house",
+      "organic house",
+      "progressive house",
+      "trance"
+    ],
+    "homepage": "https://laut.fm/aspasia-p-music",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T00:19:16Z"
+  },
+  {
     "id": "awb_16f440330590dd526e71",
     "name": "Astounded Old School Radio",
     "country": "DE",
@@ -25553,7 +25578,7 @@
     "id": "awb_57a7c6623f3b848ad6d8",
     "name": "BN-Radio",
     "country": "DE",
-    "subdivision": "Nordrhein-Westfalen",
+    "subdivision": "Sachsen",
     "languages": [
       "de"
     ],
@@ -25564,7 +25589,7 @@
       "electronic"
     ],
     "homepage": "http://www.bn-radio.de/",
-    "favicon": "https://stream.bn-radio.de/images/Logo-BN_Radio.png",
+    "favicon": "https://stream.radio-unicc.de/images/Logo-Radio_UNiCC.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-11T14:21:30Z"
@@ -44049,7 +44074,7 @@
       "rock",
       "soul"
     ],
-    "homepage": "https://www.flaemingradio.de/",
+    "homepage": "https://flaemingradio.de/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -66711,7 +66736,7 @@
   },
   {
     "id": "awb_deb33c8f9e0dc702a70e",
-    "name": "MDR KULTUR",
+    "name": "mdr kultur",
     "country": "DE",
     "subdivision": "Sachsen-Anhalt",
     "languages": [
@@ -66735,7 +66760,7 @@
       "mitteldeutscher rundfunk",
       "popkultur"
     ],
-    "homepage": "https://www.mdr.de/kultur/radio/index.html",
+    "homepage": "https://www.mdr.de/",
     "favicon": "https://www.mdr.de/kultur/logo-118-resimage_v-variantSmall1x1_w-512.png",
     "type": null,
     "sourceCount": 2,
@@ -68944,27 +68969,6 @@
     "updatedAt": "2026-05-08T12:58:09Z"
   },
   {
-    "id": "awb_b67be8570bedd90876d2",
-    "name": "Metropol FM (Berlin)",
-    "country": "DE",
-    "subdivision": "Berlin",
-    "languages": [
-      "tr"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "pop",
-      "turkish music"
-    ],
-    "homepage": "https://www.metropolfm.de/",
-    "favicon": "https://www.metropolfm.de/assets/favicons/favicon-96x96.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T12:54:46Z"
-  },
-  {
     "id": "awb_cd861037cb29ddeabd43",
     "name": "Metropol FM (Bremen)",
     "country": "DE",
@@ -69067,6 +69071,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T13:36:34Z"
+  },
+  {
+    "id": "awb_b67be8570bedd90876d2",
+    "name": "Metropol FM Berlin",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "tr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "turkish music"
+    ],
+    "homepage": "https://www.metropolfm.de/",
+    "favicon": "https://www.metropolfm.de/assets/favicons/favicon-96x96.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T12:54:46Z"
   },
   {
     "id": "awb_8af2df838c5f7f7a2059",
@@ -82037,6 +82062,34 @@
     "updatedAt": "2026-01-15T01:39:33Z"
   },
   {
+    "id": "awb_5c2920ff4481cf8749f4",
+    "name": "Radio Berg 2000er",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T11:20:10Z"
+  },
+  {
+    "id": "awb_cd15f66df3b20eb2f59d",
+    "name": "Radio Berg 90er",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T11:20:09Z"
+  },
+  {
     "id": "awb_05bd518deaf56256cb2a",
     "name": "Radio Berg DeutschPop",
     "country": "DE",
@@ -82049,6 +82102,48 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-18T05:24:08Z"
+  },
+  {
+    "id": "awb_b5281b2db20fc58dbdcb",
+    "name": "Radio Berg Oldies",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T11:20:12Z"
+  },
+  {
+    "id": "awb_a69277dbe55fa4b72c00",
+    "name": "Radio Berg Schlager",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T11:20:14Z"
+  },
+  {
+    "id": "awb_c0b777a87670d8d2fc10",
+    "name": "Radio Berg Top 40",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T11:20:13Z"
   },
   {
     "id": "awb_88bb11f3b7ffa4c6465e",
@@ -87396,7 +87491,7 @@
   },
   {
     "id": "awb_acaa766db7c44ffe081f",
-    "name": "radio ffn",
+    "name": "Radio FFN",
     "country": "DE",
     "subdivision": "Niedersachsen",
     "languages": [
@@ -87408,7 +87503,7 @@
     "tags": [
       "pop"
     ],
-    "homepage": "https://www.ffn.de/",
+    "homepage": "http://www.ffn.de/",
     "favicon": "https://www.ffn.de/fileadmin/ffn.de/musik/streams/ffn.png",
     "type": null,
     "sourceCount": 3,
@@ -93551,7 +93646,7 @@
       "synthie"
     ],
     "homepage": "https://www.radiopsr.de/",
-    "favicon": "https://upload.radiopsr.de/production/static/1699276561931/icons/icon_64.cawac0w0200.png",
+    "favicon": "https://upload.radiopsr.de/production/static/1693298881101/icons/icon_64.cawac0w0200.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T19:08:27Z"
@@ -103092,6 +103187,37 @@
     "updatedAt": "2026-12-15T12:09:01Z"
   },
   {
+    "id": "awb_fb95adcdc3d0d3ec5fa5",
+    "name": "Red Planet Radio",
+    "country": "DE",
+    "subdivision": "Niedersachsen",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "country",
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "country",
+      "dance",
+      "german hits",
+      "oldies",
+      "pop",
+      "rock",
+      "schlager"
+    ],
+    "homepage": "https://red-planet-radio.eu/",
+    "favicon": "https://soundorbit.de/dateien_upload/30d36842-d109-4586-8d49-ef24513115ed.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T08:40:57Z"
+  },
+  {
     "id": "awb_317fa700913682586b4c",
     "name": "Redglobe",
     "country": "DE",
@@ -110676,6 +110802,24 @@
     "updatedAt": "2026-12-12T02:54:29Z"
   },
   {
+    "id": "awb_07e8d1cda8cf899a95e9",
+    "name": "Schooltools Flute",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "flute"
+    ],
+    "homepage": "https://schooltools.stream.laut.fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T15:49:38Z"
+  },
+  {
     "id": "awb_b97e482bd578a370da05",
     "name": "Schow Song Radio Krislesarde",
     "country": "DE",
@@ -116756,7 +116900,7 @@
   },
   {
     "id": "awb_52f8452aa6f27ae534e3",
-    "name": "SWR 2",
+    "name": "swr 2",
     "country": "DE",
     "subdivision": "Baden-Württemberg",
     "languages": [
@@ -116764,7 +116908,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.swr.de/",
+    "homepage": "https://www.swr.de/unternehmen/empfang/webradio-hoeren-alle-streams-100.html",
     "favicon": "https://www.swr.de/assets/swr/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -120673,6 +120817,29 @@
     "updatedAt": "2026-01-15T04:31:27Z"
   },
   {
+    "id": "awb_e0dd78463fade71b7cbc",
+    "name": "TOWER TOWN Allgäu",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "music mix",
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://laut.fm/tower-town-allgaeu",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T03:10:43Z"
+  },
+  {
     "id": "awb_23822044abefc5252a23",
     "name": "TOWER TOWN brand:new",
     "country": "DE",
@@ -121049,6 +121216,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-02-10T16:21:27Z"
+  },
+  {
+    "id": "awb_70beb1a1ad3771cd9d0d",
+    "name": "TOWER TOWN Oberfranken",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "music mix",
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://laut.fm/tower-town-oberfranken",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T05:45:17Z"
   },
   {
     "id": "awb_fec15359c0c85c60b6fd",
@@ -122400,7 +122590,7 @@
   },
   {
     "id": "awb_946568a444a2c3c320fd",
-    "name": "Unser ding",
+    "name": "Unser Ding",
     "country": "DE",
     "subdivision": "Saarland",
     "languages": [
@@ -126039,6 +126229,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T23:54:21Z"
+  },
+  {
+    "id": "awb_910296ae2d37424e0e74",
+    "name": "Youth FM Hamburg",
+    "country": "DE",
+    "subdivision": "Hamburg",
+    "languages": [],
+    "categories": [
+      "ambient",
+      "pop"
+    ],
+    "tags": [
+      "chill",
+      "pop"
+    ],
+    "homepage": "https://www.radiospieler.de/youth-fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-18T16:01:31Z"
   },
   {
     "id": "awb_2b7794181a5afd84c3ef",
