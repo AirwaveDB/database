@@ -1822,20 +1822,6 @@
     "updatedAt": "2026-12-18T04:12:05Z"
   },
   {
-    "id": "awb_b77268a803fec28b26a6",
-    "name": "Barangay LS 92.7 Baguio",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://www.gmanetwork.com/",
-    "favicon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Barangay_LS_Baguio_927.png/500px-Barangay_LS_Baguio_927.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-18T04:03:15Z"
-  },
-  {
     "id": "awb_f0e007dd0c0d9e66cb13",
     "name": "Barangay LS 97.5 Palawan",
     "country": "PH",
@@ -2067,6 +2053,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T15:59:08Z"
+  },
+  {
+    "id": "awb_4bc68ab6b26aa4e8dd0f",
+    "name": "Bombo Radyo Bacolod",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://bacolod.bomboradyo.com/",
+    "favicon": "https://bomboradyo.com/wp-images/default-banner-bacolod.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-06-14T07:47:17Z"
   },
   {
     "id": "awb_8588a14f81e4e0a67829",
@@ -2350,6 +2350,20 @@
     "updatedAt": "2026-09-11T14:35:18Z"
   },
   {
+    "id": "awb_54fa708c385bc2f72d34",
+    "name": "Brigada News FM Antique",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.brigadanews.ph/category/local-news/visayas/antique/",
+    "favicon": "https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-07-23T12:24:03Z"
+  },
+  {
     "id": "awb_6158a07b555085f67e8c",
     "name": "Brigada News FM Bacolod",
     "country": "PH",
@@ -2392,6 +2406,20 @@
     "updatedAt": "2026-01-15T13:58:09Z"
   },
   {
+    "id": "awb_53cc3dd16b55c2ea27eb",
+    "name": "Brigada News FM Cagayan de Oro",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.brigadanews.ph/bnfm-cagayan-de-oro/",
+    "favicon": "https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-15T14:00:11Z"
+  },
+  {
     "id": "awb_024334925a94c7eee525",
     "name": "Brigada News FM Cauayan",
     "country": "PH",
@@ -2402,8 +2430,8 @@
     "homepage": "https://www.brigadanews.ph/",
     "favicon": "https://www.brigadanews.ph/wp-content/uploads/2025/02/images.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:10Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-02-17T13:25:10Z"
   },
   {
     "id": "awb_5c87ef6fbd3e27dbf2f0",
@@ -2757,31 +2785,10 @@
       "eurodance"
     ],
     "homepage": "https://budava.stream/",
-    "favicon": "https://az11.yesstreaming.net/static/uploads/budots_box/album_art.1795809910.jpg",
+    "favicon": "https://live.budava.stream/static/uploads/budots_box/album_art.1795809910.jpg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-03T08:18:36Z"
-  },
-  {
-    "id": "awb_8e46343fcb0562cbcf95",
-    "name": "BUDOTS BOX (data saver)",
-    "country": "PH",
-    "subdivision": "Bulacan",
-    "languages": [
-      "en",
-      "tl"
-    ],
-    "categories": [],
-    "tags": [
-      "budots",
-      "electro",
-      "eurodance"
-    ],
-    "homepage": "https://budava.stream/",
-    "favicon": "https://az11.yesstreaming.net/api/station/budots_box/art/7f9442a4cf8f1cb9186442fa",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-28T08:22:20Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-19T12:09:33Z"
   },
   {
     "id": "awb_dc99b2ccf7aaaeeff107",
@@ -3175,6 +3182,20 @@
     "updatedAt": "2026-03-08T12:02:37Z"
   },
   {
+    "id": "awb_d9c1d6750defeff9b881",
+    "name": "DWIZ News FM Northern Luzon (Dagupan)",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.dwiz882am.com/index.php/dwiz-dagupan-audio-streaming/",
+    "favicon": "https://www.dwiz882am.com/wp-content/uploads/2017/09/LOGO_89.3-NORTHERN-LUZON-DAGUPAN.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
     "id": "awb_9a90ff06508efea3838e",
     "name": "DWIZ News FM Northern Mindanao (Cagayan De Oro)",
     "country": "PH",
@@ -3184,6 +3205,20 @@
     "tags": [],
     "homepage": "https://www.dwiz882am.com/index.php/listen-live-dwiz-northern-mindanao-cdo/",
     "favicon": "https://www.dwiz882am.com/wp-content/uploads/2023/04/LOGO_93.5-NORTHERN-MINDANAO-CDO.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:12Z"
+  },
+  {
+    "id": "awb_4bbaa11ef9d9479c0632",
+    "name": "DWIZ News FM Western Visayas (Iloilo)",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.dwiz882am.com/index.php/listen-live-dwiz-iloilo/",
+    "favicon": "https://www.dwiz882am.com/wp-content/uploads/2023/04/LOGO_89.5-WESTERN-VISAYAS-ILOILO.png",
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:12Z"
@@ -3292,25 +3327,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:06Z"
-  },
-  {
-    "id": "awb_46163874fb1464abed47",
-    "name": "DXMY 90.9 RMN Cotabato",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "music",
-      "news"
-    ],
-    "homepage": "https://rmn.ph/dxmy729cotabato/",
-    "favicon": "https://i0.wp.com/rmn.ph/wp-content/uploads/2019/08/cotabato.png?w=400&ssl=1",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-05T02:33:46Z"
   },
   {
     "id": "awb_208cc9389dfd883667a1",
@@ -3806,6 +3822,20 @@
     "updatedAt": "2026-10-22T08:13:48Z"
   },
   {
+    "id": "awb_11c50b92d328ea1e4eaf",
+    "name": "Energy FM Dagupan",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://energyfmph.com/station/energy-fm-dagupan/",
+    "favicon": "https://energyfmph.com/wp-content/uploads/2026/09/EnergyFM_Dagupan.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-10-22T08:24:14Z"
+  },
+  {
     "id": "awb_14f92a3241cc90cd2b06",
     "name": "Energy FM Davao",
     "country": "PH",
@@ -3978,7 +4008,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://radyoph.com/station/febn",
+    "homepage": "https://radyoph.com/station/favorite-all-hit-radio-tagum",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -4554,6 +4584,20 @@
     "updatedAt": "2026-12-01T07:02:43Z"
   },
   {
+    "id": "awb_62aa93a74dfb8a735d4e",
+    "name": "Home Radio Cagayan de Oro",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://www.979homeradio.com/",
+    "favicon": "http://www.979homeradio.com/wp-content/uploads/2018/09/cropped-LOGO-1024PNG.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-05-06T05:24:30Z"
+  },
+  {
     "id": "awb_7fe8972ecd2df7813d1c",
     "name": "Home Radio Davao",
     "country": "PH",
@@ -4576,7 +4620,7 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.979homeradio.com/index.php/95-1-homeradio-naga/#",
-    "favicon": "http://www.979homeradio.com/wp-content/uploads/2018/09/cropped-LOGO-1024PNG.png",
+    "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/95.1_Home_Radio_Naga.png/500px-95.1_Home_Radio_Naga.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-05-08T12:20:49Z"
@@ -5077,18 +5121,18 @@
     "updatedAt": "2026-01-14T22:54:09Z"
   },
   {
-    "id": "awb_65079b6c87fe55c12a24",
-    "name": "K5 News FM Iloilo",
+    "id": "awb_d9620b6e7efaa3cd7a49",
+    "name": "K5 News FM Guihulngan",
     "country": "PH",
     "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.amfmph.com/",
-    "favicon": "https://blogger.googleusercontent.com/img/a/AVvXsEhWw7uMDZ-X7pQ08cdHViWquhxKgpUNV5DeYFdjy_6pK6d4gJMDm0VZTV-wBWBh8Gl-1F-GRQ5WP2lkwms0WMlwB4-xEuIwEDRpzdgdQnFE_n13Zf4N5cF5SWAQtKsb1akmTpYYbPV8O8pDiAT3zMeLmckcGr2hBxMYgNlOIVod1x7ToDfAzm2qYHvWMR7K=s150",
+    "homepage": "https://www.amfmph.com/k5-news-fm-guihulngan-20067.html",
+    "favicon": "https://www.amfmph.com/wp-content/uploads/amfmph/sweet-fm-k5-logo-1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:06Z"
+    "updatedAt": "2026-02-17T10:33:47Z"
   },
   {
     "id": "awb_4e7f29a9393ade841599",
@@ -5674,6 +5718,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:03:48Z"
+  },
+  {
+    "id": "awb_22c16949e473a98f81f7",
+    "name": "MAGIC 89.9",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://magic899.com/",
+    "favicon": "https://magic899.com/assets/logo-DHv2j_kh.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-06-02T13:05:00Z"
   },
   {
     "id": "awb_41a1f046d8822a75a5f4",
@@ -6362,7 +6420,7 @@
     "homepage": "https://www.pbnbicol.com/",
     "favicon": "https://www.pbnbicol.com/images/ok-fm-sorsogon-logo.png",
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 3,
     "updatedAt": "2026-07-23T12:57:49Z"
   },
   {
@@ -6932,7 +6990,7 @@
     "homepage": "https://radyobanderailoilo.com/",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -8235,20 +8293,6 @@
     "updatedAt": "2026-11-20T10:29:05Z"
   },
   {
-    "id": "awb_64f49e842ed488c1d171",
-    "name": "Radyo Pilipino Tarlac",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radyoph.com/station/dztc",
-    "favicon": "https://apk.radyoph.com/upload/1795159504_radyopilipinotarlac.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-20T10:14:32Z"
-  },
-  {
     "id": "awb_8dd774a223188ea29ce0",
     "name": "Radyo Primera",
     "country": "PH",
@@ -8514,20 +8558,6 @@
     "updatedAt": "2026-01-14T22:54:09Z"
   },
   {
-    "id": "awb_4a870684d1c24b6995c4",
-    "name": "RMN Cotabato",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://thermnnetworks.ph/stations/cotabato/",
-    "favicon": "https://apk.radyoph.com/upload/1793760522_rmncotabato.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-05T07:33:50Z"
-  },
-  {
     "id": "awb_50eceddfd6be058bfaf3",
     "name": "RMN DXDC Davao",
     "country": "PH",
@@ -8728,6 +8758,20 @@
     "updatedAt": "2026-12-11T20:02:24Z"
   },
   {
+    "id": "awb_2455bebc3d5d609fafd4",
+    "name": "RPN DZRL Batac",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://tunein.rpnradio.com/batac",
+    "favicon": "https://tunein.rpnradio.com/images/banners/batac_b.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-06-10T12:08:24Z"
+  },
+  {
     "id": "awb_1a0c0bbd587678a993ed",
     "name": "RTG FM ㋡",
     "country": "PH",
@@ -8880,20 +8924,6 @@
     "updatedAt": "2026-03-22T14:20:42Z"
   },
   {
-    "id": "awb_6bd3b6de6085089bc772",
-    "name": "Spirit FM Legazpi",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.facebook.com/spiritfmlegazpi947/",
-    "favicon": "https://cdn.radoxo.com/images/philippines/spirit-fm-legazpi.webp?v=1796187268",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-18T05:20:07Z"
-  },
-  {
     "id": "awb_7ba2c0bcab97af23a416",
     "name": "Spirit FM Lucena",
     "country": "PH",
@@ -9008,18 +9038,46 @@
     "updatedAt": "2026-01-14T22:54:11Z"
   },
   {
-    "id": "awb_0b00cf4e789566c90e75",
-    "name": "Star FM Cotabato",
+    "id": "awb_1fa330aa2e05e9f17b69",
+    "name": "Star FM Cebu",
     "country": "PH",
     "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://cotabato.bomboradyo.com/",
-    "favicon": "https://cotabato.bomboradyo.com/wp-content/uploads/2024/07/star-favicon.png.webp",
+    "homepage": "https://www.bomboradyo.com/starfm/star-fm-cebu",
+    "favicon": "https://upload.wikimedia.org/wikipedia/en/a/ae/95.5_Star_FM_Cebu_logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-18T05:34:51Z"
+    "updatedAt": "2026-01-23T11:53:19Z"
+  },
+  {
+    "id": "awb_af747b5134f1ae12c6c3",
+    "name": "Star FM Dagupan",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.bomboradyo.com/",
+    "favicon": "https://radyoph.com/wp-content/uploads/2024/11/StarFMDagupan.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-20T02:09:01Z"
+  },
+  {
+    "id": "awb_577dbc952f6ac4b1aedf",
+    "name": "Star FM Davao",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.bomboradyo.com/live-stream",
+    "favicon": "https://www.bomboradyo.com/wp-images/STAR.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T21:20:06Z"
   },
   {
     "id": "awb_a5f9b4fb9cbe13ee9818",
@@ -9883,20 +9941,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
-  },
-  {
-    "id": "awb_d6357a475e4daa691423",
-    "name": "Yes FM Iligan",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.yesthebest.com.ph/radio?station=99.3-yes-the-best-iligan",
-    "favicon": "https://www.yesthebest.com.ph/apple-touch-icon.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
     "id": "awb_e7ea27bd2dc7e41e4ad8",

@@ -12028,6 +12028,30 @@
     "updatedAt": "2026-11-10T23:11:58Z"
   },
   {
+    "id": "awb_0e2fe60e9b2afcb5cf2c",
+    "name": "80s80s DIRK",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies",
+      "rock"
+    ],
+    "tags": [
+      "80s",
+      "alternative",
+      "rock",
+      "wave"
+    ],
+    "homepage": "https://www.80s80s.de/radios/dirk",
+    "favicon": "https://images.80s80s.de/files/2025-06/80s80s_dirk_16x9_1.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T10:57:00Z"
+  },
+  {
     "id": "awb_6962569f2f291b19f0fb",
     "name": "80s80s EBM",
     "country": "DE",
@@ -15669,8 +15693,8 @@
     "updatedAt": "2026-12-11T20:30:22Z"
   },
   {
-    "id": "awb_80ee7e92c2f875fd4dbe",
-    "name": "AI Radio FM",
+    "id": "awb_8b21ca32eeeb1e82d98a",
+    "name": "AI RADYOM",
     "country": "DE",
     "subdivision": "Nordrhein-Westfalen",
     "languages": [
@@ -15678,20 +15702,27 @@
     ],
     "categories": [
       "hip-hop",
-      "pop",
-      "rock"
+      "pop"
     ],
     "tags": [
-      "slow rock",
-      "turkish arabesque",
-      "turkish pop",
-      "turkish rap"
+      "24/7",
+      "ai",
+      "arabesk",
+      "music",
+      "online radio",
+      "pop",
+      "radio",
+      "rap",
+      "slow",
+      "turkish",
+      "türkçe",
+      "yapay zeka"
     ],
-    "homepage": "https://airadyofm.com/",
-    "favicon": "https://airadyofm.com/icon-512.png",
+    "homepage": "https://airadyom.com/",
+    "favicon": "https://airadyom.com/icon-512.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-16T01:51:05Z"
+    "updatedAt": "2026-12-19T22:33:12Z"
   },
   {
     "id": "awb_ac475a99aff45841530c",
@@ -29347,7 +29378,7 @@
     "id": "awb_4d93db1f5602c64a3ae1",
     "name": "Club85",
     "country": "DE",
-    "subdivision": "Hessen",
+    "subdivision": "Baden-Württemberg",
     "languages": [
       "de"
     ],
@@ -29779,7 +29810,7 @@
     "homepage": "https://laut.fm/coolradio",
     "favicon": null,
     "type": null,
-    "sourceCount": 1,
+    "sourceCount": 2,
     "updatedAt": "2026-01-15T04:30:45Z"
   },
   {
@@ -38832,6 +38863,20 @@
     "updatedAt": "2026-12-12T02:14:10Z"
   },
   {
+    "id": "awb_040c618223a5cc1b5198",
+    "name": "Electronic Beats by Tobias Hoermann",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/electronicbeats",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:04Z"
+  },
+  {
     "id": "awb_9a645b36cfe6e89489a1",
     "name": "Electronic Improvisation",
     "country": "DE",
@@ -42071,6 +42116,33 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T16:20:46Z"
+  },
+  {
+    "id": "awb_8d54ee44a7e811310a8d",
+    "name": "Epic Pur Radio (EPIC)",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "folk",
+      "metal",
+      "rock"
+    ],
+    "tags": [
+      "celtic",
+      "fantasy",
+      "folk",
+      "medieval",
+      "metal",
+      "rock"
+    ],
+    "homepage": "https://app-epic-pur.de/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T12:33:53Z"
   },
   {
     "id": "awb_f4f42d11fa03b0a8fbfe",
@@ -46653,6 +46725,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-05-06T17:43:04Z"
+  },
+  {
+    "id": "awb_bef743d0a2445257dbd8",
+    "name": "Freakshow",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [],
+    "categories": [
+      "jazz",
+      "rock"
+    ],
+    "tags": [
+      "avantgarde",
+      "fusion",
+      "jazz-rock",
+      "progressive rock"
+    ],
+    "homepage": "http://www.facebook.com/Freakshow.In.Concert",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T18:17:28Z"
   },
   {
     "id": "awb_8e56804301f56a3a7138",
@@ -56277,7 +56371,7 @@
     "id": "awb_340ab0c4c6e975012130",
     "name": "Jahfari",
     "country": "DE",
-    "subdivision": null,
+    "subdivision": "Bayern",
     "languages": [
       "de"
     ],
@@ -56292,8 +56386,8 @@
     "homepage": "https://laut.fm/jahfari",
     "favicon": null,
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:52:11Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T19:16:38Z"
   },
   {
     "id": "awb_d1c6b13486c6a92e3576",
@@ -57483,6 +57577,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:45Z"
+  },
+  {
+    "id": "awb_eab14f5b500f08bb6bc2",
+    "name": "kanonenfieber-radio",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T11:02:20Z"
   },
   {
     "id": "awb_04508b3d4e3799eb3d5e",
@@ -93243,7 +93351,7 @@
   },
   {
     "id": "awb_111b51398f4845819796",
-    "name": "Radio Paralax",
+    "name": "Radio PARALAX",
     "country": "DE",
     "subdivision": "Nordrhein-Westfalen",
     "languages": [
@@ -95726,7 +95834,7 @@
   },
   {
     "id": "awb_7b44365c7ed5c851f87c",
-    "name": "radio santec",
+    "name": "Radio Santec",
     "country": "DE",
     "subdivision": null,
     "languages": [],
@@ -95734,7 +95842,7 @@
     "tags": [
       "religous"
     ],
-    "homepage": "https://radio-santec.com/",
+    "homepage": "https://radio-santec.com/en/home/audio/",
     "favicon": "https://radio-santec.com/wp-content/uploads/2019/02/radio_-santec_logo.png",
     "type": null,
     "sourceCount": 2,
@@ -98814,6 +98922,26 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
+    "id": "awb_7f74ad27c962ff77a3cb",
+    "name": "Radio Vari",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "de",
+      "germany",
+      "western-europe"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T19:36:23Z"
+  },
+  {
     "id": "awb_ea545488c797fc7ede63",
     "name": "Radio Velbert",
     "country": "DE",
@@ -101106,6 +101234,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-07-20T13:36:47Z"
+  },
+  {
+    "id": "awb_bdd732f1c0db63daecfa",
+    "name": "radioeins-192kbit/s-aac",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "cultural",
+      "news",
+      "pop"
+    ],
+    "homepage": "https://www.ardsounds.de/radio/rbb/radioeins/",
+    "favicon": "https://www.radioeins.de/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T07:06:30Z"
   },
   {
     "id": "awb_a524267b48e7b7df9edd",
@@ -104376,6 +104527,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T23:18:42Z"
+  },
+  {
+    "id": "awb_f05929969c540cc40434",
+    "name": "Rock 3000",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "metal"
+    ],
+    "tags": [
+      "metal"
+    ],
+    "homepage": "https://laut.fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T16:12:22Z"
   },
   {
     "id": "awb_02442fb5eb552232afe7",
@@ -120840,6 +121009,26 @@
     "updatedAt": "2026-12-19T03:10:43Z"
   },
   {
+    "id": "awb_ad508c4eb14b94698201",
+    "name": "TOWER TOWN Austria",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://tower-town-radio.free.redirectiq.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:32:35Z"
+  },
+  {
     "id": "awb_23822044abefc5252a23",
     "name": "TOWER TOWN brand:new",
     "country": "DE",
@@ -120856,6 +121045,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-16T15:12:33Z"
+  },
+  {
+    "id": "awb_2ac4ad34f6241da15110",
+    "name": "TOWER TOWN Ceska Republika",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://tower-town-radio.free.redirectiq.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:33:14Z"
   },
   {
     "id": "awb_49db5d8f33f2cb035ef8",
@@ -120979,6 +121188,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-16T15:12:36Z"
+  },
+  {
+    "id": "awb_4f184a3e6f2506456916",
+    "name": "TOWER TOWN Germany",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://tower-town-radio.free.redirectiq.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:31:33Z"
   },
   {
     "id": "awb_9e32a8142e91d42a5e33",
@@ -121584,6 +121813,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-16T15:12:31Z"
+  },
+  {
+    "id": "awb_9761a177909819f5cb39",
+    "name": "TOWER TOWN Swiss",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://tower-town-radio.free.redirectiq.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:34:04Z"
   },
   {
     "id": "awb_9e03020fba9ded0a206f",
@@ -126011,6 +126260,44 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T15:09:05Z"
+  },
+  {
+    "id": "awb_d5e65657450e2fdc35bc",
+    "name": "Xmas Matel",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "christmas",
+      "metal"
+    ],
+    "tags": [
+      "metal",
+      "weihnachten"
+    ],
+    "homepage": "https://laut.fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T16:02:08Z"
+  },
+  {
+    "id": "awb_5f6eefb6013d5b3fbd1e",
+    "name": "Xmas-Paradies",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "xmas"
+    ],
+    "homepage": "https://laut.fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T16:09:32Z"
   },
   {
     "id": "awb_3232709fe664dd7e409a",

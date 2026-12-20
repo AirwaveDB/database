@@ -929,6 +929,22 @@
     "updatedAt": "2026-12-13T10:53:42Z"
   },
   {
+    "id": "awb_1a049d1d09321d5c4ecf",
+    "name": "2DD 107.5",
+    "country": "AU",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "pirate radio"
+    ],
+    "homepage": "https://www.2dd.online/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T09:08:17Z"
+  },
+  {
     "id": "awb_6f13a20f60adfafc3da8",
     "name": "2Dry Fm",
     "country": "AU",
@@ -17392,6 +17408,20 @@
     "updatedAt": "2026-12-13T19:04:35Z"
   },
   {
+    "id": "awb_3dadcd2f99234041dce4",
+    "name": "Coral Coast Radio Bundaberg 94.7",
+    "country": "AU",
+    "subdivision": "Queensland",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.coralcoastradio.net.au/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:23:56Z"
+  },
+  {
     "id": "awb_1eea44a2712bb6771a74",
     "name": "Country Thunder Australia",
     "country": "AU",
@@ -17752,6 +17782,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:45Z"
+  },
+  {
+    "id": "awb_515e6e32cf6122638255",
+    "name": "DBCR Donnybrook Balingup Community Radio 102.1",
+    "country": "AU",
+    "subdivision": "Western Australia",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://dbcr.com.au/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-26T08:36:35Z"
   },
   {
     "id": "awb_d50775e185f7b6cb5bad",
@@ -19778,10 +19822,10 @@
       "sikh"
     ],
     "homepage": "http://harmanradio.com/",
-    "favicon": null,
+    "favicon": "https://harmanradio.com/webradio/harman_cover.jpg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:27:20Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-01-27T07:17:54Z"
   },
   {
     "id": "awb_c22f62c501ed91af5974",
@@ -20846,6 +20890,24 @@
     "type": "community",
     "sourceCount": 1,
     "updatedAt": "2026-12-11T22:52:09Z"
+  },
+  {
+    "id": "awb_2cec06cada306e40aa1b",
+    "name": "Keppel FM 91.3",
+    "country": "AU",
+    "subdivision": "Queensland",
+    "languages": [],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio"
+    ],
+    "homepage": "https://keppelfm.org.au/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:28:03Z"
   },
   {
     "id": "awb_fb2c0429b8bdb67afe2d",
@@ -28767,26 +28829,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_8565c7ea4d94c06e238e",
-    "name": "RePlayScape - Ambient",
-    "country": "AU",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "au",
-      "australia",
-      "oceania"
-    ],
-    "homepage": "https://radio.replayscape.com/",
-    "favicon": "https://ui-avatars.com/api/?name=RePlayScape+-+Ambient&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:09:02Z"
   },
   {
     "id": "awb_a028e37854fface8d875",

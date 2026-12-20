@@ -1082,6 +1082,26 @@
     "updatedAt": "2026-02-18T02:11:01Z"
   },
   {
+    "id": "awb_85ab4e0372a81e17e2b8",
+    "name": "Bali United FM",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [
+      "id"
+    ],
+    "categories": [],
+    "tags": [
+      "id",
+      "indonesia",
+      "rest-asia"
+    ],
+    "homepage": "https://c1.siar.us/",
+    "favicon": "https://ui-avatars.com/api/?name=Bali+United+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T19:55:13Z"
+  },
+  {
     "id": "awb_3adbcea80965e59d922a",
     "name": "Bandung Death Metal Syndicate",
     "country": "ID",
@@ -1375,6 +1395,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:19:30Z"
+  },
+  {
+    "id": "awb_bf22a64bc4f6a8553a5c",
+    "name": "Cahaya FM Boalemo",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [
+      "id"
+    ],
+    "categories": [],
+    "tags": [
+      "id",
+      "indonesia",
+      "rest-asia"
+    ],
+    "homepage": "https://live4.rs3fm.com/",
+    "favicon": "https://ui-avatars.com/api/?name=Cahaya+FM+Boalemo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T15:36:36Z"
   },
   {
     "id": "awb_1e22bf1c158461103c56",
@@ -2607,6 +2647,20 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_3241c7f2f2a0f5119799",
+    "name": "Gema Surya FM Ponorogo",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://gemasuryafm.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
     "id": "awb_4a71a03b77cb48f57c80",
     "name": "Gen 103.1 FM Surabaya New",
     "country": "ID",
@@ -2880,6 +2934,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_8133eccc268ce4b25da2",
+    "name": "Guntur FM",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [
+      "id"
+    ],
+    "categories": [],
+    "tags": [
+      "id",
+      "indonesia",
+      "rest-asia"
+    ],
+    "homepage": "https://pu.klikhost.com/",
+    "favicon": "https://ui-avatars.com/api/?name=Guntur+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T20:04:19Z"
   },
   {
     "id": "awb_00773bd174da589bffa5",
@@ -5802,6 +5876,26 @@
     "updatedAt": "2026-05-30T03:03:51Z"
   },
   {
+    "id": "awb_921ce09299acc4fc83ee",
+    "name": "Nikoya FM",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [
+      "id"
+    ],
+    "categories": [],
+    "tags": [
+      "id",
+      "indonesia",
+      "rest-asia"
+    ],
+    "homepage": "https://a2.siar.us/",
+    "favicon": "https://ui-avatars.com/api/?name=Nikoya+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T22:25:43Z"
+  },
+  {
     "id": "awb_1c949faa2395f89cabc7",
     "name": "Nindy Radio 98.2 FM",
     "country": "ID",
@@ -6011,7 +6105,7 @@
     "id": "awb_456c25a63665fa28a2f8",
     "name": "Onix Radio",
     "country": "ID",
-    "subdivision": "Balikpapan",
+    "subdivision": "Kalimantan Timur",
     "languages": [
       "en",
       "id"
@@ -6021,13 +6115,14 @@
     ],
     "tags": [
       "hits",
+      "local music",
       "pop"
     ],
     "homepage": "https://onixradio.id/",
-    "favicon": null,
+    "favicon": "https://onixradio.id/images/onix1.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T14:17:31Z"
   },
   {
     "id": "awb_7644d94152fa985ce782",
@@ -8265,7 +8360,7 @@
   },
   {
     "id": "awb_68d4d4c74869261136d1",
-    "name": "Radio Salvator",
+    "name": "RADIO SALVATOR",
     "country": "ID",
     "subdivision": "Jakarta Raya",
     "languages": [
@@ -8273,16 +8368,19 @@
       "id"
     ],
     "categories": [
+      "oldies",
       "pop"
     ],
     "tags": [
-      "pop"
+      "oldies",
+      "pop",
+      "religion"
     ],
-    "homepage": "https://radiosalvator.com/",
+    "homepage": "https://www.radiosalvator.com/",
     "favicon": "https://radiosalvator.com/wp-content/uploads/2024/06/logo-salvator.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T18:35:55Z"
+    "updatedAt": "2026-12-19T12:23:23Z"
   },
   {
     "id": "awb_b09e8ca0a023ce0aefc8",
@@ -10218,6 +10316,20 @@
     "updatedAt": "2026-12-13T18:55:36Z"
   },
   {
+    "id": "awb_6619b11b667cb4f2426a",
+    "name": "Singosari FM Brebes (Official Station)",
+    "country": "ID",
+    "subdivision": "Jawa Tengah",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://singosarifmbrebes.radiostream123.com/",
+    "favicon": "https://drive.google.com/file/d/1uSOTY7C1nDTbWMltHubSjwUUPXssmxQa/view?usp=sharing",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T20:00:16Z"
+  },
+  {
     "id": "awb_f64947560e2b58c032dd",
     "name": "Sipirok FM",
     "country": "ID",
@@ -10986,7 +11098,6 @@
       "pop"
     ],
     "tags": [
-      "bandung",
       "indonesia",
       "pop",
       "sunda"
@@ -10995,7 +11106,7 @@
     "favicon": "https://i.imgur.com/60EsDSg.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-15T15:12:24Z"
+    "updatedAt": "2026-12-19T15:46:54Z"
   },
   {
     "id": "awb_ee3a569f7205ab5931ca",
@@ -11071,6 +11182,23 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
+    "id": "awb_6a53b3548492c2ccbec7",
+    "name": "Synchronize Radio",
+    "country": "ID",
+    "subdivision": "Jakarta Raya",
+    "languages": [
+      "en",
+      "id"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://synchronizeradio.com/home",
+    "favicon": "https://yt3.googleusercontent.com/nk7HZqK2vEKIluM1JMsoOwmdY7iz89HvWxmFVc9KFn5l8_LPk6tchbbRYERDfUiKJLex0hjTzg=s900-c-k-c0x00ffffff-no-rj",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T18:07:20Z"
   },
   {
     "id": "awb_9a7dd018a20ccb9ff7c4",
@@ -11242,9 +11370,9 @@
       "rock"
     ],
     "homepage": "https://therockinlife.com/streaming-bali/",
-    "favicon": null,
+    "favicon": "https://assets-static.therockinlife.com/wp-content/uploads/2024/12/TRL-MUSIC-STREAM-PLAYER-BALI.jpg",
     "type": null,
-    "sourceCount": 1,
+    "sourceCount": 2,
     "updatedAt": "2026-08-24"
   },
   {
@@ -11819,6 +11947,26 @@
     "updatedAt": "2026-12-13T10:27:27Z"
   },
   {
+    "id": "awb_53acb772ebb97a37fcf6",
+    "name": "Voks Radio Medan",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [
+      "id"
+    ],
+    "categories": [],
+    "tags": [
+      "id",
+      "indonesia",
+      "rest-asia"
+    ],
+    "homepage": "https://svara-stream.radioddns.net/",
+    "favicon": "https://ui-avatars.com/api/?name=Voks+Radio+Medan&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T20:47:10Z"
+  },
+  {
     "id": "awb_6c25f1ec39d6e7b30584",
     "name": "Voks Radio Surabaya",
     "country": "ID",
@@ -12041,7 +12189,7 @@
     "id": "awb_8b789a2eb16c0741edb9",
     "name": "ZENITH FM SALATIGA",
     "country": "ID",
-    "subdivision": "Salatiga",
+    "subdivision": "Jawa Tengah",
     "languages": [
       "id"
     ],
@@ -12052,10 +12200,10 @@
       "pop"
     ],
     "homepage": "https://cppradionet.com/radio-keluarga-indonesia/",
-    "favicon": null,
+    "favicon": "https://cppradionet.com/wp-content/uploads/2025/10/zenith-768x768.jpg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T12:46:46Z"
   },
   {
     "id": "awb_1c1d8c11f01e32b1c178",

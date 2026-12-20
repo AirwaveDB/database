@@ -1014,26 +1014,6 @@
     "updatedAt": "2026-12-13T10:27:33Z"
   },
   {
-    "id": "awb_df7274e9497b554f517f",
-    "name": "123 All Classic Rock",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "rock"
-    ],
-    "tags": [
-      "classic rock",
-      "rock",
-      "rock-classic"
-    ],
-    "homepage": "https://www.facebook.com/pages/123-All-Classic-Rock/105035989535588",
-    "favicon": "https://www.facebook.com/favicon.ico",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
-  },
-  {
     "id": "awb_0ef24777f40a06867a1f",
     "name": "1HITS",
     "country": "FR",
@@ -1163,6 +1143,20 @@
     "updatedAt": "2026-12-12T00:22:57Z"
   },
   {
+    "id": "awb_1900571fdef0db27390b",
+    "name": "4U 70s",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.4uradios.com/70s/",
+    "favicon": "https://www.4uradios.com/images/4u70s.jpg",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-19T21:34:02Z"
+  },
+  {
     "id": "awb_253689373dfa9989eeec",
     "name": "4U 70s Flower",
     "country": "FR",
@@ -1183,26 +1177,115 @@
     "updatedAt": "2026-12-13T15:53:16Z"
   },
   {
-    "id": "awb_72c581b98b47ba798530",
-    "name": "4U Classic Rock",
+    "id": "awb_88ec801a2073abfca9df",
+    "name": "4U 80s",
     "country": "FR",
-    "subdivision": null,
+    "subdivision": "Île-de-France",
     "languages": [
       "en"
     ],
     "categories": [
+      "oldies",
       "pop",
       "rock"
     ],
     "tags": [
-      "classic rock",
-      "hits"
+      "80s",
+      "pop",
+      "rock"
     ],
-    "homepage": "https://www.4urock.com/",
-    "favicon": "https://www.4urock.com/favicon.ico",
+    "homepage": "https://www.4uradios.com/80s/",
+    "favicon": "https://www.4uradios.com/images/4u80s.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:32:05Z"
+    "updatedAt": "2026-12-19T20:58:38Z"
+  },
+  {
+    "id": "awb_03ab25f426375defc932",
+    "name": "4U Christmas",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "christmas",
+      "pop"
+    ],
+    "tags": [
+      "christmas",
+      "holiday",
+      "pop"
+    ],
+    "homepage": "https://www.4uradios.com/christmas/",
+    "favicon": "https://www.4uradios.com/images/4uchristmas.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T20:22:53Z"
+  },
+  {
+    "id": "awb_72c581b98b47ba798530",
+    "name": "4U Classic Rock",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "classic rock",
+      "rock"
+    ],
+    "homepage": "https://www.4uradios.com/classic-rock/",
+    "favicon": "https://www.4uradios.com/images/4uclassicrockf.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T02:15:07Z"
+  },
+  {
+    "id": "awb_cca8027f85ac5f053d17",
+    "name": "4U French 80s",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "chanson française",
+      "french pop"
+    ],
+    "homepage": "https://www.4uradios.com/french-80s/",
+    "favicon": "https://www.4uradios.com/images/4ufrench.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T20:30:21Z"
+  },
+  {
+    "id": "awb_b718d8f5374e6b0edb7a",
+    "name": "4U Funky",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "disco",
+      "funk",
+      "soul"
+    ],
+    "homepage": "https://www.4uradios.com/funky/",
+    "favicon": "https://www.4uradios.com/images/4ufunky.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T20:32:24Z"
   },
   {
     "id": "awb_4dfe925a88a827fa06b7",
@@ -1246,6 +1329,26 @@
     "updatedAt": "2026-11-30T12:35:52Z"
   },
   {
+    "id": "awb_fd109278daf21a55f180",
+    "name": "4U Motown",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "motown",
+      "r&b",
+      "soul"
+    ],
+    "homepage": "https://www.4uradios.com/motown/",
+    "favicon": "https://www.4uradios.com/images/4umotown.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T20:50:43Z"
+  },
+  {
     "id": "awb_8dbda6f49c473016b343",
     "name": "4U Power Metal",
     "country": "FR",
@@ -1266,6 +1369,51 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-30T12:36:03Z"
+  },
+  {
+    "id": "awb_a92ad58c95ddfc63b6f4",
+    "name": "4U Rock Live",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "concerts",
+      "live",
+      "rock"
+    ],
+    "homepage": "https://www.4uradios.com/rock-live/",
+    "favicon": "https://www.4uradios.com/images/4URockLive.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T23:06:54Z"
+  },
+  {
+    "id": "awb_03f9cc80a16d6816b918",
+    "name": "4U Smooth Jazz",
+    "country": "FR",
+    "subdivision": "Île-de-France",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "jazz"
+    ],
+    "tags": [
+      "chillout",
+      "jazz",
+      "smooth jazz"
+    ],
+    "homepage": "https://www.4uradios.com/smooth-jazz/",
+    "favicon": "https://www.4uradios.com/images/4usmoothjazz.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T20:33:15Z"
   },
   {
     "id": "awb_11271c211f7a2a9de50c",
@@ -10974,6 +11122,20 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_35b8285159798ae7a575",
+    "name": "EUROPA RADIO JAZZ",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://europaradiojazz.org/",
+    "favicon": "https://www.europaradiojazz.org/images/2025/01/04/logo-erj-since-1976-2025.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T22:02:06Z"
+  },
+  {
     "id": "awb_3bfbee8f47503e5a3d35",
     "name": "Europa Radio Jazz HD",
     "country": "FR",
@@ -19994,8 +20156,8 @@
       "top 40 hits",
       "top hits"
     ],
-    "homepage": "https://www.hotmixradio.com/",
-    "favicon": "https://www.hotmixradio.com/favicon.ico",
+    "homepage": "https://hotmixradio.com/",
+    "favicon": "https://cdn.hotmixradio.com/hotmix-hits-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-18T18:14:54Z"
@@ -29781,7 +29943,7 @@
   },
   {
     "id": "awb_94d5f4ef8b867e5a553f",
-    "name": "Nostalgie EuroDance",
+    "name": "Nostalgie Eurodance",
     "country": "FR",
     "subdivision": "Paris",
     "languages": [
@@ -29793,7 +29955,7 @@
       "nostalgie",
       "webradio"
     ],
-    "homepage": "https://www.nostalgie.fr/",
+    "homepage": "https://www.nostalgie.fr/webradios/mur-des-radios/nostalgie-eurodance",
     "favicon": "https://img.nrj.fr/4OnYcl14V_rv71fMit791HY9YSc=/500x500/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2FNOSTA-WR-EURO-DANCE.jpg",
     "type": "internet",
     "sourceCount": 2,
@@ -31402,6 +31564,22 @@
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-13T14:12:27Z"
+  },
+  {
+    "id": "awb_90807c72196f94f6f7e5",
+    "name": "Nova Sono Mondiale",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "world music"
+    ],
+    "homepage": "https://www.nova.fr/radios",
+    "favicon": "https://i.ibb.co/PGmJpXTL/OIP.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T04:30:32Z"
   },
   {
     "id": "awb_559523f22ff8ccb4a677",
@@ -40832,6 +41010,22 @@
     "updatedAt": "2026-12-12T02:21:04Z"
   },
   {
+    "id": "awb_d5e96703d262515e1019",
+    "name": "RADIO CULTURE / راديو كولتور",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "ar"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://dimanacha.surge.sh/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T12:33:11Z"
+  },
+  {
     "id": "awb_80e9d0da3b22002118c1",
     "name": "Radio Cup Sud",
     "country": "FR",
@@ -41351,6 +41545,26 @@
     "type": "college",
     "sourceCount": 1,
     "updatedAt": "2026-12-13T11:17:47Z"
+  },
+  {
+    "id": "awb_acab499ee3dc23f8fea6",
+    "name": "Radio Enfant",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "fr",
+      "france",
+      "western-europe"
+    ],
+    "homepage": "https://live1.jupinfo.fr/",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+Enfant&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T19:13:33Z"
   },
   {
     "id": "awb_e74b7473605770c58d53",
@@ -43863,6 +44077,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T19:02:52Z"
+  },
+  {
+    "id": "awb_36dcb248de30cc724755",
+    "name": "Radio Neptune – Classique de Noël",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "christmas"
+    ],
+    "homepage": "https://jazzdenoel.radioneptune.fr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T19:08:09Z"
   },
   {
     "id": "awb_79055730ff7faf04d2a5",
@@ -48831,6 +49063,20 @@
     "updatedAt": "2026-01-15T02:47:38Z"
   },
   {
+    "id": "awb_e30da563b29d31640894",
+    "name": "RFI Monde",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://live02.rfi.fr/rfimonde-64.mp3",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
     "id": "awb_9796b3508cf1a94ff597",
     "name": "RFI Musique",
     "country": "FR",
@@ -50378,15 +50624,20 @@
     "languages": [
       "fr"
     ],
-    "categories": [],
+    "categories": [
+      "pop"
+    ],
     "tags": [
+      "hits",
+      "pop",
+      "top hits",
       "variety"
     ],
     "homepage": "https://rph52.fr/",
-    "favicon": null,
+    "favicon": "https://rph52.fr/uploads/user-music/2863/site-logo/sitelogo_123_1793407389_5e18d2.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-10-14T06:17:23Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-19T08:33:22Z"
   },
   {
     "id": "awb_74b09410e01ab4ad05e1",
@@ -50976,6 +51227,27 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
+    "id": "awb_d6746dc520d8ce89402d",
+    "name": "Santa Nova",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "christmas",
+      "thematic"
+    ],
+    "homepage": "https://www.nova.fr/radios",
+    "favicon": "https://medias.nova.fr/media/2026/11/5b6ab9551f38-santa-nova-visuel-radios-png.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T04:34:01Z"
+  },
+  {
     "id": "awb_bf7e693373c9d38a853a",
     "name": "Saravadio",
     "country": "FR",
@@ -51560,6 +51832,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T12:14:45Z"
+  },
+  {
+    "id": "awb_6132d64eaeddc2140195",
+    "name": "SON&MUSIC",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://sonetmusic.net/accueil",
+    "favicon": "https://studio10.vestaradio.com/uploads/temp/logos/logo_1768_916_1781847072_543e9e.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:19:31Z"
   },
   {
     "id": "awb_2b19bb0bb0da7813c24e",
@@ -52736,6 +53028,29 @@
     "updatedAt": "2026-01-15T02:44:03Z"
   },
   {
+    "id": "awb_32b0d8fa7728119d9020",
+    "name": "TEKRADIO",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "anime",
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "j-pop",
+      "k-pop"
+    ],
+    "homepage": "https://tekradio.fr/",
+    "favicon": "https://static2.mytuner.mobi/media/tvos_radios/216/tek-radio.0c2e331b.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:25:46Z"
+  },
+  {
     "id": "awb_f00df804514cd6dd8e34",
     "name": "TEMPO 62",
     "country": "FR",
@@ -53694,6 +54009,123 @@
     "updatedAt": "2026-12-11T19:48:33Z"
   },
   {
+    "id": "awb_d1c0f34463cf004f3828",
+    "name": "Ultimix",
+    "country": "FR",
+    "subdivision": "Bourgogne-Franche-Comté",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://ultimix.fr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:45:58Z"
+  },
+  {
+    "id": "awb_405a162f18b79710c93c",
+    "name": "Ultimix 2000",
+    "country": "FR",
+    "subdivision": "Bourgogne-Franche-Comté",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "2000s",
+      "dance",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://ultimix.fr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:50:08Z"
+  },
+  {
+    "id": "awb_38d0da70918f77a8f556",
+    "name": "Ultimix 2010",
+    "country": "FR",
+    "subdivision": "Bourgogne-Franche-Comté",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "2010s",
+      "dance",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://ultimix.fr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:50:09Z"
+  },
+  {
+    "id": "awb_33c171a2371f14cc9d5a",
+    "name": "Ultimix 80",
+    "country": "FR",
+    "subdivision": "Bourgogne-Franche-Comté",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "dance",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://ultimix.fr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:50:06Z"
+  },
+  {
+    "id": "awb_e88e1200049c583d61cc",
+    "name": "Ultimix 90",
+    "country": "FR",
+    "subdivision": "Bourgogne-Franche-Comté",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "90s",
+      "dance",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://ultimix.fr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:50:07Z"
+  },
+  {
     "id": "awb_d2cf4bb71e481f80a99c",
     "name": "Unfazed OnAir",
     "country": "FR",
@@ -54101,6 +54533,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-06-25T15:26:42Z"
+  },
+  {
+    "id": "awb_6f6cf5fc2200f62fa454",
+    "name": "Vertige Radio Noël",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://www.vertigeradio.com/",
+    "favicon": "https://www.vertigeradio.com/uploads/temp/logos/logo_1_1795269672_9b3b1e.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T08:39:38Z"
   },
   {
     "id": "awb_b6c28b9a9c198c7f2505",

@@ -1050,39 +1050,6 @@
     "updatedAt": "2026-01-14T23:33:22Z"
   },
   {
-    "id": "awb_fa9d5c94849348761dc2",
-    "name": "AGNIUSA FM",
-    "country": "ES",
-    "subdivision": "Madrid",
-    "languages": [],
-    "categories": [
-      "electronic",
-      "latin",
-      "oldies"
-    ],
-    "tags": [
-      "andean music",
-      "bachata",
-      "cumbia",
-      "dance 80s 90s",
-      "electronic",
-      "italo disco",
-      "latin",
-      "melodic techno",
-      "merengue",
-      "radio madrid",
-      "salsa",
-      "slap house",
-      "spanish",
-      "synthpop"
-    ],
-    "homepage": "https://agniusa-fm.pages.dev/#escuchar",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-15T19:31:24Z"
-  },
-  {
     "id": "awb_2011c38dda45b19bca5d",
     "name": "Agro Radio 103.0",
     "country": "ES",
@@ -1229,8 +1196,8 @@
       "rock",
       "toxic"
     ],
-    "homepage": "https://alexwolfradio.com/",
-    "favicon": "https://dabplus.live/logo/3487909e60c040fd8cc4534dd3f7f44a.png",
+    "homepage": "https://alexwolfradio.com/?from=radio_browser",
+    "favicon": "https://alexwolfradio.com/assets/radio-logo.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-14T23:05:03Z"
@@ -4182,7 +4149,7 @@
     "id": "awb_34f49e6a827da79c5307",
     "name": "Cadena SER: Noticias y Radio Online",
     "country": "ES",
-    "subdivision": "Aragón",
+    "subdivision": "Murcia, Región de",
     "languages": [
       "es"
     ],
@@ -4193,8 +4160,8 @@
       "r de murcia",
       "spain"
     ],
-    "homepage": "https://cadenaser.com/ser-calatayud/",
-    "favicon": "https://graph.facebook.com/SERCALATAYUD/picture?width=200&height=200",
+    "homepage": "https://cadenaser.com/ser-arco-norte/",
+    "favicon": "https://graph.facebook.com/SerArcoNorte/picture?width=200&height=200",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T15:46:01Z"
@@ -8289,6 +8256,31 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_bc5019bee32725383a68",
+    "name": "Dimensión Remember Dance",
+    "country": "ES",
+    "subdivision": "Valenciana, Comunidad",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "2000s",
+      "80s",
+      "90s",
+      "dance",
+      "eurodance",
+      "remember"
+    ],
+    "homepage": "https://www.dimensionrememberdance.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T09:51:27Z"
+  },
+  {
     "id": "awb_9e8c27cafc00ac25d810",
     "name": "Dipalme Radio",
     "country": "ES",
@@ -11357,6 +11349,29 @@
     "updatedAt": "2026-12-13T15:19:30Z"
   },
   {
+    "id": "awb_6b091779aef2c073e165",
+    "name": "Go FM",
+    "country": "ES",
+    "subdivision": "Andalucía",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "pop",
+      "top 40",
+      "urban"
+    ],
+    "homepage": "https://gofm.es/",
+    "favicon": "https://gofm.es/GOFM.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T12:48:39Z"
+  },
+  {
     "id": "awb_01eb19b8ee7a5ee618d3",
     "name": "Gold FM",
     "country": "ES",
@@ -11647,6 +11662,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-15T11:03:48Z"
+  },
+  {
+    "id": "awb_3d6e50e4d62a7ebb1d12",
+    "name": "Hit FM Madrid",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop music"
+    ],
+    "homepage": "https://www.escuchar-en-directo.com/hit-fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T18:49:08Z"
   },
   {
     "id": "awb_33c27666cec3ae767e7d",
@@ -12424,6 +12460,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_fa34d848dde922750362",
+    "name": "Ibiza PlayAbout Radio",
+    "country": "ES",
+    "subdivision": "Illes Balears [Islas Baleares]",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "house",
+      "ibiza",
+      "tech house"
+    ],
+    "homepage": "https://www.ibizaplayabout.com/radio",
+    "favicon": "https://thumbnailer.mixcloud.com/unsafe/204x204/profile/b/9/2/d/5995-84cc-4362-a96d-38ec74c4672c",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T18:36:44Z"
   },
   {
     "id": "awb_fa010cf35047acbc2d28",
@@ -16733,6 +16791,25 @@
     "updatedAt": "2026-12-13T13:55:17Z"
   },
   {
+    "id": "awb_e1586d3e1955dfeba163",
+    "name": "Nadal iradio",
+    "country": "ES",
+    "subdivision": "Galicia [Galicia]",
+    "languages": [],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "christmas",
+      "holiday music"
+    ],
+    "homepage": "https://retrincos.gal/iradio/nadal/live/",
+    "favicon": "https://retrincos.gal/iradio/nadal/nadal-iradio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T20:22:35Z"
+  },
+  {
     "id": "awb_53b80a7a38625643e7d2",
     "name": "naiz:irratia",
     "country": "ES",
@@ -17044,17 +17121,29 @@
     "languages": [
       "es"
     ],
-    "categories": [],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
     "tags": [
+      "60s",
+      "70s",
+      "80s",
       "andalucía",
+      "ballads",
       "local",
+      "oldies",
+      "soft adult contemporary",
+      "soft pop",
+      "soft rock",
       "spain"
     ],
     "homepage": "https://oldiesfm.net/",
-    "favicon": "https://graph.facebook.com/oldiesfmes/picture?width=200&height=200",
+    "favicon": "https://oldiesfm.net/wp-content/uploads/2025/04/logoOldiesFM.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:35:45Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-19T12:51:54Z"
   },
   {
     "id": "awb_d23d9e6436517f504a67",
@@ -24403,7 +24492,7 @@
       "spain"
     ],
     "homepage": "http://www.radiolider.com/inicio",
-    "favicon": "https://graph.facebook.com/radiolidergalicia/picture?width=200&height=200",
+    "favicon": "https://graph.facebook.com/radiolidereuskadi/picture?width=200&height=200",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-13T18:35:51Z"
@@ -26314,6 +26403,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:54:40Z"
+  },
+  {
+    "id": "awb_8b8791ccfe6eef93a4aa",
+    "name": "Radio Porcuna 80",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T10:01:33Z"
   },
   {
     "id": "awb_b4c8daa9c67113635e8e",
@@ -29319,26 +29422,31 @@
     "id": "awb_2fb05670cea573bc75eb",
     "name": "RFC Radio",
     "country": "ES",
-    "subdivision": null,
+    "subdivision": "Sevilla",
     "languages": [
       "es"
     ],
     "categories": [
+      "jazz",
       "oldies",
       "talk"
     ],
     "tags": [
       "80s",
       "90s",
+      "disco",
+      "español",
+      "jazz",
       "music",
+      "oldies",
       "talk",
       "today"
     ],
     "homepage": "http://www.rfcradio.es/",
     "favicon": "https://www.wix.com/favicon.ico",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:48:53Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-19T19:24:48Z"
   },
   {
     "id": "awb_2f6f96b6793e18726f01",
@@ -29892,7 +30000,7 @@
   },
   {
     "id": "awb_ab053c361e376ff4927e",
-    "name": "ROCK FM",
+    "name": "Rock FM",
     "country": "ES",
     "subdivision": "Madrid",
     "languages": [],
@@ -29903,9 +30011,9 @@
       "rock"
     ],
     "homepage": "https://www.rockfm.fm/",
-    "favicon": "https://www.rockfm.fm/estaticos/apple-touch-icon-192x192.png",
+    "favicon": "https://www.rockfm.fm/files/webp_185_185/uploads/2024/12/10/675820a121892.jpeg",
     "type": null,
-    "sourceCount": 3,
+    "sourceCount": 2,
     "updatedAt": "2026-12-13T19:17:27Z"
   },
   {

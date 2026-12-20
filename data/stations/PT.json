@@ -2316,6 +2316,23 @@
     "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
+    "id": "awb_b1d4d05f9d503ec9a3bd",
+    "name": "Mehefil Radio",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "bollywood",
+      "hindi"
+    ],
+    "homepage": "https://www.mehefil.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T16:36:39Z"
+  },
+  {
     "id": "awb_63966732db7b6d4d4fd7",
     "name": "MetalON - The Heavy",
     "country": "PT",
@@ -2755,6 +2772,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-02T23:15:25Z"
+  },
+  {
+    "id": "awb_7c1da3958f03c118833b",
+    "name": "Popular FM 90.9",
+    "country": "PT",
+    "subdivision": "Setúbal",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "música popular",
+      "música portuguesa",
+      "popular music",
+      "portuguese music"
+    ],
+    "homepage": "https://www.popularfm.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/popular-fm.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-14T00:54:04Z"
   },
   {
     "id": "awb_754c3b3ffaf36fbaf91b",
@@ -5384,6 +5422,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-01T15:29:29Z"
+  },
+  {
+    "id": "awb_fa3375d191e712a55dce",
+    "name": "Rádio Genial",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "astrology",
+      "horoscope",
+      "horóscopo",
+      "relaxing music",
+      "spirituality",
+      "talk",
+      "tarot"
+    ],
+    "homepage": "https://radiogenial.com/",
+    "favicon": "https://genialtarot.com/radio-som/logo-radio-genial-192.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-19T17:27:35Z"
   },
   {
     "id": "awb_3c5b508af6f402c57a3e",
@@ -10024,13 +10088,14 @@
       "blues"
     ],
     "tags": [
-      "blues"
+      "blues",
+      "various"
     ],
     "homepage": "https://smoothfm.pt/",
     "favicon": "https://www.celsoazevedo.com/files/2026/smooth-fm-blues.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-14T00:25:50Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-19T13:08:44Z"
   },
   {
     "id": "awb_aca3413d1541ac83ae25",
