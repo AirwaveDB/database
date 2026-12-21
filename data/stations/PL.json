@@ -81,22 +81,6 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
-    "id": "awb_8c88b185ff8bb52284f7",
-    "name": "357",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [
-      "pl"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.google.com/url?sa=i&source=web&rct=j&url=https://radio357.pl/&ved=2ahUKEwj_rJLiuteYAxVDUcMIHV5zKlAQy_kOeggIAggBCA0QAA&opi=89978449&cd&psig=AOvVaw3JYqh1KUdNQVNjdQWOxjS0&ust=1797494448846000",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-16T08:03:02Z"
-  },
-  {
     "id": "awb_f1f91e9b588dce255eae",
     "name": "4fun tv",
     "country": "PL",
@@ -2604,7 +2588,7 @@
     "id": "awb_ffb6d6bcc9f80823c91d",
     "name": "Głos Nadziei",
     "country": "PL",
-    "subdivision": "Mazowieckie",
+    "subdivision": "mazowieckie",
     "languages": [
       "pl"
     ],
@@ -2812,6 +2796,35 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T11:19:37Z"
+  },
+  {
+    "id": "awb_a43caa7d7f5d047da5b1",
+    "name": "HOP RADIO – House of Poland",
+    "country": "PL",
+    "subdivision": "Podlaskie",
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "hip-hop",
+      "latin",
+      "pop",
+      "reggae"
+    ],
+    "tags": [
+      "bachata",
+      "dance",
+      "hip hop",
+      "latin",
+      "pop",
+      "r&b",
+      "reggae"
+    ],
+    "homepage": "https://houseofpoland.org/",
+    "favicon": "https://houseofpoland.org/wp-content/uploads/2026/12/hop-radio-winyl.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T01:01:45Z"
   },
   {
     "id": "awb_275709aae14156ab537e",
@@ -9339,6 +9352,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_0122d959f5e2a921d877",
+    "name": "Radio Moc",
+    "country": "PL",
+    "subdivision": "Podkarpackie",
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "house"
+    ],
+    "homepage": "https://radiomoc.pl/",
+    "favicon": "https://radiomoc.pl/assets/img/favicon-180x180.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T18:03:41Z"
   },
   {
     "id": "awb_7b66cac78a4131f2813d",

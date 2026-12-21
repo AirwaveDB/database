@@ -11727,6 +11727,29 @@
     "updatedAt": "2026-10-05T14:45:51Z"
   },
   {
+    "id": "awb_569e19bd1d940415da4f",
+    "name": "80s 80s XMAS",
+    "country": "DE",
+    "subdivision": "Mecklenburg-Vorpommern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "christmas",
+      "oldies"
+    ],
+    "tags": [
+      "80s",
+      "christmas",
+      "weihnachten"
+    ],
+    "homepage": "https://www.80s80s.de/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T12:05:10Z"
+  },
+  {
     "id": "awb_22eea3c6c4c9b0bc7929",
     "name": "80s christmas",
     "country": "DE",
@@ -12630,6 +12653,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-05-21T11:19:02Z"
+  },
+  {
+    "id": "awb_e7eef53835af91077bf2",
+    "name": "80s80s XMAS",
+    "country": "DE",
+    "subdivision": "Mecklenburg-Vorpommern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "christmas",
+      "oldies"
+    ],
+    "tags": [
+      "80s",
+      "weihnachten"
+    ],
+    "homepage": "https://www.80s80s.de/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T09:59:41Z"
   },
   {
     "id": "awb_08bd22ec4d115d3ee8b1",
@@ -25206,19 +25251,23 @@
     "country": "DE",
     "subdivision": null,
     "languages": [
-      "de"
+      "de",
+      "en"
     ],
     "categories": [
       "hip-hop"
     ],
     "tags": [
-      "hiphop"
+      "black music",
+      "hiphop",
+      "r&b soul",
+      "r&b/urban"
     ],
     "homepage": "http://blackbeats.fm/",
     "favicon": "http://blackbeats.fm/images/logo.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-15T05:54:35Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-20T22:42:37Z"
   },
   {
     "id": "awb_608660ba4a1b6d8f1fff",
@@ -25384,7 +25433,7 @@
   },
   {
     "id": "awb_8190c9ddc390bf0a7507",
-    "name": "Blues Club - Laut.FM",
+    "name": "Blues Club - Laut.fm",
     "country": "DE",
     "subdivision": null,
     "languages": [
@@ -50263,6 +50312,27 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_57eb4feadf2e2bed8d1e",
+    "name": "Happy Rave Radio",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic",
+      "oldies"
+    ],
+    "tags": [
+      "90s rave techno"
+    ],
+    "homepage": "https://www.happyraveradio.com/",
+    "favicon": "https://www.happyraveradio.com/wp-content/uploads/2021/03/cropped-cropped-happyraveradio_logo-192x192.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T14:38:47Z"
+  },
+  {
     "id": "awb_e6322817417260329d46",
     "name": "HappyRadio",
     "country": "DE",
@@ -58190,6 +58260,103 @@
     "updatedAt": "2026-12-13T15:16:46Z"
   },
   {
+    "id": "awb_0d876a60b23583291997",
+    "name": "KISS FM Best Of Deutschrap (Hits)",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "deutschrap",
+      "german",
+      "hiphop",
+      "hits",
+      "rap"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2025-09/stream-icons-app-bestofdeutschrap.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T09:38:37Z"
+  },
+  {
+    "id": "awb_c66c69283d2fdb692c96",
+    "name": "KISS FM Classics",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop",
+      "oldies"
+    ],
+    "tags": [
+      "2000s",
+      "90s",
+      "classics",
+      "hiphop",
+      "oldschool",
+      "western-europe"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2025-09/stream-icons-app-classics.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T09:55:03Z"
+  },
+  {
+    "id": "awb_9244225a84fa1a5170d7",
+    "name": "KISS FM Culture",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "culture",
+      "hiphop",
+      "rnb",
+      "urban"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2025-09/stream-icons-app-classics.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T10:25:11Z"
+  },
+  {
+    "id": "awb_546215e7ac50e8d1c1ed",
+    "name": "KISS FM Dance",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "club",
+      "dance",
+      "electronic",
+      "party"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2025-09/stream-icons-app-danceelektrohouse.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T10:00:57Z"
+  },
+  {
     "id": "awb_0b953394a3fdf612d86e",
     "name": "Kiss FM DeutschRap",
     "country": "DE",
@@ -58210,6 +58377,124 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T10:17:17Z"
+  },
+  {
+    "id": "awb_14346e47c78fec73e0b7",
+    "name": "KISS FM Hip Hop",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hiphop",
+      "rap",
+      "urban"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2026-06/_hiphop_1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T09:25:13Z"
+  },
+  {
+    "id": "awb_554dd25483483ad63460",
+    "name": "KISS FM Home Of Deutschrap (Hart)",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "deutschrap",
+      "german",
+      "hiphop",
+      "rap"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2026-12/1_1_kissfm-home-of-deutschrap-1800.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T09:34:16Z"
+  },
+  {
+    "id": "awb_03858f8e9cecc33ef59a",
+    "name": "KISS FM Kids",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "kids",
+      "pop"
+    ],
+    "tags": [
+      "children",
+      "family",
+      "kids",
+      "pop"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2026-12/stream-icons-app-kids.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T10:19:33Z"
+  },
+  {
+    "id": "awb_d5471673f41b694f155a",
+    "name": "KISS FM Live",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "berlin",
+      "hiphop",
+      "pop",
+      "rap",
+      "rnb",
+      "urban"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2025-09/stream-icons-app-kissfm_live.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T09:21:09Z"
+  },
+  {
+    "id": "awb_713611be38f0bf9c3fb8",
+    "name": "KISS FM New Beats",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "beats",
+      "hiphop",
+      "new",
+      "urban"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2025-09/stream-icons-app-newbeats.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T09:47:11Z"
   },
   {
     "id": "awb_9c642c930fc26dbf375e",
@@ -58234,6 +58519,96 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:11:51Z"
+  },
+  {
+    "id": "awb_5ce95cfd2301fc11d313",
+    "name": "KISS FM RNB",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "rnb",
+      "soul",
+      "urban"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2025-09/stream-icons-app-rnb_1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T09:41:45Z"
+  },
+  {
+    "id": "awb_0292629ebd41bb81abd0",
+    "name": "KISS FM Sextime",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chill",
+      "jams",
+      "lounge",
+      "rnb",
+      "slow"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2025-09/stream-icons-app-sextime.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T10:07:51Z"
+  },
+  {
+    "id": "awb_b4ee8b2b6d8b7a159c7c",
+    "name": "KISS FM Top 40",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "charts",
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2025-09/stream-icons-app-top40.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T09:57:37Z"
+  },
+  {
+    "id": "awb_523a592ef404cfb3839a",
+    "name": "KISS FM UrbanBeats",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "beats",
+      "hiphop",
+      "rnb",
+      "urban"
+    ],
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://images.kissfm.de/files/2025-09/stream-icons-app-urbanbeats.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T09:44:27Z"
   },
   {
     "id": "awb_3f96122940282851ec32",
@@ -71247,6 +71622,29 @@
     "updatedAt": "2026-12-13T11:49:36Z"
   },
   {
+    "id": "awb_c5ef53351bc1dc9da8e0",
+    "name": "NCR RAW FM",
+    "country": "DE",
+    "subdivision": "Nordrhein-Westfalen",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hiphop",
+      "independent",
+      "indie",
+      "oldschool"
+    ],
+    "homepage": "https://ncr-raw.fm/",
+    "favicon": "https://ncr-raw.fm/assets/ncr-logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T08:44:48Z"
+  },
+  {
     "id": "awb_0e6e54ccbd4a180a35b1",
     "name": "NDR 1 Niederesachsen (BS)",
     "country": "DE",
@@ -76767,6 +77165,33 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-28T23:29:01Z"
+  },
+  {
+    "id": "awb_086d75abacce8451cf0e",
+    "name": "Photeo DACH & European Hits FM",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "gsw",
+      "it"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "european pop",
+      "german",
+      "hits",
+      "swiss german"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-swiss",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T19:32:11Z"
   },
   {
     "id": "awb_f0480bbe5e392b8d9774",
@@ -84924,7 +85349,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.radiobreidenbach.de/",
+    "homepage": "https://www.radiobreidenbach.de/index.php?seite=startseite",
     "favicon": "https://www.radiobreidenbach.de/templates/favicon.ico",
     "type": null,
     "sourceCount": 2,
@@ -92332,7 +92757,7 @@
       "nordrhein-westfalen"
     ],
     "homepage": "https://www.radiomk.de/",
-    "favicon": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0192-35-39.png",
+    "favicon": "https://www.radiomk.de/assets/images/senderlogos/radio_mk.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-10-04T14:26:02Z"
@@ -114562,6 +114987,30 @@
     "updatedAt": "2026-12-13T12:21:28Z"
   },
   {
+    "id": "awb_9a53ef685a6bf9b3d3da",
+    "name": "Steve's Game Kitchen Radio Ansbach",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/steve-s-game-kitchen-radio-ansbach",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T10:17:27Z"
+  },
+  {
     "id": "awb_8348a9db8dead36633ed",
     "name": "STG FM",
     "country": "DE",
@@ -117940,6 +118389,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
+    "id": "awb_8114bc32922ce8fa37c0",
+    "name": "SYSTEM CORRUPT 23",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "freetekno",
+      "hardcore",
+      "jungle",
+      "techno"
+    ],
+    "homepage": "https://syco23.org/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T08:54:18Z"
   },
   {
     "id": "awb_f5d947229e642baaa507",

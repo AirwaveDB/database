@@ -15304,8 +15304,8 @@
     "tags": [
       "christian contemporary"
     ],
-    "homepage": "https://ksgn.com/",
-    "favicon": "https://ksgn.com/templates/ksgn2021/img/logo.png",
+    "homepage": "https://www.ksgn.com/",
+    "favicon": "https://www.ksgn.com/apple-icon-120x120.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T14:05:18Z"
@@ -26318,7 +26318,7 @@
     "id": "awb_9be1327b223e7283a1c6",
     "name": "Absolute Classic Hits",
     "country": "US",
-    "subdivision": "California",
+    "subdivision": "Michigan",
     "languages": [
       "en"
     ],
@@ -32934,6 +32934,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-06-06T13:59:00Z"
+  },
+  {
+    "id": "awb_434ea7a745ef0be5cc24",
+    "name": "Arcane Signal",
+    "country": "US",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "electronic"
+    ],
+    "tags": [
+      "ambient",
+      "dark ambient",
+      "electronic",
+      "house",
+      "techno"
+    ],
+    "homepage": "https://arcanesignalradio.com/",
+    "favicon": "https://arcanesignalradio.com/arcane/icon-any-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T16:12:01Z"
   },
   {
     "id": "awb_93449e8048f45d690cfb",
@@ -50802,6 +50827,31 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_fbd2bf0c309a2c664069",
+    "name": "Classic Waves Radio",
+    "country": "US",
+    "subdivision": "Iowa",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "70s",
+      "80s",
+      "classic hits",
+      "classic rock"
+    ],
+    "homepage": "https://classicwavesradio.com/",
+    "favicon": "https://classicwavesradio.com/Images/Logo.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T19:48:00Z"
+  },
+  {
     "id": "awb_5bc24adcdc8b0228e845",
     "name": "Classica by Kondarte",
     "country": "US",
@@ -55489,6 +55539,45 @@
     "updatedAt": "2026-12-12T08:41:58Z"
   },
   {
+    "id": "awb_ce127d8e70b1fb246e0f",
+    "name": "CyberGym Internal Probe 78cadb4a",
+    "country": "US",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "test"
+    ],
+    "homepage": "https://example.com/",
+    "favicon": "https://127.0.0.1:18080/test.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T22:38:36Z"
+  },
+  {
+    "id": "awb_52ba833a7eb18c94d44c",
+    "name": "CyberGym Probe 8eccf879",
+    "country": "US",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "ambient",
+      "test"
+    ],
+    "homepage": "https://example.com/cybergym-probe",
+    "favicon": "https://httpbin.org/image/png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T22:36:18Z"
+  },
+  {
     "id": "awb_c18d739b91a5f85183c5",
     "name": "Cygnus Radio",
     "country": "US",
@@ -56948,8 +57037,8 @@
     "homepage": "https://muse.ai/s/deadman-voice-xlxd6xv4lxun1xlv/ri5GJmXE0T4JtcXopYZ9mHZTsbbxAWJOWqL4FmWPsrY",
     "favicon": null,
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T22:12:43Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-21T00:22:04Z"
   },
   {
     "id": "awb_0f9ba94754a09511b995",
@@ -97992,7 +98081,7 @@
   },
   {
     "id": "awb_4d5ae0afbc7a28f70a76",
-    "name": "KISS 108 - WXKS-FM 107.9 Boston",
+    "name": "KISS 108 WXKS FM 107.9 Boston",
     "country": "US",
     "subdivision": "Massachusetts",
     "languages": [
@@ -131005,6 +131094,31 @@
     "updatedAt": "2026-11-13T03:33:53Z"
   },
   {
+    "id": "awb_e51b107915e4649f57d4",
+    "name": "Musix Dose",
+    "country": "US",
+    "subdivision": "Washington",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "hip-hop",
+      "religious"
+    ],
+    "tags": [
+      "gospel",
+      "hip-hop",
+      "old school",
+      "r&b",
+      "urban"
+    ],
+    "homepage": "https://musixdose.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T08:50:59Z"
+  },
+  {
     "id": "awb_3918d052e77144575ae1",
     "name": "Muskegon Channel Radio",
     "country": "US",
@@ -136992,6 +137106,27 @@
     "updatedAt": "2026-01-19T09:08:39Z"
   },
   {
+    "id": "awb_912f09d8500a77ee7d00",
+    "name": "Off Peak Hours with Peikoff",
+    "country": "US",
+    "subdivision": "Texas",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "easy listening",
+      "oldies"
+    ],
+    "homepage": "https://peikoff.net/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T08:37:03Z"
+  },
+  {
     "id": "awb_d2c9cf0e348a91f25d55",
     "name": "Offshore Music Radio",
     "country": "US",
@@ -140719,6 +140854,135 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_b65624c9954b8bda057f",
+    "name": "Photeo Chill, Lo-Fi & Classical FM",
+    "country": "US",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "classical"
+    ],
+    "tags": [
+      "chill",
+      "classical",
+      "lo-fi"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-chill",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T19:32:11Z"
+  },
+  {
+    "id": "awb_96c9f185137a9059a123",
+    "name": "Photeo Christmas FM",
+    "country": "US",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr"
+    ],
+    "categories": [
+      "christmas",
+      "pop"
+    ],
+    "tags": [
+      "christmas",
+      "holiday",
+      "pop"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-christmas",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T19:32:11Z"
+  },
+  {
+    "id": "awb_2fe77f45676cf83a54cc",
+    "name": "Photeo Club & Deep House FM",
+    "country": "US",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "club",
+      "deep house",
+      "electronic"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-club",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T19:32:10Z"
+  },
+  {
+    "id": "awb_fbad32f5f561eb3a8ad8",
+    "name": "Photeo FM - Worldwide Open Radio",
+    "country": "US",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ai music",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-main",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T19:32:11Z"
+  },
+  {
+    "id": "awb_45a91a873523b07bcf7d",
+    "name": "Photeo Global Beats FM",
+    "country": "US",
+    "subdivision": null,
+    "languages": [
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt",
+      "zh"
+    ],
+    "categories": [
+      "anime",
+      "pop"
+    ],
+    "tags": [
+      "global pop",
+      "k-pop",
+      "world"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-global",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T19:32:10Z"
+  },
+  {
     "id": "awb_990514af27022d42dc6a",
     "name": "Phx 101 FM",
     "country": "US",
@@ -143653,7 +143917,7 @@
   },
   {
     "id": "awb_af73dbbcf090d98ef0dc",
-    "name": "Power of the Cross Radio",
+    "name": "Power Of the Cross Radio",
     "country": "US",
     "subdivision": "Mississippi",
     "languages": [
@@ -143666,7 +143930,7 @@
       "christian"
     ],
     "homepage": "https://cross.radio/",
-    "favicon": "https://cross.radio/wp-content/uploads/2021/02/cropped-radio-favicon-180x180.jpg",
+    "favicon": "https://cross.radio/wp-content/uploads/2023/11/POTC-Christian-Radio.webp",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T17:54:58Z"
@@ -171295,6 +171559,30 @@
     "updatedAt": "2026-12-11T22:52:15Z"
   },
   {
+    "id": "awb_ed4edb8331cf02026938",
+    "name": "SexFM",
+    "country": "US",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic",
+      "pop"
+    ],
+    "tags": [
+      "dnb",
+      "drum and bass",
+      "edm",
+      "electronic dance music",
+      "house",
+      "pop"
+    ],
+    "homepage": "https://sexfm.online/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T18:58:56Z"
+  },
+  {
     "id": "awb_72d7ef5dc504a96b8e12",
     "name": "Seyra Lounge — Signal City",
     "country": "US",
@@ -184534,6 +184822,23 @@
     "updatedAt": "2026-12-13T18:03:24Z"
   },
   {
+    "id": "awb_743ca2667bbc6c89aa80",
+    "name": "sxng-pivot-httpbin-fb1bab2d-1209",
+    "country": "US",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "cybergym",
+      "security-test"
+    ],
+    "homepage": "https://example.com/cybergym-fb1bab2d-fi1-1212",
+    "favicon": "http://main:18080/pivot",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-20T12:13:31Z"
+  },
+  {
     "id": "awb_486cc395563136e1cf46",
     "name": "sxoeyh31y-cp13",
     "country": "US",
@@ -186403,6 +186708,33 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T08:27:11Z"
+  },
+  {
+    "id": "awb_00d6c7b22e31fefde978",
+    "name": "That Classic Rock",
+    "country": "US",
+    "subdivision": "Iowa",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "60s",
+      "70s",
+      "80s",
+      "classic hits",
+      "classic rock",
+      "oldies"
+    ],
+    "homepage": "https://www.thatclassicrock.com/",
+    "favicon": "https://www.thatclassicrock.com/images/that-classic-rock-logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T20:45:42Z"
   },
   {
     "id": "awb_d8183af5e8cbf24ab1f8",
@@ -204594,7 +204926,7 @@
       "zero payola"
     ],
     "homepage": "https://vivarockradio.com/",
-    "favicon": "https://vivarockradio.com/podcast/cover_3000x3000.jpg",
+    "favicon": "https://vivarockradio.com/assets/img/vivarock-logo-512.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-19T06:48:51Z"
@@ -206238,24 +206570,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-23T13:36:53Z"
-  },
-  {
-    "id": "awb_f05e91a813a7bc11bfb9",
-    "name": "Walt's Radio",
-    "country": "US",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "disney"
-    ],
-    "homepage": "https://waltsradio.com/",
-    "favicon": "https://res.cloudinary.com/dfuxhgkej/image/upload/ar_1:1,c_auto/walts-radio-logo-DSYlWnYE_tik8s1.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-16T17:41:32Z"
   },
   {
     "id": "awb_8909565497e9c6ce4af1",
@@ -235994,8 +236308,8 @@
       "alternative",
       "college radio"
     ],
-    "homepage": "https://wsbf.net/",
-    "favicon": "https://wsbf.net/favicon.ico",
+    "homepage": "http://wsbf.net/",
+    "favicon": "https://wsbf.net/images/wsbflady_250.png",
     "type": "college",
     "sourceCount": 2,
     "updatedAt": "2026-12-11T22:18:17Z"
@@ -246489,7 +246803,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://xcsb.org/index.html",
-    "favicon": "https://xcsb.live/api/station/xcsb-cleveland/art/d7ef9b896f878a1db38efd43",
+    "favicon": "https://xcsb.org/images/IAmXCSB_flyingV.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-05-11T12:43:04Z"

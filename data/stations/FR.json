@@ -16132,6 +16132,24 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_a8ff1c6c766c9f6398ab",
+    "name": "Fréquence 3 Gold http",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://www.frequence3.com/les-radios-frequence-3/gold/",
+    "favicon": "https://api2.frequence3.net/static/img/stations/horizontal/frequence3gold.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T16:13:03Z"
+  },
+  {
     "id": "awb_a97742cae6992c7966be",
     "name": "Frequence 3 MP3 128Kbps",
     "country": "FR",
@@ -24420,6 +24438,31 @@
     "updatedAt": "2026-01-15T02:40:05Z"
   },
   {
+    "id": "awb_7e2fd5ec0f13b7f01b97",
+    "name": "La P’tite Radio",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop",
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "electro",
+      "hip hop",
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://la-ptite-radio.fr/",
+    "favicon": "https://la-ptite-radio.fr/application-android/icone-radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T08:42:54Z"
+  },
+  {
     "id": "awb_27cf624db44328b94c85",
     "name": "La Patate Douce",
     "country": "FR",
@@ -27884,11 +27927,14 @@
     "name": "Mix Radio",
     "country": "FR",
     "subdivision": null,
-    "languages": [],
+    "languages": [
+      "fr"
+    ],
     "categories": [
       "pop"
     ],
     "tags": [
+      "electro",
       "hits",
       "pop",
       "top 40",
@@ -27897,8 +27943,8 @@
     "homepage": "https://mixradio.fr/",
     "favicon": "https://mixradio.fr/wp-content/uploads/2026/01/logo-mixradio-2026-770x770.jpg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-10-18T08:53:18Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-20T08:13:16Z"
   },
   {
     "id": "awb_2f4966f9b238b8b4fbfa",
@@ -49586,6 +49632,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
+  },
+  {
+    "id": "awb_e05aa37a2c606b433c67",
+    "name": "Rire & Chansons",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "chanson francaise",
+      "comedy",
+      "humour",
+      "pop"
+    ],
+    "homepage": "https://www.rireetchansons.fr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T23:44:08Z"
   },
   {
     "id": "awb_efa41a579150b49d41da",

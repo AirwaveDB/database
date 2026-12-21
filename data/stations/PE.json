@@ -395,7 +395,7 @@
       "radio cristiana",
       "religious"
     ],
-    "homepage": "https://bethel.fm/",
+    "homepage": "https://www.bethel.fm/",
     "favicon": "https://bethel-fm.s3.us-east-1.amazonaws.com/web-assets/player/ICON%20BETHEL%20RADIO.png",
     "type": null,
     "sourceCount": 2,
@@ -2183,7 +2183,7 @@
   },
   {
     "id": "awb_8450d66a1e6c9e43e4bb",
-    "name": "Mc Radio Peru ®",
+    "name": "Mc Radio Peru",
     "country": "PE",
     "subdivision": null,
     "languages": [
@@ -2196,7 +2196,7 @@
       "south-america"
     ],
     "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=Mc+Radio+Peru+%C2%AE&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "favicon": "https://ui-avatars.com/api/?name=Mc+Radio+Peru&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T02:07:05Z"
@@ -2350,6 +2350,59 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T15:13:26Z"
+  },
+  {
+    "id": "awb_429fca47d445a0702c23",
+    "name": "Mix One · Electrónica (DJ con IA, en vivo 24/7)",
+    "country": "PE",
+    "subdivision": "Cusco",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "electronic",
+      "latin"
+    ],
+    "tags": [
+      "ai dj",
+      "deep house",
+      "dj mix",
+      "electronic",
+      "house",
+      "latin house",
+      "tech house"
+    ],
+    "homepage": "https://mix.portallive.app/",
+    "favicon": "https://mix.portallive.app/recursos/mixone_512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T18:29:25Z"
+  },
+  {
+    "id": "awb_5a6d3b077cb4cb16ba2e",
+    "name": "Mix One · Urbano (DJ con IA, en vivo 24/7)",
+    "country": "PE",
+    "subdivision": "Cusco",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "ai dj",
+      "dancehall",
+      "dj mix",
+      "latin",
+      "perreo",
+      "reggaeton",
+      "urbano"
+    ],
+    "homepage": "https://mix.portallive.app/",
+    "favicon": "https://mix.portallive.app/recursos/mixone_512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T18:29:26Z"
   },
   {
     "id": "awb_16e91f4e7c8b095b9f9f",

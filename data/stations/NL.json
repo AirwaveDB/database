@@ -933,7 +933,7 @@
       "various"
     ],
     "homepage": "https://alblasserdamfm.nl/",
-    "favicon": "http://gijserkelens.com/test.png",
+    "favicon": "http://gijserkelens.com/test.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T02:36:39Z"
@@ -7134,6 +7134,33 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T09:51:47Z"
+  },
+  {
+    "id": "awb_d25274346309266ab89c",
+    "name": "HouseBeats.fm",
+    "country": "NL",
+    "subdivision": "Zuid-Holland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "club house",
+      "deep house",
+      "house",
+      "nu disco",
+      "progressive house",
+      "soulful house",
+      "tech house",
+      "techno"
+    ],
+    "homepage": "https://www.housebeats.fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T09:30:58Z"
   },
   {
     "id": "awb_3c7b85b4067427e37522",
@@ -13459,7 +13486,7 @@
       "psb"
     ],
     "homepage": "https://powerstationbuddha.com/",
-    "favicon": "https://powerstationbuddha.com/wp-content/uploads/2025/05/logo-powerstation-buddha-600-1.png",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRazg4CH2MVkVP7V5S9VHUAnu953XI_wgI_D5DltnJBMQYQgkJWjnOFGX-T6vLo-Zjneyo&usqp=CAU",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
@@ -19652,6 +19679,93 @@
     "updatedAt": "2026-12-11T20:54:52Z"
   },
   {
+    "id": "awb_097906b560293b725190",
+    "name": "RTVRadio - Funk & Disco",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "dance",
+      "disco",
+      "funk"
+    ],
+    "homepage": "https://rtvradio.ddns.net:8080/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T16:34:11Z"
+  },
+  {
+    "id": "awb_0a55a351840417a0721e",
+    "name": "RTVRadio - Pop & Hits",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s",
+      "90s",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://rtvradio.ddns.net:8080/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T16:34:09Z"
+  },
+  {
+    "id": "awb_1d9fa81d431af9672217",
+    "name": "RTVRadio - Rock & Blues",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "blues",
+      "rock"
+    ],
+    "tags": [
+      "blues",
+      "classic rock",
+      "rock"
+    ],
+    "homepage": "https://rtvradio.ddns.net:8080/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T16:34:10Z"
+  },
+  {
+    "id": "awb_76db9c500ecdb3a40aa6",
+    "name": "RTVRadio - Soul & R&B",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "r&b",
+      "rnb",
+      "soul"
+    ],
+    "homepage": "https://rtvradio.ddns.net:8080/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-20T16:34:10Z"
+  },
+  {
     "id": "awb_e62f87cfed2ee093e783",
     "name": "RTW",
     "country": "NL",
@@ -22920,7 +23034,7 @@
   },
   {
     "id": "awb_b16cb8fb0301d988230e",
-    "name": "Wonderjaren - Streaming radio",
+    "name": "Wonderjaren streaming radio",
     "country": "NL",
     "subdivision": "Noord-Brabant",
     "languages": [
@@ -22943,7 +23057,7 @@
       "internet radio",
       "pop music"
     ],
-    "homepage": "https://wonderjaren.nl/",
+    "homepage": "https://www.wonderjaren.nl/",
     "favicon": null,
     "type": "internet",
     "sourceCount": 2,
