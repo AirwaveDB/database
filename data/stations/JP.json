@@ -1037,7 +1037,7 @@
     "id": "awb_734f43c727b2379489e3",
     "name": "J1 HITS",
     "country": "JP",
-    "subdivision": "Tokyo",
+    "subdivision": "tokyo",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1478,22 +1478,6 @@
     "updatedAt": "2026-12-12T00:15:08Z"
   },
   {
-    "id": "awb_51455743b8d2484a1954",
-    "name": "NHK WORLD RADIO 4",
-    "country": "JP",
-    "subdivision": "Tokyo",
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "international"
-    ],
-    "homepage": "https://www3.nhk.or.jp/nhkworld/",
-    "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T15:24:09Z"
-  },
-  {
     "id": "awb_f7e0fe1be43d26d4d089",
     "name": "NHK WORLD RADIO 5",
     "country": "JP",
@@ -1588,6 +1572,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:31:37Z"
+  },
+  {
+    "id": "awb_51455743b8d2484a1954",
+    "name": "NHK WORLD RADIO-4",
+    "country": "JP",
+    "subdivision": "Tokyo",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "international"
+    ],
+    "homepage": "https://www3.nhk.or.jp/nhkworld/",
+    "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T15:24:09Z"
   },
   {
     "id": "awb_4d47502a7be7d761c288",
@@ -2064,7 +2064,7 @@
     "id": "awb_adadd39b1ef948e0dd89",
     "name": "Rainwave All",
     "country": "JP",
-    "subdivision": "Tokyo",
+    "subdivision": "tokyo",
     "languages": [],
     "categories": [],
     "tags": [],

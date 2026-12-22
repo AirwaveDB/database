@@ -1738,7 +1738,7 @@
     "id": "awb_3ee84cff80c76bbba429",
     "name": "Controradio",
     "country": "IT",
-    "subdivision": "Toscana",
+    "subdivision": "Toscana,Firenze,Florence",
     "languages": [
       "it"
     ],
@@ -5753,6 +5753,26 @@
     "updatedAt": "2026-12-11T22:00:38Z"
   },
   {
+    "id": "awb_6c9946be245bc2785384",
+    "name": "LolliRadio Hits",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [
+      "it"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://lolliradio.net/hits",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T18:40:21Z"
+  },
+  {
     "id": "awb_4695bea53c151a565fdd",
     "name": "Lolliradio Italia",
     "country": "IT",
@@ -6131,6 +6151,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-04-28T03:16:17Z"
+  },
+  {
+    "id": "awb_76938b92272a36791739",
+    "name": "MC2 New Age Channel",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.rmc2.net/webradio/mc2-new-age/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T08:32:49Z"
   },
   {
     "id": "awb_1ba814e0acea40e16480",
@@ -7466,7 +7500,7 @@
       "dance",
       "reggaeton"
     ],
-    "homepage": "http://www.onedance.fm/",
+    "homepage": "https://onedance.fm/",
     "favicon": "http://www.onedance.fm/img/apple-touch-icon-114x114.png",
     "type": null,
     "sourceCount": 4,
@@ -7717,6 +7751,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:09Z"
+  },
+  {
+    "id": "awb_6c62d67305b0a5ec7851",
+    "name": "Piratensonntag",
+    "country": "IT",
+    "subdivision": "Veneto",
+    "languages": [],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "evergreens",
+      "nonsense",
+      "oldies",
+      "oldschool",
+      "piratenhits",
+      "schlager"
+    ],
+    "homepage": "https://teleradio1.com/schlager-rakete/piratensonntag/",
+    "favicon": "https://teleradio1.com/wp-content/uploads/2026/04/Piratensonntag-Logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T08:35:09Z"
   },
   {
     "id": "awb_1438da79e7ee357fabe3",
@@ -9931,7 +9988,7 @@
       "gruppo radio amore",
       "napoli"
     ],
-    "homepage": "http://www.radioamore.it/",
+    "homepage": "https://www.radioamore.it/",
     "favicon": "https://www.radioamore.it/content/media/template/logo.png",
     "type": null,
     "sourceCount": 2,
@@ -10444,7 +10501,7 @@
   },
   {
     "id": "awb_a6c916814417d73810e2",
-    "name": "Radio Appalla",
+    "name": "RADIO APPALLA",
     "country": "IT",
     "subdivision": null,
     "languages": [],
@@ -11422,6 +11479,24 @@
     "updatedAt": "2026-01-14T22:54:09Z"
   },
   {
+    "id": "awb_3f223e46c1babf09bf42",
+    "name": "Radio Bruno Latina",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [
+      "it"
+    ],
+    "categories": [],
+    "tags": [
+      "latina"
+    ],
+    "homepage": "https://www.radiobruno.it/web-radio/radio-bruno-latina/",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqwdjiIJq-R215zQjmHoWoIFnq3oYTJmW8SVHvAP24w&s=10",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T09:20:56Z"
+  },
+  {
     "id": "awb_a90b55bea8e8a10350a7",
     "name": "Radio Bruno Pentasport Fiorentina",
     "country": "IT",
@@ -11981,7 +12056,7 @@
       "capri",
       "pop"
     ],
-    "homepage": "http://www.radiocapri.it/",
+    "homepage": "https://radiocapri.it/",
     "favicon": null,
     "type": null,
     "sourceCount": 3,
@@ -12527,7 +12602,7 @@
       "radio comunitaria"
     ],
     "homepage": "https://ciroma.org/",
-    "favicon": "https://ciroma.org/images/ciroma_small.png",
+    "favicon": "https://ciroma.org/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T13:43:45Z"
@@ -14680,7 +14755,7 @@
   },
   {
     "id": "awb_ed62f4d6b6d8e5237cc3",
-    "name": "Radio emotions",
+    "name": "RADIO EMOTIONS",
     "country": "IT",
     "subdivision": null,
     "languages": [
@@ -16247,7 +16322,7 @@
       "classic italian pop",
       "pop"
     ],
-    "homepage": "http://www.radiogibson.net/",
+    "homepage": "https://www.radiogibson.net/smartdevice/#index",
     "favicon": "http://listen.radiogibson.net/images/logo.png",
     "type": null,
     "sourceCount": 2,
@@ -16396,7 +16471,7 @@
   },
   {
     "id": "awb_f2a9c14d4a099ff3b402",
-    "name": "Radio Globo",
+    "name": "Radio GLOBO",
     "country": "IT",
     "subdivision": "Lazio",
     "languages": [
@@ -16413,7 +16488,7 @@
       "top 40",
       "top hits"
     ],
-    "homepage": "http://www.radioglobo.it/",
+    "homepage": "https://radioglobo.it/",
     "favicon": "https://radioglobo.it/favicon.ico",
     "type": null,
     "sourceCount": 3,
@@ -19530,7 +19605,7 @@
     "tags": [
       "1980s hits"
     ],
-    "homepage": "https://www.radiomelody.net/",
+    "homepage": "https://www.radiomelody.net/player.htm",
     "favicon": "https://www.radiomelody.net/wp-content/uploads/2026/05/melody.png",
     "type": null,
     "sourceCount": 2,
@@ -22061,6 +22136,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
+    "id": "awb_215beeeb975d74b7f513",
+    "name": "Radio Poder Latino Italia",
+    "country": "IT",
+    "subdivision": "Milano",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "latino"
+    ],
+    "homepage": "https://radiopoderlatinodj.wixsite.com/radiopoderlatinolive",
+    "favicon": "https://poderlatinoradio.com/wp-content/uploads/2026/03/PHOTO-2026-03-14-12-43-38.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T20:04:51Z"
   },
   {
     "id": "awb_c1cdabf5a80bea429f4f",
@@ -24871,7 +24966,7 @@
     "id": "awb_b068539478895130a5fe",
     "name": "Radio Studio 104",
     "country": "IT",
-    "subdivision": "Sicilia",
+    "subdivision": "Sicily",
     "languages": [
       "it"
     ],
@@ -25099,7 +25194,7 @@
     "id": "awb_558bb84848fbad5fd99e",
     "name": "Radio Studio Nord 80 Energia",
     "country": "IT",
-    "subdivision": "Friuli Venezia Giulia",
+    "subdivision": "Friuli-Venezia Giulia",
     "languages": [
       "it"
     ],
@@ -25120,7 +25215,7 @@
     "id": "awb_11ad7ebdf63a31f77672",
     "name": "Radio Studio Nord Rock Cafè",
     "country": "IT",
-    "subdivision": "Friuli Venezia Giulia",
+    "subdivision": "Friuli-Venezia Giulia",
     "languages": [
       "it"
     ],
@@ -25332,7 +25427,7 @@
   },
   {
     "id": "awb_cac2c0f4d36d38829096",
-    "name": "Radio Subasio",
+    "name": "RADIO SUBASIO",
     "country": "IT",
     "subdivision": null,
     "languages": [
@@ -25344,7 +25439,7 @@
       "italy",
       "mediaset"
     ],
-    "homepage": "http://www.radiosubasio.it/",
+    "homepage": "https://www.radiosubasio.it/",
     "favicon": "https://www.radiosubasio.it/wp-content/themes/radiosubasiov2/assets/images/logo-radio-subasio.png",
     "type": null,
     "sourceCount": 3,
@@ -25717,8 +25812,8 @@
       "pop",
       "retro"
     ],
-    "homepage": "http://www.radiotime.it/",
-    "favicon": "https://www.radiotime.it/wp-content/uploads/2020/01/cropped-logo_time_512-180x180.png",
+    "homepage": "https://www.radiotime.it/time-90/",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUwaKxgXZU3ofYOSL9yw-iRw40I0p-8kOPLATmFeM1pA&s=10",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T10:42:35Z"
@@ -26524,15 +26619,16 @@
     ],
     "tags": [
       "pop",
+      "pop e top 40",
       "sport",
       "talk",
       "top 40"
     ],
-    "homepage": "http://www.radioverona.it/",
-    "favicon": null,
+    "homepage": "https://www.radioverona.it/",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4Y0tor8Yl0aFC8btM1pYcUuDppV5MOuYF_g_rROousA&s=10",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:42:54Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-21T09:47:24Z"
   },
   {
     "id": "awb_c554909dd9af3b12d2cf",
@@ -26795,7 +26891,7 @@
   },
   {
     "id": "awb_64b09ac6480dc8b03759",
-    "name": "Radio vomero",
+    "name": "Radio Vomero",
     "country": "IT",
     "subdivision": null,
     "languages": [],
@@ -26885,6 +26981,34 @@
     "updatedAt": "2026-12-13T12:08:06Z"
   },
   {
+    "id": "awb_db62e7dd5a635c220cda",
+    "name": "Radio WoW",
+    "country": "IT",
+    "subdivision": "Veneto",
+    "languages": [
+      "it"
+    ],
+    "categories": [
+      "electronic",
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "00s",
+      "dance",
+      "electronic",
+      "hiphop",
+      "pop",
+      "top 40",
+      "trap"
+    ],
+    "homepage": "https://www.radiowow.com/",
+    "favicon": "https://radiowow.com/wp-content/uploads/2024/09/cropped-radio-wow-180x180.png",
+    "type": null,
+    "sourceCount": 3,
+    "updatedAt": "2026-12-13T17:46:04Z"
+  },
+  {
     "id": "awb_4c07d4c6ee01486dcb48",
     "name": "Radio WoW Black",
     "country": "IT",
@@ -26928,34 +27052,6 @@
     "updatedAt": "2026-12-13T13:24:02Z"
   },
   {
-    "id": "awb_db62e7dd5a635c220cda",
-    "name": "Radio Wow!",
-    "country": "IT",
-    "subdivision": "Veneto",
-    "languages": [
-      "it"
-    ],
-    "categories": [
-      "electronic",
-      "hip-hop",
-      "pop"
-    ],
-    "tags": [
-      "00s",
-      "dance",
-      "electronic",
-      "hiphop",
-      "pop",
-      "top 40",
-      "trap"
-    ],
-    "homepage": "http://www.radiowow.com/",
-    "favicon": "https://radiowow.com/wp-content/uploads/2024/09/cropped-radio-wow-180x180.png",
-    "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-12-13T17:46:04Z"
-  },
-  {
     "id": "awb_22056e59b395240199b9",
     "name": "Radio X",
     "country": "IT",
@@ -26979,7 +27075,7 @@
       "news",
       "news talk"
     ],
-    "homepage": "http://www.radiox.it/",
+    "homepage": "https://www.radiox.it/",
     "favicon": "https://www.radiox.it/favicon.ico",
     "type": null,
     "sourceCount": 3,
@@ -27022,6 +27118,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-04-14T10:41:09Z"
+  },
+  {
+    "id": "awb_a539bea453f4ec4793bd",
+    "name": "Radio YES",
+    "country": "IT",
+    "subdivision": "Lazio",
+    "languages": [
+      "it"
+    ],
+    "categories": [
+      "news",
+      "sports",
+      "talk"
+    ],
+    "tags": [
+      "music",
+      "news",
+      "sport",
+      "talk"
+    ],
+    "homepage": "https://yesmagazine.it/radio-yes-dab/",
+    "favicon": "https://i0.wp.com/yesmagazine.it/wp-content/uploads/2020/04/image3.jpeg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T21:32:14Z"
   },
   {
     "id": "awb_8143d9c9e2a585d815a7",
@@ -27192,7 +27313,7 @@
   },
   {
     "id": "awb_819a6f5cdd9b3de30746",
-    "name": "Radio24-Il Sole 24 ore",
+    "name": "Radio24 Il Sole 24 ore",
     "country": "IT",
     "subdivision": null,
     "languages": [
@@ -28846,6 +28967,20 @@
     "updatedAt": "2026-09-06T11:42:34Z"
   },
   {
+    "id": "awb_dfa81b19523d64f754a7",
+    "name": "RDM - Radio Dimensione Musica Appennino",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T11:40:14Z"
+  },
+  {
     "id": "awb_c5bb3a5f5199a6a4056d",
     "name": "RDM Radio Dimensione Musica",
     "country": "IT",
@@ -29046,9 +29181,9 @@
   },
   {
     "id": "awb_74d197c111da4d522134",
-    "name": "Regional Radio",
+    "name": "REGIONAL RADIO",
     "country": "IT",
-    "subdivision": "Lazio",
+    "subdivision": "Umbria",
     "languages": [
       "it"
     ],
@@ -31076,6 +31211,26 @@
     "updatedAt": "2026-12-11T19:35:38Z"
   },
   {
+    "id": "awb_de691a1a7491086f775b",
+    "name": "Salsamania Radio Musica Cubana",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "salsa"
+    ],
+    "homepage": "https://www.salsamania.it/",
+    "favicon": "https://play-lh.googleusercontent.com/VYZo1cXzKCNubjMCBo4sLpXm7_brs3k94KZ77tVLJK5BpnMmgrcb9UYUpVVQoGDBDJVnWXQqvVKxU5vJtGO6y6M=w240-h480-rw",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T11:51:47Z"
+  },
+  {
     "id": "awb_5dbf0cee0df589eaa10f",
     "name": "Saurosoft Radio",
     "country": "IT",
@@ -31139,31 +31294,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T09:47:11Z"
-  },
-  {
-    "id": "awb_30f864d3d650ca00c8a3",
-    "name": "SILMAVO RADIO",
-    "country": "IT",
-    "subdivision": "Lazio",
-    "languages": [
-      "it"
-    ],
-    "categories": [
-      "blues",
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "blues",
-      "italian music",
-      "pop",
-      "rock"
-    ],
-    "homepage": "https://silmavo.it/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-07T09:26:24Z"
   },
   {
     "id": "awb_921d3b9df65a77cdef62",
@@ -32280,7 +32410,7 @@
     "id": "awb_50928a0ec2d6834948ee",
     "name": "TeleRadio1",
     "country": "IT",
-    "subdivision": "Verona",
+    "subdivision": "Veneto",
     "languages": [
       "de",
       "en"
@@ -32369,7 +32499,7 @@
     "id": "awb_53cdabbc813a93933083",
     "name": "Time Dance FM",
     "country": "IT",
-    "subdivision": "Friuli Venezia Giulia",
+    "subdivision": "Friuli-Venezia Giulia",
     "languages": [
       "it"
     ],
@@ -33224,6 +33354,27 @@
     "updatedAt": "2026-09-23T19:14:23Z"
   },
   {
+    "id": "awb_20008f0c155f02ae7bb2",
+    "name": "Veneto 24",
+    "country": "IT",
+    "subdivision": "Padova",
+    "languages": [
+      "it"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "informazione",
+      "news"
+    ],
+    "homepage": "https://www.veneto24.it/home",
+    "favicon": "https://www.fm-world.it/wp-content/uploads/2023/08/radioveneto24.jpg.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T10:27:32Z"
+  },
+  {
     "id": "awb_b732ac452c19d348617c",
     "name": "Veneto Radio",
     "country": "IT",
@@ -33652,7 +33803,7 @@
       "rock",
       "soft rock"
     ],
-    "homepage": "https://www.virginradio.it/sezioni/2015/virgin-radio-rock-ballads",
+    "homepage": "https://www.virginradio.it/web-radio/virgin-radio-rock-ballads/",
     "favicon": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cudmlyZ2lucmFkaW8uaXQvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTEvV2VicmFkaW8tVmlyZ2luLTIwMjAtUm9ja0JhbGxhZHMtMTU4ODA2MjM0NzE4NXBuZy12aXJnaW5fcmFkaW9fcm9ja19iYWxsYWRzLnBuZw/-/0/0?r=11acbeadd748211a27a11f42433abe6a",
     "type": null,
     "sourceCount": 3,
@@ -33679,7 +33830,7 @@
       "punk rock",
       "rock"
     ],
-    "homepage": "http://www.virginradio.it/sezioni/1239/virgin-radio-rock-hits",
+    "homepage": "https://www.virginradio.it/web-radio/virgin-radio-rock-hits/",
     "favicon": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cudmlyZ2lucmFkaW8uaXQvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTEvV2VicmFkaW8tVmlyZ2luLTIwMjAtUm9ja0hpdHMtMTU4ODA2MjY3Mjg0NXBuZy12aXJnaW5fcm9ja19oaXRzLnBuZw/-/0/0?r=9bd5a6e3dea22935cfeb30b2b1cc537e",
     "type": null,
     "sourceCount": 2,

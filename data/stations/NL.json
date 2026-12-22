@@ -260,7 +260,7 @@
     "id": "awb_3861f863ae11d5bbecf3",
     "name": "247Spice Radio Amsterdam",
     "country": "NL",
-    "subdivision": "Noord-Holland",
+    "subdivision": "Noord-Holland, Amsterdam",
     "languages": [],
     "categories": [],
     "tags": [
@@ -1178,16 +1178,18 @@
     "id": "awb_2889a5d3a8ac7c7de4be",
     "name": "Alswin Ambient Music",
     "country": "NL",
-    "subdivision": null,
+    "subdivision": "Gelderland",
     "languages": [
       "en",
       "nl"
     ],
     "categories": [
-      "ambient"
+      "ambient",
+      "jazz"
     ],
     "tags": [
       "ambient",
+      "ambient chillout new age smooth jazz instrumental cinematic ",
       "instrumental",
       "relaxing"
     ],
@@ -1195,7 +1197,7 @@
     "favicon": "https://alswin.nl/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-21T17:51:36Z"
   },
   {
     "id": "awb_e895ae8bad30ad5edd67",
@@ -1330,7 +1332,7 @@
     "id": "awb_1b8e693a6fcf02f7285a",
     "name": "Amsterdam Funk Channel (AFC)",
     "country": "NL",
-    "subdivision": "Noord-Holland",
+    "subdivision": "Noord-Holland, Amsterdam",
     "languages": [],
     "categories": [],
     "tags": [
@@ -1347,7 +1349,7 @@
     "id": "awb_c7a3b473059f4398ac69",
     "name": "Amsterdam Funk Channel (AFC) low bandwidth",
     "country": "NL",
-    "subdivision": "Noord-Holland",
+    "subdivision": "Noord-Holland, Amsterdam",
     "languages": [
       "en",
       "nl"
@@ -1445,7 +1447,7 @@
     "id": "awb_07bf9ee97706c567f369",
     "name": "Arrow",
     "country": "NL",
-    "subdivision": "Noord-Holland",
+    "subdivision": "amsterdam",
     "languages": [
       "nl"
     ],
@@ -1559,7 +1561,7 @@
   },
   {
     "id": "awb_67fba7685bdb961dbe09",
-    "name": "Baars classic Rock",
+    "name": "Baars Classic Rock",
     "country": "NL",
     "subdivision": null,
     "languages": [
@@ -2218,30 +2220,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
-  },
-  {
-    "id": "awb_51f0c9911b20c2642531",
-    "name": "Bromsnor Radio",
-    "country": "NL",
-    "subdivision": null,
-    "languages": [
-      "nl"
-    ],
-    "categories": [
-      "oldies"
-    ],
-    "tags": [
-      "golden oldies",
-      "nederlandstalig",
-      "piratenmuziek",
-      "polka",
-      "schlager"
-    ],
-    "homepage": "https://www.bromsnorradio.nl/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-17T16:46:57Z"
   },
   {
     "id": "awb_b0b758a294ba2aac1241",
@@ -3706,7 +3684,7 @@
   },
   {
     "id": "awb_e8fb0f2f1b476bfd1eb4",
-    "name": "Dancegroove Radio",
+    "name": "DanceGroove Radio",
     "country": "NL",
     "subdivision": "Noord-Holland",
     "languages": [],
@@ -4093,7 +4071,7 @@
       "pop"
     ],
     "homepage": "https://www.deventerrtv.nl/",
-    "favicon": "https://www.deventerrtv.nl/own-files/drtv-512x512.png",
+    "favicon": "https://www.deventerrtv.nl/own-files/apple-touch-icon.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-13T14:21:01Z"
@@ -4446,7 +4424,7 @@
     "id": "awb_dcac8b91737d3223f022",
     "name": "Echobox Radio",
     "country": "NL",
-    "subdivision": "Noord-Holland",
+    "subdivision": "Amsterdam",
     "languages": [
       "en"
     ],
@@ -4978,7 +4956,7 @@
     "id": "awb_93b0811ebe4a8de1d338",
     "name": "Food and Lounge",
     "country": "NL",
-    "subdivision": "Flevoland",
+    "subdivision": "Lelystad",
     "languages": [
       "en"
     ],
@@ -5103,7 +5081,7 @@
     "id": "awb_508c972c7fa0deb9157c",
     "name": "Free Radio Rotterdam",
     "country": "NL",
-    "subdivision": "Zuid-Holland",
+    "subdivision": "ZH",
     "languages": [],
     "categories": [
       "pop"
@@ -5470,8 +5448,8 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://glassrock.nl/",
-    "favicon": "https://glassrock.nl/grlogo.png",
+    "homepage": "http://www.glassrock.nl/",
+    "favicon": "https://www.glassrock.nl/images/GR%20Logo%20rm.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T12:56:50Z"
@@ -5518,7 +5496,7 @@
     "id": "awb_31839e836639c0e29128",
     "name": "Glow FM",
     "country": "NL",
-    "subdivision": "Noord-Brabant",
+    "subdivision": "Eindhoven",
     "languages": [
       "nl"
     ],
@@ -5610,7 +5588,7 @@
     "id": "awb_75f0f56a9513a353c054",
     "name": "Golden Oldies Radio",
     "country": "NL",
-    "subdivision": "Zuid-Holland",
+    "subdivision": "Rotterdam",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -6915,7 +6893,7 @@
       "hits",
       "pop"
     ],
-    "homepage": "http://hopparadio.nl/",
+    "homepage": "http://www.hopparadio.nl/",
     "favicon": "https://www.hopparadio.nl/images/Flyers/0002%20-%2015%20en%20half%20jaar%20hopparadio.png",
     "type": null,
     "sourceCount": 2,
@@ -7030,7 +7008,7 @@
     "id": "awb_405f0141a986b9f22789",
     "name": "Hot radio Classics",
     "country": "NL",
-    "subdivision": "Flevoland",
+    "subdivision": "Flevoland, Emmeloord",
     "languages": [],
     "categories": [
       "news"
@@ -7203,7 +7181,7 @@
       "soul"
     ],
     "homepage": "http://i-turnradio.nl/",
-    "favicon": "https://liveonlineradio.net/wp-content/uploads/2015/11/i-turn-Radio-100x47.jpg",
+    "favicon": "https://i-turnradio.nl/images/icon-192x192.webp",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-07-18T14:36:53Z"
@@ -7346,8 +7324,8 @@
       "urban",
       "various music"
     ],
-    "homepage": "http://impactam.nl/",
-    "favicon": "https://impactam.nl/wp-content/uploads/2022/09/th-590301130.jpg",
+    "homepage": "https://impactam.nl/",
+    "favicon": "https://impactam.nl/wp-content/uploads/2022/09/cropped-impact-radio-v2.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T01:56:20Z"
@@ -7642,7 +7620,7 @@
     "id": "awb_80a6b9418c5ae5f2ada7",
     "name": "ISKC Only Live",
     "country": "NL",
-    "subdivision": "Zuid-Holland",
+    "subdivision": "Rotterdam",
     "languages": [
       "en"
     ],
@@ -8558,6 +8536,26 @@
     "updatedAt": "2026-01-14T22:54:11Z"
   },
   {
+    "id": "awb_b5e878db06944a162d34",
+    "name": "kerstradio.org",
+    "country": "NL",
+    "subdivision": "Zuid-Holland",
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "christmas music"
+    ],
+    "homepage": "https://kerstradio.org/",
+    "favicon": "https://kerstradio.org/kerstradio-logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T06:55:59Z"
+  },
+  {
     "id": "awb_79d15771fccccd516c74",
     "name": "Kick Radio - 80s & 90s Hits",
     "country": "NL",
@@ -9142,8 +9140,8 @@
       "pop",
       "top 40"
     ],
-    "homepage": "https://www.langstraatmedia.nl/",
-    "favicon": "https://www.langstraatmedia.nl/favicon.ico",
+    "homepage": "https://www.langstraatmedia.nl/langstraat-fm/",
+    "favicon": "https://www.langstraatmedia.nl/logos/LangstraatFM.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T18:17:41Z"
@@ -9678,7 +9676,7 @@
     "id": "awb_d1cf981171606df6de41",
     "name": "Magic-PowerRadio",
     "country": "NL",
-    "subdivision": "Limburg",
+    "subdivision": "Limburg, Tegelen, Fazantenpad",
     "languages": [
       "nl"
     ],
@@ -9773,7 +9771,7 @@
     "id": "awb_690e864b1ddc637b092a",
     "name": "Maxhitradio24",
     "country": "NL",
-    "subdivision": "Noord-Brabant",
+    "subdivision": "n.brabant",
     "languages": [],
     "categories": [
       "oldies",
@@ -10504,7 +10502,7 @@
     "id": "awb_d2771b68328715acd1bd",
     "name": "NixxFM",
     "country": "NL",
-    "subdivision": "Flevoland",
+    "subdivision": "flevoland",
     "languages": [
       "en",
       "nl"
@@ -11182,7 +11180,7 @@
       "news"
     ],
     "homepage": "https://www.nporadio1.nl/",
-    "favicon": "https://www.nporadio1.nl/apple-touch-icon.png",
+    "favicon": "https://www.nporadio1.nl/svg/npo_radio1_logo.svg",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-13T17:52:08Z"
@@ -11511,7 +11509,7 @@
     "id": "awb_75dfb77a0448d9ed5831",
     "name": "Oldskoolradio",
     "country": "NL",
-    "subdivision": "Utrecht",
+    "subdivision": "Utrecht, Utrecht",
     "languages": [
       "nl"
     ],
@@ -11686,7 +11684,7 @@
   },
   {
     "id": "awb_07f37dcda9704329f8c3",
-    "name": "Omroep Horst aan de Maas!",
+    "name": "Omroep Horst aan de maas",
     "country": "NL",
     "subdivision": "Limburg",
     "languages": [
@@ -11999,7 +11997,7 @@
   },
   {
     "id": "awb_3776224543f76b5c7b78",
-    "name": "Only 80s radio",
+    "name": "Only 80s Radio",
     "country": "NL",
     "subdivision": "Zuid-Holland",
     "languages": [
@@ -12016,7 +12014,7 @@
       "hits"
     ],
     "homepage": "https://www.only80sradio.nl/",
-    "favicon": "https://www.only80sradio.nl/favicon.ico",
+    "favicon": "https://www.only80sradio.nl/wp-content/uploads/2020/05/cropped-Only-80sRadio2.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T15:37:28Z"
@@ -12412,7 +12410,7 @@
       "alternative",
       "indie"
     ],
-    "homepage": "https://pinguinradio.com/",
+    "homepage": "https://pinguinradio.com/player/pinguinindie",
     "favicon": "https://pinguinradio.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
@@ -14025,7 +14023,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://qmusic.nl/",
-    "favicon": "https://qmusic.nl/favicon.ico",
+    "favicon": "https://i.postimg.cc/rpNC78qV/Qmusic-Summer.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T14:21:03Z"
@@ -14481,7 +14479,7 @@
     "id": "awb_73122b36ef92363e6c9a",
     "name": "Radio 4 Brainport (192 k MP3)",
     "country": "NL",
-    "subdivision": "Noord-Brabant",
+    "subdivision": "Noord-Brabant, Eindhoven",
     "languages": [],
     "categories": [
       "news"
@@ -14501,7 +14499,7 @@
     "id": "awb_36e4ddf4cf097718326a",
     "name": "Radio 4 Brainport, Eindhoven (64 k AAC)",
     "country": "NL",
-    "subdivision": "Noord-Brabant",
+    "subdivision": "Noord-Brabant, Eindhoven",
     "languages": [
       "en",
       "nl"
@@ -14890,7 +14888,7 @@
     "id": "awb_6e5b64824cf788df152b",
     "name": "Radio Apeldoorn",
     "country": "NL",
-    "subdivision": "Gelderland",
+    "subdivision": "Gelderland, Apeldoorn",
     "languages": [
       "nl"
     ],
@@ -14913,7 +14911,7 @@
     "id": "awb_579c031b7470b9ecad0d",
     "name": "Radio Apeldoorn (high bandwidth)",
     "country": "NL",
-    "subdivision": "Gelderland",
+    "subdivision": "Gelderland, Apeldoorn",
     "languages": [
       "nl"
     ],
@@ -16894,7 +16892,7 @@
     "id": "awb_53649ce1c2302d69c73c",
     "name": "Radio Rijnmond",
     "country": "NL",
-    "subdivision": "Zuid-Holland",
+    "subdivision": "Zuid-Holland, Rotterdam",
     "languages": [
       "nl"
     ],
@@ -17372,7 +17370,7 @@
     "id": "awb_dec8b7dec379758c45ec",
     "name": "Radio Texel",
     "country": "NL",
-    "subdivision": "Noord-Holland",
+    "subdivision": "Noord-Holland, Texel",
     "languages": [
       "nl"
     ],
@@ -17929,7 +17927,7 @@
     "id": "awb_44d9d5286fff18f04a4f",
     "name": "radio.DANCE 90s dance music",
     "country": "NL",
-    "subdivision": "Noord-Holland",
+    "subdivision": "Amsterdam",
     "languages": [
       "en"
     ],
@@ -18777,7 +18775,7 @@
     "id": "awb_d10b50b4524f6fc64628",
     "name": "Relax FM Online",
     "country": "NL",
-    "subdivision": "Zuid-Holland",
+    "subdivision": "South-Holland",
     "languages": [
       "en",
       "nl"
@@ -20101,7 +20099,7 @@
     "id": "awb_f8525bda5b8b5053b14d",
     "name": "Sjeffm",
     "country": "NL",
-    "subdivision": "Limburg",
+    "subdivision": "Weert",
     "languages": [],
     "categories": [
       "oldies",
@@ -20391,6 +20389,22 @@
     "updatedAt": "2026-02-08T17:13:02Z"
   },
   {
+    "id": "awb_a2ea03946ab941294ba5",
+    "name": "Slam Juize",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "nl"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.slam.nl/",
+    "favicon": "https://api.mediahuisradio.nl/media/stygioy0/slam-algemeen_2000x2000.jpg?format=webp",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-08-27T07:50:09Z"
+  },
+  {
     "id": "awb_5cfaf8fb5c38fcf46df0",
     "name": "SLAM!",
     "country": "NL",
@@ -20519,22 +20533,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:20:27Z"
-  },
-  {
-    "id": "awb_a2ea03946ab941294ba5",
-    "name": "SLAM! Juize",
-    "country": "NL",
-    "subdivision": null,
-    "languages": [
-      "nl"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://slam.nl/",
-    "favicon": "https://slam.nl/favicon.ico",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-08-27T07:50:09Z"
   },
   {
     "id": "awb_0825b993d008cdc17bdd",
@@ -20778,7 +20776,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://soulradio.nl/",
+    "homepage": "https://www.soulradio.nl/",
     "favicon": "https://www.soulradio.nl/favicon.ico",
     "type": null,
     "sourceCount": 2,
@@ -21188,7 +21186,7 @@
     "id": "awb_8dfd1d8506c4a3f3f1b2",
     "name": "Studio040",
     "country": "NL",
-    "subdivision": "Noord-Brabant",
+    "subdivision": "Noord Brabant",
     "languages": [
       "nl"
     ],
@@ -21219,24 +21217,6 @@
     "updatedAt": "2026-01-14T22:54:11Z"
   },
   {
-    "id": "awb_37d4638245a70132f61f",
-    "name": "Sublime - Live",
-    "country": "NL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "jazz"
-    ],
-    "tags": [
-      "jazz"
-    ],
-    "homepage": "https://sublime.nl/",
-    "favicon": "https://6nl7xj2ntppk.b-cdn.net/73cf20f2-a361-480b-bc2f-bec43b6a2bd5",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-14T22:54:12Z"
-  },
-  {
     "id": "awb_ec5da34dd8ee53199bc8",
     "name": "Sublime Jazz",
     "country": "NL",
@@ -21258,6 +21238,24 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_37d4638245a70132f61f",
+    "name": "Sublime Live",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "jazz"
+    ],
+    "homepage": "https://sublime.nl/",
+    "favicon": "https://6nl7xj2ntppk.b-cdn.net/73cf20f2-a361-480b-bc2f-bec43b6a2bd5",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-01-14T22:54:12Z"
   },
   {
     "id": "awb_00685b349cb65e86672f",
@@ -21570,6 +21568,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-06-28T14:35:12Z"
+  },
+  {
+    "id": "awb_984b4ef92f392fb3690c",
+    "name": "The Beat of Mokum",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "disco",
+      "funk",
+      "house",
+      "soul"
+    ],
+    "homepage": "https://thebeatofmokum.nl/",
+    "favicon": "https://thebeatofmokum.nl/mokum-logo-live.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T18:13:38Z"
   },
   {
     "id": "awb_8fec65525f1a259574e8",
@@ -22190,7 +22210,7 @@
     "id": "awb_1c00279dab2fe851932d",
     "name": "VahonFM - Vahon Hindustani Radio",
     "country": "NL",
-    "subdivision": "Zuid-Holland",
+    "subdivision": "Zuid-Holland, Den Haag",
     "languages": [
       "hi",
       "nl",
@@ -23034,7 +23054,7 @@
   },
   {
     "id": "awb_b16cb8fb0301d988230e",
-    "name": "Wonderjaren streaming radio",
+    "name": "Wonderjaren - Streaming radio",
     "country": "NL",
     "subdivision": "Noord-Brabant",
     "languages": [
@@ -23057,7 +23077,7 @@
       "internet radio",
       "pop music"
     ],
-    "homepage": "https://www.wonderjaren.nl/",
+    "homepage": "https://wonderjaren.nl/",
     "favicon": null,
     "type": "internet",
     "sourceCount": 2,

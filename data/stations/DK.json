@@ -205,7 +205,7 @@
   },
   {
     "id": "awb_db15afbc80fd1cd32618",
-    "name": "Always Elvis Radio",
+    "name": "Always ELVIS Radio",
     "country": "DK",
     "subdivision": "Midtjylland",
     "languages": [],
@@ -379,7 +379,7 @@
     "id": "awb_7ac9f648e880cccca062",
     "name": "Classic FM (Fyn)",
     "country": "DK",
-    "subdivision": "Syddanmark",
+    "subdivision": "Fyn",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -757,8 +757,8 @@
     "tags": [
       "classical"
     ],
-    "homepage": "http://www.dr.dk/p2",
-    "favicon": "https://asset.dr.dk/imagescaler/?protocol=https&server=www.dr.dk&file=%2Fimages%2Fother%2F2020%2F01%2F10%2Fp2_logo_primaert.jpg",
+    "homepage": "https://www.dr.dk/lyd",
+    "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-13T13:49:30Z"
@@ -871,8 +871,8 @@
     "tags": [
       "regional radio"
     ],
-    "homepage": "http://www.dr.dk/p4esbjerg",
-    "favicon": "http://www.dr.dk/favicon.ico",
+    "homepage": "https://www.dr.dk/lyd/programmer",
+    "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T06:34:57Z"
@@ -936,7 +936,7 @@
   },
   {
     "id": "awb_6da0c54cfc95b7fc3981",
-    "name": "DR P4 København",
+    "name": "DR p4 København",
     "country": "DK",
     "subdivision": null,
     "languages": [
@@ -946,8 +946,8 @@
     "tags": [
       "regional radio"
     ],
-    "homepage": "http://www.dr.dk/p4kbh",
-    "favicon": "http://www.dr.dk/favicon.ico",
+    "homepage": "https://www.dr.dk/lyd/programmer",
+    "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T01:07:32Z"
@@ -1000,7 +1000,7 @@
       "adult-contemporary",
       "regional radio"
     ],
-    "homepage": "http://www.dr.dk/p4vest",
+    "homepage": "https://www.dr.dk/lyd/p4vest",
     "favicon": "http://www.dr.dk/favicon.ico",
     "type": null,
     "sourceCount": 4,
@@ -1182,7 +1182,7 @@
       "p4",
       "regional radio"
     ],
-    "homepage": "https://www.dr.dk/lyd/p4",
+    "homepage": "https://www.dr.dk/lyd/p4trekanten",
     "favicon": "https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg",
     "type": null,
     "sourceCount": 2,
@@ -1214,7 +1214,7 @@
     "id": "awb_c1bbfa69b1dc5b9735f0",
     "name": "DR P5 Bornholm",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "København",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1246,7 +1246,7 @@
     "id": "awb_c8820cd9f212c53caff0",
     "name": "DR P5 Esbjerg",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "København",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1392,7 +1392,7 @@
     "id": "awb_123a1313205a61f164b9",
     "name": "DR P5 Midt/Vest",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "København",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1424,7 +1424,7 @@
     "id": "awb_7dfe938f2d9e5af47d29",
     "name": "DR P5 Østjylland",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "København",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1552,7 +1552,7 @@
   },
   {
     "id": "awb_bf42b8a7c5690f9b50b9",
-    "name": "DR P6 BEAT",
+    "name": "DR P6 Beat",
     "country": "DK",
     "subdivision": null,
     "languages": [
@@ -1562,8 +1562,8 @@
     "tags": [
       "beat"
     ],
-    "homepage": "http://www.dr.dk/p6beat",
-    "favicon": "http://www.dr.dk/favicon.ico",
+    "homepage": "https://www.dr.dk/lyd/programmer",
+    "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T00:44:56Z"
@@ -1759,7 +1759,7 @@
     "id": "awb_d33292adf57dfdcb1d1f",
     "name": "Esbjerg Classic FM",
     "country": "DK",
-    "subdivision": "Syddanmark",
+    "subdivision": "Esbjerg",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -2093,7 +2093,7 @@
     "id": "awb_1b3c2f74a0b0e66655de",
     "name": "København Jazz Radio",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "København",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -2419,7 +2419,7 @@
     "id": "awb_3fc63e60ad40aae7e4c8",
     "name": "M-Jazz Radio",
     "country": "DK",
-    "subdivision": "Midtjylland",
+    "subdivision": "Aarhus, Jutland",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -2918,7 +2918,7 @@
     "id": "awb_eb6c1ed6da167286b7f8",
     "name": "POP FM 80er",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "Copenhagen",
     "languages": [
       "da"
     ],
@@ -3153,7 +3153,7 @@
     "tags": [
       "pop"
     ],
-    "homepage": "http://radioabc.dk/",
+    "homepage": "https://radioabc.dk/",
     "favicon": null,
     "type": null,
     "sourceCount": 3,
@@ -3407,7 +3407,7 @@
     "id": "awb_ce205d1292350cbaf353",
     "name": "Radio Fasanen Frederiksberg",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "Frederiksberg",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3544,7 +3544,7 @@
     "id": "awb_ec6a90f693df8a4cac68",
     "name": "Radio Helsingør FM",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "Helsingør",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3579,7 +3579,7 @@
     "id": "awb_1afee4e59254c1b35c18",
     "name": "Radio Humleborg",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "Fredensborg",
     "languages": [],
     "categories": [
       "jazz",
@@ -3715,7 +3715,7 @@
     "id": "awb_af7a3d8b592fdbff7f78",
     "name": "Radio M",
     "country": "DK",
-    "subdivision": "Midtjylland",
+    "subdivision": "Herning",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3870,7 +3870,7 @@
     "id": "awb_9f8e6b6a1ed071d602f6",
     "name": "Radio Panini",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "Copenhagen",
     "languages": [
       "en"
     ],
@@ -3899,7 +3899,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://radioplayback.dk/",
+    "homepage": "http://www.radioplayback.dk/",
     "favicon": "http://radioplayback.dk/favicon.ico",
     "type": null,
     "sourceCount": 3,
@@ -4022,7 +4022,7 @@
     "id": "awb_458207103dbe103d4b7e",
     "name": "Radio Soft - Københavns NR - Bispebjerg LR - Bella Chr",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "København",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -4140,7 +4140,7 @@
     "id": "awb_c37c63657f23744527af",
     "name": "Radio Viborg",
     "country": "DK",
-    "subdivision": "Midtjylland",
+    "subdivision": "Viborg",
     "languages": [
       "da"
     ],
@@ -4541,7 +4541,7 @@
       "local radio",
       "music"
     ],
-    "homepage": "http://www.skala.fm/",
+    "homepage": "https://skala.fm/",
     "favicon": "https://skala.fm/wp-content/uploads/sites/2/2024/08/cropped-favicon_skala-180x180.png",
     "type": null,
     "sourceCount": 3,
@@ -4947,10 +4947,49 @@
     "updatedAt": "2026-12-11T23:13:31Z"
   },
   {
+    "id": "awb_d92f4b19ddc90bddc2ed",
+    "name": "World Music Radio (WMR)",
+    "country": "DK",
+    "subdivision": "Sjælland",
+    "languages": [
+      "ar",
+      "da",
+      "de",
+      "en",
+      "eo",
+      "es",
+      "fr",
+      "id",
+      "it",
+      "pl",
+      "pt",
+      "ru",
+      "sv",
+      "sw",
+      "tr"
+    ],
+    "categories": [
+      "latin",
+      "reggae"
+    ],
+    "tags": [
+      "african music",
+      "brazilian music",
+      "reggae",
+      "salsa",
+      "world music"
+    ],
+    "homepage": "https://www.wmr.dk/",
+    "favicon": "https://elradioescucha.net/wp-content/uploads/2020/04/world-music-radio-logo-11-04-2020.jpg?w=768",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T09:38:12Z"
+  },
+  {
     "id": "awb_6e62ca04e9ea87b70d2d",
     "name": "X FM K",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "København",
     "languages": [],
     "categories": [],
     "tags": [],

@@ -645,7 +645,7 @@
     "id": "awb_1fa5642492cf3eac079d",
     "name": "Alternatif radio jakarta",
     "country": "ID",
-    "subdivision": "Jakarta Raya",
+    "subdivision": "Jakarta",
     "languages": [],
     "categories": [
       "jazz",
@@ -966,29 +966,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:06Z"
-  },
-  {
-    "id": "awb_678fa811f085c3201c85",
-    "name": "B 104.6 FM",
-    "country": "ID",
-    "subdivision": "Kepulauan Bangka Belitung",
-    "languages": [
-      "en",
-      "id"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "pop",
-      "top-40",
-      "various"
-    ],
-    "homepage": "https://bilitonesefm.com/",
-    "favicon": "https://i.imgur.com/wdzguAM.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-12T03:04:44Z"
   },
   {
     "id": "awb_80c559ba85dc7ee99a53",
@@ -1395,26 +1372,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:19:30Z"
-  },
-  {
-    "id": "awb_bf22a64bc4f6a8553a5c",
-    "name": "Cahaya FM Boalemo",
-    "country": "ID",
-    "subdivision": null,
-    "languages": [
-      "id"
-    ],
-    "categories": [],
-    "tags": [
-      "id",
-      "indonesia",
-      "rest-asia"
-    ],
-    "homepage": "https://live4.rs3fm.com/",
-    "favicon": "https://ui-avatars.com/api/?name=Cahaya+FM+Boalemo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:36:36Z"
   },
   {
     "id": "awb_1e22bf1c158461103c56",
@@ -1919,6 +1876,26 @@
     "updatedAt": "2026-12-13T10:20:39Z"
   },
   {
+    "id": "awb_4d3a97b1c3ed4136a169",
+    "name": "Delta 99.2 FM Makassar",
+    "country": "ID",
+    "subdivision": "Sulawesi Selatan",
+    "languages": [
+      "id"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits"
+    ],
+    "homepage": "https://www.deltafmmakassar.com/",
+    "favicon": "https://images-v2.noiceid.cc/catalog/300x300/content-1760435142123.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T11:58:33Z"
+  },
+  {
     "id": "awb_d7000b9e4cbdc957e7dd",
     "name": "Delta FM",
     "country": "ID",
@@ -2180,7 +2157,7 @@
     "id": "awb_3993870abc5bb306fb47",
     "name": "Elgangga FM",
     "country": "ID",
-    "subdivision": "Jawa Barat",
+    "subdivision": "Bekasi",
     "languages": [
       "id"
     ],
@@ -2380,7 +2357,7 @@
     "id": "awb_8d8187c13a751695f878",
     "name": "Firza MPC Radio",
     "country": "ID",
-    "subdivision": "Sumatera Utara",
+    "subdivision": "north sumatera",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -2707,7 +2684,7 @@
       "top 40 hits"
     ],
     "homepage": "https://gen987fm.com/",
-    "favicon": "https://static.mytuner.mobi/media/tvos_radios/k9kKLX6VTr.png",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4VecqCqeZwK-c0osq91dVt4J3xf2ksm1U4g&usqp=CAU",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-13T17:32:41Z"
@@ -2934,26 +2911,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_8133eccc268ce4b25da2",
-    "name": "Guntur FM",
-    "country": "ID",
-    "subdivision": null,
-    "languages": [
-      "id"
-    ],
-    "categories": [],
-    "tags": [
-      "id",
-      "indonesia",
-      "rest-asia"
-    ],
-    "homepage": "https://pu.klikhost.com/",
-    "favicon": "https://ui-avatars.com/api/?name=Guntur+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:04:19Z"
   },
   {
     "id": "awb_00773bd174da589bffa5",
@@ -3218,7 +3175,7 @@
   },
   {
     "id": "awb_1e8a7ccbe348e0cd0c7f",
-    "name": "Hitz 91.2 FM Belitung",
+    "name": "HITZ 91.2 FM",
     "country": "ID",
     "subdivision": "Kepulauan Bangka Belitung",
     "languages": [
@@ -3234,7 +3191,7 @@
       "pop",
       "top 40"
     ],
-    "homepage": "https://hitzfmbelitung.com/",
+    "homepage": "http://www.bilitonesefm.com/",
     "favicon": "https://i.imgur.com/J37C5xS.png",
     "type": null,
     "sourceCount": 2,
@@ -3901,126 +3858,6 @@
     "updatedAt": "2026-12-13T16:01:35Z"
   },
   {
-    "id": "awb_5c61048427b150cbd1ab",
-    "name": "JOKOSHOT FM",
-    "country": "ID",
-    "subdivision": "Jawa Barat",
-    "languages": [
-      "id"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "dj remix",
-      "indonesia",
-      "koplo",
-      "pop music",
-      "sukabumi"
-    ],
-    "homepage": "https://discover-humidity-indexed-memo.trycloudflare.com/radio",
-    "favicon": "https://discover-humidity-indexed-memo.trycloudflare.com/logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:03:50Z"
-  },
-  {
-    "id": "awb_7ec99ccd24e563937859",
-    "name": "JOKOSHOT FM",
-    "country": "ID",
-    "subdivision": "Jawa Barat",
-    "languages": [
-      "id"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "dj remix",
-      "indonesia",
-      "koplo",
-      "pop music",
-      "sukabumi"
-    ],
-    "homepage": "https://clarity-url-posted-participation.trycloudflare.com/radio",
-    "favicon": "https://clarity-url-posted-participation.trycloudflare.com/logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:25:54Z"
-  },
-  {
-    "id": "awb_90688cdfb02d610fc6a3",
-    "name": "JOKOSHOT FM",
-    "country": "ID",
-    "subdivision": "Jawa Barat",
-    "languages": [
-      "id"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "dj remix",
-      "indonesia",
-      "koplo",
-      "pop music",
-      "sukabumi"
-    ],
-    "homepage": "https://declared-pac-broken-roulette.trycloudflare.com/radio",
-    "favicon": "https://declared-pac-broken-roulette.trycloudflare.com/logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:01:19Z"
-  },
-  {
-    "id": "awb_e78b956eff9ba1315caf",
-    "name": "JOKOSHOT FM",
-    "country": "ID",
-    "subdivision": "Jawa Barat",
-    "languages": [
-      "id"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "dj remix",
-      "indonesia",
-      "koplo",
-      "pop music",
-      "sukabumi"
-    ],
-    "homepage": "https://left-throat-aquatic-fired.trycloudflare.com/radio",
-    "favicon": "https://left-throat-aquatic-fired.trycloudflare.com/logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:03:40Z"
-  },
-  {
-    "id": "awb_f6541552045f565c3015",
-    "name": "JOKOSHOT FM",
-    "country": "ID",
-    "subdivision": "Jawa Barat",
-    "languages": [
-      "id"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "dj remix",
-      "indonesia",
-      "koplo",
-      "pop music",
-      "sukabumi"
-    ],
-    "homepage": "https://authority-rain-prison-curves.trycloudflare.com/radio",
-    "favicon": "https://authority-rain-prison-curves.trycloudflare.com/logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:26:35Z"
-  },
-  {
     "id": "awb_fbe6c83e9c10d8a471a3",
     "name": "Joss 885 AM",
     "country": "ID",
@@ -4521,6 +4358,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T16:33:01Z"
+  },
+  {
+    "id": "awb_70b1c10c528a9f4049e0",
+    "name": "KPFM Balikpapan",
+    "country": "ID",
+    "subdivision": "Kalimantan Timur",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://live.kapefm.com/",
+    "favicon": "https://live.kapefm.com/wp-content/uploads/2024/07/logo-kapefmcom.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T23:13:36Z"
   },
   {
     "id": "awb_6f88819f65198a44404d",
@@ -5298,7 +5149,7 @@
     "id": "awb_f9268392c89fcdb95724",
     "name": "Mettaswara Koplo",
     "country": "ID",
-    "subdivision": "Jakarta Raya",
+    "subdivision": "Jakarta",
     "languages": [
       "jv"
     ],
@@ -6105,7 +5956,7 @@
     "id": "awb_456c25a63665fa28a2f8",
     "name": "Onix Radio",
     "country": "ID",
-    "subdivision": "Kalimantan Timur",
+    "subdivision": "Balikpapan",
     "languages": [
       "en",
       "id"
@@ -6189,7 +6040,7 @@
     "id": "awb_647129b64e4ea46ad453",
     "name": "Pandu Musik Radio",
     "country": "ID",
-    "subdivision": "Jawa Timur",
+    "subdivision": "Tuban, East Java",
     "languages": [
       "id"
     ],
@@ -6226,7 +6077,7 @@
   },
   {
     "id": "awb_c7886ab6240b8f6a8adb",
-    "name": "PAS FM JAKARTA",
+    "name": "PAS FM Jakarta",
     "country": "ID",
     "subdivision": "Jakarta Raya",
     "languages": [
@@ -6241,7 +6092,7 @@
       "news"
     ],
     "homepage": "https://pasfm.com/",
-    "favicon": "https://pasfm.com/wp-content/uploads/2022/02/22337589-1645693253470-11da0a4860831-scaled.jpg",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsubCdRTyqGsUEtzBTE6iJh35oWDCdEMY6Xw&s",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T21:06:52Z"
@@ -6439,7 +6290,7 @@
     "id": "awb_2bc685c736f2598c4097",
     "name": "POP FM Semarang",
     "country": "ID",
-    "subdivision": "Jawa Tengah",
+    "subdivision": "Semarang",
     "languages": [
       "id"
     ],
@@ -6976,6 +6827,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-06-25T13:59:22Z"
+  },
+  {
+    "id": "awb_678fa811f085c3201c85",
+    "name": "Radio BFM Belitung",
+    "country": "ID",
+    "subdivision": "Kepulauan Bangka Belitung",
+    "languages": [
+      "en",
+      "id"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "top-40",
+      "various"
+    ],
+    "homepage": "https://bilitonesefm.com/",
+    "favicon": "https://i.imgur.com/wdzguAM.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-22T07:47:39Z"
   },
   {
     "id": "awb_352dd6688eb17491c399",
@@ -8360,7 +8234,7 @@
   },
   {
     "id": "awb_68d4d4c74869261136d1",
-    "name": "RADIO SALVATOR",
+    "name": "Radio Salvator",
     "country": "ID",
     "subdivision": "Jakarta Raya",
     "languages": [
@@ -8376,7 +8250,7 @@
       "pop",
       "religion"
     ],
-    "homepage": "https://www.radiosalvator.com/",
+    "homepage": "https://radiosalvator.com/",
     "favicon": "https://radiosalvator.com/wp-content/uploads/2024/06/logo-salvator.png",
     "type": null,
     "sourceCount": 2,
@@ -8815,7 +8689,7 @@
     "id": "awb_06c537d6cf05e648b6a7",
     "name": "Rama FM Bandung 104.7 FM",
     "country": "ID",
-    "subdivision": "Jawa Barat",
+    "subdivision": "Bandung",
     "languages": [],
     "categories": [
       "pop"
@@ -9587,7 +9461,7 @@
     "id": "awb_6f6e6101d1309a0bdcdd",
     "name": "RRI Pro 2 Jakarta",
     "country": "ID",
-    "subdivision": "Jakarta Raya",
+    "subdivision": "Jakarta",
     "languages": [
       "id"
     ],
@@ -9928,7 +9802,7 @@
     "id": "awb_9c55d48edc8ee09a253b",
     "name": "RRI Pro1 Banjarmasin",
     "country": "ID",
-    "subdivision": "Kalimantan Selatan",
+    "subdivision": "Banjarmasin",
     "languages": [],
     "categories": [
       "news",
@@ -10171,7 +10045,7 @@
     "id": "awb_8e9d1a3165567e0cecc4",
     "name": "Sebayu FM Tegal",
     "country": "ID",
-    "subdivision": "Jawa Tengah",
+    "subdivision": "Tegal",
     "languages": [
       "id",
       "jv"
@@ -10698,7 +10572,7 @@
     "id": "awb_47f2c327015397832882",
     "name": "STI FM Nunukan",
     "country": "ID",
-    "subdivision": "Kalimantan Utara",
+    "subdivision": "North Kalimantan",
     "languages": [
       "en",
       "id"
@@ -10982,7 +10856,7 @@
     "id": "awb_d86b73f8c1ad7d637e24",
     "name": "Suara Soneta",
     "country": "ID",
-    "subdivision": "Jawa Timur",
+    "subdivision": "Banyuwangi",
     "languages": [
       "id"
     ],
@@ -11685,14 +11559,14 @@
   },
   {
     "id": "awb_dbdcc481f32bef625e4b",
-    "name": "UTAINDO RADIO",
+    "name": "UTAINDO Radio",
     "country": "ID",
     "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
     "homepage": "https://utaindoradio.com/",
-    "favicon": "https://streaming.classynetradio.com/api/station/utaindo_radio/art/75e2d062b520bf8320675b16",
+    "favicon": "https://utaindoradio.com/assets/logo.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-03T13:14:27Z"
@@ -12094,6 +11968,46 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T19:48:39Z"
+  },
+  {
+    "id": "awb_0eaaa71186245954f53b",
+    "name": "X Channel Bekasi",
+    "country": "ID",
+    "subdivision": "Jawa Barat",
+    "languages": [
+      "id"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://www.xchannel.id/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T09:15:43Z"
+  },
+  {
+    "id": "awb_8cbded059ea0103e148c",
+    "name": "X channel ID",
+    "country": "ID",
+    "subdivision": "Jakarta Raya",
+    "languages": [
+      "id"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://www.xchannel.id/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T09:09:36Z"
   },
   {
     "id": "awb_063c326a27bde93ac233",

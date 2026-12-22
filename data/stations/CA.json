@@ -1518,7 +1518,7 @@
     "id": "awb_52698a8f7e2837dd0e88",
     "name": "70 80 90 Vibrazioni Rock Radio",
     "country": "CA",
-    "subdivision": "Ontario",
+    "subdivision": "ontario",
     "languages": [
       "en"
     ],
@@ -2026,7 +2026,7 @@
     "id": "awb_23280f5b233e4adc6c26",
     "name": "93.7 JR Country - Vancouver, BC",
     "country": "CA",
-    "subdivision": "British Columbia",
+    "subdivision": "BC",
     "languages": [
       "en"
     ],
@@ -7424,30 +7424,6 @@
     "updatedAt": "2026-12-11T21:50:27Z"
   },
   {
-    "id": "awb_552137a3f027e17da056",
-    "name": "CFMK \"Big 96.3\" Kingston, ON",
-    "country": "CA",
-    "subdivision": "Ontario",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "classic rock",
-      "commercial",
-      "hits",
-      "kingston"
-    ],
-    "homepage": "http://www.963bigfm.com/",
-    "favicon": "https://963bigfm.com/wp-content/uploads/sites/3/2018/02/cropped-big963_512x512.png?w=180",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:52:04Z"
-  },
-  {
     "id": "awb_6bf9ee030368b376673e",
     "name": "CFMK 96.3 Big FM",
     "country": "CA",
@@ -7589,25 +7565,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T13:45:12Z"
-  },
-  {
-    "id": "awb_ad1dcf19d1b9eabadec2",
-    "name": "CFND",
-    "country": "CA",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "canada",
-      "canadian"
-    ],
-    "homepage": "https://ca.publicssl.net/",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fca.publicssl.net&size=128",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-02T00:56:20Z"
   },
   {
     "id": "awb_e3b2f2000c53eae92880",
@@ -15191,32 +15148,6 @@
     "updatedAt": "2026-12-13T15:38:31Z"
   },
   {
-    "id": "awb_e64e760b2ec07e5ac235",
-    "name": "CJOT \"Boom 99.7\" Ottawa, ON",
-    "country": "CA",
-    "subdivision": "Ontario",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "oldies",
-      "pop"
-    ],
-    "tags": [
-      "70s",
-      "80s",
-      "90s",
-      "classic hits",
-      "commercial",
-      "ottawa"
-    ],
-    "homepage": "http://www.boom997.com/",
-    "favicon": "https://boom997.com/wp-content/uploads/sites/31/2017/10/cropped-fm-logos_512x512_boom997.png?w=180",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:19:38Z"
-  },
-  {
     "id": "awb_9b634427447c09ac8929",
     "name": "CJOY",
     "country": "CA",
@@ -22328,7 +22259,7 @@
     "id": "awb_50b57e5418d9a735e648",
     "name": "freeCodeCamp Code Radio",
     "country": "CA",
-    "subdivision": "Ontario",
+    "subdivision": "Toronto, ON",
     "languages": [
       "en"
     ],
@@ -26282,7 +26213,7 @@
     "id": "awb_22637e34edaa890215b9",
     "name": "Nature Radio Rain",
     "country": "CA",
-    "subdivision": "Ontario",
+    "subdivision": "Toronto",
     "languages": [
       "en"
     ],
@@ -26937,7 +26868,7 @@
       "ofw",
       "saudi arabia"
     ],
-    "homepage": "https://tambayan.app/livestream-map",
+    "homepage": "https://tambayan.app/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -30506,6 +30437,20 @@
     "updatedAt": "2026-12-02T01:10:05Z"
   },
   {
+    "id": "awb_f3e5da6c524da83fb106",
+    "name": "Rouge Quebec",
+    "country": "CA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.iheart.com/live/rouge-quebec-7456/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T13:07:06Z"
+  },
+  {
     "id": "awb_b87e19fc6b2115ec089c",
     "name": "Royalty Free Music 24/7 - AAC-LC - 128K Stereo",
     "country": "CA",
@@ -32038,7 +31983,7 @@
     "id": "awb_50c5ed9f3a81ee257cce",
     "name": "The Beat",
     "country": "CA",
-    "subdivision": "Quebec",
+    "subdivision": "Montreal",
     "languages": [
       "en"
     ],

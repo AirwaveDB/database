@@ -295,7 +295,7 @@
     "id": "awb_f8fe95f5b86761f86907",
     "name": "Akaroa World Radio",
     "country": "NZ",
-    "subdivision": "Canterbury",
+    "subdivision": "Christchurch",
     "languages": [
       "en"
     ],
@@ -314,7 +314,7 @@
     "id": "awb_205317aa4921a472707b",
     "name": "Anthemz",
     "country": "NZ",
-    "subdivision": "Canterbury",
+    "subdivision": "Christchurch",
     "languages": [
       "en"
     ],
@@ -645,7 +645,7 @@
     "id": "awb_dd07445e1e13ac89f53a",
     "name": "CFM Coromandel",
     "country": "NZ",
-    "subdivision": "Waikato",
+    "subdivision": "Coromandel",
     "languages": [
       "en"
     ],
@@ -683,7 +683,7 @@
     "id": "awb_589f78f30315a9580bdd",
     "name": "Chill-Radio",
     "country": "NZ",
-    "subdivision": "Waikato",
+    "subdivision": "Taupo",
     "languages": [
       "en"
     ],
@@ -893,7 +893,7 @@
     "id": "awb_c21f1bfb4d6f813a5aee",
     "name": "Drop FM",
     "country": "NZ",
-    "subdivision": "Otago",
+    "subdivision": "Southern Lakes",
     "languages": [
       "en"
     ],
@@ -1336,7 +1336,7 @@
     "id": "awb_7c77e3b4eef4a5fffd6c",
     "name": "Gone Country",
     "country": "NZ",
-    "subdivision": "Manawatū-Whanganui",
+    "subdivision": "Fielding; Manawatu",
     "languages": [
       "en"
     ],
@@ -1585,7 +1585,7 @@
     "id": "awb_de5f1c8b61be83123677",
     "name": "Kiwi Folk Radio",
     "country": "NZ",
-    "subdivision": "Otago",
+    "subdivision": "Dunedin",
     "languages": [
       "en"
     ],
@@ -2393,7 +2393,7 @@
     "id": "awb_ba912c2c5d37862f77c8",
     "name": "Paekakariki 88.2FM",
     "country": "NZ",
-    "subdivision": "Greater Wellington",
+    "subdivision": "Paekakariki",
     "languages": [
       "en"
     ],
@@ -2500,10 +2500,28 @@
     "updatedAt": "2026-12-13T18:46:29Z"
   },
   {
+    "id": "awb_8407692cc5ba3d0d4867",
+    "name": "Planet Sauce",
+    "country": "NZ",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "music"
+    ],
+    "homepage": "https://planetsauceradio.com/",
+    "favicon": "https://planetsauceradio.com/wp-content/uploads/2025/11/cropped-WhatsApp-Image-2025-11-04-at-11.34.34-AM-192x192.jpeg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T02:41:18Z"
+  },
+  {
     "id": "awb_92f725f10ce5f850637d",
     "name": "Positively Morrinsville 87.7FM",
     "country": "NZ",
-    "subdivision": "Waikato",
+    "subdivision": "Waikato, Morrinsville",
     "languages": [
       "en"
     ],
@@ -2598,7 +2616,7 @@
     "id": "awb_d3e4aa3c88ee57368f05",
     "name": "Radio - X",
     "country": "NZ",
-    "subdivision": "Waikato",
+    "subdivision": "Hamilton",
     "languages": [
       "en"
     ],
@@ -2901,7 +2919,7 @@
       "shoegaze"
     ],
     "homepage": "https://www.radiorobotic.com/",
-    "favicon": "https://static.wixstatic.com/media/3e4049_7800f3b666694fbfab646b89828ce32d%7emv2.png/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/3e4049_7800f3b666694fbfab646b89828ce32d%7emv2.png",
+    "favicon": "https://static.wixstatic.com/media/3e4049_c61d1cbe9d9f4edd919ee7b6376b0f9b~mv2.jpg/v1/fill/w_97,h_97,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/RR_blueonblack-1.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T09:39:36Z"
@@ -3114,7 +3132,7 @@
     "id": "awb_864316a9baadee19b3fc",
     "name": "RAG-FM 107.7FM",
     "country": "NZ",
-    "subdivision": "Waikato",
+    "subdivision": "Raglan Hamilton",
     "languages": [
       "en"
     ],
@@ -3149,7 +3167,7 @@
     "id": "awb_89e8f319e5d6dada7970",
     "name": "Raglan Communtiy Radio",
     "country": "NZ",
-    "subdivision": "Waikato",
+    "subdivision": "Raglan Hamilton",
     "languages": [
       "en"
     ],
@@ -3185,7 +3203,7 @@
     "id": "awb_2c41664e29cd5eb8179c",
     "name": "RDU",
     "country": "NZ",
-    "subdivision": "Canterbury",
+    "subdivision": "Christchurch",
     "languages": [
       "en"
     ],
@@ -3255,7 +3273,7 @@
       "rock"
     ],
     "homepage": "http://retrohitradio.co.nz/",
-    "favicon": "http://retrohitradio.co.nz/favicon.ico",
+    "favicon": "http://retrohitradio.co.nz/rhr/images/logo/web.png",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-11T23:41:48Z"
@@ -3653,7 +3671,7 @@
       "sleep",
       "sleep relaxation"
     ],
-    "homepage": "https://www.sleepradio.co.nz/",
+    "homepage": "https://www.sleepradio.co.nz/listen",
     "favicon": "https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/97/65/31354/c175.png",
     "type": null,
     "sourceCount": 4,
@@ -3663,7 +3681,7 @@
     "id": "awb_7c25c3d71a94a7d27fd9",
     "name": "Smooth 105.6FM",
     "country": "NZ",
-    "subdivision": "Northland",
+    "subdivision": "Waipu, Northland",
     "languages": [
       "en"
     ],
@@ -3724,7 +3742,7 @@
     "id": "awb_9a5ece9e368751366888",
     "name": "Sub FM",
     "country": "NZ",
-    "subdivision": "Bay of Plenty",
+    "subdivision": "Tauranga",
     "languages": [
       "en"
     ],
@@ -3862,7 +3880,7 @@
     "id": "awb_4691f78530c6571f8022",
     "name": "The Cheese",
     "country": "NZ",
-    "subdivision": "Greater Wellington",
+    "subdivision": "Hutt Valley, Wellington",
     "languages": [
       "en"
     ],
@@ -4170,7 +4188,7 @@
     "id": "awb_c42ca03f2950b887163b",
     "name": "Tiri 2",
     "country": "NZ",
-    "subdivision": "Auckland",
+    "subdivision": "Waiuku, Auckland",
     "languages": [
       "en"
     ],

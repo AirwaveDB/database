@@ -2057,7 +2057,7 @@
     "id": "awb_26d599b6a3bb27bd2743",
     "name": "ap 9 FM",
     "country": "IN",
-    "subdivision": "Andhra Pradesh",
+    "subdivision": "guntur",
     "languages": [
       "te"
     ],
@@ -3164,6 +3164,25 @@
     "updatedAt": "2026-01-15T03:38:06Z"
   },
   {
+    "id": "awb_665f054a192ce4a41d26",
+    "name": "Bollywood Dance",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "hi"
+    ],
+    "categories": [],
+    "tags": [
+      "dance",
+      "music"
+    ],
+    "homepage": "https://drive.uber.radio/uber/bollywooddance/icecast.audio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-08-24"
+  },
+  {
     "id": "awb_4cf89c12d8c1623cbd6e",
     "name": "Bollywood Diwali party",
     "country": "IN",
@@ -3373,25 +3392,6 @@
       "music"
     ],
     "homepage": "https://drive.uber.radio/uber/bollywoodworkout/icecast.audio",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_665f054a192ce4a41d26",
-    "name": "Bollywood_Dance",
-    "country": "IN",
-    "subdivision": null,
-    "languages": [
-      "hi"
-    ],
-    "categories": [],
-    "tags": [
-      "dance",
-      "music"
-    ],
-    "homepage": "http://drive.uber.radio/uber/bollywooddance/icecast.audio",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -7501,7 +7501,7 @@
     "id": "awb_4304faf41c2010335674",
     "name": "Mohan Radio",
     "country": "IN",
-    "subdivision": "Tamil Nādu",
+    "subdivision": "Tamil Nadu",
     "languages": [
       "ta"
     ],
@@ -8546,7 +8546,7 @@
     "id": "awb_3385a85cdc0a7932b197",
     "name": "Radio 24",
     "country": "IN",
-    "subdivision": "Mahārāshtra",
+    "subdivision": "Maharashtra",
     "languages": [
       "en",
       "hi"
@@ -9011,7 +9011,7 @@
     "id": "awb_f7f04467ca7f9003f54b",
     "name": "Radio Digital Malayali",
     "country": "IN",
-    "subdivision": "Kerala",
+    "subdivision": "kerala",
     "languages": [
       "ml"
     ],
@@ -9519,7 +9519,7 @@
     "id": "awb_cf10664ff5d4b207bd1a",
     "name": "Radio Maharani",
     "country": "IN",
-    "subdivision": "Haryāna",
+    "subdivision": "Haryana",
     "languages": [
       "hi"
     ],
@@ -12726,6 +12726,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_ef24e7883bd78fd869f9",
+    "name": "TeKno TroniX FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "electronic"
+    ],
+    "homepage": "https://www.nobexradio.com/radio/ns-teknotronixfm/tekno-tronix-fm",
+    "favicon": "https://api.nobexradio.com/public/stations/teknotronixfm/logo",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T11:31:53Z"
   },
   {
     "id": "awb_c1c34b3627e4e0fab761",

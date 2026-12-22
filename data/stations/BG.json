@@ -270,7 +270,7 @@
       "rock"
     ],
     "homepage": "https://www.badrockradio.net/",
-    "favicon": "https://www.badrockradio.net/wp-content/uploads/2024/06/960x0-100x100.webp",
+    "favicon": "https://badrockradio.net/wp-content/themes/proradio-child/img/badrock_app_icon.jpg",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-11T21:11:14Z"
@@ -293,7 +293,7 @@
       "rock"
     ],
     "homepage": "https://www.badrockradio.net/",
-    "favicon": "https://badrockradio.net/wp-content/uploads/2025/01/max1-2.png",
+    "favicon": "https://badrockradio.net/wp-content/themes/proradio-child/img/badrock_app_icon.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-07T09:57:47Z"
@@ -644,8 +644,8 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.bumerangfm.net/",
-    "favicon": "https://www.bumerangfm.net/images/logo.jpg",
+    "homepage": "http://www.bumerangfm.net/",
+    "favicon": "http://www.bumerangfm.net/images/logo.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T13:43:03Z"
@@ -715,7 +715,7 @@
     "id": "awb_a04102be6fb04c824374",
     "name": "City HipHop R&B",
     "country": "BG",
-    "subdivision": "Sofia (stolitsa)",
+    "subdivision": "Sofia City",
     "languages": [
       "bg"
     ],
@@ -735,7 +735,7 @@
     "id": "awb_69999cd8283c68d86b97",
     "name": "City HipHop RaB",
     "country": "BG",
-    "subdivision": "Sofia (stolitsa)",
+    "subdivision": "Sofia City",
     "languages": [
       "bg"
     ],
@@ -775,7 +775,7 @@
     "id": "awb_87f28e379d6475f1d1fa",
     "name": "City Latin",
     "country": "BG",
-    "subdivision": "Sofia (stolitsa)",
+    "subdivision": "Sofia City",
     "languages": [
       "bg"
     ],
@@ -964,7 +964,7 @@
     "id": "awb_16269a6a4e652f3f3c2d",
     "name": "Deluxe Radio Bulgaria | HQ",
     "country": "BG",
-    "subdivision": "Sofia (stolitsa)",
+    "subdivision": "Sofia - town",
     "languages": [],
     "categories": [
       "ambient"
@@ -1770,7 +1770,7 @@
     "id": "awb_602af5a9dcabd91616e2",
     "name": "Fusion7",
     "country": "BG",
-    "subdivision": "Pleven",
+    "subdivision": "Плевен",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -2139,7 +2139,7 @@
     "id": "awb_7f54734a016e30efab21",
     "name": "Maxx FM Bulgaria | HQ",
     "country": "BG",
-    "subdivision": "Sofia (stolitsa)",
+    "subdivision": "Sofia - town",
     "languages": [],
     "categories": [
       "electronic"
@@ -3583,6 +3583,32 @@
     "updatedAt": "2026-12-12T02:27:04Z"
   },
   {
+    "id": "awb_600874e55f8545eae18e",
+    "name": "Radio Fresh",
+    "country": "BG",
+    "subdivision": "Sofia",
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "commercial",
+      "dance",
+      "fresh",
+      "hits",
+      "pop",
+      "top",
+      "top30"
+    ],
+    "homepage": "http://radiofresh.bg/",
+    "favicon": "http://radiofresh.bg/i/logo.png",
+    "type": null,
+    "sourceCount": 3,
+    "updatedAt": "2026-12-13T16:06:28Z"
+  },
+  {
     "id": "awb_a1a961d5c3c5f7dc47dc",
     "name": "Radio Fresh -Ruse 93,6 FM",
     "country": "BG",
@@ -3608,32 +3634,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_600874e55f8545eae18e",
-    "name": "Radio Fresh!",
-    "country": "BG",
-    "subdivision": "Sofia",
-    "languages": [
-      "bg"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "commercial",
-      "dance",
-      "fresh",
-      "hits",
-      "pop",
-      "top",
-      "top30"
-    ],
-    "homepage": "http://radiofresh.bg/",
-    "favicon": "http://radiofresh.bg/i/logo.png",
-    "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-12-13T16:06:28Z"
   },
   {
     "id": "awb_af3a967ccd110bea5165",
@@ -3799,7 +3799,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "http://radiok2.bg/",
+    "homepage": "http://www.radiok2.bg/index.php",
     "favicon": "http://www.radiok2.bg/blacklabel2.gif",
     "type": null,
     "sourceCount": 2,
@@ -3823,7 +3823,7 @@
     "id": "awb_322160445a8888cbb384",
     "name": "Radio Lagoshevtsi",
     "country": "BG",
-    "subdivision": "Vidin",
+    "subdivision": "vidin",
     "languages": [
       "bg"
     ],
@@ -4263,7 +4263,7 @@
     "id": "awb_12eb793fd12fb8ed490e",
     "name": "Radio Party Mix",
     "country": "BG",
-    "subdivision": "Sofia (stolitsa)",
+    "subdivision": "София",
     "languages": [],
     "categories": [
       "folk"
@@ -4625,7 +4625,7 @@
   },
   {
     "id": "awb_8363fabd0b25d31e8731",
-    "name": "Radio Veronika",
+    "name": "RADIO VERONIKA",
     "country": "BG",
     "subdivision": "Sofia",
     "languages": [
@@ -4641,7 +4641,7 @@
       "етно",
       "поп-фолк"
     ],
-    "homepage": "https://www.radioveronika.bg/",
+    "homepage": "http://radioveronika.bg/",
     "favicon": "https://www.radioplay.bg/assets/logos/radioveronika.png",
     "type": null,
     "sourceCount": 3,
@@ -5272,7 +5272,7 @@
     "id": "awb_16304c543c32a75577f7",
     "name": "Vanilla",
     "country": "BG",
-    "subdivision": "Sofia (stolitsa)",
+    "subdivision": "Sofia City",
     "languages": [
       "bg"
     ],
@@ -5404,7 +5404,7 @@
     "id": "awb_ba07752f0f0903774d32",
     "name": "Victoria Radio",
     "country": "BG",
-    "subdivision": "Sofia (stolitsa)",
+    "subdivision": "Sofia - town",
     "languages": [],
     "categories": [
       "pop"
@@ -6779,9 +6779,9 @@
   },
   {
     "id": "awb_ceac03347026f81dacb7",
-    "name": "��� � ����� �������",
+    "name": "��� � ����� ������",
     "country": "BG",
-    "subdivision": "Plovdiv",
+    "subdivision": "Burgas",
     "languages": [
       "bg"
     ],
@@ -6795,7 +6795,7 @@
       "public radio",
       "talk"
     ],
-    "homepage": "https://bnrnews.bg/plovdiv",
+    "homepage": "https://bnrnews.bg/burgas",
     "favicon": null,
     "type": "public",
     "sourceCount": 6,

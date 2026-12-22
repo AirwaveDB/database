@@ -14,20 +14,6 @@
     "updatedAt": "2026-01-14T22:54:11Z"
   },
   {
-    "id": "awb_49da5759f95111d9e451",
-    "name": "..:: CLUB MUSIC RADIO ::....:: CRO HITS ::..",
-    "country": "HR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://clubmusic-1.com/",
-    "favicon": "https://clubmusic-1.com/favicon.ico",
-    "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-08-24"
-  },
-  {
     "id": "awb_2b3ad95fca7f94258942",
     "name": "..:: CLUB MUSIC RADIO ::....:: ExYU POP-ROCK ::..",
     "country": "HR",
@@ -54,34 +40,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:11Z"
-  },
-  {
-    "id": "awb_8317a38ab0823d5cff7b",
-    "name": "..:: CLUB MUSIC RADIO ::....:: LOVE SONG ::..",
-    "country": "HR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://clubmusic-1.com/",
-    "favicon": "https://clubmusic-1.com/wp-content/uploads/2017/12/Logo-za-header-e1515976776641.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-14T22:54:13Z"
-  },
-  {
-    "id": "awb_bda5f1b5dae262f1ed09",
-    "name": "..:: CLUB MUSIC RADIO ::....:: TAMBURA ::..",
-    "country": "HR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://clubmusic-1.com/",
-    "favicon": "https://clubmusic-1.com/favicon.ico",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
     "id": "awb_c35c1d836b4b362a1545",
@@ -363,7 +321,7 @@
   },
   {
     "id": "awb_828d7b3ca9cabf4d22ec",
-    "name": "Bravo",
+    "name": "bravo!",
     "country": "HR",
     "subdivision": "Grad Zagreb",
     "languages": [
@@ -516,6 +474,20 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_49da5759f95111d9e451",
+    "name": "Club Music Radio - CRO HITS",
+    "country": "HR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://clubmusic-1.com/",
+    "favicon": "https://clubmusic-1.com/favicon.ico",
+    "type": null,
+    "sourceCount": 3,
+    "updatedAt": "2026-08-24"
+  },
+  {
     "id": "awb_aeb7c179ff58914ca5c3",
     "name": "Club Music Radio - Dance",
     "country": "HR",
@@ -542,6 +514,34 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_8317a38ab0823d5cff7b",
+    "name": "Club Music Radio - LOVE SONG",
+    "country": "HR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://clubmusic-1.com/",
+    "favicon": "https://clubmusic-1.com/wp-content/uploads/2017/12/Logo-za-header-e1515976776641.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-01-14T22:54:13Z"
+  },
+  {
+    "id": "awb_bda5f1b5dae262f1ed09",
+    "name": "Club Music Radio - TAMBURA",
+    "country": "HR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://clubmusic-1.com/",
+    "favicon": "https://clubmusic-1.com/favicon.ico",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
     "id": "awb_3d2f1a0cb084117f9120",
@@ -873,7 +873,7 @@
     "id": "awb_b078b83826ae2c099d4d",
     "name": "FolkyTon Radio",
     "country": "HR",
-    "subdivision": "Zagrebačka županija",
+    "subdivision": "Velika Mlaka",
     "languages": [
       "hr"
     ],
@@ -1043,22 +1043,6 @@
     "updatedAt": "2026-01-14T22:54:09Z"
   },
   {
-    "id": "awb_e6ac5a351c370833dd9e",
-    "name": "Happy FM - Tambura",
-    "country": "HR",
-    "subdivision": null,
-    "languages": [
-      "hr"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://happyfm.hr/",
-    "favicon": "https://www.zgportal.com/wp-content/uploads/2022/11/happy-fm-radio-sa-srcem-i-tijelom-2022.jpg",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-15T01:10:16Z"
-  },
-  {
     "id": "awb_a1980ded41750adf0735",
     "name": "Happy FM Croatia",
     "country": "HR",
@@ -1103,6 +1087,22 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T06:51:37Z"
+  },
+  {
+    "id": "awb_e6ac5a351c370833dd9e",
+    "name": "Happy FM Tambura",
+    "country": "HR",
+    "subdivision": null,
+    "languages": [
+      "hr"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://happyfm.hr/",
+    "favicon": "https://www.zgportal.com/wp-content/uploads/2022/11/happy-fm-radio-sa-srcem-i-tijelom-2022.jpg",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-01-15T01:10:16Z"
   },
   {
     "id": "awb_5a995584c5e3c3b0cfad",
@@ -1272,7 +1272,7 @@
     "id": "awb_34c0c6a84f98dd6cff19",
     "name": "HRT HR 2",
     "country": "HR",
-    "subdivision": "Grad Zagreb",
+    "subdivision": "Zagreb",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -1847,7 +1847,7 @@
     "id": "awb_cd9112f7b5bb39f583d7",
     "name": "KLFM.org",
     "country": "HR",
-    "subdivision": "Splitsko-dalmatinska županija",
+    "subdivision": "Splitsko-Dalmatinska",
     "languages": [
       "hr"
     ],
@@ -2384,7 +2384,7 @@
     "id": "awb_83dcc52d84202cbc2e17",
     "name": "Prolaznik Evergreen Lepoglava",
     "country": "HR",
-    "subdivision": "Varaždinska županija",
+    "subdivision": "Varaždinska",
     "languages": [
       "en",
       "hr"
@@ -2523,7 +2523,7 @@
     "id": "awb_2bf5701d250728a170cb",
     "name": "Radio 105 Selnica (HR)",
     "country": "HR",
-    "subdivision": "Međimurska županija",
+    "subdivision": "Medjimurje",
     "languages": [
       "hr"
     ],
@@ -3061,7 +3061,7 @@
     "id": "awb_4c02162f9423ff872d1e",
     "name": "Radio Drniš 89,0 MHz",
     "country": "HR",
-    "subdivision": "Šibensko-kninska županija",
+    "subdivision": "Kralja Zvonimira 8, Drniš",
     "languages": [
       "hr"
     ],
@@ -3599,7 +3599,7 @@
     "id": "awb_6f2f01275d3b4ffd064c",
     "name": "Radio Max",
     "country": "HR",
-    "subdivision": "Varaždinska županija",
+    "subdivision": "Varaždinska",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -4474,7 +4474,7 @@
     "id": "awb_2b776f575f4b9513d713",
     "name": "REPLAY NEWS - Hrvatski Radio informacija svakih 5 minuta",
     "country": "HR",
-    "subdivision": "Grad Zagreb",
+    "subdivision": "Zagreb",
     "languages": [
       "hr"
     ],
@@ -4750,7 +4750,7 @@
     "id": "awb_6c56dbfad4e25bc4a268",
     "name": "Top Radio Gold",
     "country": "HR",
-    "subdivision": "Grad Zagreb",
+    "subdivision": "Zagreb",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -4764,7 +4764,7 @@
     "id": "awb_d515c2709dad818a8e72",
     "name": "Top Radio Pop",
     "country": "HR",
-    "subdivision": "Grad Zagreb",
+    "subdivision": "Zagreb",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -4778,7 +4778,7 @@
     "id": "awb_b97ee9045ec2f04c0e03",
     "name": "Top Radio Rock",
     "country": "HR",
-    "subdivision": "Grad Zagreb",
+    "subdivision": "Zagreb",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -4792,7 +4792,7 @@
     "id": "awb_b2de10e1b564b0c0d6c9",
     "name": "Top Radio Yugo",
     "country": "HR",
-    "subdivision": "Grad Zagreb",
+    "subdivision": "Zagreb",
     "languages": [],
     "categories": [],
     "tags": [],

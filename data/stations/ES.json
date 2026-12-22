@@ -29,7 +29,7 @@
     "id": "awb_c58e1bbc6161bda1a5a1",
     "name": "_Funky Corner Radio (Spain)",
     "country": "ES",
-    "subdivision": "Barcelona [Barcelona]",
+    "subdivision": "Barcelona",
     "languages": [
       "en"
     ],
@@ -232,7 +232,7 @@
     "id": "awb_f4840b65f62715176063",
     "name": "#1 Splash Lounge",
     "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
+    "subdivision": "Ibiza",
     "languages": [
       "en"
     ],
@@ -537,6 +537,27 @@
     "updatedAt": "2026-12-11T20:18:04Z"
   },
   {
+    "id": "awb_0f3e7f1a2a92235eb426",
+    "name": "40 JEREZ",
+    "country": "ES",
+    "subdivision": "Cádiz",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "el gallo",
+      "top40"
+    ],
+    "homepage": "https://los40jerez.com/",
+    "favicon": "https://los40es00.epimg.net/iconos/v3.x/v1.0/cabeceras/logo_40.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T15:44:22Z"
+  },
+  {
     "id": "awb_28079ae1898d9f716247",
     "name": "40.200 Radio Villa",
     "country": "ES",
@@ -604,7 +625,7 @@
     "id": "awb_df8681a04c3ed889f0d3",
     "name": "80 Hits Barcelona",
     "country": "ES",
-    "subdivision": "Barcelona [Barcelona]",
+    "subdivision": "Barcelona",
     "languages": [
       "de",
       "en",
@@ -1069,6 +1090,39 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T23:33:22Z"
+  },
+  {
+    "id": "awb_fa9d5c94849348761dc2",
+    "name": "AGNIUSA FM",
+    "country": "ES",
+    "subdivision": "Madrid",
+    "languages": [],
+    "categories": [
+      "electronic",
+      "latin",
+      "oldies"
+    ],
+    "tags": [
+      "andean music",
+      "bachata",
+      "cumbia",
+      "dance 80s 90s",
+      "electronic",
+      "italo disco",
+      "latin",
+      "melodic techno",
+      "merengue",
+      "radio madrid",
+      "salsa",
+      "slap house",
+      "spanish",
+      "synthpop"
+    ],
+    "homepage": "https://agniusa-fm.pages.dev/#escuchar",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T19:31:24Z"
   },
   {
     "id": "awb_2011c38dda45b19bca5d",
@@ -1668,7 +1722,7 @@
       "local",
       "spain"
     ],
-    "homepage": "https://www.aragonplay.es/radios/aragon-radio",
+    "homepage": "https://www.aragonplay.es/radios/aragon-radio-teruel",
     "favicon": "https://graph.facebook.com/aragonradio/picture?width=200&height=200",
     "type": null,
     "sourceCount": 3,
@@ -2112,7 +2166,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.bayradio.fm/",
-    "favicon": "https://www.bayradio.fm/wp-content/uploads/2024/01/bayradio_spain.png",
+    "favicon": "https://www.bayradio.fm/wp-content/uploads/2023/09/bayradio_spain.webp",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:12Z"
@@ -2289,7 +2343,7 @@
   },
   {
     "id": "awb_14a68cf1e031a1db0967",
-    "name": "Bilbo Hiria irratia",
+    "name": "Bilbo Hiria Irratia",
     "country": "ES",
     "subdivision": null,
     "languages": [],
@@ -3019,7 +3073,7 @@
     "id": "awb_a093a30703c5df2eb2ca",
     "name": "Cadena SER - Ràdio Barcelona",
     "country": "ES",
-    "subdivision": "Barcelona [Barcelona]",
+    "subdivision": "Barcelona",
     "languages": [
       "ca"
     ],
@@ -3560,34 +3614,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
-  },
-  {
-    "id": "awb_8431b00bf21207b29ab5",
-    "name": "Cadena Ser + Santander",
-    "country": "ES",
-    "subdivision": "Cantabria",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "news",
-      "sports"
-    ],
-    "tags": [
-      "debates y deportes",
-      "live",
-      "local news",
-      "local radio",
-      "news",
-      "noticias",
-      "noticias locales",
-      "talks"
-    ],
-    "homepage": "https://cadenaser.com/",
-    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240620_210054883.jpg?alt=media&token=175e5ab8-cd0d-47e3-a6cb-6bf5bf6edec2",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T15:13:24Z"
   },
   {
     "id": "awb_9fd2e34dcd2a267da14a",
@@ -4138,6 +4164,34 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T22:16:15Z"
+  },
+  {
+    "id": "awb_8431b00bf21207b29ab5",
+    "name": "Cadena SER Santander",
+    "country": "ES",
+    "subdivision": "Cantabria",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news",
+      "sports"
+    ],
+    "tags": [
+      "debates y deportes",
+      "live",
+      "local news",
+      "local radio",
+      "news",
+      "noticias",
+      "noticias locales",
+      "talks"
+    ],
+    "homepage": "https://cadenaser.com/radio-santander/",
+    "favicon": "https://cadenaser00.epimg.net/favicon.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T15:13:24Z"
   },
   {
     "id": "awb_33b069ae81a2a8945f2a",
@@ -5109,7 +5163,7 @@
     "id": "awb_071edef54cdd51775760",
     "name": "Catalunya Informació (Catinfo)",
     "country": "ES",
-    "subdivision": "Catalunya [Cataluña]",
+    "subdivision": "Catalunya",
     "languages": [
       "ca"
     ],
@@ -5153,7 +5207,7 @@
     "id": "awb_57559a6caa916fbe5df2",
     "name": "Catalunya Música (CatMúsica)",
     "country": "ES",
-    "subdivision": "Catalunya [Cataluña]",
+    "subdivision": "Catalunya",
     "languages": [
       "ca"
     ],
@@ -5907,6 +5961,26 @@
     "updatedAt": "2026-12-13T18:55:40Z"
   },
   {
+    "id": "awb_d1f7129cec7a285ea965",
+    "name": "COPE + Sevilla",
+    "country": "ES",
+    "subdivision": "Andalucía",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "local news"
+    ],
+    "homepage": "https://www.cope.es/directos/cope-mas-sevilla",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T21:08:32Z"
+  },
+  {
     "id": "awb_4601a2d2b8611a4f1b93",
     "name": "Cope + Zamora",
     "country": "ES",
@@ -6340,6 +6414,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T18:47:40Z"
+  },
+  {
+    "id": "awb_d860dd68d1d367eea8c9",
+    "name": "COPE Córdoba",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.cope.es/emisoras/andalucia/cordoba-provincia/cordoba#",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T05:40:39Z"
   },
   {
     "id": "awb_2d770cd3ff9fac5434b6",
@@ -7314,26 +7402,6 @@
     "updatedAt": "2026-12-13T10:05:30Z"
   },
   {
-    "id": "awb_d1f7129cec7a285ea965",
-    "name": "Cope Sevilla",
-    "country": "ES",
-    "subdivision": "Andalucía",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "local news"
-    ],
-    "homepage": "https://www.cope.es/directos/sevilla",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-11T21:08:32Z"
-  },
-  {
     "id": "awb_4c111f4afd8e78632f99",
     "name": "COPE Sierra Norte",
     "country": "ES",
@@ -7927,6 +7995,20 @@
     "updatedAt": "2026-10-22T22:34:53Z"
   },
   {
+    "id": "awb_61f8a3304f0728fc05e4",
+    "name": "Dance XL",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T05:40:10Z"
+  },
+  {
     "id": "awb_759b97714245399dff6c",
     "name": "Dark City Signal",
     "country": "ES",
@@ -8157,7 +8239,7 @@
     "id": "awb_a27fa3494fda9c65bffc",
     "name": "delicious.beach - formentera lounge radio",
     "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
+    "subdivision": "Formentera",
     "languages": [
       "de",
       "en",
@@ -8949,7 +9031,7 @@
     "id": "awb_bcb2151f61925cdaf3e0",
     "name": "Eixample Barcelona Radio",
     "country": "ES",
-    "subdivision": "Barcelona [Barcelona]",
+    "subdivision": "Barcelona",
     "languages": [
       "ca",
       "es"
@@ -9573,7 +9655,7 @@
     "id": "awb_740a4d6bdd80e0368e89",
     "name": "Esplugues FM",
     "country": "ES",
-    "subdivision": "Barcelona [Barcelona]",
+    "subdivision": "Barcelona",
     "languages": [
       "ca"
     ],
@@ -10691,7 +10773,7 @@
   },
   {
     "id": "awb_f433e78959235ca1fde4",
-    "name": "Flow Radio",
+    "name": "FLOW RADIO",
     "country": "ES",
     "subdivision": "Madrid",
     "languages": [
@@ -10699,8 +10781,8 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.flowradio.es/",
-    "favicon": "https://flowradio.es/wp-content/uploads/2024/06/cropped-logo_flowradio_web-1.png",
+    "homepage": "https://flowradio.es/",
+    "favicon": "https://flowradio.es/wp-content/uploads/2024/01/flow_cuadrado_50px.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T13:16:32Z"
@@ -11456,10 +11538,36 @@
     "updatedAt": "2026-12-13T11:50:28Z"
   },
   {
+    "id": "awb_6facae86ff5c996df0f7",
+    "name": "Gozadera FM (Sevilla)",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin",
+      "pop"
+    ],
+    "tags": [
+      "comercial",
+      "dembow",
+      "latino",
+      "pop",
+      "reggaeton",
+      "urban"
+    ],
+    "homepage": "https://gozadera.es/",
+    "favicon": "https://gozadera.es/favicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T17:50:29Z"
+  },
+  {
     "id": "awb_516e4d9292fa4b8881aa",
     "name": "Graba Radio Ibiza",
     "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
+    "subdivision": "Ibiza",
     "languages": [
       "it"
     ],
@@ -11766,7 +11874,7 @@
     "id": "awb_71df30a7a190ffe4a592",
     "name": "Hits 1 Ibiza",
     "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
+    "subdivision": "Ibiza",
     "languages": [
       "en"
     ],
@@ -11803,7 +11911,7 @@
     "id": "awb_12693c4da1daea07cb23",
     "name": "Hits 1 Mallorca",
     "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
+    "subdivision": "Illes Balears",
     "languages": [
       "af",
       "en",
@@ -12421,7 +12529,7 @@
     "id": "awb_4f361f61da309e28342b",
     "name": "Ibiza Global Classics",
     "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
+    "subdivision": "Ibiza",
     "languages": [
       "en",
       "es"
@@ -12558,7 +12666,7 @@
     "id": "awb_d7f5bc19ebdab0fcf096",
     "name": "Ibiza Sonica",
     "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
+    "subdivision": "Ibiza",
     "languages": [
       "en"
     ],
@@ -12675,7 +12783,7 @@
     "id": "awb_cb4e1d77ab6788b597af",
     "name": "Ibiza World Club Tour Channel",
     "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
+    "subdivision": "Ibiza",
     "languages": [
       "en"
     ],
@@ -12775,7 +12883,7 @@
     "id": "awb_533f7520c322dc7930e5",
     "name": "iCat FM",
     "country": "ES",
-    "subdivision": "Catalunya [Cataluña]",
+    "subdivision": "Catalunya",
     "languages": [
       "ca"
     ],
@@ -12834,7 +12942,7 @@
     "id": "awb_d3e778634401c4f679d9",
     "name": "Imagina Radio",
     "country": "ES",
-    "subdivision": "Catalunya [Cataluña]",
+    "subdivision": "Catalunya",
     "languages": [],
     "categories": [
       "oldies"
@@ -12948,7 +13056,7 @@
     "id": "awb_fcc8536ef348bd940830",
     "name": "Inolvidable FM",
     "country": "ES",
-    "subdivision": "Las Palmas",
+    "subdivision": "Las Palmas de Gran Canaria",
     "languages": [],
     "categories": [
       "oldies",
@@ -13088,7 +13196,7 @@
     "id": "awb_058c86a7b7f01dcece91",
     "name": "Italiana FM",
     "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
+    "subdivision": "Palma de Mallorca",
     "languages": [],
     "categories": [
       "folk"
@@ -13181,7 +13289,7 @@
     "id": "awb_3ddf706ea4fce0aaad39",
     "name": "Jazz Crusader",
     "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
+    "subdivision": "Palma de Mallorca",
     "languages": [
       "de"
     ],
@@ -13261,7 +13369,7 @@
     "id": "awb_eb6bce77c0a92a537ddc",
     "name": "Jazz Radio Spain",
     "country": "ES",
-    "subdivision": "Madrid, Comunidad de",
+    "subdivision": "Comunidad de Madrid",
     "languages": [],
     "categories": [
       "jazz"
@@ -13430,7 +13538,7 @@
       "indie",
       "rock"
     ],
-    "homepage": "https://www.k-rock.eu/",
+    "homepage": "https://www.k-rock.eu/cms/",
     "favicon": "https://www.k-rock.eu/cms/wp-content/uploads/2000x1200-1-copy-1-1536x922.png",
     "type": null,
     "sourceCount": 2,
@@ -13796,7 +13904,7 @@
     "id": "awb_bea3309c0ebc19e92c95",
     "name": "La Clave Stereo 93.6",
     "country": "ES",
-    "subdivision": "Las Palmas",
+    "subdivision": "Lanzarote",
     "languages": [],
     "categories": [
       "latin"
@@ -16311,7 +16419,7 @@
     "id": "awb_b35cc42db27318d8b880",
     "name": "Mediterrani FM Barcelona",
     "country": "ES",
-    "subdivision": "Barcelona [Barcelona]",
+    "subdivision": "Barcelona",
     "languages": [
       "es"
     ],
@@ -16687,6 +16795,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-05-24T12:27:04Z"
+  },
+  {
+    "id": "awb_c07ab9928fc61b6e4e9f",
+    "name": "MOVISTAR PLUS",
+    "country": "ES",
+    "subdivision": "Madrid",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.movistarplus.es/",
+    "favicon": "https://logo.m3uassets.com/movistarplus.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T15:28:20Z"
   },
   {
     "id": "awb_e29ed84e04506f39555d",
@@ -17416,7 +17538,7 @@
     "id": "awb_9bd6fb6616fa608cac54",
     "name": "Ona Mediterrània",
     "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
+    "subdivision": "Illes Balears",
     "languages": [
       "ca"
     ],
@@ -20258,7 +20380,7 @@
     "id": "awb_b6e8113da01612c8939e",
     "name": "OpenLab Radio",
     "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
+    "subdivision": "Ibiza",
     "languages": [
       "en"
     ],
@@ -21203,7 +21325,7 @@
     "id": "awb_a3cb2a425d869e8d9b7f",
     "name": "RAC1 +1",
     "country": "ES",
-    "subdivision": "Catalunya [Cataluña]",
+    "subdivision": "Catalunya",
     "languages": [
       "ca"
     ],
@@ -21229,7 +21351,7 @@
     "id": "awb_6d0570deed1a6dbce9ae",
     "name": "RAC105",
     "country": "ES",
-    "subdivision": "Catalunya [Cataluña]",
+    "subdivision": "Catalunya",
     "languages": [
       "ca"
     ],
@@ -21789,7 +21911,7 @@
       "free radio"
     ],
     "homepage": "https://radioalmaina.org/",
-    "favicon": "https://radioalmaina.org/wp-content/uploads/2023/10/cropped-logo_radio_almaina-1-180x180.png",
+    "favicon": "https://radioalmaina.org/wp-content/uploads/2023/12/bannerweb-negro_800-1.jpg",
     "type": "community",
     "sourceCount": 3,
     "updatedAt": "2026-12-12T03:04:50Z"
@@ -22328,7 +22450,7 @@
     "id": "awb_f8c46448c1cbf6e22ecb",
     "name": "Radio Calima",
     "country": "ES",
-    "subdivision": "Las Palmas",
+    "subdivision": "Gran Canaria",
     "languages": [
       "it"
     ],
@@ -22522,7 +22644,7 @@
     "id": "awb_7d58a75410995863f7cb",
     "name": "Radio Castelldefels",
     "country": "ES",
-    "subdivision": "Barcelona [Barcelona]",
+    "subdivision": "Barcelona",
     "languages": [
       "es"
     ],
@@ -23402,7 +23524,7 @@
     "id": "awb_3d30cb3376e4a000eab7",
     "name": "Radio Europa",
     "country": "ES",
-    "subdivision": "Santa Cruz de Tenerife",
+    "subdivision": "Tenerife",
     "languages": [
       "de"
     ],
@@ -23565,7 +23687,7 @@
     "id": "awb_fd81c2a61777ce1c2d17",
     "name": "Radio FilispiM",
     "country": "ES",
-    "subdivision": "Galicia [Galicia]",
+    "subdivision": "Galicia",
     "languages": [
       "es",
       "gl"
@@ -24556,7 +24678,7 @@
       "país vasco",
       "spain"
     ],
-    "homepage": "http://www.radiolider.com/inicio",
+    "homepage": "https://radiolider.com/directo/",
     "favicon": "https://graph.facebook.com/radiolidergalicia/picture?width=200&height=200",
     "type": null,
     "sourceCount": 4,
@@ -24587,7 +24709,7 @@
     "id": "awb_3620627e37407079829c",
     "name": "Radio Líder Santiago",
     "country": "ES",
-    "subdivision": "Galicia [Galicia]",
+    "subdivision": "Galiza",
     "languages": [
       "es",
       "gl"
@@ -25200,7 +25322,7 @@
   },
   {
     "id": "awb_eae89279089f361794d2",
-    "name": "RADIO MARÍA ESPAÑA",
+    "name": "Radio María España",
     "country": "ES",
     "subdivision": "Madrid",
     "languages": [
@@ -25317,7 +25439,7 @@
     "id": "awb_16aa5e9af723c99d78e9",
     "name": "Radio Matorral",
     "country": "ES",
-    "subdivision": "Madrid, Comunidad de",
+    "subdivision": "Comunidad de Madrid",
     "languages": [],
     "categories": [
       "talk"
@@ -26628,7 +26750,7 @@
       "pop",
       "smooth jazz"
     ],
-    "homepage": "https://www.radioradio.es/",
+    "homepage": "https://radioradio.es/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -29296,7 +29418,7 @@
     "id": "awb_6eed06b5ea0546943787",
     "name": "Remember Radio",
     "country": "ES",
-    "subdivision": "Valenciana, Comunidad",
+    "subdivision": "Valencia, Castellón",
     "languages": [
       "es"
     ],
@@ -30262,7 +30384,7 @@
     "id": "awb_5cb043d7129b4494bf1a",
     "name": "RPV Gran Canaria",
     "country": "ES",
-    "subdivision": "Las Palmas",
+    "subdivision": "Gran Canaria",
     "languages": [
       "de"
     ],
@@ -30519,7 +30641,7 @@
     "id": "awb_e314147d17121c9ab323",
     "name": "scannerFM",
     "country": "ES",
-    "subdivision": "Barcelona [Barcelona]",
+    "subdivision": "Barcelona",
     "languages": [
       "es"
     ],
@@ -32746,7 +32868,7 @@
     "id": "awb_47f418c8a2e7b0ddc727",
     "name": "Sol Radio",
     "country": "ES",
-    "subdivision": "Madrid, Comunidad de",
+    "subdivision": "Comunidad de Madrid",
     "languages": [
       "es"
     ],
@@ -33564,6 +33686,26 @@
     "updatedAt": "2026-03-02T00:11:26Z"
   },
   {
+    "id": "awb_9ea69b655ce0cbd45e08",
+    "name": "TVE INT",
+    "country": "ES",
+    "subdivision": "Madrid",
+    "languages": [],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "broncano",
+      "navidad",
+      "td"
+    ],
+    "homepage": "https://www.rtve..es/",
+    "favicon": "https://logo.m3uassets.com/la1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T15:39:39Z"
+  },
+  {
     "id": "awb_14ecea486aa31eee9add",
     "name": "TVLeganés",
     "country": "ES",
@@ -33700,7 +33842,7 @@
     "id": "awb_60668b862f76c8a40ef9",
     "name": "Ushuaia Radio (87.7 FM) Madrid",
     "country": "ES",
-    "subdivision": "Madrid, Comunidad de",
+    "subdivision": "Comunidad de Madrid",
     "languages": [
       "es"
     ],
@@ -33987,6 +34129,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T23:08:49Z"
+  },
+  {
+    "id": "awb_b7c07c6c54cd9b0a975c",
+    "name": "Volcan Radio 94.2",
+    "country": "ES",
+    "subdivision": "Canarias",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "94.2 fm",
+      "canarias",
+      "la graciosa",
+      "lanzarote",
+      "variada"
+    ],
+    "homepage": "https://volcanradio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T23:52:16Z"
   },
   {
     "id": "awb_95ade2b3953c6bd25f19",
@@ -34375,7 +34539,7 @@
       "regional"
     ],
     "homepage": "https://www.zintzilik.net/",
-    "favicon": "https://www.zintzilik.net/files/2025/10/cropped-zintzilik_burua_2025_2026-768x186.jpg",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV3vMNatPA5rYMqc_2JYTK7LqwaN2xuYLJxdfBOtJpnw&s=10",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-05T21:48:33Z"

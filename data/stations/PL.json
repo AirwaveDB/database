@@ -81,6 +81,22 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
+    "id": "awb_8c88b185ff8bb52284f7",
+    "name": "357",
+    "country": "PL",
+    "subdivision": null,
+    "languages": [
+      "pl"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.google.com/url?sa=i&source=web&rct=j&url=https://radio357.pl/&ved=2ahUKEwj_rJLiuteYAxVDUcMIHV5zKlAQy_kOeggIAggBCA0QAA&opi=89978449&cd&psig=AOvVaw3JYqh1KUdNQVNjdQWOxjS0&ust=1797494448846000",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-16T08:03:02Z"
+  },
+  {
     "id": "awb_f1f91e9b588dce255eae",
     "name": "4fun tv",
     "country": "PL",
@@ -161,6 +177,34 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:50:30Z"
+  },
+  {
+    "id": "awb_14ccdb4e55a4ca93d09d",
+    "name": "AIcustic Radio",
+    "country": "PL",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "pl"
+    ],
+    "categories": [
+      "ambient",
+      "latin",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "chillout",
+      "dance",
+      "latin",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://radio.castpol.pl/public/aicustic_radio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T17:38:28Z"
   },
   {
     "id": "awb_0a744365606554d9aaf4",
@@ -283,26 +327,6 @@
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-13T12:22:38Z"
-  },
-  {
-    "id": "awb_77f416f044cc94d4b9be",
-    "name": "Antyradio (Katowice)",
-    "country": "PL",
-    "subdivision": "Śląskie",
-    "languages": [
-      "pl"
-    ],
-    "categories": [
-      "rock"
-    ],
-    "tags": [
-      "rock"
-    ],
-    "homepage": "https://www.antyradio.pl/",
-    "favicon": "https://prowly-prod.s3.eu-west-1.amazonaws.com/uploads/4587/assets/32515/large_Logo_podstawowe_Antyradio.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-11T20:47:59Z"
   },
   {
     "id": "awb_e8ab1f6d65219e66c2dc",
@@ -429,6 +453,26 @@
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_77f416f044cc94d4b9be",
+    "name": "Antyradio Katowice",
+    "country": "PL",
+    "subdivision": "Śląskie",
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://www.antyradio.pl/",
+    "favicon": "https://prowly-prod.s3.eu-west-1.amazonaws.com/uploads/4587/assets/32515/large_Logo_podstawowe_Antyradio.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T20:47:59Z"
   },
   {
     "id": "awb_458f3295a66fc6368ab8",
@@ -1412,7 +1456,7 @@
     "id": "awb_220fda69d8fc5f51ddbc",
     "name": "DzikieRadio",
     "country": "PL",
-    "subdivision": "Śląskie",
+    "subdivision": "Żywiecki",
     "languages": [
       "pl"
     ],
@@ -1479,7 +1523,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://el-stacja.pl/wp/",
+    "homepage": "https://el-stacja.pl/",
     "favicon": "https://el-stacja.pl/logo.png",
     "type": null,
     "sourceCount": 2,
@@ -1548,7 +1592,7 @@
     "id": "awb_18e631ae31d8bbc19478",
     "name": "Eska - Białystok",
     "country": "PL",
-    "subdivision": "Podlaskie",
+    "subdivision": "Bialystok",
     "languages": [
       "pl"
     ],
@@ -1575,7 +1619,7 @@
     "id": "awb_402d3a8bfae6bf84e5a1",
     "name": "ESKA - Do Pracy",
     "country": "PL",
-    "subdivision": "Mazowieckie",
+    "subdivision": "Warsaw",
     "languages": [
       "pl"
     ],
@@ -1600,7 +1644,7 @@
     "id": "awb_5e22c2383d594ce116fe",
     "name": "ESKA - Gorąca 20",
     "country": "PL",
-    "subdivision": "Mazowieckie",
+    "subdivision": "Warsaw",
     "languages": [
       "pl"
     ],
@@ -1625,7 +1669,7 @@
     "id": "awb_6647795d95cb1c6f3d26",
     "name": "ESKA - Impreska",
     "country": "PL",
-    "subdivision": "Mazowieckie",
+    "subdivision": "Warsaw",
     "languages": [
       "pl"
     ],
@@ -1667,7 +1711,7 @@
     "id": "awb_10e9850980edeb0bde68",
     "name": "ESKA - Summer City",
     "country": "PL",
-    "subdivision": "Mazowieckie",
+    "subdivision": "Warsaw",
     "languages": [
       "pl"
     ],
@@ -3591,7 +3635,7 @@
     "id": "awb_38aee081085cbfccdec8",
     "name": "Melo Radio Śląsk (Katowice)",
     "country": "PL",
-    "subdivision": "Śląskie",
+    "subdivision": "Slaskie",
     "languages": [
       "pl"
     ],
@@ -3631,7 +3675,7 @@
     "id": "awb_9a9b8f3b3be526af0f02",
     "name": "Meloradio FM",
     "country": "PL",
-    "subdivision": "Mazowieckie",
+    "subdivision": "Warsaw",
     "languages": [
       "pl"
     ],
@@ -3738,7 +3782,7 @@
     "id": "awb_594231e568b98de977a4",
     "name": "Meloradio Wrocław",
     "country": "PL",
-    "subdivision": "Dolnośląskie",
+    "subdivision": "dolnośląskie",
     "languages": [
       "pl"
     ],
@@ -4255,7 +4299,7 @@
     "id": "awb_9fca6037a173a30205b1",
     "name": "nadzieja.FM",
     "country": "PL",
-    "subdivision": "Mazowieckie",
+    "subdivision": "mazowieckie",
     "languages": [
       "pl"
     ],
@@ -5844,7 +5888,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://www.radiobaobab.pl/radiobaobab/",
+    "homepage": "http://radiobaobab.pl/",
     "favicon": "http://radiobaobab.pl/images/logo.gif",
     "type": null,
     "sourceCount": 2,
@@ -6145,7 +6189,7 @@
     "id": "awb_a3f337b3254d8a896615",
     "name": "Radio Centrum Lublin",
     "country": "PL",
-    "subdivision": "Lubelskie",
+    "subdivision": "Lublin",
     "languages": [
       "pl"
     ],
@@ -6636,7 +6680,7 @@
     "id": "awb_53c9891361f3d6a09ed3",
     "name": "Radio Disco-Dance",
     "country": "PL",
-    "subdivision": "Pomorskie",
+    "subdivision": "Gdansk",
     "languages": [
       "pl"
     ],
@@ -6762,7 +6806,7 @@
     "id": "awb_60d8b6edca6fb7840dbf",
     "name": "Radio Dzwiek",
     "country": "PL",
-    "subdivision": "Śląskie",
+    "subdivision": "Slaskie",
     "languages": [
       "pl"
     ],
@@ -7622,7 +7666,7 @@
     "id": "awb_47314300b31e3009dc39",
     "name": "Radio FTM",
     "country": "PL",
-    "subdivision": "Małopolskie",
+    "subdivision": "Lesser Poland",
     "languages": [
       "pl"
     ],
@@ -7678,7 +7722,7 @@
     "id": "awb_1d7f820f728e74ecf70c",
     "name": "Radio Gdańsk REGIONY DAB2",
     "country": "PL",
-    "subdivision": "Pomorskie",
+    "subdivision": "pomorskie",
     "languages": [
       "pl"
     ],
@@ -9419,7 +9463,7 @@
     "id": "awb_2a51d9f74045c09ef743",
     "name": "Radio Mrągowo",
     "country": "PL",
-    "subdivision": "Warmińsko-Mazurskie",
+    "subdivision": "warmińsko-mazurskie",
     "languages": [
       "pl"
     ],
@@ -9503,7 +9547,7 @@
     "id": "awb_65f5141e1f8c14660965",
     "name": "Radio Na Stoku",
     "country": "PL",
-    "subdivision": "Podlaskie",
+    "subdivision": "Białystok",
     "languages": [],
     "categories": [
       "pop"
@@ -9649,7 +9693,7 @@
       "adult contemporary"
     ],
     "homepage": "https://nowyswiat.online/",
-    "favicon": "https://dl.memuplay.com/new_market/img/com.thehouseofcode.radio_nowy_swiat.icon.2021-03-20-18-25-39.png",
+    "favicon": "https://dabplus.live/logo/ea4141ebdcca43ef81e6f8e7351b4309.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-05T19:43:23Z"
@@ -10564,7 +10608,7 @@
     "id": "awb_961f34a2f549ffdcf6b2",
     "name": "Radio Plus Gdansk",
     "country": "PL",
-    "subdivision": "Pomorskie",
+    "subdivision": "pomorskie",
     "languages": [
       "pl"
     ],
@@ -10669,7 +10713,7 @@
     "id": "awb_676a45fdd4cde8f4768e",
     "name": "Radio Podlasie 2",
     "country": "PL",
-    "subdivision": "Podlaskie",
+    "subdivision": "Podlasie",
     "languages": [
       "pl"
     ],
@@ -10958,7 +11002,7 @@
     "id": "awb_5e10f23e7c2fecc54d18",
     "name": "Radio RAM",
     "country": "PL",
-    "subdivision": "Dolnośląskie",
+    "subdivision": "dolnośląskie",
     "languages": [
       "pl"
     ],
@@ -10977,7 +11021,7 @@
       "smooth-jazz",
       "soul"
     ],
-    "homepage": "http://www.radioram.pl/",
+    "homepage": "https://radioram.pl/",
     "favicon": "http://www.radioram.pl/img/layout/logo.png",
     "type": null,
     "sourceCount": 3,
@@ -12224,7 +12268,7 @@
     "id": "awb_edb060c76e1796ea9c72",
     "name": "Radio Tango Uno",
     "country": "PL",
-    "subdivision": "Mazowieckie",
+    "subdivision": "mazowieckie",
     "languages": [
       "en",
       "pl"
@@ -13025,7 +13069,7 @@
     "id": "awb_f17b8cd927049ad62fa6",
     "name": "Radio ZET 128",
     "country": "PL",
-    "subdivision": "Mazowieckie",
+    "subdivision": "Warszawa",
     "languages": [
       "pl"
     ],
@@ -13046,7 +13090,7 @@
     "id": "awb_87df41c018095acd65ad",
     "name": "Radio ZET 128 Kbps",
     "country": "PL",
-    "subdivision": "Mazowieckie",
+    "subdivision": "Warszawa",
     "languages": [
       "pl"
     ],
@@ -13493,7 +13537,7 @@
     "id": "awb_86034d8d798abb2f07fb",
     "name": "RadioBEST.pl",
     "country": "PL",
-    "subdivision": "Śląskie",
+    "subdivision": "Gorny Slask",
     "languages": [
       "pl"
     ],
@@ -13534,6 +13578,32 @@
     "updatedAt": "2026-12-12T00:12:52Z"
   },
   {
+    "id": "awb_95cd269c4c05e765860a",
+    "name": "RadioCmp3.eu - Kanał Główny",
+    "country": "PL",
+    "subdivision": "Warszawa",
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "club",
+      "dance",
+      "disco",
+      "house",
+      "party",
+      "polish",
+      "techno"
+    ],
+    "homepage": "https://radiocmp3.eu/",
+    "favicon": "https://radiocmp3.eu/img/avatar-big.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T22:14:03Z"
+  },
+  {
     "id": "awb_335d6fd25006609802e3",
     "name": "RadioCmp3.eu - Klubowe Sety Dj, Mix | Kanal DjSet",
     "country": "PL",
@@ -13556,32 +13626,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T01:34:50Z"
-  },
-  {
-    "id": "awb_95cd269c4c05e765860a",
-    "name": "RadioCmp3.eu - Muzyka Klubowa | Kanal Glowny",
-    "country": "PL",
-    "subdivision": "Mazowieckie",
-    "languages": [
-      "pl"
-    ],
-    "categories": [
-      "electronic"
-    ],
-    "tags": [
-      "club",
-      "dance",
-      "disco",
-      "house",
-      "party",
-      "polish",
-      "techno"
-    ],
-    "homepage": "https://radiocmp3.eu/",
-    "favicon": "https://radiocmp3.eu/img/avatar-big.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-11T22:14:03Z"
   },
   {
     "id": "awb_b293de5c6a53a0d9339f",
@@ -13805,7 +13849,7 @@
   },
   {
     "id": "awb_b9a714ed8596a6b08943",
-    "name": "Radioparty.pl Trance Party",
+    "name": "RadioParty.pl Trance Party",
     "country": "PL",
     "subdivision": "Małopolskie",
     "languages": [
@@ -13817,7 +13861,7 @@
     "tags": [
       "trance"
     ],
-    "homepage": "http://www.radioparty.pl/kanaltrance.html",
+    "homepage": "https://www.radioparty.pl/kanaltrance.html",
     "favicon": "http://radioparty.pl//favicon.ico",
     "type": null,
     "sourceCount": 2,
@@ -14564,7 +14608,7 @@
   },
   {
     "id": "awb_fbe4a26594a4233f924b",
-    "name": "RMF 90s Dance",
+    "name": "RMF 90s dance",
     "country": "PL",
     "subdivision": "Małopolskie",
     "languages": [
@@ -14574,7 +14618,7 @@
     "tags": [
       "dance"
     ],
-    "homepage": "http://www.rmfon.pl/play,130",
+    "homepage": "https://www.rmfon.pl/play,130#p",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -15056,7 +15100,7 @@
     "tags": [
       "club"
     ],
-    "homepage": "http://www.rmfon.pl/play,29",
+    "homepage": "https://www.rmfon.pl/play,29#p",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -15191,7 +15235,7 @@
   },
   {
     "id": "awb_992e709bce1189981425",
-    "name": "RMF Fitness + FAKTY",
+    "name": "RMF FITNESS FAKTY",
     "country": "PL",
     "subdivision": "Małopolskie",
     "languages": [
@@ -15202,8 +15246,8 @@
       "dance",
       "fitness"
     ],
-    "homepage": "http://www.rmfon.pl/play,117",
-    "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
+    "homepage": "https://rmfon.pl/",
+    "favicon": "https://rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T20:59:04Z"
@@ -15232,7 +15276,7 @@
     "id": "awb_5bc32de3c060e666e042",
     "name": "RMF FM 128 Kbps",
     "country": "PL",
-    "subdivision": "Małopolskie",
+    "subdivision": "Kraków",
     "languages": [
       "pl"
     ],
@@ -15252,7 +15296,7 @@
     "id": "awb_9f0acda1480f09678be9",
     "name": "RMF FM 48 Kbps",
     "country": "PL",
-    "subdivision": "Małopolskie",
+    "subdivision": "Kraków \\",
     "languages": [
       "pl"
     ],
@@ -15647,7 +15691,7 @@
     "id": "awb_ae81bd2dfcaef8d85500",
     "name": "RMF MAXX Podlasie",
     "country": "PL",
-    "subdivision": "Podlaskie",
+    "subdivision": "Bialystok",
     "languages": [
       "pl"
     ],
@@ -16016,7 +16060,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://www.rmfon.pl/play,65",
+    "homepage": "https://www.rmfon.pl/play,65#p",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -16260,7 +16304,7 @@
     "tags": [
       "relaxation"
     ],
-    "homepage": "http://www.rmfon.pl/play,116",
+    "homepage": "https://www.rmfon.pl/play,116#p",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -17011,7 +17055,7 @@
   },
   {
     "id": "awb_6a8307b78259863d8db5",
-    "name": "SmoothJazz.com.pl",
+    "name": "SmoothJazz.com.pl 320k MP3",
     "country": "PL",
     "subdivision": "Pomorskie",
     "languages": [
@@ -17239,7 +17283,7 @@
     "id": "awb_1907b10e4e0f89dac4ce",
     "name": "Supernova Party",
     "country": "PL",
-    "subdivision": "Mazowieckie",
+    "subdivision": "Warszawa",
     "languages": [
       "pl"
     ],
@@ -17275,7 +17319,7 @@
     "id": "awb_3a48bc3aaaef56532be2",
     "name": "Supernova Super 13",
     "country": "PL",
-    "subdivision": "Mazowieckie",
+    "subdivision": "Warszawa",
     "languages": [
       "pl"
     ],

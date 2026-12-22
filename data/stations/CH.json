@@ -2466,7 +2466,7 @@
     "id": "awb_c81476b1a6020a3704ab",
     "name": "Canal3 deutsch",
     "country": "CH",
-    "subdivision": "Berne",
+    "subdivision": "Kanton Bern",
     "languages": [
       "gsw"
     ],
@@ -2874,7 +2874,7 @@
     "id": "awb_805bf7bb645c15902af4",
     "name": "Energy Basel (NRJ)",
     "country": "CH",
-    "subdivision": "Basel-Stadt",
+    "subdivision": "Basel",
     "languages": [
       "de",
       "gsw"
@@ -3439,7 +3439,7 @@
   },
   {
     "id": "awb_edac46101525d8a3ec01",
-    "name": "Global Sport SUISSE",
+    "name": "Global Sport Suisse",
     "country": "CH",
     "subdivision": null,
     "languages": [
@@ -3447,7 +3447,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.globalsport.ch/",
+    "homepage": "https://globalsport.ch/",
     "favicon": "https://www.globalsport.ch/uploads/images/site/logo_global_2022.png",
     "type": null,
     "sourceCount": 2,
@@ -3688,7 +3688,7 @@
   },
   {
     "id": "awb_a4b06a3d6c8a0777dd33",
-    "name": "IP music",
+    "name": "ip music",
     "country": "CH",
     "subdivision": null,
     "languages": [],
@@ -3939,8 +3939,8 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://jukebox.kreuzbergswiss.ch/",
-    "favicon": "https://jukebox.kreuzbergswiss.ch/images/favicon.ico",
+    "homepage": "https://jukebox.kreuzbergswiss.ch/index.php?seite=startseite",
+    "favicon": "https://jukebox.kreuzbergswiss.ch/templates/oldie_jukebox_liquid_glass/oben_oldie_jukebox-min.jpg?version=1782741716",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T22:35:20Z"
@@ -3968,7 +3968,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.kanalk.ch/",
-    "favicon": "https://backend.kanalk.ch/wp-content/uploads/2023/10/Kanal_K_Icon_WeissAufSchwarz.png",
+    "favicon": "https://www.kanalk.ch/favicon.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-12T03:04:49Z"
@@ -4421,7 +4421,7 @@
     "id": "awb_f52d385ee29a27e65bec",
     "name": "MaXXima",
     "country": "CH",
-    "subdivision": "Vaud",
+    "subdivision": "Canton of Vaud",
     "languages": [
       "en",
       "fr"
@@ -5136,7 +5136,7 @@
     "id": "awb_28cd45fa1c336405ccbc",
     "name": "Neo1",
     "country": "CH",
-    "subdivision": "Berne",
+    "subdivision": "Bern",
     "languages": [
       "de",
       "gsw"
@@ -5436,6 +5436,35 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_42fbbf16cb1fe41cc330",
+    "name": "Photeo Bistro, Food & Wine FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ai music",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-bistro",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T11:11:38Z"
+  },
+  {
     "id": "awb_adcc36001eb861f9bfb8",
     "name": "Photeo Chill, Lo-Fi & Classical FM",
     "country": "CH",
@@ -5521,6 +5550,35 @@
     "updatedAt": "2026-12-17T14:16:55Z"
   },
   {
+    "id": "awb_8160539a3ee5ce84be6c",
+    "name": "Photeo Deep Work & Coding FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ai music",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-focus",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T11:13:43Z"
+  },
+  {
     "id": "awb_ae62d16a55df69abf0eb",
     "name": "Photeo FM - Main",
     "country": "CH",
@@ -5584,6 +5642,35 @@
     "updatedAt": "2026-12-17T14:17:15Z"
   },
   {
+    "id": "awb_0d129362af5874b6c905",
+    "name": "Photeo Ski, Powder & Apres FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ai music",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-ski",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T11:10:19Z"
+  },
+  {
     "id": "awb_418fe1985f8d37716bd4",
     "name": "Photeo Swiss & Alpine FM",
     "country": "CH",
@@ -5611,6 +5698,152 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-17T14:16:55Z"
+  },
+  {
+    "id": "awb_35e4700c7e55765fde32",
+    "name": "Photeo Thermal Spa & Sleep FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ai music",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-spa",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T11:13:08Z"
+  },
+  {
+    "id": "awb_3da4e35fe003b0cb4c58",
+    "name": "Photeo Top 100 Global Charts FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ai music",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-top100",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T23:17:35Z"
+  },
+  {
+    "id": "awb_df6125f3c4f7b3a15c52",
+    "name": "Photeo Trails, Hikes & MTB FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ai music",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-trails",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T11:12:05Z"
+  },
+  {
+    "id": "awb_edc3e8d69f875f619ded",
+    "name": "Photeo US Chart Hits Pop, Rap & R&B FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ai music",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-charts",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T11:10:20Z"
+  },
+  {
+    "id": "awb_925fbd1500f1b320bb8b",
+    "name": "Photeo Yacht, Beach & Surf FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ai music",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-coastal",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T11:11:06Z"
   },
   {
     "id": "awb_f63bd06c9a753ad3561d",
@@ -5783,7 +6016,7 @@
     "id": "awb_7dfe6627b3ebfa1a8584",
     "name": "Pop | Radio Swiss",
     "country": "CH",
-    "subdivision": "Berne",
+    "subdivision": "Bern",
     "languages": [
       "de",
       "en",
@@ -6577,7 +6810,7 @@
     "id": "awb_a5bc860c4ad342462ec8",
     "name": "Radio 32",
     "country": "CH",
-    "subdivision": "Solothurn",
+    "subdivision": "solothurn",
     "languages": [
       "gsw"
     ],
@@ -6643,7 +6876,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://www.3fach.ch/",
+    "homepage": "https://3fach.ch/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -6887,7 +7120,7 @@
     "id": "awb_d92373d7e5c7d4054828",
     "name": "RADIO BERN1",
     "country": "CH",
-    "subdivision": "Berne",
+    "subdivision": "Kanton Bern",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -7770,7 +8003,7 @@
     "id": "awb_7f53c922c48cef9fa00e",
     "name": "Radio Grischa",
     "country": "CH",
-    "subdivision": "Graubünden",
+    "subdivision": "Grison",
     "languages": [
       "de",
       "gsw",
@@ -8068,7 +8301,7 @@
   },
   {
     "id": "awb_b2fff1ca93278930d424",
-    "name": "Radio Maria Switzerland",
+    "name": "RADIO MARIA SWITZERLAND",
     "country": "CH",
     "subdivision": "Zürich",
     "languages": [
@@ -8406,7 +8639,7 @@
       "christmas music"
     ],
     "homepage": "https://radio-r.ch/",
-    "favicon": "https://radio-r.ch/wp-content/uploads/2024/03/radio-r-louange_cover_cropOK_1080x1080px-170x170.png",
+    "favicon": "https://radio-r.ch/wp-content/uploads/2024/03/radio-r-louange_cover_cropOK_1080x1080px.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
@@ -8458,7 +8691,7 @@
     "id": "awb_f36c6c4bdafa55c3bd89",
     "name": "Radio Rocket",
     "country": "CH",
-    "subdivision": "Neuchâtel",
+    "subdivision": "NE",
     "languages": [
       "en",
       "fr"
@@ -9269,7 +9502,7 @@
       "high quality audio",
       "srg ssr"
     ],
-    "homepage": "https://www.srf.ch/radio-srf-virus/",
+    "homepage": "https://www.srf.ch/play/radio/livepopup/radio-srf-virus",
     "favicon": "https://www.srf.ch/var/storage/assets/webpack/favicons/srf-apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -9316,7 +9549,7 @@
     "id": "awb_be9bef28f9ae69a50f4a",
     "name": "Radio Stadtfilter (DAB+)",
     "country": "CH",
-    "subdivision": "Zürich",
+    "subdivision": "Winterthur",
     "languages": [
       "de"
     ],
@@ -9452,7 +9685,7 @@
     "id": "awb_6272e6895f286ef67f8b",
     "name": "Radio Summernight",
     "country": "CH",
-    "subdivision": "Aargau",
+    "subdivision": "Aarau",
     "languages": [
       "de"
     ],
@@ -9716,7 +9949,7 @@
       "public radio",
       "srg ssr"
     ],
-    "homepage": "http://www.radioswissjazz.ch/",
+    "homepage": "https://www.radioswissjazz.ch/de/",
     "favicon": "https://www.radioswissjazz.ch/favicon.ico",
     "type": "public",
     "sourceCount": 4,
@@ -10073,7 +10306,7 @@
     "id": "awb_a65957b600105f5bdd06",
     "name": "Radio Zürisee",
     "country": "CH",
-    "subdivision": "Sankt Gallen",
+    "subdivision": "St. Gallen",
     "languages": [
       "de"
     ],
@@ -10955,8 +11188,8 @@
       "public radio",
       "srg ssr"
     ],
-    "homepage": "http://www.rsi.ch/rete-tre/",
-    "favicon": "http://www.rsi.ch/icons/apple-touch-icon-70-precomposed.png",
+    "homepage": "https://www.rsi.ch/rete-tre/",
+    "favicon": "https://www.rsi.ch/icons/apple-touch-icon-70-precomposed.png",
     "type": "public",
     "sourceCount": 2,
     "updatedAt": "2026-12-13T18:22:49Z"
@@ -11199,7 +11432,7 @@
   },
   {
     "id": "awb_ecd59cbbfb7e9e838064",
-    "name": "Rundfunk FM",
+    "name": "Rundfunk.fm",
     "country": "CH",
     "subdivision": "Zürich",
     "languages": [
@@ -12075,7 +12308,7 @@
     "id": "awb_ef873570891a8cc2369e",
     "name": "Ta Radio",
     "country": "CH",
-    "subdivision": "Neuchâtel",
+    "subdivision": "Neuchatel",
     "languages": [
       "fr"
     ],
@@ -12488,7 +12721,7 @@
     "id": "awb_b9738f07032d35c413ef",
     "name": "Traxx FM - Hits",
     "country": "CH",
-    "subdivision": "Genève",
+    "subdivision": "Geneva",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -13127,7 +13360,7 @@
     "id": "awb_83097edef4d850c9749e",
     "name": "World Radio Switzerland",
     "country": "CH",
-    "subdivision": "Genève",
+    "subdivision": "Geneva",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -13171,6 +13404,39 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_b1edc1d783605bd5b563",
+    "name": "ZamRock Radio - MU Relay",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "jazz",
+      "rock"
+    ],
+    "tags": [
+      "60's",
+      "70's",
+      "afrobeat",
+      "experimental",
+      "freedom",
+      "funk",
+      "garage",
+      "jazz",
+      "psychedelic",
+      "psychedelic rock",
+      "rock",
+      "surf",
+      "zamrock"
+    ],
+    "homepage": "https://zamrock.net/",
+    "favicon": "https://zamrock.net/img/favicon.gif",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T18:57:39Z"
   },
   {
     "id": "awb_ee66229c0f6fa3f3cfb9",

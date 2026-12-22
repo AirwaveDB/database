@@ -155,7 +155,7 @@
     "id": "awb_f588a3450b6b87e17f04",
     "name": "BIKERS RADIO DOUPE",
     "country": "CZ",
-    "subdivision": "Kraj Vysočina",
+    "subdivision": "Vysocina",
     "languages": [
       "cs"
     ],
@@ -608,7 +608,7 @@
   },
   {
     "id": "awb_a7ac29aa31e7f18e2832",
-    "name": "Color Music Radio",
+    "name": "COLOR Music Radio",
     "country": "CZ",
     "subdivision": null,
     "languages": [
@@ -624,7 +624,7 @@
       "rnb",
       "soul"
     ],
-    "homepage": "https://radiocolor.cz/",
+    "homepage": "http://www.radiocolor.cz/",
     "favicon": "https://radiocolor.cz/image/color_logo500x500.jpg",
     "type": null,
     "sourceCount": 3,
@@ -874,7 +874,7 @@
     "id": "awb_45863d9f1e974a78def2",
     "name": "ČRo Ostrava",
     "country": "CZ",
-    "subdivision": "Moravskoslezský kraj",
+    "subdivision": "moravskoslezsko",
     "languages": [
       "cs"
     ],
@@ -1310,7 +1310,7 @@
     "id": "awb_fdee8cf9b78b1cea810a",
     "name": "Dance rádio cz",
     "country": "CZ",
-    "subdivision": "Praha, Hlavní město",
+    "subdivision": "Praha",
     "languages": [
       "en"
     ],
@@ -1775,7 +1775,7 @@
   },
   {
     "id": "awb_2216972299db4fed192e",
-    "name": "Frekvence 1",
+    "name": "FREKVENCE 1",
     "country": "CZ",
     "subdivision": null,
     "languages": [
@@ -1786,7 +1786,7 @@
       "commercial"
     ],
     "homepage": "https://www.frekvence1.cz/",
-    "favicon": "https://css.actve.net/frekvence1/img/favicons/mstile-150x150.png?v=jw63ApEelG",
+    "favicon": "https://www.frekvence1.cz/img/favicons/apple-touch-icon.png?v138",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
@@ -2170,7 +2170,7 @@
     "id": "awb_6eef60fe226185943d71",
     "name": "Hitrádio Contact",
     "country": "CZ",
-    "subdivision": "Praha, Hlavní město",
+    "subdivision": "Prague",
     "languages": [
       "cs"
     ],
@@ -3941,7 +3941,7 @@
     "id": "awb_ba44bb65af787cc4c23c",
     "name": "Rádio humor 2",
     "country": "CZ",
-    "subdivision": "Praha, Hlavní město",
+    "subdivision": "Prague",
     "languages": [
       "cs"
     ],
@@ -4568,7 +4568,7 @@
     "id": "awb_98f634d4d9501e17ea61",
     "name": "Radio Prague International",
     "country": "CZ",
-    "subdivision": "Středočeský kraj",
+    "subdivision": "Central Bohemian",
     "languages": [
       "en",
       "fr"
@@ -4795,7 +4795,7 @@
       "folk",
       "rock"
     ],
-    "homepage": "http://www.radiosamson.cz/content/text/cz/",
+    "homepage": "https://www.radiosamson.cz/",
     "favicon": null,
     "type": null,
     "sourceCount": 4,
@@ -4875,7 +4875,7 @@
     "id": "awb_269702811b0055fc4dbc",
     "name": "Radio Svoboda (ru) (official stream)",
     "country": "CZ",
-    "subdivision": "Praha, Hlavní město",
+    "subdivision": "Prague",
     "languages": [
       "ru"
     ],
@@ -5802,6 +5802,30 @@
     "updatedAt": "2026-12-11T22:21:23Z"
   },
   {
+    "id": "awb_5ba1e40eadfc55ac408d",
+    "name": "WeHouseRadio",
+    "country": "CZ",
+    "subdivision": null,
+    "languages": [
+      "cs",
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "funk",
+      "house",
+      "nu-disco",
+      "soul"
+    ],
+    "homepage": "https://www.wehouseradio.com/",
+    "favicon": "https://zunradio.cz/radiodns/logo/radioDNS-zun-logo-600x600.jpg",
+    "type": null,
+    "sourceCount": 8,
+    "updatedAt": "2026-12-13T18:31:34Z"
+  },
+  {
     "id": "awb_33d35b951ea5a2e18ccc",
     "name": "WorldRadio",
     "country": "CZ",
@@ -5856,34 +5880,10 @@
     "updatedAt": "2026-08-24"
   },
   {
-    "id": "awb_5ba1e40eadfc55ac408d",
-    "name": "ZUN radio",
-    "country": "CZ",
-    "subdivision": null,
-    "languages": [
-      "cs",
-      "en"
-    ],
-    "categories": [
-      "electronic"
-    ],
-    "tags": [
-      "funk",
-      "house",
-      "nu-disco",
-      "soul"
-    ],
-    "homepage": "https://www.zunradio.cz/",
-    "favicon": "https://zunradio.cz/radiodns/logo/radioDNS-zun-logo-600x600.jpg",
-    "type": null,
-    "sourceCount": 8,
-    "updatedAt": "2026-12-13T18:31:34Z"
-  },
-  {
     "id": "awb_a21646c9577a67849006",
     "name": "Крым Реалии (rus, ukr) (official stream)",
     "country": "CZ",
-    "subdivision": "Praha, Hlavní město",
+    "subdivision": "Prague",
     "languages": [
       "ru",
       "uk"

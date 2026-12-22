@@ -664,7 +664,7 @@
     "id": "awb_aec9cad29781b6a3d6d2",
     "name": "2BRW Braidwood FM",
     "country": "AU",
-    "subdivision": "New South Wales",
+    "subdivision": "Braidwood",
     "languages": [
       "en"
     ],
@@ -822,7 +822,7 @@
     "id": "awb_a34441e3959c639f282f",
     "name": "2CC Talking Canberra",
     "country": "AU",
-    "subdivision": "Australian Capital Territory",
+    "subdivision": "Canberra ACT",
     "languages": [
       "en"
     ],
@@ -1388,7 +1388,7 @@
     "id": "awb_6acfa7560592f563c989",
     "name": "2MBS Fine Music Sydney AAC 256",
     "country": "AU",
-    "subdivision": "New South Wales",
+    "subdivision": "Sydney NSW",
     "languages": [
       "en"
     ],
@@ -1412,7 +1412,7 @@
     "id": "awb_656ccfee7f8f9a94eee8",
     "name": "2MCE - Bathurst - 92.3 FM (MP3)",
     "country": "AU",
-    "subdivision": "New South Wales",
+    "subdivision": "Bathurst NSW",
     "languages": [
       "en"
     ],
@@ -2341,7 +2341,7 @@
     "id": "awb_5576f72df99a947fe718",
     "name": "3AW 693 Melbourne, VIC, Australia Talk AM 693",
     "country": "AU",
-    "subdivision": "Victoria",
+    "subdivision": "Melbourne",
     "languages": [
       "en"
     ],
@@ -2566,7 +2566,7 @@
       "classical"
     ],
     "homepage": "https://3mbs.org.au/",
-    "favicon": "https://3mbs.org.au/favicon.ico",
+    "favicon": "https://3mbs.org.au/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-13T12:46:45Z"
@@ -3056,7 +3056,7 @@
     "id": "awb_fc45bca1d45e2005ec28",
     "name": "4K1G 107.1FM TATSICM Indigenous Community Radio Townsville",
     "country": "AU",
-    "subdivision": "Queensland",
+    "subdivision": "Queensland Townsville",
     "languages": [
       "en"
     ],
@@ -3353,7 +3353,7 @@
     "id": "awb_1f5743fa4b570b36b78d",
     "name": "4TTT-FM 103.9MHz Community Radio Townsville",
     "country": "AU",
-    "subdivision": "Queensland",
+    "subdivision": "Queensland Townsville",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3562,7 +3562,7 @@
     "id": "awb_c682322c5ab8c9114aac",
     "name": "5MBS 99.9FM (AAC 64)",
     "country": "AU",
-    "subdivision": "South Australia",
+    "subdivision": "Adelaide SA",
     "languages": [
       "en"
     ],
@@ -6758,7 +6758,7 @@
       "public radio",
       "talk"
     ],
-    "homepage": "https://www.abc.net.au/listen/live/goulburnmurray/",
+    "homepage": "https://www.abc.net.au/listen/live/goulburnmurray",
     "favicon": "https://live-production.wcms.abc-cdn.net.au/dcb14254d898b30957b98605ea57385f",
     "type": "public",
     "sourceCount": 2,
@@ -8820,7 +8820,7 @@
     "id": "awb_bb6539561fdd26311cfd",
     "name": "ArtSound FM",
     "country": "AU",
-    "subdivision": "Australian Capital Territory",
+    "subdivision": "Canberra ACT",
     "languages": [
       "en"
     ],
@@ -15830,7 +15830,7 @@
     "id": "awb_f8bd3f76292e93cbf1af",
     "name": "Big Hits Radio QLD Townsville North Queensland 20220701",
     "country": "AU",
-    "subdivision": "Queensland",
+    "subdivision": "Queensland Townsville",
     "languages": [
       "en"
     ],
@@ -15860,7 +15860,7 @@
     "id": "awb_1508633888326c3e920a",
     "name": "Biloela 4BRZ 89.7MHz FM The Breeze Central Queensland",
     "country": "AU",
-    "subdivision": "Queensland",
+    "subdivision": "Biloela Queensland",
     "languages": [
       "en"
     ],
@@ -16047,6 +16047,23 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T16:15:06Z"
+  },
+  {
+    "id": "awb_34c09c7fe9bac9050ce6",
+    "name": "Brodie Radio",
+    "country": "AU",
+    "subdivision": "Victoria",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "music",
+      "pet radio"
+    ],
+    "homepage": "https://www.brodie.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T00:00:58Z"
   },
   {
     "id": "awb_866095107e6830d6ca9d",
@@ -17685,7 +17702,7 @@
     "id": "awb_28531f897c67df81cf37",
     "name": "Curtin Radio - A lifetime of music",
     "country": "AU",
-    "subdivision": "Western Australia",
+    "subdivision": "Perth WA",
     "languages": [
       "en"
     ],
@@ -18079,7 +18096,7 @@
     "id": "awb_71b22e6a5dc76c23307b",
     "name": "Eastside Radio 89.7FM",
     "country": "AU",
-    "subdivision": "New South Wales",
+    "subdivision": "Sydney",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -19090,7 +19107,7 @@
     "id": "awb_6380b1726a6812f10d96",
     "name": "Gem FM 91.5MHz Bowen - Gem of the Coral Coast",
     "country": "AU",
-    "subdivision": "Queensland",
+    "subdivision": "Bowen Queensland",
     "languages": [
       "en"
     ],
@@ -27121,7 +27138,7 @@
     "id": "awb_687ffeb37042a02df703",
     "name": "Power FM Bega Bay",
     "country": "AU",
-    "subdivision": "New South Wales",
+    "subdivision": "NSW Bega Bay",
     "languages": [
       "en"
     ],
@@ -27185,7 +27202,7 @@
     "id": "awb_2a9548311654b0e72351",
     "name": "Power100 100.7MHz FM Townsville QLD First in Local News and Music 20220701",
     "country": "AU",
-    "subdivision": "Queensland",
+    "subdivision": "Queensland Townsville",
     "languages": [
       "en"
     ],
@@ -29808,7 +29825,7 @@
     "id": "awb_9e33f61cd78ade767859",
     "name": "Sky News Australia Radio",
     "country": "AU",
-    "subdivision": "New South Wales",
+    "subdivision": "Sydney NSW",
     "languages": [
       "en"
     ],
@@ -31389,7 +31406,7 @@
     "id": "awb_7ccdc45d199310b6354c",
     "name": "Sweet FM 97.1MHz Community Radio Burdekin Queensland",
     "country": "AU",
-    "subdivision": "Queensland",
+    "subdivision": "Queensland Townsville",
     "languages": [
       "en"
     ],
@@ -33034,7 +33051,7 @@
     "id": "awb_d5d2fab384a5c9272d20",
     "name": "Triple A FM - Wagga Wagga - 107.1 FM (HTTPS) (MP3)",
     "country": "AU",
-    "subdivision": "New South Wales",
+    "subdivision": "Wagga Wagga NSW",
     "languages": [
       "en"
     ],

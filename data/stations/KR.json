@@ -212,6 +212,27 @@
     "updatedAt": "2026-12-11T19:58:25Z"
   },
   {
+    "id": "awb_1f5f16189b58faa8cd46",
+    "name": "Akal Sound Sanctuary Radio (432Hz)",
+    "country": "KR",
+    "subdivision": null,
+    "languages": [
+      "ko"
+    ],
+    "categories": [
+      "ambient",
+      "talk"
+    ],
+    "tags": [
+      "ambient / meditation / world / spoken word / chant / acousti"
+    ],
+    "homepage": "https://www.nobexradio.com/radio/ns-akalsoundsanctuary/akal-sound-sanctuary-radio-432hz",
+    "favicon": "https://api.nobexradio.com/public/stations/akalsoundsanctuary/logo",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T16:20:32Z"
+  },
+  {
     "id": "awb_ba6a70dd80df210244c6",
     "name": "ARA FM",
     "country": "KR",
@@ -260,8 +281,8 @@
       "kpop",
       "news"
     ],
-    "homepage": "https://arirang.com/radio",
-    "favicon": "https://arirang.com/logo192.png",
+    "homepage": "https://www.arirang.com/radio",
+    "favicon": "https://www.arirang.com/favicon.ico",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-06-09T01:05:29Z"
@@ -698,7 +719,7 @@
     "id": "awb_38366f3570a9e452db20",
     "name": "Fred Film Radio(한국어)",
     "country": "KR",
-    "subdivision": "Seoul-teukbyeolsi",
+    "subdivision": "Seoul",
     "languages": [
       "ko"
     ],
@@ -770,7 +791,7 @@
       "traditional",
       "world music"
     ],
-    "homepage": "https://www.igbf.kr/gugak_web/main/",
+    "homepage": "https://www.igbf.kr/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -946,7 +967,7 @@
   },
   {
     "id": "awb_5a5630757c4f6889de48",
-    "name": "KBS Classic FM",
+    "name": "kbs classic fm",
     "country": "KR",
     "subdivision": null,
     "languages": [],
