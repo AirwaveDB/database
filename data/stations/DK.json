@@ -242,6 +242,26 @@
     "updatedAt": "2026-12-11T23:52:12Z"
   },
   {
+    "id": "awb_25ddaf2a85b18d7a7acc",
+    "name": "Arkens Radio",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [
+      "da"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian"
+    ],
+    "homepage": "https://arkensradio.dk/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T18:55:46Z"
+  },
+  {
     "id": "awb_3e50eb97f5a72eecaa88",
     "name": "Boybands Forever",
     "country": "DK",
@@ -1302,7 +1322,7 @@
     "id": "awb_5625fd1cb5bc495ff7b1",
     "name": "DR P5 Fyn",
     "country": "DK",
-    "subdivision": "Hovedstaden",
+    "subdivision": "København",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3900,7 +3920,7 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.radioplayback.dk/",
-    "favicon": "http://radioplayback.dk/favicon.ico",
+    "favicon": "https://radioplayback.dk/wp-content/uploads/2020/02/RPB-logo-e1581174186741.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
@@ -3918,6 +3938,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T22:29:05Z"
+  },
+  {
+    "id": "awb_ea7eb5a8456e59e3cada",
+    "name": "Radio Rønde",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [
+      "da"
+    ],
+    "categories": [],
+    "tags": [
+      "local"
+    ],
+    "homepage": "https://www.sdlr.dk/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T18:49:54Z"
   },
   {
     "id": "awb_3351222be25d8fb88a7a",
@@ -4087,6 +4125,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_9adbfd28d437eb17565b",
+    "name": "Radio Storbyen",
+    "country": "DK",
+    "subdivision": null,
+    "languages": [
+      "da"
+    ],
+    "categories": [],
+    "tags": [
+      "local"
+    ],
+    "homepage": "https://www.blra.dk/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T18:52:51Z"
   },
   {
     "id": "awb_3d93e9eaad32f3726b43",
@@ -4648,8 +4704,8 @@
       "independent",
       "random"
     ],
-    "homepage": "http://thelakeradio.com/",
-    "favicon": "http://thelakeradio.com/favicon.ico",
+    "homepage": "https://thelakeradio.com/",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_y-rKrhgLZlQQVkl_54LtwGcYktgPfmZyis3ZFzlcsQh00QJjQFKPDWXn&s=10",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T22:48:15Z"

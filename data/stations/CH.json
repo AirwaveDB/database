@@ -2279,7 +2279,7 @@
     "id": "awb_751c6df7a3de1e82c4a3",
     "name": "Barix Radio",
     "country": "CH",
-    "subdivision": "Zürich",
+    "subdivision": "Zug",
     "languages": [
       "de",
       "en"
@@ -5642,6 +5642,35 @@
     "updatedAt": "2026-12-17T14:17:15Z"
   },
   {
+    "id": "awb_48d6166e5929d505a682",
+    "name": "Photeo Select Masterpieces FM",
+    "country": "CH",
+    "subdivision": "Zug",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ai music",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://photeo.fm/radio/photeo-select",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T07:56:47Z"
+  },
+  {
     "id": "awb_0d129362af5874b6c905",
     "name": "Photeo Ski, Powder & Apres FM",
     "country": "CH",
@@ -6334,8 +6363,8 @@
     "homepage": "https://www.radio24.ch/",
     "favicon": "https://upload.wikimedia.org/wikipedia/de/3/33/Radio_24_Logo.svg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:40:20Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-22T14:17:05Z"
   },
   {
     "id": "awb_88b9d71b1a1b90047a3c",
@@ -9502,7 +9531,7 @@
       "high quality audio",
       "srg ssr"
     ],
-    "homepage": "https://www.srf.ch/play/radio/livepopup/radio-srf-virus",
+    "homepage": "https://www.srf.ch/radio-srf-virus/",
     "favicon": "https://www.srf.ch/var/storage/assets/webpack/favicons/srf-apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -10429,7 +10458,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://www.radio4tng.ch/",
+    "homepage": "https://www.radio4tng.ch/#",
     "favicon": "https://www.radio4tng.ch/media/Icon-60@3x-170x170.png",
     "type": null,
     "sourceCount": 2,
@@ -11188,8 +11217,8 @@
       "public radio",
       "srg ssr"
     ],
-    "homepage": "https://www.rsi.ch/rete-tre/",
-    "favicon": "https://www.rsi.ch/icons/apple-touch-icon-70-precomposed.png",
+    "homepage": "http://www.rsi.ch/rete-tre/",
+    "favicon": "http://www.rsi.ch/icons/apple-touch-icon-70-precomposed.png",
     "type": "public",
     "sourceCount": 2,
     "updatedAt": "2026-12-13T18:22:49Z"
@@ -11444,7 +11473,7 @@
       "funk"
     ],
     "homepage": "https://rundfunk.fm/",
-    "favicon": "https://rundfunk.fm/static/assets/favicon/favicon-32x32.png",
+    "favicon": "https://rundfunk.fm/favicon.ico/",
     "type": null,
     "sourceCount": 5,
     "updatedAt": "2026-12-13T13:34:23Z"

@@ -6432,7 +6432,7 @@
       "trip-hop"
     ],
     "homepage": "https://dzradio.ru/",
-    "favicon": "https://dzradio.ru/wp-content/uploads/2026/03/newlogo2025_03-768x768.png",
+    "favicon": "https://dzradio.ru/wp-content/uploads/2023/12/logo_2023_428.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T01:16:18Z"
@@ -15567,29 +15567,6 @@
     "updatedAt": "2026-12-11T23:30:59Z"
   },
   {
-    "id": "awb_786851bf2ba60e10059f",
-    "name": "Radio \"Orthodox-chants\"",
-    "country": "RU",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "chants",
-      "choral",
-      "christian",
-      "orthodox",
-      "russian",
-      "traditional"
-    ],
-    "homepage": "http://orthodox-chants.ru/",
-    "favicon": "http://orthodox-chants.ru/2.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-03-01T12:37:26Z"
-  },
-  {
     "id": "awb_fecf3ce349b194a0b156",
     "name": "Radio «Cultura» - Moscow",
     "country": "RU",
@@ -16073,7 +16050,7 @@
       "rock"
     ],
     "homepage": "http://radcap.ru/artrock.html",
-    "favicon": "http://radcap.ru/apple-touch-icon.png",
+    "favicon": "http://radcap.ru/stylegraf/artrock2.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:03Z"
@@ -16338,7 +16315,7 @@
       "blues rock"
     ],
     "homepage": "http://radcap.ru/bluesrock.html",
-    "favicon": "http://radcap.ru/favicon.ico",
+    "favicon": "http://radcap.ru/graf2/radcaplogo.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:07Z"
@@ -20096,7 +20073,7 @@
   },
   {
     "id": "awb_9441478c7278df1a5958",
-    "name": "Radio Caprice - Piano",
+    "name": "Radio Caprice - PIANO",
     "country": "RU",
     "subdivision": null,
     "languages": [],
@@ -20109,7 +20086,7 @@
       "piano"
     ],
     "homepage": "http://radcap.ru/piano.html",
-    "favicon": "http://radcap.ru/graf2/rclogo.png",
+    "favicon": "http://radcap.ru/apple-touch-icon.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-07-24T08:57:08Z"
@@ -23299,6 +23276,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
+  },
+  {
+    "id": "awb_786851bf2ba60e10059f",
+    "name": "Radio Orthodox Chants",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "chants",
+      "choral",
+      "christian",
+      "orthodox",
+      "russian",
+      "traditional"
+    ],
+    "homepage": "http://www.orthodox-chants.ru/",
+    "favicon": "http://www.orthodox-chants.ru/2.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-03-01T12:37:26Z"
   },
   {
     "id": "awb_b5239a5579df143d7989",
@@ -30096,6 +30096,24 @@
     "updatedAt": "2026-01-15T07:45:36Z"
   },
   {
+    "id": "awb_bdc60ff5eae4cc7d49f9",
+    "name": "Военные марши",
+    "country": "RU",
+    "subdivision": "Moskva",
+    "languages": [
+      "ru"
+    ],
+    "categories": [],
+    "tags": [
+      "military music"
+    ],
+    "homepage": "https://101.ru/radio/user/856769",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T15:24:14Z"
+  },
+  {
     "id": "awb_2ca778d766f6443102d4",
     "name": "Вокалоид радио (Vocaloid Radio on mikupa.ru)",
     "country": "RU",
@@ -35647,6 +35665,114 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_b309c2b547d4205e0cad",
+    "name": "Орловский Вестник",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "golden hits",
+      "news",
+      "orel",
+      "pop",
+      "russia"
+    ],
+    "homepage": "https://radio.edgegrid.online/public/orlovskiy_vestnik",
+    "favicon": "https://radio.edgegrid.online/static/uploads/orlovskiy_vestnik_logo.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T09:21:37Z"
+  },
+  {
+    "id": "awb_d37b99b808c348de598c",
+    "name": "Орловский Вестник — Орёл",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "golden hits",
+      "news",
+      "orel",
+      "pop",
+      "russia"
+    ],
+    "homepage": "https://mortality-routine-generations-satisfied.trycloudflare.com/public/orlovskiy_vestnik",
+    "favicon": "https://mortality-routine-generations-satisfied.trycloudflare.com/static/uploads/orlovskiy_vestnik_logo.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T09:12:37Z"
+  },
+  {
+    "id": "awb_905ef4f2eeebdf1eb678",
+    "name": "Орловский Вестник (Hi-Fi 320)",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "320kbps",
+      "adult contemporary",
+      "golden hits",
+      "news",
+      "orel",
+      "pop",
+      "russia"
+    ],
+    "homepage": "https://radio.edgegrid.online/",
+    "favicon": "https://radio.edgegrid.online/logo.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T10:23:15Z"
+  },
+  {
+    "id": "awb_d9e904955b0e14591ce4",
+    "name": "Орловский Вестник (Orlovskiy Vestnik)",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "easy listening",
+      "golden hits",
+      "news",
+      "orel",
+      "pop",
+      "russia"
+    ],
+    "homepage": "https://slim-product-exception-triangle.trycloudflare.com/public/orlovskiy_vestnik",
+    "favicon": "https://slim-product-exception-triangle.trycloudflare.com/static/uploads/orlovskiy_vestnik_logo.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T09:09:48Z"
   },
   {
     "id": "awb_4fe18dac064267e8c3bc",

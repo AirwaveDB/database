@@ -10221,7 +10221,7 @@
       "hits",
       "party"
     ],
-    "homepage": "https://www.1a-webradio.de/party",
+    "homepage": "http://www.1a-webradio.de/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -13409,6 +13409,24 @@
     "updatedAt": "2026-09-13T18:45:05Z"
   },
   {
+    "id": "awb_a6f0b3dd170e7706727d",
+    "name": "90s 90s Techno",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "techno"
+    ],
+    "homepage": "https://www.90s90s.de/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T20:17:17Z"
+  },
+  {
     "id": "awb_9d48a2f99db8373ddc91",
     "name": "90s Mix Radio",
     "country": "DE",
@@ -14849,7 +14867,7 @@
       "schlager"
     ],
     "homepage": "https://absolutradio.de/sender/bella",
-    "favicon": "https://cms.antenne-deutschland.de/api/media/file/bella-1.png?v=1769084947570",
+    "favicon": "https://absolutradio.de/apple-touch-icon.png",
     "type": null,
     "sourceCount": 7,
     "updatedAt": "2026-12-13T17:06:42Z"
@@ -18857,7 +18875,7 @@
       "top 40"
     ],
     "homepage": "https://www.antenne-mainz.de/",
-    "favicon": "https://antenne-mainz.de/wp-content/uploads/2024/07/cropped-favicon-180x180.png",
+    "favicon": "https://i.ibb.co/xShnZs0C/Ant-MZ-Uplink.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T17:46:05Z"
@@ -19517,7 +19535,7 @@
   },
   {
     "id": "awb_fe0f20bfd954176c5bd0",
-    "name": "antenne OSTALGIE",
+    "name": "Antenne Ostalgie",
     "country": "DE",
     "subdivision": "Thüringen",
     "languages": [
@@ -19527,7 +19545,7 @@
     "tags": [
       "old time radio"
     ],
-    "homepage": "https://www.antenneostalgie.de/",
+    "homepage": "https://antenneostalgie.de/",
     "favicon": "https://www.antenneostalgie.de/assets/images/logo.png",
     "type": null,
     "sourceCount": 3,
@@ -23203,31 +23221,6 @@
     "updatedAt": "2026-12-13T10:36:11Z"
   },
   {
-    "id": "awb_8a17b628483db23b68ae",
-    "name": "Best of Rock FM - Classic Rock",
-    "country": "DE",
-    "subdivision": "Bayern",
-    "languages": [
-      "de"
-    ],
-    "categories": [
-      "rock"
-    ],
-    "tags": [
-      "best",
-      "classic rock",
-      "glam rock",
-      "hardrock",
-      "rock",
-      "rock’n’roll"
-    ],
-    "homepage": "https://www.best-of-rock.fm/",
-    "favicon": "https://www.best-of-rock.fm/favicons/apple-touch-icon.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T11:19:44Z"
-  },
-  {
     "id": "awb_f0752c5a2e63a9bd28d0",
     "name": "Best of Rock FM - Konzertkracher",
     "country": "DE",
@@ -23285,33 +23278,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T11:55:07Z"
-  },
-  {
-    "id": "awb_f09407db8f4b420391a6",
-    "name": "Best of Rock FM - Party Rock",
-    "country": "DE",
-    "subdivision": "Bayern",
-    "languages": [
-      "de"
-    ],
-    "categories": [
-      "oldies",
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "80s",
-      "best",
-      "party",
-      "party rock",
-      "pop",
-      "rock"
-    ],
-    "homepage": "https://www.best-of-rock.fm/",
-    "favicon": "https://www.best-of-rock.fm/favicons/apple-touch-icon.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-11T23:07:43Z"
   },
   {
     "id": "awb_21e5cd78169b4e364361",
@@ -23433,6 +23399,31 @@
     "updatedAt": "2026-12-13T17:01:30Z"
   },
   {
+    "id": "awb_8a17b628483db23b68ae",
+    "name": "Best Of Rock.FM Classic Rock",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "best",
+      "classic rock",
+      "glam rock",
+      "hardrock",
+      "rock",
+      "rock’n’roll"
+    ],
+    "homepage": "https://www.best-of-rock.fm/",
+    "favicon": "https://www.best-of-rock.fm/favicons/apple-touch-icon.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T11:19:44Z"
+  },
+  {
     "id": "awb_655d05d2f548e94ee8b0",
     "name": "Best Of Rock.FM Deutsch Rock",
     "country": "DE",
@@ -23493,6 +23484,33 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T23:15:05Z"
+  },
+  {
+    "id": "awb_f09407db8f4b420391a6",
+    "name": "Best Of Rock.FM Party Rock",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "80s",
+      "best",
+      "party",
+      "party rock",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.best-of-rock.fm/",
+    "favicon": "https://www.best-of-rock.fm/favicons/apple-touch-icon.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T23:07:43Z"
   },
   {
     "id": "awb_eb2f0a20b0082e7041ab",
@@ -24831,7 +24849,7 @@
     "id": "awb_7a7b1cc894008f238553",
     "name": "bigFM Rheinland-Pfalz",
     "country": "DE",
-    "subdivision": "Rheinland-Pfalz",
+    "subdivision": "Baden-Württemberg",
     "languages": [
       "de"
     ],
@@ -24855,8 +24873,8 @@
       "verkehr",
       "weather"
     ],
-    "homepage": "http://www.bigfm.de/webradio/hot-music-radio",
-    "favicon": "http://cdn.bigfm.de/sites/all/themes/bigfm/favicon.ico",
+    "homepage": "https://www.bigfm.de/",
+    "favicon": "https://image.atsw.de/atsw/production/2024-07/bigfm_rheinland-pfalz_600x600_px.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T10:43:37Z"
@@ -25283,7 +25301,7 @@
   },
   {
     "id": "awb_d96576d56674879de277",
-    "name": "BlackBeats.FM",
+    "name": "BLACKBEATS.FM",
     "country": "DE",
     "subdivision": null,
     "languages": [
@@ -25299,7 +25317,7 @@
       "r&b soul",
       "r&b/urban"
     ],
-    "homepage": "https://blackbeats.fm/",
+    "homepage": "http://blackbeats.fm/",
     "favicon": "http://blackbeats.fm/images/logo.png",
     "type": null,
     "sourceCount": 3,
@@ -25469,7 +25487,7 @@
   },
   {
     "id": "awb_8190c9ddc390bf0a7507",
-    "name": "Blues Club - Laut.fm",
+    "name": "Blues Club - Laut.FM",
     "country": "DE",
     "subdivision": null,
     "languages": [
@@ -25694,7 +25712,7 @@
     "id": "awb_57a7c6623f3b848ad6d8",
     "name": "BN-Radio",
     "country": "DE",
-    "subdivision": "Sachsen",
+    "subdivision": "Nordrhein-Westfalen",
     "languages": [
       "de"
     ],
@@ -25705,7 +25723,7 @@
       "electronic"
     ],
     "homepage": "http://www.bn-radio.de/",
-    "favicon": "https://stream.radio-unicc.de/images/Logo-Radio_UNiCC.png",
+    "favicon": "https://stream.bn-radio.de/images/Logo-BN_Radio.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-11T14:21:30Z"
@@ -32093,7 +32111,7 @@
   },
   {
     "id": "awb_636199f24cc76f87b74a",
-    "name": "deep pressure music",
+    "name": "Deep Pressure Music",
     "country": "DE",
     "subdivision": null,
     "languages": [],
@@ -32103,7 +32121,7 @@
     "tags": [
       "house"
     ],
-    "homepage": "http://deeppressuremusic.com/stream/",
+    "homepage": "http://deeppressuremusic.com/",
     "favicon": "http://deeppressuremusic.com/wp-content/uploads/dpm_logo.png",
     "type": null,
     "sourceCount": 2,
@@ -33188,7 +33206,7 @@
       "news talk"
     ],
     "homepage": "https://detektor.fm/",
-    "favicon": "https://detektor.fm/wp-content/uploads/misc/dfm_Logo.png",
+    "favicon": "https://detektor.fm/apple-touch-icon.png",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-12T00:12:54Z"
@@ -38252,7 +38270,7 @@
   },
   {
     "id": "awb_6667e996e30e271e3b7c",
-    "name": "egoFM jazz",
+    "name": "egoFM Jazz",
     "country": "DE",
     "subdivision": "Bayern",
     "languages": [
@@ -40417,7 +40435,7 @@
   },
   {
     "id": "awb_c7a154bd3050fa342841",
-    "name": "Energy Hit music only",
+    "name": "Energy Hit Music Only!",
     "country": "DE",
     "subdivision": null,
     "languages": [
@@ -40432,7 +40450,7 @@
       "pop",
       "radio"
     ],
-    "homepage": "https://www.energy.de/national",
+    "homepage": "https://www.energy.de/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -45331,7 +45349,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.fluxfm.de/",
+    "homepage": "http://www.fluxfm.de/",
     "favicon": "https://www.fluxfm.de/assets/favicons/apple-icon-120x120.png",
     "type": null,
     "sourceCount": 3,
@@ -56304,7 +56322,7 @@
       "live dj",
       "mix"
     ],
-    "homepage": "http://www.inthemixradio.de/",
+    "homepage": "https://inthemixradio.de/",
     "favicon": "https://inthemixradio.de/wp-content/uploads/2022/08/logo-100x100.jpg",
     "type": null,
     "sourceCount": 2,
@@ -61194,7 +61212,7 @@
       "rock",
       "techno"
     ],
-    "homepage": "http://laut.fm/schlagerradio",
+    "homepage": "https://laut.fm/music-hall",
     "favicon": null,
     "type": null,
     "sourceCount": 4,
@@ -68893,7 +68911,7 @@
       "top40"
     ],
     "homepage": "https://megaradiomix.de/",
-    "favicon": "https://megaradiomix.de/wp-content/uploads/2022/03/Radiologo600_600.png",
+    "favicon": "https://megaradiomix.de/favicon.ico",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-13T09:42:01Z"
@@ -69522,27 +69540,6 @@
     "updatedAt": "2026-05-08T12:58:09Z"
   },
   {
-    "id": "awb_b67be8570bedd90876d2",
-    "name": "Metropol FM (Berlin)",
-    "country": "DE",
-    "subdivision": "Berlin",
-    "languages": [
-      "tr"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "pop",
-      "turkish music"
-    ],
-    "homepage": "https://www.metropolfm.de/",
-    "favicon": "https://www.metropolfm.de/assets/favicons/favicon-96x96.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T12:54:46Z"
-  },
-  {
     "id": "awb_cd861037cb29ddeabd43",
     "name": "Metropol FM (Bremen)",
     "country": "DE",
@@ -69645,6 +69642,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T13:36:34Z"
+  },
+  {
+    "id": "awb_b67be8570bedd90876d2",
+    "name": "Metropol FM Berlin",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "tr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "turkish music"
+    ],
+    "homepage": "https://www.metropolfm.de/",
+    "favicon": "https://www.metropolfm.de/assets/favicons/favicon-96x96.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T12:54:46Z"
   },
   {
     "id": "awb_8af2df838c5f7f7a2059",
@@ -78989,7 +79007,7 @@
       "techno"
     ],
     "homepage": "https://pure-fm.de/",
-    "favicon": "https://pure-fm.de/wp-content/uploads/logo-pure-BLN-ukw-106-8-dab-claim-weiss.png",
+    "favicon": "https://cdn.onlineradiobox.com/img/l/4/644.v5.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T11:22:05Z"
@@ -80259,7 +80277,7 @@
       "winter",
       "xmas"
     ],
-    "homepage": "http://www.rsa-sachsen.de/",
+    "homepage": "https://www.rsa-sachsen.de/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -81617,7 +81635,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radio912.de/index.html",
-    "favicon": "https://www.radio912.de/assets/images/senderlogos/radio-912-logo-sml.png",
+    "favicon": "https://www.radio912.de/assets/images/favicons/radio912/favicon_x96.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-11T19:40:25Z"
@@ -81907,6 +81925,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T08:06:33Z"
+  },
+  {
+    "id": "awb_4e7e543b583659e3d67f",
+    "name": "Radio Anima Italiana",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "musica italiana"
+    ],
+    "homepage": "https://www.grisafi.de/radio-anima-italiana",
+    "favicon": "https://primary.jwwb.nl/public/y/t/y/temp-rdadvirfpdoiwltzbxnq/file_000000001d6882109b9b8d3e918cf8fb-high.png?enable-io=true&width=1252",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T09:24:48Z"
   },
   {
     "id": "awb_3ad99024c6f8f4da57e9",
@@ -84729,6 +84765,26 @@
     "updatedAt": "2026-12-02T07:39:19Z"
   },
   {
+    "id": "awb_f649af1afa137e6a8b88",
+    "name": "Radio Bob! Hardrock [mp3 192 kbps]",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock hardrock"
+    ],
+    "homepage": "https://radiobob.de/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T18:01:09Z"
+  },
+  {
     "id": "awb_b880d6053cbc0dce39b2",
     "name": "Radio BOB! Harte Saite",
     "country": "DE",
@@ -86411,7 +86467,7 @@
       "community radio"
     ],
     "homepage": "https://radiodarmstadt.de/",
-    "favicon": "https://radiodarmstadt.de/wp-content/uploads/2024/02/cropped-logobig-32x32.png.pagespeed.ce.0DOqGOx2y1.png",
+    "favicon": "https://radiodarmstadt.de/wp-content/uploads/2024/02/xcropped-logobig-192x192.png.pagespeed.ic.VcUBtJ9eVM.png",
     "type": "community",
     "sourceCount": 3,
     "updatedAt": "2026-12-13T09:48:00Z"
@@ -91389,6 +91445,26 @@
     "updatedAt": "2026-12-11T20:01:10Z"
   },
   {
+    "id": "awb_4d5bb9069db8a1078d0b",
+    "name": "Radio Kiepenkerl",
+    "country": "DE",
+    "subdivision": "Nordrhein-Westfalen",
+    "languages": [],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "lokale nachrichten",
+      "mainstream",
+      "nachrichten"
+    ],
+    "homepage": "https://www.radiokiepenkerl.de/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T17:29:07Z"
+  },
+  {
     "id": "awb_c7cf79cb840927a4c6b6",
     "name": "Radio Kiepenkerl",
     "country": "DE",
@@ -93029,7 +93105,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.radioneandertal.de/",
+    "homepage": "https://www.radioneandertal.de/index.html",
     "favicon": "https://www.radioneandertal.de/assets/images/favicons/radioneandertal/favicon_x96.png",
     "type": null,
     "sourceCount": 2,
@@ -95254,6 +95330,31 @@
     "updatedAt": "2026-12-11T23:29:31Z"
   },
   {
+    "id": "awb_f79a8a7346d3fa4b3e16",
+    "name": "Radio Regenbogen - Kinderlieder",
+    "country": "DE",
+    "subdivision": "Baden-Württemberg",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "kids"
+    ],
+    "tags": [
+      "children music",
+      "kids",
+      "kids’ party music",
+      "kindergarten",
+      "kinderlieder",
+      "kinderradio"
+    ],
+    "homepage": "http://www.regenbogen.de/radioplayer/kinderlieder",
+    "favicon": "https://file.atsw.de/production/static/1668075739340/icons/icon_64.b8wxo2c0800.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T12:19:14Z"
+  },
+  {
     "id": "awb_997be3ac6bbe58b9943e",
     "name": "Radio Regenbogen - Konfetti-Party",
     "country": "DE",
@@ -95624,31 +95725,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T10:12:31Z"
-  },
-  {
-    "id": "awb_f79a8a7346d3fa4b3e16",
-    "name": "Radio Regenbogen Kinderlieder",
-    "country": "DE",
-    "subdivision": "Baden-Württemberg",
-    "languages": [
-      "de"
-    ],
-    "categories": [
-      "kids"
-    ],
-    "tags": [
-      "children music",
-      "kids",
-      "kids’ party music",
-      "kindergarten",
-      "kinderlieder",
-      "kinderradio"
-    ],
-    "homepage": "https://www.regenbogen.de/",
-    "favicon": "https://cdn.regenbogen.de/sites/default/files/styles/webstream_cover/public/scald/image/kinderlieder.jpg",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T12:19:14Z"
   },
   {
     "id": "awb_1aa0edaa72714c02f884",
@@ -96586,30 +96662,6 @@
     "updatedAt": "2026-01-14T23:36:09Z"
   },
   {
-    "id": "awb_8e8651bd410e2dc79a6e",
-    "name": "Radio SAW - Relax",
-    "country": "DE",
-    "subdivision": "Sachsen-Anhalt",
-    "languages": [
-      "de"
-    ],
-    "categories": [
-      "ambient",
-      "pop"
-    ],
-    "tags": [
-      "chillout",
-      "easy pop",
-      "pop",
-      "relax"
-    ],
-    "homepage": "https://www.radiosaw.de/",
-    "favicon": "https://www.radiosaw.de/radioplayer/images/webstreams/relax-90x90-1.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T17:15:33Z"
-  },
-  {
     "id": "awb_db49ac7d8cc0863261be",
     "name": "Radio SAW - Rock",
     "country": "DE",
@@ -96628,6 +96680,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T01:03:21Z"
+  },
+  {
+    "id": "awb_325865d5442513128e26",
+    "name": "radio SAW - Schlagerparty",
+    "country": "DE",
+    "subdivision": "Sachsen-Anhalt",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "discofox+schlager",
+      "party hits",
+      "schlager-pop"
+    ],
+    "homepage": "https://www.radiosaw.de/radioplayer/schlagerparty/",
+    "favicon": "https://www.radiosaw.de/android-icon-192x192.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T23:49:58Z"
   },
   {
     "id": "awb_6e19189486037b4d5dda",
@@ -97027,6 +97101,30 @@
     "updatedAt": "2026-12-13T17:40:09Z"
   },
   {
+    "id": "awb_8e8651bd410e2dc79a6e",
+    "name": "radio SAW-Relax",
+    "country": "DE",
+    "subdivision": "Sachsen-Anhalt",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "ambient",
+      "pop"
+    ],
+    "tags": [
+      "chillout",
+      "easy pop",
+      "pop",
+      "relax"
+    ],
+    "homepage": "https://www.radiosaw.de/",
+    "favicon": "https://www.radiosaw.de/radioplayer/images/webstreams/relax-90x90-1.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T17:15:33Z"
+  },
+  {
     "id": "awb_dd92a3ac4443ba851075",
     "name": "radio SAW-Rock Alternative",
     "country": "DE",
@@ -97085,28 +97183,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:00:35Z"
-  },
-  {
-    "id": "awb_325865d5442513128e26",
-    "name": "radio SAW-Schlagerparty",
-    "country": "DE",
-    "subdivision": "Sachsen-Anhalt",
-    "languages": [
-      "de"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "discofox+schlager",
-      "party hits",
-      "schlager-pop"
-    ],
-    "homepage": "https://www.radiosaw.de/",
-    "favicon": "https://www.radiosaw.de/android-icon-192x192.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-11T23:49:58Z"
   },
   {
     "id": "awb_5587b3a59dba6104dfa2",
@@ -102123,7 +102199,7 @@
   },
   {
     "id": "awb_f01ba2f9cb98c588fe18",
-    "name": "RadioMonster.fm - Rock",
+    "name": "Radiomonster.FM - Rock",
     "country": "DE",
     "subdivision": null,
     "languages": [
@@ -102135,8 +102211,8 @@
     "tags": [
       "rock"
     ],
-    "homepage": "https://radiomonster.fm/",
-    "favicon": "https://www.radiomonster.fm/wp-content/uploads/2024/07/webradio_radiomonster_logo_wide.png?x64582",
+    "homepage": "http://www.radiomonster.fm/",
+    "favicon": "https://www.radiomonster.fm/wp-content/uploads/2020/06/cropped-radiomonster_logo_compact_transparent_2000px-180x180.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T08:14:13Z"
@@ -105316,26 +105392,6 @@
     "updatedAt": "2026-12-13T18:26:13Z"
   },
   {
-    "id": "awb_d15b8ace266a834db3ec",
-    "name": "Rock Antenne - Party Rock",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "rock"
-    ],
-    "tags": [
-      "music",
-      "party",
-      "rock"
-    ],
-    "homepage": "https://www.rockantenne.de/rockhoeren/streams/party-rock",
-    "favicon": "https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
-  },
-  {
     "id": "awb_38fbe9a81cc40f99f5e4",
     "name": "Rock Antenne - Punk Rock",
     "country": "DE",
@@ -105882,6 +105938,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-02T07:39:01Z"
+  },
+  {
+    "id": "awb_d15b8ace266a834db3ec",
+    "name": "Rock Antenne Party Rock",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "metal",
+      "rock"
+    ],
+    "tags": [
+      "music",
+      "party",
+      "rock",
+      "rock metal party nonstop"
+    ],
+    "homepage": "https://rockantenne.de/",
+    "favicon": "https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-22T12:39:22Z"
   },
   {
     "id": "awb_c06c6196468599bece40",
@@ -109028,7 +109106,7 @@
       "classic rock",
       "rock"
     ],
-    "homepage": "https://www.rpr1.de/",
+    "homepage": "http://www.rpr1.de/",
     "favicon": "https://image.atsw.de/atsw/production/2024-12/rpr1_rock_600x600.jpg",
     "type": null,
     "sourceCount": 2,
@@ -126124,6 +126202,37 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:20:51Z"
+  },
+  {
+    "id": "awb_c4e3964e02f57d8da8d9",
+    "name": "WhiskeyLeaks Radio",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "folk",
+      "jazz",
+      "metal",
+      "rock"
+    ],
+    "tags": [
+      "bluegrass",
+      "classic rock",
+      "folk",
+      "hard rock",
+      "heavy metal",
+      "jazz",
+      "metal",
+      "rock",
+      "seasonal/holiday"
+    ],
+    "homepage": "https://whiskeyleaks.org/",
+    "favicon": "https://whiskeyleaks.org/favicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T18:02:24Z"
   },
   {
     "id": "awb_f1179f67448bd91d9803",

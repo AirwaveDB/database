@@ -1157,7 +1157,7 @@
       "new wave"
     ],
     "homepage": "https://www.rtbf.be/classic21",
-    "favicon": "https://www.rtbf.be/favicon.ico",
+    "favicon": "https://static.mytuner.mobi/media/tvos_radios/m4US9L9A3g.jpg",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
@@ -1181,7 +1181,7 @@
       "old jazz"
     ],
     "homepage": "http://www.rtbfradioplayer.be/",
-    "favicon": "http://i.ibb.co/XZkDV1q/classic21.png",
+    "favicon": "http://www.rtbfradioplayer.be/favicon.ico",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
@@ -3429,6 +3429,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T03:23:45Z"
+  },
+  {
+    "id": "awb_888cdfacb2c66be4d1e3",
+    "name": "LRM Maaseik",
+    "country": "BE",
+    "subdivision": "Limburg",
+    "languages": [
+      "nl"
+    ],
+    "categories": [],
+    "tags": [
+      "lokaal",
+      "maaseik"
+    ],
+    "homepage": "https://lrm.fm/",
+    "favicon": "https://lrm.fm/wp-content/uploads/2026/08/favicon-lrm-300x300.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T16:47:49Z"
   },
   {
     "id": "awb_0558d4764a4a530a248f",
@@ -7319,6 +7338,29 @@
     "updatedAt": "2026-12-11T20:13:38Z"
   },
   {
+    "id": "awb_c9b1aec1d3be85bbe02b",
+    "name": "Radio Revers",
+    "country": "BE",
+    "subdivision": "Liège",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "community",
+      "talk"
+    ],
+    "tags": [
+      "community radio",
+      "culture",
+      "talk"
+    ],
+    "homepage": "https://revers.be/page/radio-revers-27",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T14:15:38Z"
+  },
+  {
     "id": "awb_2b620fb0dec8f3f9b2e7",
     "name": "Radio RGR 2",
     "country": "BE",
@@ -7487,6 +7529,32 @@
     "updatedAt": "2026-12-11T21:22:31Z"
   },
   {
+    "id": "awb_5c12b0f907112f5a79e7",
+    "name": "RADIO STAD LEGENDS",
+    "country": "BE",
+    "subdivision": "Antwerpen",
+    "languages": [
+      "en",
+      "nl"
+    ],
+    "categories": [
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "hip hop",
+      "hits",
+      "r&b",
+      "soul",
+      "urban classics"
+    ],
+    "homepage": "https://radiostad.com/legends/",
+    "favicon": "https://static-media.streema.com/media/cache/c1/9f/c19f2efecd507df36a55568c1e18055d.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T10:18:22Z"
+  },
+  {
     "id": "awb_757968a5b1344e9b6131",
     "name": "Radio STAR",
     "country": "BE",
@@ -7621,6 +7689,37 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:20:22Z"
+  },
+  {
+    "id": "awb_7df471f7ed59f4afb53a",
+    "name": "Radio Superstar Classics",
+    "country": "BE",
+    "subdivision": "Oost-Vlaanderen",
+    "languages": [
+      "en",
+      "fr",
+      "nl"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "60s",
+      "70s",
+      "80s",
+      "90s",
+      "oldies",
+      "rock",
+      "schlager",
+      "top 40"
+    ],
+    "homepage": "https://www.radiosuperstar.be/",
+    "favicon": "https://radiosuperstar.be/wp-content/uploads/2026/12/STICKER-ORIGINEEL-SCAN-CLASSICS-coopertxt.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T13:20:19Z"
   },
   {
     "id": "awb_f920c6d6c1299235410f",

@@ -806,7 +806,7 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.dunkenfm.se/",
-    "favicon": "https://cdn.webrad.io/images/logos/radio-org-se/dunken.png",
+    "favicon": "https://i0.wp.com/www.dunkenfm.se/wp-content/uploads/2015/12/12341492_10153354784835292_7253184332756180756_n.jpg?fit=180%2c138",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T00:33:22Z"
@@ -2768,6 +2768,24 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_58e014f559fb57819349",
+    "name": "Radio Edsbyn 99.4",
+    "country": "SE",
+    "subdivision": null,
+    "languages": [
+      "sv"
+    ],
+    "categories": [],
+    "tags": [
+      "local"
+    ],
+    "homepage": "https://radioedsbyn.se/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T18:24:42Z"
+  },
+  {
     "id": "awb_73bf33869271983299f8",
     "name": "Radio Euvropa",
     "country": "SE",
@@ -3155,6 +3173,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T03:00:03Z"
+  },
+  {
+    "id": "awb_103dcf6235abd783ba12",
+    "name": "Radio Lidköping",
+    "country": "SE",
+    "subdivision": null,
+    "languages": [
+      "sv"
+    ],
+    "categories": [],
+    "tags": [
+      "local"
+    ],
+    "homepage": "https://www.radiolidkoping.se/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T18:45:16Z"
   },
   {
     "id": "awb_5ba2297ececf43f6a8bd",
@@ -3574,6 +3610,24 @@
     "type": "community",
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:22:58Z"
+  },
+  {
+    "id": "awb_caad8ad6a5015a2eaa21",
+    "name": "Radio Vättervåg",
+    "country": "SE",
+    "subdivision": null,
+    "languages": [
+      "sv"
+    ],
+    "categories": [],
+    "tags": [
+      "local"
+    ],
+    "homepage": "https://www.radiovv.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T21:30:37Z"
   },
   {
     "id": "awb_afd9c7d2100d1dbe05e7",
@@ -4672,6 +4726,24 @@
     "updatedAt": "2026-12-11T20:32:21Z"
   },
   {
+    "id": "awb_0c8d886bb069963105a5",
+    "name": "Stockholm Närradio FM 95.3",
+    "country": "SE",
+    "subdivision": "Stockholms län [SE-01]",
+    "languages": [
+      "sv"
+    ],
+    "categories": [],
+    "tags": [
+      "local"
+    ],
+    "homepage": "http://www.narradio.se/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T19:06:45Z"
+  },
+  {
     "id": "awb_bd8b0dccb48167e0d8b5",
     "name": "Studentradion - Stockholm University",
     "country": "SE",
@@ -5199,7 +5271,7 @@
     "tags": [
       "public service"
     ],
-    "homepage": "https://www.sverigesradio.se/kanaler",
+    "homepage": "https://sverigesradio.se/tabla.aspx?programid=207",
     "favicon": "https://image-proxy.clipsource.com/eyJidWNrZXQiOiJjbGlwc291cmNlLXNvdXJjZS1pbWFnZXMtYW5kLWZpbGVzIiwia2V5IjoiNjlhYWJkOWRlNmE5MFwvc3ZlLTY5YWFiZGI3MTgyYjVcLzIwMjZcLzA0XC8xN1wvNjllMjA1OTIyMmZjZC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyODAsImhlaWdodCI6bnVsbH19fQ==?format=webp",
     "type": null,
     "sourceCount": 3,
@@ -5264,6 +5336,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-14T15:52:47Z"
+  },
+  {
+    "id": "awb_4111ec30907939402626",
+    "name": "Sveriges Radio P4 Västerbotten",
+    "country": "SE",
+    "subdivision": "Västerbottens län [SE-24]",
+    "languages": [
+      "sv"
+    ],
+    "categories": [],
+    "tags": [
+      "radio",
+      "sr",
+      "sweden"
+    ],
+    "homepage": "https://www.radio-sveriges.se/p4-vasterbotten",
+    "favicon": "https://static.mytuner.mobi/media/radios-150px/477/sveriges-radio-p4-vasterbotten.cacc1f69.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T19:17:05Z"
   },
   {
     "id": "awb_b8d95cbb996dad7cb2d9",
@@ -5530,10 +5622,46 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_27bf753a26283cd0519a",
+    "name": "Västerås Närradio",
+    "country": "SE",
+    "subdivision": null,
+    "languages": [
+      "sv"
+    ],
+    "categories": [],
+    "tags": [
+      "local"
+    ],
+    "homepage": "https://www.fmiv.nu/wordpress/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T21:33:50Z"
+  },
+  {
+    "id": "awb_11218cce679258794c1c",
+    "name": "Växjö Närradio",
+    "country": "SE",
+    "subdivision": null,
+    "languages": [
+      "sv"
+    ],
+    "categories": [],
+    "tags": [
+      "local"
+    ],
+    "homepage": "https://vaxjonarradio.se/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T18:23:22Z"
+  },
+  {
     "id": "awb_08d8f6498a185ea3879f",
     "name": "VIBE Radio",
     "country": "SE",
-    "subdivision": "Stockholms län [SE-01]",
+    "subdivision": "Stockholm",
     "languages": [
       "en"
     ],

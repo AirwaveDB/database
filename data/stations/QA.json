@@ -39,27 +39,6 @@
     "updatedAt": "2026-12-11T21:16:18Z"
   },
   {
-    "id": "awb_d3e81a9c9b9a3c9f2177",
-    "name": "Al Jazeera - Arabic",
-    "country": "QA",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "news",
-      "talk"
-    ],
-    "tags": [
-      "news",
-      "news talk",
-      "talk"
-    ],
-    "homepage": "http://www.aljazeera.net/",
-    "favicon": "http://i.ibb.co/ngQWtpY/Al-Jazeera-Arabic.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-06-27T16:09:11Z"
-  },
-  {
     "id": "awb_c73ad9753086dbe97c1a",
     "name": "Al Jazeera - English",
     "country": "QA",
@@ -86,6 +65,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-02-05T00:12:07Z"
+  },
+  {
+    "id": "awb_d3e81a9c9b9a3c9f2177",
+    "name": "Al Jazeera Arabic",
+    "country": "QA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "news talk",
+      "talk"
+    ],
+    "homepage": "https://www.aljazeera.net/video/live",
+    "favicon": "https://www.aljazeera.net/wp-content/uploads/2025/05/arabic-live-1747222223.jpg",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-06-27T16:09:11Z"
   },
   {
     "id": "awb_d4f29407ef15f4ba056a",

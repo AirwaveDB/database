@@ -462,7 +462,7 @@
     "id": "awb_4d4d44464f31efb7b977",
     "name": "1st Greek 80s FLAC Radio",
     "country": "GR",
-    "subdivision": "Dytikí Makedonía",
+    "subdivision": "Attikí",
     "languages": [
       "el",
       "en"
@@ -2146,6 +2146,29 @@
     "updatedAt": "2026-12-20T21:42:32Z"
   },
   {
+    "id": "awb_daa53e498ab4057cf482",
+    "name": "Alepou Radio",
+    "country": "GR",
+    "subdivision": null,
+    "languages": [
+      "el"
+    ],
+    "categories": [
+      "folk"
+    ],
+    "tags": [
+      "folk",
+      "greek",
+      "laiko",
+      "laïko"
+    ],
+    "homepage": "https://radio.alepou-radio.com/",
+    "favicon": "https://radio.alepou-radio.com/_alepou/assets/station.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T17:01:01Z"
+  },
+  {
     "id": "awb_835d500baccdc2463a55",
     "name": "Alexandroupolis Dee Jay 94.8",
     "country": "GR",
@@ -3021,14 +3044,14 @@
   },
   {
     "id": "awb_a0864f922f62f0b45e3e",
-    "name": "ARION RADIO",
+    "name": "Arion Radio",
     "country": "GR",
     "subdivision": "Attikí",
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.arionradio.com/_img/logos/arionradio.png",
-    "favicon": "https://www.arionradio.com/_img/logos/arionradio.png",
+    "homepage": "https://www.arionradio.com/",
+    "favicon": "https://cdn.e-radio.gr/logos/gr/big/arionradio.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-11T21:34:20Z"
@@ -10663,7 +10686,7 @@
       "trance"
     ],
     "homepage": "https://www.home891.gr/",
-    "favicon": "http://resources.live24.gr/resources/images/stations/506cebee-9bb7-4f39-9d98-40d9c3cd2612.png",
+    "favicon": "https://www.home891.gr/media/logo-white-small.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T13:54:11Z"
@@ -13970,7 +13993,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "http://www.manstaradio.gr/",
+    "homepage": "https://www.manstaradio.gr/",
     "favicon": "https://www.manstaradio.gr/favicon.ico",
     "type": null,
     "sourceCount": 2,
@@ -33554,7 +33577,7 @@
   },
   {
     "id": "awb_e609fe661b998e49df7a",
-    "name": "ΕΡΤ Open 106,7",
+    "name": "ΕΡΤ Open 106.7",
     "country": "GR",
     "subdivision": "Attikí",
     "languages": [
@@ -33566,8 +33589,8 @@
     "tags": [
       "news"
     ],
-    "homepage": "https://www.ertopen.com/",
-    "favicon": "https://www.ertopen.com/images/logo/logo_182x72.png",
+    "homepage": "http://www.ertopen.com/",
+    "favicon": "https://www.ertopen.com/templates/ertopen/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T11:09:46Z"

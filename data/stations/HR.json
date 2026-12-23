@@ -42,6 +42,20 @@
     "updatedAt": "2026-01-14T22:54:11Z"
   },
   {
+    "id": "awb_bda5f1b5dae262f1ed09",
+    "name": "..:: CLUB MUSIC RADIO ::....:: TAMBURA ::..",
+    "country": "HR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://clubmusic-1.com/",
+    "favicon": "https://clubmusic-1.com/favicon.ico",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-01-14T22:54:10Z"
+  },
+  {
     "id": "awb_c35c1d836b4b362a1545",
     "name": "057 radio, Zadar, Croatia",
     "country": "HR",
@@ -530,20 +544,6 @@
     "updatedAt": "2026-01-14T22:54:13Z"
   },
   {
-    "id": "awb_bda5f1b5dae262f1ed09",
-    "name": "Club Music Radio - TAMBURA",
-    "country": "HR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://clubmusic-1.com/",
-    "favicon": "https://clubmusic-1.com/favicon.ico",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-14T22:54:10Z"
-  },
-  {
     "id": "awb_3d2f1a0cb084117f9120",
     "name": "Club Music Radio Tambura",
     "country": "HR",
@@ -1013,22 +1013,6 @@
     "updatedAt": "2026-01-15T00:33:22Z"
   },
   {
-    "id": "awb_87fe4d4a330c1531a93c",
-    "name": "Happy FM - Legenda",
-    "country": "HR",
-    "subdivision": null,
-    "languages": [
-      "hr"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://happyfm.hr/",
-    "favicon": "https://happyfm.hr/apple-touch-icon.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-15T04:15:07Z"
-  },
-  {
     "id": "awb_c49f4173d4b7def1d394",
     "name": "Happy FM - Live",
     "country": "HR",
@@ -1041,6 +1025,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:09Z"
+  },
+  {
+    "id": "awb_e6ac5a351c370833dd9e",
+    "name": "Happy FM - Tambura",
+    "country": "HR",
+    "subdivision": null,
+    "languages": [
+      "hr"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://happyfm.hr/",
+    "favicon": "https://www.zgportal.com/wp-content/uploads/2022/11/happy-fm-radio-sa-srcem-i-tijelom-2022.jpg",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-01-15T01:10:16Z"
   },
   {
     "id": "awb_a1980ded41750adf0735",
@@ -1073,6 +1073,22 @@
     "updatedAt": "2026-01-15T00:57:08Z"
   },
   {
+    "id": "awb_87fe4d4a330c1531a93c",
+    "name": "Happy FM Legenda",
+    "country": "HR",
+    "subdivision": null,
+    "languages": [
+      "hr"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://happyfm.hr/",
+    "favicon": "https://www.zgportal.com/wp-content/uploads/2022/11/happy-fm-radio-sa-srcem-i-tijelom-2022.jpg",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-01-15T04:15:07Z"
+  },
+  {
     "id": "awb_acef48e38714ea44455a",
     "name": "Happy FM Party",
     "country": "HR",
@@ -1087,22 +1103,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T06:51:37Z"
-  },
-  {
-    "id": "awb_e6ac5a351c370833dd9e",
-    "name": "Happy FM Tambura",
-    "country": "HR",
-    "subdivision": null,
-    "languages": [
-      "hr"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://happyfm.hr/",
-    "favicon": "https://www.zgportal.com/wp-content/uploads/2022/11/happy-fm-radio-sa-srcem-i-tijelom-2022.jpg",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-15T01:10:16Z"
   },
   {
     "id": "awb_5a995584c5e3c3b0cfad",
@@ -2384,7 +2384,7 @@
     "id": "awb_83dcc52d84202cbc2e17",
     "name": "Prolaznik Evergreen Lepoglava",
     "country": "HR",
-    "subdivision": "Varaždinska",
+    "subdivision": "Varaždinska županija",
     "languages": [
       "en",
       "hr"
@@ -3061,7 +3061,7 @@
     "id": "awb_4c02162f9423ff872d1e",
     "name": "Radio Drniš 89,0 MHz",
     "country": "HR",
-    "subdivision": "Kralja Zvonimira 8, Drniš",
+    "subdivision": "Šibensko-kninska županija",
     "languages": [
       "hr"
     ],
@@ -3724,6 +3724,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:57:07Z"
+  },
+  {
+    "id": "awb_0c1f14dd32bc3400fb4b",
+    "name": "Radio Novi Marof",
+    "country": "HR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T14:40:59Z"
   },
   {
     "id": "awb_ad0bd9e95ee1cf0da2d2",

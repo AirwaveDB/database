@@ -933,7 +933,7 @@
       "various"
     ],
     "homepage": "https://alblasserdamfm.nl/",
-    "favicon": "http://gijserkelens.com/test.jpg",
+    "favicon": "http://gijserkelens.com/test.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T02:36:39Z"
@@ -3578,16 +3578,21 @@
     "languages": [
       "en"
     ],
-    "categories": [],
+    "categories": [
+      "electronic"
+    ],
     "tags": [
       "club",
-      "dance"
+      "dance",
+      "edm",
+      "electronic",
+      "house"
     ],
     "homepage": "https://www.danceradioone.com/",
-    "favicon": null,
+    "favicon": "https://assets.clrd.net/uploads/logos/autodj/01a21aa4-1ce4-798f-8002-c43c0982c41e/4270bc48-a1ff-4b5f-a4dd-47605ff8d7ad-master-1200x1200.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:09:59Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-22T21:12:02Z"
   },
   {
     "id": "awb_8e9066ac4750acb1603f",
@@ -3771,6 +3776,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:06Z"
+  },
+  {
+    "id": "awb_282b2951d2e4894f0791",
+    "name": "De 538 Ochtendshow",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "morning show",
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://www.538.nl/",
+    "favicon": "https://ctfimages.talparad.io/2AIuJh6rcNAFWaDbH3cKEg/2048835da3011e2b76633a94bf56c558/538_512x512.jpg?f=center&fit=fill",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T19:59:10Z"
   },
   {
     "id": "awb_ac42eba31a2658385d14",
@@ -7161,7 +7189,7 @@
   },
   {
     "id": "awb_e323d039870b38474d96",
-    "name": "i-turn radio",
+    "name": "i-turn Radio",
     "country": "NL",
     "subdivision": null,
     "languages": [
@@ -7180,7 +7208,7 @@
       "rock",
       "soul"
     ],
-    "homepage": "http://i-turnradio.nl/",
+    "homepage": "https://i-turnradio.nl/",
     "favicon": "https://i-turnradio.nl/images/icon-192x192.webp",
     "type": null,
     "sourceCount": 3,
@@ -9173,26 +9201,29 @@
     "id": "awb_c7fa6086073b6243c474",
     "name": "Laser 101 - 101.1 FM Philipsburg",
     "country": "NL",
-    "subdivision": null,
+    "subdivision": "Sint Maarten",
     "languages": [
-      "en"
+      "en",
+      "nl"
     ],
     "categories": [
       "hip-hop",
       "pop"
     ],
     "tags": [
+      "hip hop",
       "hiphop",
       "philipsburg",
+      "r&b",
       "rnb",
       "soul",
       "top 40"
     ],
     "homepage": "https://laser101.fm/",
-    "favicon": "https://cdn.radoxo.com/images/sint-maarten/laser-1011-fm.avif?v=1790787601",
+    "favicon": "https://cdn.radio-addict.com/media/stream/9633b425-0601-11e8-ae97-52543be04c81_7CD4DD0883BDB7036039ACDF34E57196_s13594g.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-10-12T10:18:32Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-23T01:07:54Z"
   },
   {
     "id": "awb_7905833dd827dccee9ea",
@@ -11405,7 +11436,7 @@
     "id": "awb_7c85e643e14ce1de0c59",
     "name": "Oasis 96.3 FM Philipsburg",
     "country": "NL",
-    "subdivision": null,
+    "subdivision": "Sint Maarten",
     "languages": [
       "nl"
     ],
@@ -11418,11 +11449,11 @@
       "philipsburg",
       "soft pop"
     ],
-    "homepage": "http://oasis963.fm/",
-    "favicon": "https://cdn.radoxo.com/images/sint-maarten/oasis-963-fm.avif?v=1790769602",
+    "homepage": "https://oasis963.fm/",
+    "favicon": "https://cdn.radio-addict.com/media/stream/96338f80-0601-11e8-ae97-52543be04c81_88F6416E4642AF41157A71F4644C3E41_98be8721e4c48243b2b1aa2a9974054a.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-10-12T18:09:41Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-23T00:59:24Z"
   },
   {
     "id": "awb_e43264a68c76391d14f6",
@@ -12164,8 +12195,9 @@
     "id": "awb_2ca9e188aa63602fffc4",
     "name": "Pearl FM 98.1 Philipsburg",
     "country": "NL",
-    "subdivision": null,
+    "subdivision": "Sint Maarten",
     "languages": [
+      "en",
       "nl"
     ],
     "categories": [
@@ -12177,11 +12209,11 @@
       "top 40",
       "world music"
     ],
-    "homepage": "https://pearlfmradio.sx/",
-    "favicon": "https://cdn.radoxo.com/images/sint-maarten/radio-pearl-fm.avif?v=1790769602",
+    "homepage": "http://pearlfmradio.sx/",
+    "favicon": "https://cdn.radio-addict.com/media/stream/9632be60-0601-11e8-ae97-52543be04c81_0C8C7B124A88620F86752018D9D05499_-o0DwavLfDwFg4dx5FE040sgA6xQ9118UhSttV8JzMjKK1JCshAl0djK6eg9TX8SG_A",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-10-12T11:32:36Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-23T01:05:02Z"
   },
   {
     "id": "awb_f9cdd9f1f0c741f062c6",
@@ -13295,6 +13327,52 @@
     "updatedAt": "2026-01-15T03:18:28Z"
   },
   {
+    "id": "awb_0809fb3ff06bc4410518",
+    "name": "PJD2 Voice of Sint Maarten 102.7 FM Philipsburg",
+    "country": "NL",
+    "subdivision": "Sint Maarten",
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "philipsburg",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://pjd2radiosxm.com/",
+    "favicon": "https://pjd2radiosxm.com/wp-content/uploads/2020/09/PJD2-LogoNEW1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T01:29:45Z"
+  },
+  {
+    "id": "awb_50da5f71916c12f3faf2",
+    "name": "PJD2 Voice of Sint Maarten 1300 AM Philipsburg",
+    "country": "NL",
+    "subdivision": "Sint Maarten",
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "philipsburg",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://pjd2radiosxm.com/",
+    "favicon": "https://pjd2radiosxm.com/wp-content/uploads/2020/09/PJD2-LogoNEW1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T01:32:10Z"
+  },
+  {
     "id": "awb_3160cbdf7c99c438eb76",
     "name": "PJD3 Power 102.7 FM Philipsburg",
     "country": "NL",
@@ -13484,7 +13562,7 @@
       "psb"
     ],
     "homepage": "https://powerstationbuddha.com/",
-    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRazg4CH2MVkVP7V5S9VHUAnu953XI_wgI_D5DltnJBMQYQgkJWjnOFGX-T6vLo-Zjneyo&usqp=CAU",
+    "favicon": "https://powerstationbuddha.com/wp-content/uploads/2025/05/logo-powerstation-buddha-600-1.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
@@ -14023,7 +14101,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://qmusic.nl/",
-    "favicon": "https://i.postimg.cc/rpNC78qV/Qmusic-Summer.png",
+    "favicon": "https://qmusic.nl/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T14:21:03Z"
@@ -15090,7 +15168,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radiobnt.nl/",
-    "favicon": "https://radiobnt.nl/wp-content/uploads/2026/04/BNT-LOGO-1_Without-Tagline-768x234.png",
+    "favicon": "https://radiobnt.nl/images/default.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T19:07:40Z"
@@ -20355,6 +20433,28 @@
     "updatedAt": "2026-01-15T03:05:57Z"
   },
   {
+    "id": "awb_6f5db5bb1d2abf21fa58",
+    "name": "Sky Radio Non-Stop",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "non-stop",
+      "pop"
+    ],
+    "homepage": "https://www.skyradio.nl/",
+    "favicon": "https://ctfimages.talparad.io/THnBtZH5I5RABCOp9WPpI/0d5fa4e65d6fd1e3e9d349088fecaed3/Sky_radio_-_512x512.jpg?f=center&fit=fill",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T19:59:17Z"
+  },
+  {
     "id": "awb_dfc459fe60d7ff4dab36",
     "name": "Sky Radio Smooth Hits",
     "country": "NL",
@@ -20373,6 +20473,48 @@
     "updatedAt": "2026-01-14T23:52:39Z"
   },
   {
+    "id": "awb_1210635f0c71d161212a",
+    "name": "Sky Radio Summer Hits",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "summer"
+    ],
+    "homepage": "https://www.skyradio.nl/",
+    "favicon": "https://ctfimages.talparad.io/THnBtZH5I5RABCOp9WPpI/0d5fa4e65d6fd1e3e9d349088fecaed3/Sky_radio_-_512x512.jpg?f=center&fit=fill",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T19:59:18Z"
+  },
+  {
+    "id": "awb_27cca0c5b0b1e3b71cb2",
+    "name": "SkyRadio Christmas",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "christmas"
+    ],
+    "homepage": "https://www.skyradio.nl/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T12:35:04Z"
+  },
+  {
     "id": "awb_a0ffd39074894eeb56b3",
     "name": "SkyRadio Non-Stop",
     "country": "NL",
@@ -20387,22 +20529,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-02-08T17:13:02Z"
-  },
-  {
-    "id": "awb_a2ea03946ab941294ba5",
-    "name": "Slam Juize",
-    "country": "NL",
-    "subdivision": null,
-    "languages": [
-      "nl"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.slam.nl/",
-    "favicon": "https://api.mediahuisradio.nl/media/stygioy0/slam-algemeen_2000x2000.jpg?format=webp",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-08-27T07:50:09Z"
   },
   {
     "id": "awb_5cfaf8fb5c38fcf46df0",
@@ -20533,6 +20659,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:20:27Z"
+  },
+  {
+    "id": "awb_a2ea03946ab941294ba5",
+    "name": "SLAM! Juize",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "nl"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://slam.nl/",
+    "favicon": "https://slam.nl/favicon.ico",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-08-27T07:50:09Z"
   },
   {
     "id": "awb_0825b993d008cdc17bdd",
@@ -21636,6 +21778,30 @@
     "updatedAt": "2026-12-12T03:31:46Z"
   },
   {
+    "id": "awb_6361454ccdb30a320ffe",
+    "name": "The Finest Beat Street",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "reggae"
+    ],
+    "tags": [
+      "boogie",
+      "funk",
+      "new jack swing",
+      "reggae",
+      "soul"
+    ],
+    "homepage": "https://beatstreet.thefinest.amsterdam/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-22T16:29:47Z"
+  },
+  {
     "id": "awb_1b745215995ea30fdde2",
     "name": "The Great American Songbook",
     "country": "NL",
@@ -21998,7 +22164,7 @@
     "id": "awb_d51b767d851d66f3d8a1",
     "name": "Tropixx FM 105.5 Philipsburg",
     "country": "NL",
-    "subdivision": null,
+    "subdivision": "Sint Maarten",
     "languages": [
       "nl"
     ],
@@ -22007,14 +22173,15 @@
     ],
     "tags": [
       "caribbean music",
+      "latin",
       "latin music",
       "philipsburg"
     ],
-    "homepage": "https://tropixx.fm/",
-    "favicon": "https://cdn.radoxo.com/images/sint-maarten/tropixx-1055-fm.avif?v=1790784001",
+    "homepage": "https://www.tropixx.fm/",
+    "favicon": "https://cdn.radio-addict.com/media/stream/9633a1e2-0601-11e8-ae97-52543be04c81_CEF32F675327B251F29DA71762F95A2C_cropped-tropixx-site-icon-180x180.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-10-12T01:03:33Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-23T01:01:50Z"
   },
   {
     "id": "awb_742321cfcb35585fa6b0",
@@ -23128,7 +23295,7 @@
     "id": "awb_a8b06f9a99efbd6b2da5",
     "name": "X104.3 Philipsburg",
     "country": "NL",
-    "subdivision": null,
+    "subdivision": "Sint Maarten",
     "languages": [
       "en",
       "nl"
@@ -23141,11 +23308,11 @@
       "pop",
       "top 40"
     ],
-    "homepage": "https://www.x1043.com/",
-    "favicon": "https://cdn.radoxo.com/images/sint-maarten/x-1043.avif?v=1790766001",
+    "homepage": "https://x1043.com/",
+    "favicon": "https://cdn.radio-addict.com/media/stream/96339c1c-0601-11e8-ae97-52543be04c81_4691101CF87A9722738E6EC71885FEE5_5218a9_a6b816efe4ba450682e490d509934b92.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-10-12T14:13:07Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-23T01:13:07Z"
   },
   {
     "id": "awb_d616751d3019b6b5b272",
@@ -23388,13 +23555,13 @@
   },
   {
     "id": "awb_a773855814ce15951c0c",
-    "name": "Zeilsteen radio",
+    "name": "Zeilsteen Radio",
     "country": "NL",
     "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "http://www.zeilsteen.com/",
+    "homepage": "https://zeilsteen.com/?",
     "favicon": "https://zeilsteen.com/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
