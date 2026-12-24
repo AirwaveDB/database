@@ -1627,7 +1627,6 @@
       "dance",
       "pop",
       "pop dance",
-      "pop music",
       "pop rock",
       "pop-music",
       "pop-rock"
@@ -1636,7 +1635,7 @@
     "favicon": "https://www.eska.pl/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T19:30:46Z"
+    "updatedAt": "2026-12-24T00:39:48Z"
   },
   {
     "id": "awb_402d3a8bfae6bf84e5a1",
@@ -1653,7 +1652,6 @@
     "tags": [
       "dance",
       "pop",
-      "pop music",
       "pop-music",
       "rock"
     ],
@@ -1661,7 +1659,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T21:01:21Z"
+    "updatedAt": "2026-12-24T01:21:11Z"
   },
   {
     "id": "awb_5e22c2383d594ce116fe",
@@ -1678,7 +1676,6 @@
     "tags": [
       "dance",
       "pop",
-      "pop music",
       "pop-music",
       "rock"
     ],
@@ -1686,7 +1683,7 @@
     "favicon": "https://www.eska.pl/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T22:56:23Z"
+    "updatedAt": "2026-12-24T05:14:23Z"
   },
   {
     "id": "awb_6647795d95cb1c6f3d26",
@@ -1703,7 +1700,6 @@
     "tags": [
       "pop",
       "pop dance",
-      "pop music",
       "pop rock",
       "pop-music",
       "pop-rock"
@@ -1712,7 +1708,7 @@
     "favicon": "https://ecsmedia.pl/c/impreska-volume-4-w-iext120267303.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T23:52:08Z"
+    "updatedAt": "2026-12-24T05:45:46Z"
   },
   {
     "id": "awb_16555c9753e9ded29fa1",
@@ -2487,6 +2483,32 @@
     "updatedAt": "2026-12-13T18:26:08Z"
   },
   {
+    "id": "awb_969245ffb6ca62693a50",
+    "name": "Fala AI - CleanWhale Radio",
+    "country": "PL",
+    "subdivision": null,
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "ai",
+      "lofi",
+      "news",
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://cleanwhale.pl/radio",
+    "favicon": "https://cleanwhale.pl/radio/img/cover_fala_ai.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T12:31:38Z"
+  },
+  {
     "id": "awb_4dbf1f0a4d476741d053",
     "name": "Fiorda.fm",
     "country": "PL",
@@ -2666,7 +2688,6 @@
       "christian praise&worship",
       "praise and worship",
       "religia",
-      "religion",
       "religious",
       "worship"
     ],
@@ -2674,7 +2695,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T13:13:12Z"
+    "updatedAt": "2026-12-24T01:34:25Z"
   },
   {
     "id": "awb_d1470c0706859ca1d672",
@@ -2716,7 +2737,7 @@
       "chill",
       "disco",
       "electronic",
-      "hip-hop",
+      "hip hop",
       "independent",
       "new music",
       "pop"
@@ -2725,7 +2746,7 @@
     "favicon": "https://grouaistream.com/icons/icon-512.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-30T15:36:14Z"
+    "updatedAt": "2026-12-24T07:55:03Z"
   },
   {
     "id": "awb_6d5eb36767ec7ce13308",
@@ -3003,11 +3024,9 @@
     "languages": [
       "pl"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
+      "1980s",
       "italo dance",
       "italo disco"
     ],
@@ -3015,7 +3034,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-23T22:43:27Z"
+    "updatedAt": "2026-12-24T01:01:28Z"
   },
   {
     "id": "awb_73e78f9fe6ca2356cde2",
@@ -4146,17 +4165,15 @@
     "languages": [
       "pl"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "90s"
+      "1990s"
     ],
     "homepage": "https://msradio.pl/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-23T14:07:56Z"
+    "updatedAt": "2026-12-24T03:38:41Z"
   },
   {
     "id": "awb_5206fbf7d0a281407557",
@@ -5412,6 +5429,8 @@
       "pop"
     ],
     "tags": [
+      "1980s",
+      "1990s",
       "2000s",
       "80s",
       "90s",
@@ -5423,7 +5442,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/5/122745.v9.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T13:07:59Z"
+    "updatedAt": "2026-12-24T00:58:01Z"
   },
   {
     "id": "awb_ded04b37d62ad5fbce45",
@@ -5811,14 +5830,13 @@
     ],
     "tags": [
       "religia",
-      "religion",
       "religious"
     ],
     "homepage": "http://polmaxfm.ga/aniolek.html",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:06Z"
+    "updatedAt": "2026-12-24T02:19:50Z"
   },
   {
     "id": "awb_7fd167ca06a850d2a187",
@@ -6510,7 +6528,7 @@
       "pop"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "italo disco",
       "italodisco",
       "oldies",
@@ -6522,7 +6540,7 @@
     "favicon": "https://scontent-waw2-1.xx.fbcdn.net/v/t39.30808-6/886125361_122103060987533421_9017292238605557766_n.jpg?stp=dst-jpg_tt6&cstp=mx2400x1200&ctp=s2400x1200&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=FDpAVcB7OE8Q7kNvwFYGEr9&_nc_oc=AdobFBxxx9ECvWAAKZC3JUMTIl7jTsidiL4hsdi-GM1fdXPErkzWloKu22koawL35Mw&_nc_zt=23&_nc_ht=scontent-waw2-1.xx&_nc_gid=bFyILa_TEK_2Gw-Y3bbaiA&_nc_ss=7b2a8&oh=00_AQSqS3Pc-hcliY2j5WcyFEqIj6MrKzd3yykLWgnWBg1zkQ&oe=6AFE426B",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-04T18:16:20Z"
+    "updatedAt": "2026-12-24T01:24:02Z"
   },
   {
     "id": "awb_d756504840d4aa0ed067",
@@ -6622,7 +6640,7 @@
       "rock"
     ],
     "tags": [
-      "90's",
+      "1990s",
       "discopolo",
       "jazz",
       "phonk",
@@ -6633,7 +6651,7 @@
     "favicon": "https://radio.diminet.online/favicon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-22T15:50:10Z"
+    "updatedAt": "2026-12-23T21:08:21Z"
   },
   {
     "id": "awb_6a47e6547c4ebcc6743e",
@@ -6671,6 +6689,7 @@
       "oldies"
     ],
     "tags": [
+      "1990s",
       "90s",
       "dance",
       "disco"
@@ -6679,7 +6698,7 @@
     "favicon": "https://discoparty.pl/wp-content/uploads/2023/01/logotyp.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-23T18:36:14Z"
   },
   {
     "id": "awb_61f19f793d1a67f30e0a",
@@ -6711,11 +6730,11 @@
       "oldies"
     ],
     "tags": [
-      "70",
+      "1970s",
+      "1980s",
+      "1990s",
       "70s",
-      "80",
       "80s",
-      "90",
       "90s",
       "disco",
       "disco polo"
@@ -6724,7 +6743,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T21:23:29Z"
+    "updatedAt": "2026-12-23T20:40:27Z"
   },
   {
     "id": "awb_6d5e9a0470fe60514932",
@@ -7522,6 +7541,8 @@
       "pop"
     ],
     "tags": [
+      "1980s",
+      "1990s",
       "80s",
       "90s",
       "italo disco",
@@ -7531,7 +7552,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T04:10:09Z"
   },
   {
     "id": "awb_14dfa3f7312dcda66a95",
@@ -9136,20 +9157,19 @@
       "pl"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "70s",
-      "80s",
-      "90s",
+      "1970s",
+      "1980s",
+      "1990s",
       "pop"
     ],
     "homepage": "https://radiombox.pl/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:15:22Z"
+    "updatedAt": "2026-12-24T03:33:05Z"
   },
   {
     "id": "awb_e69e6321649478fa64fd",
@@ -9284,12 +9304,10 @@
     "languages": [
       "pl"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "disco",
       "eurodance",
       "italo disco"
@@ -9298,7 +9316,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:11:24Z"
+    "updatedAt": "2026-12-23T21:10:38Z"
   },
   {
     "id": "awb_135d774d0a9994458e09",
@@ -9316,13 +9334,13 @@
       "classic hits",
       "hits",
       "pop",
-      "top40"
+      "top 40"
     ],
     "homepage": "https://www.radiomirage.net/kanal-prywatka/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-15T04:51:20Z"
+    "updatedAt": "2026-12-24T07:33:03Z"
   },
   {
     "id": "awb_a2355e314c470d05bdef",
@@ -9579,14 +9597,14 @@
       "dance",
       "disco polo",
       "eurodance",
-      "pop music",
+      "pop",
       "pop-music"
     ],
     "homepage": "https://radionastoku.pl/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-12T02:40:09Z"
+    "updatedAt": "2026-12-24T07:48:10Z"
   },
   {
     "id": "awb_530693155bc016ad0c16",
@@ -9780,13 +9798,13 @@
       "pop"
     ],
     "tags": [
-      "pop music"
+      "pop"
     ],
     "homepage": "http://www.emsoft.ct8.pl/radio.php?id=99",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-17T11:56:02Z"
+    "updatedAt": "2026-12-24T04:32:28Z"
   },
   {
     "id": "awb_d6195425ad99381fd494",
@@ -10925,13 +10943,13 @@
       "pop"
     ],
     "tags": [
-      "pop music"
+      "pop"
     ],
     "homepage": "https://radioprestige.panelradiowy.pl/radio",
     "favicon": "https://storage/emulated/0/DCIM/Snapseed/1000042519-01.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T13:24:06Z"
+    "updatedAt": "2026-12-24T07:38:25Z"
   },
   {
     "id": "awb_06e1c3825571709cdaee",
@@ -11497,13 +11515,13 @@
     ],
     "tags": [
       "catholic",
-      "religion"
+      "religious"
     ],
     "homepage": "http://radio.rozaniec.info/",
     "favicon": "http://radio.rozaniec.info/resources/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:30:19Z"
+    "updatedAt": "2026-12-24T02:02:11Z"
   },
   {
     "id": "awb_9e57c021e170df2da7d7",
@@ -12934,13 +12952,13 @@
     ],
     "categories": [],
     "tags": [
-      "90's"
+      "1990s"
     ],
     "homepage": "https://radioyanosik.pl/",
     "favicon": "https://cdn.onlineradiobox.com/img/l/1/161931.v1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T13:33:29Z"
+    "updatedAt": "2026-12-23T18:08:56Z"
   },
   {
     "id": "awb_4a682c56ec9a854b23a9",
@@ -13223,13 +13241,13 @@
       "dance",
       "hits",
       "pop",
-      "top40"
+      "top 40"
     ],
     "homepage": "https://player.radiozet.pl/Kanaly-muzyczne/Radio-ZET-na-Rower",
     "favicon": "https://gfx-player.radiozet.pl/var/player/storage/images/player-radio-zet/kanaly-muzyczne/radio-zet-na-rower/2014099-20-pol-PL/Radio-ZET-na-Rower_social_share.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T07:59:39Z"
   },
   {
     "id": "awb_5c747ac2f9b4c8313832",
@@ -14521,17 +14539,15 @@
     "languages": [
       "pl"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s"
+      "1980s"
     ],
     "homepage": "http://www.rmfon.pl/play,25",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:47:51Z"
+    "updatedAt": "2026-12-23T21:35:22Z"
   },
   {
     "id": "awb_24ef221d87a21f40e92b",
@@ -14541,17 +14557,15 @@
     "languages": [
       "pl"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s"
+      "1980s"
     ],
     "homepage": "http://www.rmfon.pl/play,25",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:07:47Z"
+    "updatedAt": "2026-12-23T19:41:39Z"
   },
   {
     "id": "awb_3e293e3953435e79cdac",
@@ -14617,17 +14631,15 @@
     "languages": [
       "pl"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "90s"
+      "1990s"
     ],
     "homepage": "http://www.rmfon.pl/play,46",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:43:44Z"
+    "updatedAt": "2026-12-24T05:41:47Z"
   },
   {
     "id": "awb_fbe4a26594a4233f924b",
@@ -15472,9 +15484,9 @@
   },
   {
     "id": "awb_0719965352cb15b8c60a",
-    "name": "RMF Hot new",
+    "name": "RMF HOT NEW",
     "country": "PL",
-    "subdivision": "Małopolskie",
+    "subdivision": "Mazowieckie",
     "languages": [
       "pl"
     ],
@@ -15482,7 +15494,7 @@
     "tags": [
       "rmf hot new"
     ],
-    "homepage": "http://www.rmfon.pl/play,27",
+    "homepage": "http://rmfon.pl/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -15722,14 +15734,14 @@
       "pop"
     ],
     "tags": [
-      "pop music",
+      "pop",
       "pop-music"
     ],
     "homepage": "https://www.rmfon.pl/play,203",
     "favicon": "https://i.ytimg.com/vi/Jr7C7LQYssM/maxresdefault.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T22:29:07Z"
+    "updatedAt": "2026-12-24T02:25:36Z"
   },
   {
     "id": "awb_a3f466acf95e064f9318",
@@ -15921,13 +15933,13 @@
       "pop"
     ],
     "tags": [
-      "pop music"
+      "pop"
     ],
     "homepage": "https://www.rmfmaxx.pl/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:31:56Z"
+    "updatedAt": "2026-12-24T06:27:22Z"
   },
   {
     "id": "awb_e198b2d62df387f01027",
@@ -16445,7 +16457,7 @@
     "tags": [
       "pop"
     ],
-    "homepage": "http://www.rmfon.pl/play,10",
+    "homepage": "https://www.rmfon.pl/play,10#p",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -16473,7 +16485,7 @@
   },
   {
     "id": "awb_27e5645abeb5fc348ba9",
-    "name": "RMF Smooth jazz",
+    "name": "RMF Smooth Jazz",
     "country": "PL",
     "subdivision": "Małopolskie",
     "languages": [
@@ -16485,7 +16497,7 @@
     "tags": [
       "smooth jazz"
     ],
-    "homepage": "https://www.rmfon.pl/play,16#p",
+    "homepage": "http://www.rmfon.pl/play,16",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -17413,6 +17425,8 @@
       "pop"
     ],
     "tags": [
+      "1980s",
+      "1990s",
       "80s",
       "90s",
       "pop"
@@ -17421,7 +17435,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-23T23:06:40Z"
   },
   {
     "id": "awb_4c8358900b4a118c361d",
@@ -17942,6 +17956,7 @@
       "pop"
     ],
     "tags": [
+      "hip hop",
       "hip-hop",
       "pop",
       "rap"
@@ -17950,7 +17965,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T08:19:50Z"
   },
   {
     "id": "awb_54bd4d585d19d60d312a",

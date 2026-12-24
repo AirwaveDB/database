@@ -808,8 +808,8 @@
     "homepage": "http://www.dunkenfm.se/",
     "favicon": "https://i0.wp.com/www.dunkenfm.se/wp-content/uploads/2015/12/12341492_10153354784835292_7253184332756180756_n.jpg?fit=180%2c138",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-15T00:33:22Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-24T01:42:04Z"
   },
   {
     "id": "awb_d51c95ef28cba8a83184",
@@ -1293,13 +1293,15 @@
       "pop"
     ],
     "tags": [
-      "00s",
+      "1980s",
+      "1990s",
+      "2000s",
       "2010s",
       "2020s",
       "80s",
       "90s",
       "hot ac",
-      "pop music",
+      "pop",
       "pop-music",
       "techno",
       "trance"
@@ -1308,7 +1310,7 @@
     "favicon": "https://hitcity.se/HITCITY_logga.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T08:52:24Z"
   },
   {
     "id": "awb_ed115bec1e1df932784d",
@@ -1762,19 +1764,18 @@
     "subdivision": "Skåne län [SE-12]",
     "languages": [],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "70s",
-      "80s",
-      "pop music"
+      "1970s",
+      "1980s",
+      "pop"
     ],
     "homepage": "https://www.magicradio.se/",
     "favicon": "https://magicradio.se/logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:59:06Z"
+    "updatedAt": "2026-12-24T01:22:28Z"
   },
   {
     "id": "awb_3fb4b6561297113655bf",
@@ -1910,7 +1911,7 @@
     ],
     "tags": [
       "disco",
-      "hip-hop",
+      "hip hop",
       "house",
       "reggae",
       "rnb",
@@ -1920,7 +1921,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:56:33Z"
+    "updatedAt": "2026-12-24T06:25:49Z"
   },
   {
     "id": "awb_3b8536903cc5bc08c013",
@@ -2049,6 +2050,42 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T19:26:57Z"
+  },
+  {
+    "id": "awb_ad5f1d4f4e5a915c1520",
+    "name": "Örebro Närradio",
+    "country": "SE",
+    "subdivision": null,
+    "languages": [
+      "sv"
+    ],
+    "categories": [],
+    "tags": [
+      "local"
+    ],
+    "homepage": "https://orebronarradio.se/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T11:39:22Z"
+  },
+  {
+    "id": "awb_6503f9fa6b2615d29e74",
+    "name": "Örkelljunga Närradio",
+    "country": "SE",
+    "subdivision": null,
+    "languages": [
+      "sv"
+    ],
+    "categories": [],
+    "tags": [
+      "local"
+    ],
+    "homepage": "https://orkelljunganarradio.se/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T11:37:10Z"
   },
   {
     "id": "awb_26136abc034b1e060453",
@@ -3154,14 +3191,13 @@
     ],
     "categories": [
       "news",
-      "oldies",
       "pop",
       "rock"
     ],
     "tags": [
-      "60s",
-      "70s",
-      "80s",
+      "1960s",
+      "1970s",
+      "1980s",
       "contemporary adult",
       "local radio",
       "news",
@@ -3172,7 +3208,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:00:03Z"
+    "updatedAt": "2026-12-23T22:53:26Z"
   },
   {
     "id": "awb_103dcf6235abd783ba12",
@@ -3296,14 +3332,14 @@
       "oldies"
     ],
     "tags": [
-      "80's",
+      "1980s",
       "80s"
     ],
     "homepage": "https://radioplay.se/radio-nostalgi/",
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1675257327/brand_manager/stations/lhx9kbonnysevy9wq7zx.svg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T11:07:14Z"
+    "updatedAt": "2026-12-23T18:08:16Z"
   },
   {
     "id": "awb_de90a1800dfc06687189",
@@ -3320,6 +3356,45 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_98ac641ffa599e4cfc38",
+    "name": "Radio Nybro",
+    "country": "SE",
+    "subdivision": null,
+    "languages": [
+      "sv"
+    ],
+    "categories": [],
+    "tags": [
+      "local"
+    ],
+    "homepage": "https://www.radionybro.se/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T12:41:24Z"
+  },
+  {
+    "id": "awb_6313f70af4c68ab992ab",
+    "name": "Radio Öckerö",
+    "country": "SE",
+    "subdivision": null,
+    "languages": [
+      "sv"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "local"
+    ],
+    "homepage": "https://radioockero.se/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T12:38:48Z"
   },
   {
     "id": "awb_e6c3938270ed6fae052a",
@@ -3383,21 +3458,29 @@
     "id": "awb_d4b215a5e3c9459ec8de",
     "name": "Radio P5",
     "country": "SE",
-    "subdivision": null,
+    "subdivision": "Skåne län [SE-12]",
     "languages": [
       "sv"
     ],
-    "categories": [],
-    "tags": [
-      "rest-europe",
-      "se",
-      "sweden"
+    "categories": [
+      "pop",
+      "rock"
     ],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=Radio+P5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "tags": [
+      "1980s",
+      "1990s",
+      "2000s",
+      "classic hits",
+      "dance",
+      "hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.radiop5.se/",
+    "favicon": "https://www.radiop5.se/assets/apple-touch-icon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:14:21Z"
+    "updatedAt": "2026-12-23T22:07:38Z"
   },
   {
     "id": "awb_2abc7a9e44b1bb10422d",
@@ -3480,15 +3563,14 @@
       "sv"
     ],
     "categories": [
-      "oldies",
       "pop",
       "rock"
     ],
     "tags": [
-      "00s",
-      "70s",
-      "80s",
-      "90s",
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s",
       "pop",
       "rock",
       "top 40"
@@ -3497,7 +3579,7 @@
     "favicon": "http://www.radiosotenas.se/favicon.png?509110",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:49:44Z"
+    "updatedAt": "2026-12-24T03:37:50Z"
   },
   {
     "id": "awb_c4a00998f204e4f896a2",
@@ -3567,6 +3649,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
+    "id": "awb_1d8920037cd90da8e7f8",
+    "name": "Radio Trelleborg",
+    "country": "SE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.radiotrelleborg.se/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T01:45:19Z"
   },
   {
     "id": "awb_6286646952f3055a1708",
@@ -3753,13 +3849,13 @@
     "languages": [],
     "categories": [],
     "tags": [
-      "80's"
+      "1980s"
     ],
     "homepage": "https://www.radiogodis.se/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-24T08:43:26Z"
   },
   {
     "id": "awb_926a4f5e93c731164bb5",
@@ -3916,13 +4012,13 @@
       "pop"
     ],
     "tags": [
-      "pop music"
+      "pop"
     ],
     "homepage": "https://www.retrofm.se/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T17:00:57Z"
+    "updatedAt": "2026-12-24T01:04:56Z"
   },
   {
     "id": "awb_d2fd137aa9d98164fd8f",
@@ -4011,13 +4107,13 @@
       "pop"
     ],
     "tags": [
-      "pop music"
+      "pop"
     ],
     "homepage": "https://www.ilikeradio.se/rixfmfresh/",
     "favicon": "https://cdn.khz.se/images/700x700/63d7c54c7bc4a8d5cd1ee7b9296beef8.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:12:36Z"
+    "updatedAt": "2026-12-24T00:37:51Z"
   },
   {
     "id": "awb_d81abc9eb19c291c30b3",
@@ -4508,8 +4604,7 @@
       "rock"
     ],
     "tags": [
-      "70's",
-      "70-tal",
+      "1970s",
       "pop",
       "rock"
     ],
@@ -4517,7 +4612,7 @@
     "favicon": "https://www.ilikeradio.se/wp-content/themes/ilikeradio/favicon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:43:13Z"
+    "updatedAt": "2026-12-23T20:42:26Z"
   },
   {
     "id": "awb_717d99a08926ee1f8517",
@@ -4532,8 +4627,7 @@
       "rock"
     ],
     "tags": [
-      "80's",
-      "80-tal",
+      "1980s",
       "pop",
       "rock"
     ],
@@ -4541,7 +4635,7 @@
     "favicon": "https://www.ilikeradio.se/starfm/wp-content/themes/ilikeradio/favicon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:50:37Z"
+    "updatedAt": "2026-12-24T03:00:01Z"
   },
   {
     "id": "awb_eb1c41113ae2e0cd0fc5",
@@ -4556,8 +4650,7 @@
       "rock"
     ],
     "tags": [
-      "90's",
-      "90-tal",
+      "1990s",
       "pop",
       "rock"
     ],
@@ -4565,7 +4658,7 @@
     "favicon": "https://cdn.khz.se/images/90x90/36c929ecf6458a078f49fc6ac5f1ea1b.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:54:34Z"
+    "updatedAt": "2026-12-23T23:21:47Z"
   },
   {
     "id": "awb_0c4ca63f7397992df25e",

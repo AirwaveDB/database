@@ -82,31 +82,6 @@
     "updatedAt": "2026-12-13T18:35:45Z"
   },
   {
-    "id": "awb_7963b57de75968b22fba",
-    "name": "@Magic Radio",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "oldies",
-      "pop"
-    ],
-    "tags": [
-      "80's",
-      "80s",
-      "flac",
-      "pop",
-      "sanspub"
-    ],
-    "homepage": "https://magic-radio.net/",
-    "favicon": "https://cdn-profiles.tunein.com/s9527/images/logod.jpg",
-    "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-01-15T05:09:57Z"
-  },
-  {
     "id": "awb_571d1ac056fcda1f432f",
     "name": "* Meme dans les orties *",
     "country": "FR",
@@ -773,17 +748,15 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s"
+      "1980s"
     ],
     "homepage": "http://www.centpourcent.com/",
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:05:36Z"
+    "updatedAt": "2026-12-23T19:05:21Z"
   },
   {
     "id": "awb_d4a6dc14fc298363de4f",
@@ -1011,6 +984,7 @@
       "pop"
     ],
     "tags": [
+      "1990s",
       "90s",
       "classic hits",
       "classic-hits",
@@ -1020,7 +994,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T08:23:14Z"
   },
   {
     "id": "awb_c3b8a96245de13387950",
@@ -1062,7 +1036,7 @@
     ],
     "categories": [],
     "tags": [
-      "r&b",
+      "rnb",
       "soul",
       "urban"
     ],
@@ -1070,7 +1044,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-12T14:21:10Z"
+    "updatedAt": "2026-12-24T00:17:24Z"
   },
   {
     "id": "awb_40eba77b8946e502258d",
@@ -1190,12 +1164,11 @@
       "en"
     ],
     "categories": [
-      "oldies",
       "pop",
       "rock"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "pop",
       "rock"
     ],
@@ -1203,7 +1176,7 @@
     "favicon": "https://www.4uradios.com/images/4u80s.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-19T20:58:38Z"
+    "updatedAt": "2026-12-23T22:01:49Z"
   },
   {
     "id": "awb_03ab25f426375defc932",
@@ -1258,11 +1231,10 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "chanson française",
       "french pop"
     ],
@@ -1270,7 +1242,7 @@
     "favicon": "https://www.4uradios.com/images/4ufrench.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-19T20:30:21Z"
+    "updatedAt": "2026-12-23T21:15:45Z"
   },
   {
     "id": "awb_b718d8f5374e6b0edb7a",
@@ -1508,7 +1480,7 @@
       "hip-hop"
     ],
     "tags": [
-      "hip-hop",
+      "hip hop",
       "multilingual",
       "rap",
       "urban",
@@ -1518,7 +1490,7 @@
     "favicon": "https://astromaria.fr/Adprod/favicon-192.png",
     "type": "internet",
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:09:57Z"
+    "updatedAt": "2026-12-24T05:23:52Z"
   },
   {
     "id": "awb_9dde1aa23d0ee2129807",
@@ -1827,13 +1799,13 @@
       "islamic religion",
       "prayer",
       "prayers",
-      "religion"
+      "religious"
     ],
     "homepage": "https://tunein.com/radio/Adhan-999-s350855/?lang=fr",
     "favicon": "https://cdn-profiles.tunein.com/s350855/images/logod.png?t=639027000500000000",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:19:29Z"
+    "updatedAt": "2026-12-24T02:13:58Z"
   },
   {
     "id": "awb_5ea25974b1745a53b5de",
@@ -2168,7 +2140,7 @@
     "tags": [
       "france",
       "french rap",
-      "hip-hop",
+      "hip hop",
       "rnb",
       "urban"
     ],
@@ -2176,7 +2148,7 @@
     "favicon": "https://afrionde.fr/logos/cefran.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-10T03:46:04Z"
+    "updatedAt": "2026-12-24T00:14:26Z"
   },
   {
     "id": "awb_fe99bb3776e2de4afe44",
@@ -2187,12 +2159,11 @@
       "fr"
     ],
     "categories": [
-      "hip-hop",
-      "oldies"
+      "hip-hop"
     ],
     "tags": [
+      "1990s",
       "2000s",
-      "90s",
       "classic hip-hop",
       "classics",
       "old school",
@@ -2202,7 +2173,7 @@
     "favicon": "https://afrionde.fr/logos/classic.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-09T19:41:03Z"
+    "updatedAt": "2026-12-24T06:12:27Z"
   },
   {
     "id": "awb_a7f7518bc567e37109d4",
@@ -2517,18 +2488,18 @@
       "pop"
     ],
     "tags": [
-      "80's",
-      "90's",
+      "1980s",
+      "1990s",
       "dance",
       "hits",
       "techno",
-      "top40"
+      "top 40"
     ],
     "homepage": "https://www.akroradio.com/",
     "favicon": "https://www.akroradio.com/wp-content/uploads/2020/11/cropped-icone-1-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:12:28Z"
+    "updatedAt": "2026-12-24T04:08:23Z"
   },
   {
     "id": "awb_a332febd90285173c108",
@@ -2543,18 +2514,18 @@
       "pop"
     ],
     "tags": [
-      "80's",
-      "90's",
+      "1980s",
+      "1990s",
       "dance",
       "hits",
       "techno",
-      "top40"
+      "top 40"
     ],
     "homepage": "https://www.akroradio.com/",
     "favicon": "https://akroradio.com/wp-content/uploads/2023/09/cropped-icone.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:32:02Z"
+    "updatedAt": "2026-12-24T05:15:08Z"
   },
   {
     "id": "awb_b6172df6a937d1190007",
@@ -2596,14 +2567,13 @@
       "afro-pop",
       "afropop",
       "pop",
-      "pop dance",
-      "pop music"
+      "pop dance"
     ],
     "homepage": "https://www.alefamusic.net/",
     "favicon": "https://www.alefamusic.net/upload/583de911e42a49.25823503.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:45:24Z"
+    "updatedAt": "2026-12-24T01:12:35Z"
   },
   {
     "id": "awb_07a5dc34a2ffdff06e17",
@@ -2887,7 +2857,7 @@
       "rock"
     ],
     "tags": [
-      "00s",
+      "2000s",
       "alternative",
       "classic hits",
       "love",
@@ -2899,7 +2869,7 @@
     "favicon": "https://www.allzicradio.com/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
+    "updatedAt": "2026-12-23T19:51:54Z"
   },
   {
     "id": "awb_09f3ba81aa68b64c212f",
@@ -2934,7 +2904,6 @@
     ],
     "tags": [
       "1950s",
-      "50s",
       "chansons françaises",
       "oldies"
     ],
@@ -2942,7 +2911,7 @@
     "favicon": "https://www.allzicradio.com/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:00:01Z"
+    "updatedAt": "2026-12-24T00:49:19Z"
   },
   {
     "id": "awb_d619dbbbdc84d1a64e01",
@@ -2993,12 +2962,11 @@
     "subdivision": null,
     "languages": [],
     "categories": [
-      "oldies",
       "pop",
       "rock"
     ],
     "tags": [
-      "90s",
+      "1990s",
       "alternative",
       "classic hits",
       "pop",
@@ -3008,7 +2976,7 @@
     "favicon": "https://www.allzicradio.com/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
+    "updatedAt": "2026-12-23T18:01:12Z"
   },
   {
     "id": "awb_074831b4576ad62962e0",
@@ -3020,6 +2988,7 @@
       "oldies"
     ],
     "tags": [
+      "1970s",
       "70s",
       "music"
     ],
@@ -3027,7 +2996,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T01:45:16Z"
   },
   {
     "id": "awb_864f1e800083652e3e58",
@@ -3277,11 +3246,9 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
+      "1980s",
       "classic disco",
       "disco"
     ],
@@ -3289,7 +3256,7 @@
     "favicon": "https://www.allzicradio.com/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:29:57Z"
+    "updatedAt": "2026-12-24T04:17:43Z"
   },
   {
     "id": "awb_8ddd8302ceecf1ab2688",
@@ -4060,6 +4027,20 @@
     "updatedAt": "2026-12-13T15:34:02Z"
   },
   {
+    "id": "awb_571f47f3875d0c9be638",
+    "name": "Alpes 1 Gap",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T21:19:25Z"
+  },
+  {
     "id": "awb_0bcc1ed0d6f66e340bc5",
     "name": "Alpes 1 Grenoble",
     "country": "FR",
@@ -4147,7 +4128,7 @@
       "electro",
       "folk",
       "funk",
-      "hiphop",
+      "hip hop",
       "jazz",
       "rock",
       "soul",
@@ -4157,7 +4138,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T01:21:04Z"
   },
   {
     "id": "awb_b41cdab01243921e58c8",
@@ -4450,8 +4431,8 @@
       "oldies"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "oldies",
       "vintage"
     ],
@@ -4459,7 +4440,7 @@
     "favicon": "https://images.tuneinhub.com/thumbnail/47625/0dfa51703696bb52607f1e92f82a9654",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-29T07:22:27Z"
+    "updatedAt": "2026-12-23T23:19:29Z"
   },
   {
     "id": "awb_925faccc283336ffb425",
@@ -4557,7 +4538,7 @@
       "pop"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "classic hits",
       "oldies"
     ],
@@ -4565,7 +4546,7 @@
     "favicon": "https://www.awfullyawesomeeighties.com/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:37:06Z"
+    "updatedAt": "2026-12-24T06:43:04Z"
   },
   {
     "id": "awb_682f44be6d727528e71b",
@@ -5009,7 +4990,7 @@
     "tags": [
       "oldies"
     ],
-    "homepage": "http://www.bide-et-musique.com/",
+    "homepage": "https://www.bide-et-musique.com/index.html",
     "favicon": "https://www.bide-et-musique.com/images/logo.png",
     "type": null,
     "sourceCount": 2,
@@ -5161,7 +5142,7 @@
     "tags": [
       "groove jazz",
       "groovy",
-      "hip-hop",
+      "hip hop",
       "neo soul… 100%vocal",
       "r&b soul",
       "urban jazz & neo-soul"
@@ -5170,7 +5151,7 @@
     "favicon": "http://www.vip-radios.fm/Logos/Black-Corvette-logo.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T15:36:29Z"
+    "updatedAt": "2026-12-24T06:17:29Z"
   },
   {
     "id": "awb_cb0c3eb12a173fc3a743",
@@ -5405,6 +5386,8 @@
     ],
     "tags": [
       "00s",
+      "1980s",
+      "1990s",
       "2000s",
       "80s",
       "90s",
@@ -5417,7 +5400,7 @@
     "favicon": "https://boomboe.cluster129.hosting.ovh.net/logo-boombox.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T13:45:13Z"
+    "updatedAt": "2026-12-23T18:23:48Z"
   },
   {
     "id": "awb_6f03d2809751fc92077e",
@@ -5614,6 +5597,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-07-29T12:00:46Z"
+  },
+  {
+    "id": "awb_f642992f4b3bcaf32ff8",
+    "name": "Bulle FM",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T21:19:29Z"
   },
   {
     "id": "awb_d3b1a0041dd6a34bfc18",
@@ -5816,14 +5813,13 @@
     "tags": [
       "hits",
       "pop",
-      "pop music",
       "top 40"
     ],
     "homepage": "https://cadenceradio.fr/",
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNSYGZd9mSNa7UPeVJkviVhK9OrZhEv0ItUkN55fXMGA&s=10",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-29T07:09:12Z"
+    "updatedAt": "2026-12-24T00:12:06Z"
   },
   {
     "id": "awb_7f123e00f2dda6469b5e",
@@ -6128,17 +6124,27 @@
   },
   {
     "id": "awb_fb43d6eda0ba1137b2d2",
-    "name": "Carnot",
+    "name": "Carnot, Le repère du son",
     "country": "FR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://carnot.digital/public/carnot",
-    "favicon": "https://carnot.digital/api/station/carnot/art/2860d9366372a928e51e9202",
+    "subdivision": "Occitanie",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "hard rock",
+      "métal",
+      "pop rock",
+      "rock"
+    ],
+    "homepage": "https://site.carnot.digital/",
+    "favicon": "https://site.carnot.digital/assets/logo-principal.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-14T20:46:06Z"
+    "updatedAt": "2026-12-23T23:19:23Z"
   },
   {
     "id": "awb_cf4fac9fc17bc89430f4",
@@ -6195,17 +6201,15 @@
     "country": "FR",
     "subdivision": "Alsace",
     "languages": [],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s"
+      "1980s"
     ],
     "homepage": "https://www.facebook.com/CelestRadioCentreAlsace/",
     "favicon": "https://scontent-cdg4-2.xx.fbcdn.net/v/t39.30808-6/875599991_1824627006338931_1348332897805214482_n.avif?stp=dst-jpg_tt6&cstp=mx1600x1600&ctp=s1600x1600&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=tGDaM51Dr9cQ7kNvwF8Olh7&_nc_oc=AdrFj3VHXwxfE5vGRHGg058pNPytR8GAuHyqKBeK-935pFeaA-fP8j0p92HKl4Fzf4I&_nc_zt=23&_nc_ht=scontent-cdg4-2.xx&_nc_gid=0VBdSkeEiVNnarnVL6MurQ&_nc_ss=7b3a8&oh=00_AQWrXaxLNuFTsgcF_-F3N45qZ7A29V3iv3lZ3eYNflkjUw&oe=6B166E02",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T20:48:17Z"
+    "updatedAt": "2026-12-23T20:47:17Z"
   },
   {
     "id": "awb_44c30ce68a2640422f86",
@@ -6387,18 +6391,16 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "60s",
+      "1960s",
       "french chansons"
     ],
     "homepage": "http://www.chantefrance.com/",
     "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-15T04:15:53Z"
+    "updatedAt": "2026-12-24T00:52:46Z"
   },
   {
     "id": "awb_3b8cdb04a61aac127496",
@@ -6408,11 +6410,9 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "70s",
+      "1970s",
       "chansons françaises",
       "french chansons"
     ],
@@ -6420,7 +6420,7 @@
     "favicon": "https://m209.syncusercontent.com/mfs-60:c37f584aa5c7deb8c9c57eeb95104ba0=============================/p/Chante_France_70s.png?allowdd=0&datakey=nPZKWcukh3jvtGxH1MwrXHYJ3SBhifDYRyUBJ1fD+Yttofsl+mR7i+L1Cf9SNqIRQsa92m974+b6ltDsSj063imF9rT5QDVvXQuINdV63Npsr2X1Rn0r+wW4lTuZ/3CWmbCNOwyKcy3TcmPD+SbmnEzreg/C2ixTt4rACINutdGq4ke4n/Umd/z/oDgbI/mfDFqYCEpImYWXRUAAmXYiBPFQV1FQ8uzQTHmDUbnUAe28czGpswLbFGV6oqQ3vavsPvS6QZEPXrqgm6PgtxLuZG/BH31qST4ESPaXEETFE2p89kYS+V3fj7SQ7iYcY1s2XGwsKpDXSzaHkr/L1zzRNg&engine=ln-3.1.38&errurl=C1ZxI/xCDYvTxV4BPvWu7W0iiS/zZJpJoyjiNwOu3R4h/FFap7neKIORizWM82OsnayL9mmVtakaby4s30SPSpjLV5ceJmlX4CTUwjmyeMPXpJoZIDthJTEQKYSk+v7+6TYEznqOVi6xJFkGnc88JGWLi9DTf1D7A03U03IirrQXHPd9YJjiTeDewr+HoUpqAXMxoqqHgDmghJv3o9HTe6OYHqrwbUU3UXD8164mdSw/kdz189eAa6oie9kndmO65zz9+NTmXlY5r4ofnTGmQY/SF3L+rbIqGsPDnu7G1ZU4XojrH9j2QIoylqvHdF7C5wuckgedUMqcC5hETNGSMQ==&header1=Q29udGVudC1UeXBlOiBpbWFnZS9wbmc&header2=Q29udGVudC1EaXNwb3NpdGlvbjogaW5saW5lOyBmaWxlbmFtZT0iQ2hhbnRlX0ZyYW5jZV83MHMucG5nIjtmaWxlbmFtZSo9VVRGLTgnJ0NoYW50ZV9GcmFuY2VfNzBzLnBuZzs&ipaddress=1414030563&linkcachekey=72262aa90&linkoid=1991610004&mode=101&sharelink_id=17962746020004&timestamp=1708276526046&uagent=3b50c75381f12107280e9099b5b7674cf455a2e5&signature=12b2a47aa6dc67a944284a87b56a794977b5fb89&cachekey=60:c37f584aa5c7deb8c9c57eeb95104ba0=============================",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-15T08:27:11Z"
+    "updatedAt": "2026-12-23T23:44:27Z"
   },
   {
     "id": "awb_9c73eaf45ecc031c96a9",
@@ -6430,11 +6430,9 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
+      "1980s",
       "chansons françaises",
       "french chansons"
     ],
@@ -6442,7 +6440,7 @@
     "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-15T00:06:32Z"
+    "updatedAt": "2026-12-24T03:53:48Z"
   },
   {
     "id": "awb_bb41314162fd06dad0f4",
@@ -8767,12 +8765,7 @@
     "tags": [
       "1970s",
       "1980s",
-      "70's",
-      "70s",
       "70s disco",
-      "80",
-      "80's",
-      "80s",
       "boogie",
       "classic hits",
       "disco funk",
@@ -8784,7 +8777,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:54:35Z"
+    "updatedAt": "2026-12-23T21:28:20Z"
   },
   {
     "id": "awb_8697d409845239c54314",
@@ -8976,7 +8969,7 @@
       "funk",
       "global",
       "groove",
-      "hiphop",
+      "hip hop",
       "house",
       "jazz",
       "oriental",
@@ -8986,7 +8979,7 @@
     "favicon": "https://www.radioking.com/api/track/cover/1067e676-147d-4af1-812e-7e1c92c059b1",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:37:25Z"
+    "updatedAt": "2026-12-24T01:56:46Z"
   },
   {
     "id": "awb_3266b1473108751dee79",
@@ -9218,13 +9211,13 @@
       "pop"
     ],
     "tags": [
-      "pop music"
+      "pop"
     ],
     "homepage": "https://mosaik-radios.fr/",
     "favicon": "https://studio10.vestaradio.com/uploads/user-music/1766/covers/cover_1766_1791018139_93205d.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-12T17:06:07Z"
+    "updatedAt": "2026-12-24T03:02:04Z"
   },
   {
     "id": "awb_842a6e1b7935c73d2353",
@@ -9776,14 +9769,14 @@
       "2000s",
       "hits",
       "music 70s 80s 90s",
-      "pop music",
+      "pop",
       "variétés"
     ],
     "homepage": "https://www.decades.radio/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:36:02Z"
+    "updatedAt": "2026-12-24T08:24:18Z"
   },
   {
     "id": "awb_934433ce18655f892554",
@@ -9966,9 +9959,9 @@
     ],
     "categories": [],
     "tags": [
-      "2000's",
-      "80's",
-      "90's",
+      "1980s",
+      "1990s",
+      "2000s",
       "dance",
       "disco funk",
       "french",
@@ -9978,7 +9971,7 @@
     "favicon": "https://digital-plus.fr/logos/logoDP_500.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:33:31Z"
+    "updatedAt": "2026-12-24T02:09:11Z"
   },
   {
     "id": "awb_7e7569648104bc027057",
@@ -9995,14 +9988,14 @@
       "hits",
       "lovesongs",
       "oldies & retro hits 70s 80s 90s 00s",
-      "pop music",
+      "pop",
       "top charts"
     ],
     "homepage": "https://www.digital2radio.com/",
     "favicon": "https://www.digital2radio.com/assets/digital2-logo-carre.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:42:18Z"
+    "updatedAt": "2026-12-24T03:24:00Z"
   },
   {
     "id": "awb_10fc909fe262283bd2da",
@@ -10287,13 +10280,13 @@
       "dance",
       "rap",
       "rnb",
-      "top40"
+      "top 40"
     ],
     "homepage": "http://radio.dragoste.free.fr/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-22T15:22:39Z"
+    "updatedAt": "2026-12-24T00:07:48Z"
   },
   {
     "id": "awb_c18b6ac2fe931a10e113",
@@ -11130,15 +11123,15 @@
       "dancefloor",
       "electronic dance music",
       "eurodance",
+      "pop",
       "pop dance",
-      "pop music",
       "pop-music"
     ],
     "homepage": "https://eurodance90.fr/",
     "favicon": "https://eurodance90.fr/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T00:40:08Z"
   },
   {
     "id": "awb_35b8285159798ae7a575",
@@ -12172,7 +12165,7 @@
       "electronic"
     ],
     "tags": [
-      "90's",
+      "1990s",
       "dance",
       "house"
     ],
@@ -12180,7 +12173,7 @@
     "favicon": "https://www.radiofg.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-05-17T22:53:05Z"
+    "updatedAt": "2026-12-23T21:13:01Z"
   },
   {
     "id": "awb_e65a1947812d67165c99",
@@ -12687,19 +12680,18 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "pop"
     ],
     "homepage": "https://www.radiofg.com/",
     "favicon": "https://bocir-medias-prod.s3.fr-par.scw.cloud/radios/radiofg/radiostream/HJBe7ed8bh/vignette_Zwk1quhtwk.jpeg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T08:48:56Z"
+    "updatedAt": "2026-12-23T21:18:26Z"
   },
   {
     "id": "awb_95cf0b38378047521e72",
@@ -12793,19 +12785,17 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
+      "1990s",
       "2000s",
-      "90s",
       "rnb"
     ],
     "homepage": "https://www.radiofg.com/",
     "favicon": "https://bocir-medias-prod.s3.fr-par.scw.cloud/radios/radiofg/radiostream/ZG6p106Dcx/vignette_bRf9nNMnh5.jpeg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T08:48:53Z"
+    "updatedAt": "2026-12-24T05:40:32Z"
   },
   {
     "id": "awb_267c7a6919fb2713dcd3",
@@ -13319,14 +13309,13 @@
     ],
     "tags": [
       "hip hop",
-      "hip-hop",
       "radio france"
     ],
     "homepage": "https://www.radiofrance.fr/fip/radio-hip-hop",
     "favicon": "https://www.radiofrance.fr/dist/favicons/logo-120.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-09-02T01:39:39Z"
+    "updatedAt": "2026-12-24T01:11:54Z"
   },
   {
     "id": "awb_c5d46c7d18f1280edb5e",
@@ -13349,7 +13338,7 @@
   },
   {
     "id": "awb_b783e43cf6f62d275aa6",
-    "name": "Fip Jazz",
+    "name": "FIP Jazz",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -13361,8 +13350,8 @@
     "tags": [
       "jazz"
     ],
-    "homepage": "https://www.radiofrance.fr/fip",
-    "favicon": "https://cdn-profiles.tunein.com/s262533/images/logod.png?t=636966437720000000",
+    "homepage": "https://www.radiofrance.fr/fip/radio-jazz",
+    "favicon": "https://www.radiofrance.fr/pikapi/images/2de59c50-9912-401e-9d1f-95a2f0b66567/2048",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-02T01:40:25Z"
@@ -13703,7 +13692,7 @@
       "radio france"
     ],
     "homepage": "https://www.radiofrance.fr/fip/radio-sacre-francais",
-    "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/FIP_logo_2021.svg/2048px-FIP_logo_2021.svg.png",
+    "favicon": "https://www.radiofrance.fr/pikapi/images/1641a25c-e8c8-49f8-b5e1-cffd8b722231/2048",
     "type": "public",
     "sourceCount": 3,
     "updatedAt": "2026-09-02T01:52:16Z"
@@ -13789,14 +13778,14 @@
       "pop"
     ],
     "tags": [
-      "année 2000",
+      "2000s",
       "hits"
     ],
     "homepage": "https://www.flbreizhradio.com/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-21T19:01:15Z"
+    "updatedAt": "2026-12-23T19:38:15Z"
   },
   {
     "id": "awb_e7476d794f4c3425484d",
@@ -16269,16 +16258,18 @@
       "hip-hop"
     ],
     "tags": [
+      "hip hop",
       "hip-hop",
       "r&b",
       "rap",
+      "rnb",
       "urban"
     ],
     "homepage": "https://www.frequence3.com/les-radios-frequence-3/urban/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T03:28:26Z"
   },
   {
     "id": "awb_7e390a2b6b2a0f91a48e",
@@ -16348,11 +16339,9 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "90s",
+      "1990s",
       "dance",
       "eurodance",
       "france",
@@ -16363,7 +16352,7 @@
     "favicon": "https://api.net-radio.fr/static/img/stations/frequence3plus90sdance.png",
     "type": "internet",
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:23:37Z"
+    "updatedAt": "2026-12-23T23:44:53Z"
   },
   {
     "id": "awb_d70413272d486e480546",
@@ -16475,11 +16464,10 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "90s",
+      "1990s",
       "dance",
       "france",
       "pop",
@@ -16490,7 +16478,7 @@
     "favicon": "https://api.net-radio.fr/static/img/stations/frequence3plusk7autoreverse.png",
     "type": "internet",
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T11:52:53Z"
+    "updatedAt": "2026-12-23T19:51:56Z"
   },
   {
     "id": "awb_2887b2ab32f0b26068e1",
@@ -16547,11 +16535,9 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "70s",
+      "1970s",
       "disco",
       "france",
       "funk",
@@ -16563,7 +16549,7 @@
     "favicon": "https://api.net-radio.fr/static/img/stations/frequence3pluspolaroid70.png",
     "type": "internet",
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:37:48Z"
+    "updatedAt": "2026-12-24T03:45:32Z"
   },
   {
     "id": "awb_6571e33c9fc9e8cb524a",
@@ -16623,11 +16609,10 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "france",
       "pop",
       "sans pub",
@@ -16638,7 +16623,7 @@
     "favicon": "https://api.net-radio.fr/static/img/stations/frequence3plusreveil80.png",
     "type": "internet",
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:59:25Z"
+    "updatedAt": "2026-12-23T19:53:49Z"
   },
   {
     "id": "awb_9271a9e3814bb5df8b62",
@@ -16801,14 +16786,14 @@
       "music non stop",
       "non-stop music",
       "rock",
-      "top 40 hits",
+      "top 40",
       "top hits"
     ],
     "homepage": "https://www.frequencehit.com/",
     "favicon": "https://www.frequencehit.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-15T07:28:39Z"
+    "updatedAt": "2026-12-24T07:49:27Z"
   },
   {
     "id": "awb_0e4bd6662afecbd07420",
@@ -16885,7 +16870,7 @@
     "tags": [
       "electro",
       "emission",
-      "hip-hop",
+      "hip hop",
       "punk",
       "radio libre",
       "rock"
@@ -16894,7 +16879,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:55:09Z"
+    "updatedAt": "2026-12-24T01:50:33Z"
   },
   {
     "id": "awb_f81c1f83cc13d0bb6673",
@@ -17120,14 +17105,13 @@
       "electronic",
       "latino",
       "pop dance",
-      "r'n'b",
       "rnb"
     ],
     "homepage": "https://www.funradio.fr/",
     "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Logo_Fun_Radio_%282021%29.svg/langfr-1280px-Logo_Fun_Radio_%282021%29.svg.png",
     "type": null,
     "sourceCount": 4,
-    "updatedAt": "2026-12-11T20:03:35Z"
+    "updatedAt": "2026-12-24T00:24:23Z"
   },
   {
     "id": "awb_ff995901c6f177b51693",
@@ -17620,6 +17604,7 @@
       "hip-hop"
     ],
     "tags": [
+      "hip hop",
       "hiphop",
       "soul"
     ],
@@ -17627,7 +17612,7 @@
     "favicon": "http://generations.fr/media/radio/thumb/90x90_generations.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T14:39:02Z"
+    "updatedAt": "2026-12-24T05:33:22Z"
   },
   {
     "id": "awb_c4c4eece09e6e88cbc5b",
@@ -17677,16 +17662,16 @@
       "hip-hop"
     ],
     "tags": [
-      "90's",
+      "1990s",
       "france",
-      "hiphop",
+      "hip hop",
       "rap"
     ],
     "homepage": "https://generations.fr/radio/webradio/23/generations-90-s",
     "favicon": "https://generations.fr/media/radio/generations-90s-logo-smartphone.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:18:06Z"
+    "updatedAt": "2026-12-24T02:19:39Z"
   },
   {
     "id": "awb_01676dd01ebab9753793",
@@ -17833,7 +17818,7 @@
     "tags": [
       "french",
       "french music",
-      "hiphop",
+      "hip hop",
       "rap",
       "rap fr",
       "rap us",
@@ -17844,7 +17829,7 @@
     "favicon": "https://generations.fr/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:05:29Z"
+    "updatedAt": "2026-12-24T08:16:50Z"
   },
   {
     "id": "awb_59ebb55a944de90cd6f2",
@@ -18028,7 +18013,7 @@
     "categories": [],
     "tags": [],
     "homepage": "http://generations.fr/",
-    "favicon": "https://generations.fr/apple-touch-icon-120x120.png",
+    "favicon": "http://generations.fr/media/radio/thumb/90x90_generations-rohff-logo-smartphone1.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T03:34:17Z"
@@ -18460,13 +18445,13 @@
       "electro",
       "gold",
       "hits",
-      "pop music"
+      "pop"
     ],
     "homepage": "https://happynessradio.fr/",
     "favicon": "https://happynessamiens.fr/wp-content/uploads/2025/01/Happyness-Amiens@3x-50.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:53:06Z"
+    "updatedAt": "2026-12-24T06:49:59Z"
   },
   {
     "id": "awb_7c48d68b4c1fa43d7ca9",
@@ -18494,7 +18479,6 @@
       "pop"
     ],
     "tags": [
-      "00s",
       "2000s",
       "2010s",
       "hits",
@@ -18504,7 +18488,7 @@
     "favicon": "https://happynessradio.fr/wp-content/uploads/2025/01/Logo%20Happyness%20rouge%20blanc.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:38:16Z"
+    "updatedAt": "2026-12-23T22:45:29Z"
   },
   {
     "id": "awb_e15155de7477327daeb1",
@@ -18781,13 +18765,13 @@
     ],
     "tags": [
       "hits",
-      "top40"
+      "top 40"
     ],
     "homepage": "https://hit-radio.fr/",
     "favicon": "https://hit-radio.fr/upload/5ca218818df5b6.67339023.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:01:33Z"
+    "updatedAt": "2026-12-24T04:08:30Z"
   },
   {
     "id": "awb_1bec11ea7b80350e2948",
@@ -18917,18 +18901,16 @@
       "pop",
       "pop dance",
       "top 40",
-      "top 40 hits",
       "top charts",
       "top hits",
       "top-40",
-      "top-hits",
-      "top40"
+      "top-hits"
     ],
     "homepage": "https://www.hits1.com/",
     "favicon": "https://www.hits1radio.com/wp-content/uploads/2019/03/1024.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-12T04:22:43Z"
+    "updatedAt": "2026-12-24T02:16:44Z"
   },
   {
     "id": "awb_5f65e355ee6d515774c0",
@@ -19160,13 +19142,13 @@
     ],
     "tags": [
       "local news",
-      "pop music"
+      "pop"
     ],
     "homepage": "https://www.horizon-fm.fr/",
     "favicon": "https://www.horizon-fm.fr/wp-content/uploads/2025/08/WhatsApp-Image-2025-07-25-at-14.28.42.jpeg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:26:49Z"
+    "updatedAt": "2026-12-24T05:07:51Z"
   },
   {
     "id": "awb_16bfc58876049eaf6cbc",
@@ -19261,8 +19243,8 @@
       "hotmix",
       "pop"
     ],
-    "homepage": "https://hotmixradio.com/",
-    "favicon": "https://cdn.hotmixradio.com/hotmix-2000s-fr-mp3.jpg",
+    "homepage": "https://www.hotmixradio.com/",
+    "favicon": "https://www.hotmixradio.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-18T18:14:54Z"
@@ -19328,7 +19310,7 @@
       "rock"
     ],
     "tags": [
-      "80's",
+      "1980s",
       "pop",
       "pop rock"
     ],
@@ -19336,7 +19318,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-08T08:05:47Z"
+    "updatedAt": "2026-12-23T17:52:59Z"
   },
   {
     "id": "awb_eb7e9ca2cb7e933dc935",
@@ -19350,7 +19332,7 @@
       "pop"
     ],
     "tags": [
-      "80",
+      "1980s",
       "hotmix",
       "pop"
     ],
@@ -19358,7 +19340,7 @@
     "favicon": "https://www.hotmixradio.com/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-18T18:14:54Z"
+    "updatedAt": "2026-12-23T19:49:50Z"
   },
   {
     "id": "awb_9e4f9fe6b3a08eae3ec1",
@@ -19366,17 +19348,15 @@
     "country": "FR",
     "subdivision": null,
     "languages": [],
-    "categories": [
-      "pop"
-    ],
+    "categories": [],
     "tags": [
-      "hits 90's"
+      "1990s"
     ],
     "homepage": "https://web.hotmixradio.com/fr",
     "favicon": "https://www.radio.fr/100/hotmix90.jpeg?version=0022e093c2e7f8c2de6bec5470eb75ab248b0e72",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-13T06:45:21Z"
+    "updatedAt": "2026-12-24T01:48:17Z"
   },
   {
     "id": "awb_cd78b5bbec479abd3973",
@@ -19392,9 +19372,7 @@
       "rock"
     ],
     "tags": [
-      "90",
-      "90's",
-      "90s",
+      "1990s",
       "90s dance",
       "hotmix",
       "pop",
@@ -19404,7 +19382,7 @@
     "favicon": "https://cdn.hotmixradio.com/hotmix-90s-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-09-18T18:14:54Z"
+    "updatedAt": "2026-12-24T02:12:43Z"
   },
   {
     "id": "awb_17de82b75ccee8ed2eec",
@@ -20166,7 +20144,7 @@
       "pop"
     ],
     "tags": [
-      "hiphop",
+      "hip hop",
       "hotmix",
       "pop"
     ],
@@ -20174,7 +20152,7 @@
     "favicon": "https://www.hotmixradio.com/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-18T18:34:03Z"
+    "updatedAt": "2026-12-24T08:46:05Z"
   },
   {
     "id": "awb_337fb99048031c59a6bc",
@@ -20209,14 +20187,14 @@
       "hits",
       "hotmix",
       "pop",
-      "top 40 hits",
+      "top 40",
       "top hits"
     ],
     "homepage": "https://hotmixradio.com/",
     "favicon": "https://cdn.hotmixradio.com/hotmix-hits-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-09-18T18:14:54Z"
+    "updatedAt": "2026-12-24T02:56:52Z"
   },
   {
     "id": "awb_e69aa8db419ca4f1b7c9",
@@ -21793,12 +21771,11 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop",
       "rock"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "chansons françaises",
       "pop",
       "pop rock"
@@ -21807,7 +21784,7 @@
     "favicon": "https://media.tunedradios.com/w_250,h_250,q_40/static/radio/5848/logo/c380faefc9103fe11ade0c95cd3c0959.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:33:13Z"
+    "updatedAt": "2026-12-23T20:28:52Z"
   },
   {
     "id": "awb_9b72b424b436e474d834",
@@ -22151,7 +22128,7 @@
       "drum & bass",
       "eclectic",
       "electronic",
-      "hip-hop",
+      "hip hop",
       "house",
       "rap",
       "techno"
@@ -22160,7 +22137,7 @@
     "favicon": "https://i.postimg.cc/BQZXKJnh/LOGO-3-2-bg1.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T16:13:36Z"
+    "updatedAt": "2026-12-24T07:32:35Z"
   },
   {
     "id": "awb_59958b09a5492c724646",
@@ -23691,12 +23668,11 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop",
       "rock"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "classic rock",
       "disco",
       "pop"
@@ -23705,7 +23681,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-16T19:42:58Z"
+    "updatedAt": "2026-12-24T05:02:12Z"
   },
   {
     "id": "awb_a8ebee6a144bc578bcc9",
@@ -23936,7 +23912,7 @@
       "hip-hop"
     ],
     "tags": [
-      "hip-hop",
+      "hip hop",
       "interview",
       "musique",
       "rap"
@@ -23945,7 +23921,7 @@
     "favicon": "https://linterviewstreet.net/assets/logo-linterview-street.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:25:16Z"
+    "updatedAt": "2026-12-24T06:40:57Z"
   },
   {
     "id": "awb_56b9ba2e28c12b6e40ac",
@@ -24892,8 +24868,8 @@
     "tags": [
       "latin"
     ],
-    "homepage": "http://www.latina.fr/",
-    "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/latina/images/favicon.ico",
+    "homepage": "https://www.latina.fr/",
+    "favicon": "https://medias.lesindesradios.fr/t:app(web)/t:r(4zBp8fj7Rq)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/latina/images/logo_m1iLvmwBrF.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-06-28T12:31:14Z"
@@ -25231,6 +25207,7 @@
     "tags": [
       "african music",
       "free jazz",
+      "hip hop",
       "hip-hop",
       "jazz",
       "world music"
@@ -25239,7 +25216,7 @@
     "favicon": "https://www.le-grigri.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T06:36:19Z"
   },
   {
     "id": "awb_d047c7ad4606dee4c22b",
@@ -25355,6 +25332,7 @@
     ],
     "categories": [],
     "tags": [
+      "1980s",
       "9ties",
       "eighties"
     ],
@@ -25362,7 +25340,7 @@
     "favicon": "https://static.wixstatic.com/media/8f2aad_f34c5a8400a54644a8d1c5845b03ce35~mv2.png/v1/fill/w_360,h_128,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/8f2aad_f34c5a8400a54644a8d1c5845b03ce35~mv2.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-23T18:37:37Z"
   },
   {
     "id": "awb_4b29bffb914b4a08c900",
@@ -25727,7 +25705,7 @@
     ],
     "categories": [],
     "tags": [
-      "années 80",
+      "1980s",
       "trafic",
       "tubes actuels"
     ],
@@ -25735,7 +25713,7 @@
     "favicon": "https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/lorfm/images/logo_9SxgbO8jJt.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:57:08Z"
+    "updatedAt": "2026-12-23T21:08:26Z"
   },
   {
     "id": "awb_cee72ea8151d098b4881",
@@ -26841,6 +26819,29 @@
     "updatedAt": "2026-01-15T07:04:00Z"
   },
   {
+    "id": "awb_7963b57de75968b22fba",
+    "name": "Magic radio",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "flac",
+      "pop",
+      "sanspub"
+    ],
+    "homepage": "https://magic-radio.net/",
+    "favicon": "https://cdn-profiles.tunein.com/s9527/images/logod.jpg",
+    "type": null,
+    "sourceCount": 3,
+    "updatedAt": "2026-12-24T02:29:29Z"
+  },
+  {
     "id": "awb_d9ad4d2468622aa07c83",
     "name": "Magic Radio - Proxima",
     "country": "FR",
@@ -27113,17 +27114,15 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s"
+      "1980s"
     ],
     "homepage": "https://www.maxi80.com/",
     "favicon": "https://cdn-radiotime-logos.tunein.com/s108907d.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-15T02:06:33Z"
+    "updatedAt": "2026-12-24T08:06:38Z"
   },
   {
     "id": "awb_aa7e713993dc04c5b80b",
@@ -27297,13 +27296,14 @@
     ],
     "categories": [],
     "tags": [
+      "1980s",
       "eighties"
     ],
     "homepage": "https://radiombs.fr/",
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/mbs/images/favicon.x-icon",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T06:48:02Z"
   },
   {
     "id": "awb_0c89a7c5736481c66212",
@@ -27313,19 +27313,15 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80's",
-      "80s",
-      "eighties"
+      "1980s"
     ],
     "homepage": "https://www.radiombs.fr/",
     "favicon": "https://www.radiombs.fr/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:01:02Z"
+    "updatedAt": "2026-12-24T06:23:56Z"
   },
   {
     "id": "awb_6048b4a0346a102b5be8",
@@ -27542,11 +27538,10 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "90s",
+      "1990s",
       "dance",
       "pop"
     ],
@@ -27554,7 +27549,7 @@
     "favicon": "https://bocir-medias-prod.s3.fr-par.scw.cloud/radios/metropolys/radiostream/WlThWjXtAs/vignette_MpxYx0Cj9c.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T08:41:56Z"
+    "updatedAt": "2026-12-24T03:10:04Z"
   },
   {
     "id": "awb_c62d5a804136d0a986bf",
@@ -27564,12 +27559,10 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "classics",
       "dance"
     ],
@@ -27577,7 +27570,7 @@
     "favicon": "https://bocir-medias-prod.s3.fr-par.scw.cloud/radios/metropolys/radiostream/rzCuWlwbPT/vignette_33U1B4EnEy.jpeg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T08:42:00Z"
+    "updatedAt": "2026-12-24T03:58:55Z"
   },
   {
     "id": "awb_9b54d823055b50a08a12",
@@ -27621,11 +27614,10 @@
       "fr"
     ],
     "categories": [
-      "electronic",
-      "oldies"
+      "electronic"
     ],
     "tags": [
-      "90s",
+      "1990s",
       "dance",
       "retro",
       "techno"
@@ -27634,7 +27626,7 @@
     "favicon": "https://bocir-medias-prod.s3.fr-par.scw.cloud/radios/metropolys/radiostream/VNnT60HuEe/vignette_TsT2AWycyv.jpeg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T08:41:56Z"
+    "updatedAt": "2026-12-24T02:34:52Z"
   },
   {
     "id": "awb_2742f8705382a4bd7314",
@@ -27727,13 +27719,13 @@
       "french chansons",
       "local radio",
       "politics",
-      "pop music"
+      "pop"
     ],
     "homepage": "https://micros-rebelles.fr/",
     "favicon": "https://www.micros-rebelles.fr/site/static/img/logo.e71aa225516a.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-01T09:11:39Z"
+    "updatedAt": "2026-12-24T00:48:58Z"
   },
   {
     "id": "awb_bc716427a3e7fdb89a53",
@@ -28309,14 +28301,13 @@
     "tags": [
       "chanson francaise",
       "greatest hits",
-      "pop",
-      "pop music"
+      "pop"
     ],
     "homepage": "https://mradio.fr/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-17T23:24:38Z"
+    "updatedAt": "2026-12-24T00:49:09Z"
   },
   {
     "id": "awb_ba0e8df9627abf868e2b",
@@ -29322,7 +29313,7 @@
       "rock"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "adult contemporary",
       "chanson francaise",
       "disco",
@@ -29339,7 +29330,7 @@
     "favicon": "https://neric-collection.fr/img/neric-logo-512.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T11:50:45Z"
+    "updatedAt": "2026-12-23T21:29:30Z"
   },
   {
     "id": "awb_a8e6bcaac0ebc382436e",
@@ -29439,6 +29430,29 @@
     "updatedAt": "2026-09-04T18:23:13Z"
   },
   {
+    "id": "awb_c176df178fe40da959de",
+    "name": "NOK La Radio",
+    "country": "FR",
+    "subdivision": "Provence-Alpes-Côte-d’Azur",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "electro",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://radio.tirclubfrejusien.fr/",
+    "favicon": "https://radio.tirclubfrejusien.fr/logo-600.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T14:34:58Z"
+  },
+  {
     "id": "awb_31cd9a852ac2ad97c2ec",
     "name": "NoLife-Radio",
     "country": "FR",
@@ -29533,11 +29547,10 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "french",
       "nostalgie",
       "pop"
@@ -29546,7 +29559,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-21T09:45:40Z"
+    "updatedAt": "2026-12-24T04:26:02Z"
   },
   {
     "id": "awb_d83234ae8e770f656b9a",
@@ -30074,11 +30087,10 @@
     ],
     "categories": [
       "electronic",
-      "oldies",
       "pop"
     ],
     "tags": [
-      "90s",
+      "1990s",
       "dance",
       "hits",
       "house"
@@ -30087,7 +30099,7 @@
     "favicon": "https://www.nostalgie.be/build/images/favicon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-07-22T04:38:10Z"
+    "updatedAt": "2026-12-24T00:54:39Z"
   },
   {
     "id": "awb_308a66fd787179d1ea7f",
@@ -30136,12 +30148,10 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "70s",
-      "80s",
+      "1970s",
+      "1980s",
       "disco",
       "funk",
       "nostalgie"
@@ -30150,7 +30160,7 @@
     "favicon": "https://www.nostalgie.fr/uploads/assets/nostalgie/icons/apple-icon-180x180.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-17T18:59:47Z"
+    "updatedAt": "2026-12-23T19:57:47Z"
   },
   {
     "id": "awb_cb1ef3e5ad6f5c6ad035",
@@ -30168,7 +30178,7 @@
   },
   {
     "id": "awb_94d5f4ef8b867e5a553f",
-    "name": "Nostalgie Eurodance",
+    "name": "Nostalgie EuroDance",
     "country": "FR",
     "subdivision": "Paris",
     "languages": [
@@ -30180,7 +30190,7 @@
       "nostalgie",
       "webradio"
     ],
-    "homepage": "https://www.nostalgie.fr/webradios/mur-des-radios/nostalgie-eurodance",
+    "homepage": "https://www.nostalgie.fr/",
     "favicon": "https://img.nrj.fr/4OnYcl14V_rv71fMit791HY9YSc=/500x500/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2FNOSTA-WR-EURO-DANCE.jpg",
     "type": "internet",
     "sourceCount": 2,
@@ -30988,22 +30998,20 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "adult contemporary",
       "hits",
       "nostalgie",
-      "pop",
-      "tubes 80"
+      "pop"
     ],
     "homepage": "https://www.nostalgie.fr/webradios/mur-des-radios/nostalgie-no-skip",
     "favicon": "https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/1400x1400/nostalgie-no-skip-1400x1400.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T08:41:10Z"
+    "updatedAt": "2026-12-24T07:10:58Z"
   },
   {
     "id": "awb_aee20dbd595dd884be5c",
@@ -31555,11 +31563,10 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "new wave",
       "nostalgie",
       "pop",
@@ -31571,7 +31578,7 @@
     "favicon": "https://img.nrj.fr/nBMEyDaHurNO2ZC9YSUsslfLy54=/500x500/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2Fnostalgie-vice-80-1400x1400.jpg",
     "type": "internet",
     "sourceCount": 1,
-    "updatedAt": "2026-12-09T02:30:27Z"
+    "updatedAt": "2026-12-24T07:44:04Z"
   },
   {
     "id": "awb_a3746fdce0ff1d0adce0",
@@ -31819,7 +31826,7 @@
       "soul"
     ],
     "homepage": "https://www.nova.fr/radios/nova-soul/",
-    "favicon": "https://www.nova.fr/wp-content/thumbnails/uploads/sites/2/2024/04/NOVA-SOUL-400x496-1-t-1006x1006.png",
+    "favicon": "https://www.nova.fr/favicon.ico",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-12T01:06:59Z"
@@ -36538,7 +36545,7 @@
       "rock"
     ],
     "tags": [
-      "60's",
+      "1960s",
       "60s",
       "rock"
     ],
@@ -36546,7 +36553,7 @@
     "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/oui-fm/images/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-12T02:34:32Z"
+    "updatedAt": "2026-12-24T06:21:29Z"
   },
   {
     "id": "awb_57d1d653ab9d4a549078",
@@ -36561,7 +36568,7 @@
       "rock"
     ],
     "tags": [
-      "70's",
+      "1970s",
       "70s",
       "rock"
     ],
@@ -36569,7 +36576,7 @@
     "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/oui-fm/images/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T11:53:51Z"
+    "updatedAt": "2026-12-23T19:57:49Z"
   },
   {
     "id": "awb_20cf4b4d8ec8bd0376de",
@@ -36584,7 +36591,7 @@
       "rock"
     ],
     "tags": [
-      "80's",
+      "1980s",
       "80s",
       "rock"
     ],
@@ -36592,7 +36599,7 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/oui-fm/radiostream/6fo6l1uD2X/vignette.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T12:32:56Z"
+    "updatedAt": "2026-12-24T06:55:02Z"
   },
   {
     "id": "awb_c6a36a68a78c1dc56d6f",
@@ -36607,7 +36614,7 @@
       "rock"
     ],
     "tags": [
-      "90's",
+      "1990s",
       "90s",
       "rock"
     ],
@@ -36615,7 +36622,7 @@
     "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/oui-fm/images/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T17:47:50Z"
+    "updatedAt": "2026-12-23T20:06:20Z"
   },
   {
     "id": "awb_bc541238484d326fe9f1",
@@ -36847,6 +36854,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-19T16:18:43Z"
+  },
+  {
+    "id": "awb_bffebe1c2561bf7111e6",
+    "name": "Oxygène Hautes-Alpes",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T21:19:22Z"
   },
   {
     "id": "awb_cf6adc50d7b9c8f0c202",
@@ -37274,14 +37295,14 @@
     ],
     "tags": [
       "electronica",
-      "hiphop",
+      "hip hop",
       "jazz"
     ],
     "homepage": "https://www.pinataradio.com/",
     "favicon": "https://i1.sndcdn.com/avatars-WNhpWtZWyficOMFg-CT1Hyw-t200x200.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:46:55Z"
+    "updatedAt": "2026-12-24T00:37:39Z"
   },
   {
     "id": "awb_75cba4582d7586339561",
@@ -37351,24 +37372,21 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop",
       "rock"
     ],
     "tags": [
+      "1980s",
+      "1990s",
       "2000s",
-      "80s",
-      "90s",
       "pop",
-      "rock",
-      "the best of 80's",
-      "the best of 90's"
+      "rock"
     ],
     "homepage": "https://www.platine45radio.fr/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:49:32Z"
+    "updatedAt": "2026-12-23T23:38:02Z"
   },
   {
     "id": "awb_e002e2d9a1bc64e9f729",
@@ -38614,7 +38632,6 @@
       "electronic"
     ],
     "tags": [
-      "00s",
       "2000s",
       "dance",
       "electronic",
@@ -38624,7 +38641,7 @@
     "favicon": "https://www.pulsradio.com/img/logo-2000.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-11T22:55:58Z"
+    "updatedAt": "2026-12-24T02:30:10Z"
   },
   {
     "id": "awb_d10cfc5199e38609a0b0",
@@ -38656,13 +38673,13 @@
     "languages": [],
     "categories": [],
     "tags": [
-      "80's"
+      "1980s"
     ],
     "homepage": "https://www.pulsradio.com/de/80s/",
     "favicon": "https://www.pulsradio.com/img/logo-80.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-24T07:26:49Z"
+    "updatedAt": "2026-12-23T22:46:28Z"
   },
   {
     "id": "awb_4afeefafb330532d246e",
@@ -39115,7 +39132,7 @@
       "rock"
     ],
     "homepage": "https://radio666.com/",
-    "favicon": "https://ferarock.org/sites/default/files/ferarock/styles/auto_1280/public/ged/666_haut_coul_jpg.jpg?itok=mSLbBGGd",
+    "favicon": "https://radio666.com/wp-content/uploads/2023/11/cropped-cropped-Logotype-2-32x32.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T11:22:02Z"
@@ -39665,7 +39682,10 @@
       "pop"
     ],
     "tags": [
-      "00s",
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s",
       "70s",
       "80s",
       "90s",
@@ -39681,7 +39701,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-23T19:31:36Z"
   },
   {
     "id": "awb_26af0fc5be7be42342d5",
@@ -40496,6 +40516,7 @@
       "blues",
       "classique",
       "folk",
+      "hip hop",
       "hip-hop",
       "jazz",
       "reggae",
@@ -40506,7 +40527,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T20:32:21Z"
+    "updatedAt": "2026-12-24T02:12:59Z"
   },
   {
     "id": "awb_a7264db938620aaa8ed4",
@@ -40745,13 +40766,13 @@
     "tags": [
       "hits",
       "radio locale",
-      "top40"
+      "top 40"
     ],
     "homepage": "https://radiocerise.fr/",
     "favicon": "https://radiocerise.fr/wp-content/themes/Radio-Cerise-Player-v4-13-148/assets/radio-cerise-fallback.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-20T08:45:47Z"
+    "updatedAt": "2026-12-24T03:42:19Z"
   },
   {
     "id": "awb_feee33f7c7324e6f809f",
@@ -40880,7 +40901,7 @@
       "pop"
     ],
     "tags": [
-      "80's",
+      "1980s",
       "hits",
       "pop",
       "today's hits"
@@ -40889,7 +40910,7 @@
     "favicon": "https://www.smartradio.city/images/Logo-City-200px.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-30T09:43:23Z"
+    "updatedAt": "2026-12-23T18:19:09Z"
   },
   {
     "id": "awb_3edbb765d3773a8814a9",
@@ -41053,21 +41074,19 @@
       "music",
       "non-stop",
       "non-stop music",
-      "pop music",
+      "pop",
       "top",
       "top 100",
       "top 40",
-      "top 40 hits",
       "top charts",
       "top hits",
-      "top100",
-      "top40"
+      "top100"
     ],
     "homepage": "https://radiocontact.fr/",
     "favicon": "https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/contactfm/images/logo_dBRvfZGGAL.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T11:28:24Z"
+    "updatedAt": "2026-12-24T01:31:45Z"
   },
   {
     "id": "awb_f1ced121b71f4604ea9a",
@@ -41524,6 +41543,26 @@
     "updatedAt": "2026-12-13T15:01:01Z"
   },
   {
+    "id": "awb_f4ccdbf758a2db56f850",
+    "name": "Radio du Vivant",
+    "country": "FR",
+    "subdivision": "Centre-Val de Loire",
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "indépendante",
+      "orléans",
+      "participative"
+    ],
+    "homepage": "https://radioduvivant.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T20:29:08Z"
+  },
+  {
     "id": "awb_64d98bc030047d595d3d",
     "name": "Radio Dub's",
     "country": "FR",
@@ -41849,7 +41888,7 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.radioespace.com/",
-    "favicon": "http://www.radioespace.com/favicon.ico",
+    "favicon": "https://www.radioespace.com/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T18:55:37Z"
@@ -42074,18 +42113,16 @@
     "country": "FR",
     "subdivision": "Occitanie",
     "languages": [],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
-      "90s"
+      "1980s",
+      "1990s"
     ],
     "homepage": "https://www.fatx.fr/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:06:20Z"
+    "updatedAt": "2026-12-23T23:57:06Z"
   },
   {
     "id": "awb_c9705f5a3b3ce5228a66",
@@ -42500,7 +42537,7 @@
       "urban"
     ],
     "homepage": "https://radiofuego.fr/",
-    "favicon": "https://radiofuego.fr/favicon.png",
+    "favicon": "https://radiofuego.fr/_image?href=%2F_astro%2Flogo_radiofuego.bYfbVYJd.png&w=120&h=60&f=webp",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-05-04T12:36:57Z"
@@ -42738,7 +42775,12 @@
     "languages": [],
     "categories": [],
     "tags": [
+      "1960s",
+      "1970s",
+      "1980s",
+      "1990s",
       "2000's",
+      "2000s",
       "60's",
       "70's",
       "80's",
@@ -42754,7 +42796,7 @@
     "favicon": "https://www.radiogoodlife.com/img/ico/icon-512.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-09-10T07:54:21Z"
+    "updatedAt": "2026-12-24T01:12:21Z"
   },
   {
     "id": "awb_14e844fbc8e738bf4094",
@@ -42917,7 +42959,7 @@
   },
   {
     "id": "awb_50c2ba10afbe58effcdd",
-    "name": "Radio Grille Ouverte",
+    "name": "Radio Grille ouverte",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -42928,7 +42970,7 @@
       "radio associative",
       "radio locale"
     ],
-    "homepage": "http://radiogrilleouverte.com/",
+    "homepage": "https://radiogrilleouverte.com/",
     "favicon": "http://radiogrilleouverte.com/wp-content/uploads/2022/09/Stickers-RGO-Cadre-Orange-2-e1662559580558.jpg",
     "type": null,
     "sourceCount": 2,
@@ -43147,7 +43189,7 @@
       "pop"
     ],
     "tags": [
-      "80's",
+      "1980s",
       "80s",
       "eurodisco",
       "italodisco",
@@ -43157,7 +43199,7 @@
     "favicon": "https://www.radioitalopower.com/assets/img/logo-big100.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-13T16:19:25Z"
+    "updatedAt": "2026-12-23T19:47:13Z"
   },
   {
     "id": "awb_a83687f8af1892864bf2",
@@ -43221,15 +43263,17 @@
     "languages": [
       "fr"
     ],
-    "categories": [],
+    "categories": [
+      "religious"
+    ],
     "tags": [
-      "religion"
+      "religious"
     ],
     "homepage": "http://www.radiojudaicastrasbourg.fr/",
     "favicon": "http://www.radiojudaicastrasbourg.fr/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:35:27Z"
+    "updatedAt": "2026-12-24T02:21:16Z"
   },
   {
     "id": "awb_4228964831e255a23efb",
@@ -43495,8 +43539,8 @@
       "hip hop",
       "jazz",
       "pop mondiale",
-      "r&b",
       "reggae",
+      "rnb",
       "rock",
       "soul"
     ],
@@ -43504,7 +43548,7 @@
     "favicon": "https://www.radiolaser.fr/assets/images/radiolaser.png",
     "type": "community",
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:11:10Z"
+    "updatedAt": "2026-12-24T00:45:38Z"
   },
   {
     "id": "awb_ea27433ef0d255e80f27",
@@ -44024,7 +44068,7 @@
   },
   {
     "id": "awb_6ab9591b8e37d95686ae",
-    "name": "Radio Mont Blanc",
+    "name": "Radio Mont-Blanc",
     "country": "FR",
     "subdivision": "Auvergne-Rhône-Alpes",
     "languages": [
@@ -44037,7 +44081,7 @@
       "locale",
       "savoie"
     ],
-    "homepage": "https://radiomontblanc.fr/",
+    "homepage": "http://www.radiomontblanc.fr/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -45525,7 +45569,7 @@
     "tags": [
       "electro",
       "funk",
-      "hiphop",
+      "hip hop",
       "house",
       "world music"
     ],
@@ -45533,7 +45577,7 @@
     "favicon": "https://www.radiorbs.com/app/themes/rbs/build/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T08:13:52Z"
   },
   {
     "id": "awb_6d4468dc05ac75b1e451",
@@ -46735,14 +46779,13 @@
       "local news",
       "local radio",
       "pop",
-      "pop music",
       "pop rock"
     ],
     "homepage": "https://www.radiotopside.com/",
     "favicon": "https://www.radiotopside.com/upload/design/6446351012a075.09916797.jpeg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:36:28Z"
+    "updatedAt": "2026-12-24T03:51:51Z"
   },
   {
     "id": "awb_a8f08d4881250bf2f453",
@@ -47046,12 +47089,11 @@
     ],
     "categories": [
       "ambient",
-      "oldies",
       "pop",
       "rock"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "dance",
       "disco",
       "funk",
@@ -47065,7 +47107,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-23T17:12:46Z"
+    "updatedAt": "2026-12-23T19:47:36Z"
   },
   {
     "id": "awb_ebbc91296fbf0740d273",
@@ -47325,7 +47367,7 @@
       "oldies"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "disco",
       "french",
       "funk",
@@ -47336,7 +47378,7 @@
     "favicon": "https://radiovivellart.fr/gallery/logo%20vivellart%20fond%20noir%20carr%C3%A9%201273x1273%20orange%20fonc%C3%A9%20pour%20redimmensionner%20sept%202019-ts1569636243.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-18T11:01:00Z"
+    "updatedAt": "2026-12-23T21:23:09Z"
   },
   {
     "id": "awb_5cee1e241e197912947f",
@@ -47528,7 +47570,7 @@
       "blues",
       "classical",
       "french music",
-      "hip-hop",
+      "hip hop",
       "italian music",
       "jazz",
       "latino",
@@ -47538,7 +47580,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:09:49Z"
+    "updatedAt": "2026-12-23T23:59:27Z"
   },
   {
     "id": "awb_0f9122a6afca192b8b45",
@@ -47763,7 +47805,7 @@
       "eclectic",
       "electronic",
       "funk",
-      "hip-hop",
+      "hip hop",
       "local radio",
       "reggae",
       "rock",
@@ -47774,7 +47816,7 @@
     "favicon": "https://www.radiobojo.fr/img/miniature/radiobojo-600.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-24T19:43:45Z"
+    "updatedAt": "2026-12-24T04:10:53Z"
   },
   {
     "id": "awb_ec79a60926af5f361316",
@@ -49317,15 +49359,15 @@
       "oldies"
     ],
     "tags": [
-      "70s",
-      "80s",
+      "1970s",
+      "1980s",
       "oldies"
     ],
     "homepage": "https://www.retrosouvenirs.com/",
     "favicon": "https://static.wixstatic.com/media/82b05f_8193c647efa94b70a93346c2a9e39f19%7emv2.jpg/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/82b05f_8193c647efa94b70a93346c2a9e39f19%7emv2.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-21T21:32:13Z"
+    "updatedAt": "2026-12-24T04:08:47Z"
   },
   {
     "id": "awb_66c50a2ef806e7f9c15d",
@@ -49370,6 +49412,20 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-01-15T02:47:38Z"
+  },
+  {
+    "id": "awb_e30da563b29d31640894",
+    "name": "RFI Monde",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://live02.rfi.fr/rfimonde-64.mp3",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
     "id": "awb_9796b3508cf1a94ff597",
@@ -49543,18 +49599,16 @@
     "country": "FR",
     "subdivision": null,
     "languages": [],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
+      "1980s",
       "new wave"
     ],
     "homepage": "http://www.rfm.fr/player?stream=2269",
     "favicon": "https://cdn-profiles.tunein.com/s309248/images/logod.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-24T04:10:19Z"
   },
   {
     "id": "awb_54afdd80d4c13184877c",
@@ -49775,12 +49829,11 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "french",
       "hits",
       "variety"
@@ -49789,7 +49842,7 @@
     "favicon": "https://studio10.vestaradio.com/uploads/user-music/1769/covers/cover_1769_1794572604_ab3903.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:56:09Z"
+    "updatedAt": "2026-12-23T21:00:17Z"
   },
   {
     "id": "awb_ab8dfabf81516613b84f",
@@ -50508,6 +50561,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_e3af6ad90e8b9e4d4479",
+    "name": "RMC France",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "sports",
+      "talk"
+    ],
+    "tags": [
+      "sport",
+      "sports talk"
+    ],
+    "homepage": "https://www.ecouter-en-direct.com/rmc/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T18:10:27Z"
   },
   {
     "id": "awb_2b348e2467a378d3fd97",
@@ -51273,7 +51348,7 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.frequenceplusfm.com/",
-    "favicon": "http://www.frequenceplusfm.com/img/favicon-32x32.png",
+    "favicon": "https://www.frequenceplus.fr/img/favicon-32x32.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T17:34:15Z"
@@ -51716,6 +51791,48 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-30T06:12:45Z"
+  },
+  {
+    "id": "awb_7797b666a1802b1a9bbd",
+    "name": "Sing Sing bis (AAC256)",
+    "country": "FR",
+    "subdivision": "Bretagne",
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "various"
+    ],
+    "homepage": "https://www.sing-sing-bis.org/v2/",
+    "favicon": "https://www.sing-sing-bis.org/v2/assets/bis.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T16:54:08Z"
+  },
+  {
+    "id": "awb_1419720336dae838fc5b",
+    "name": "Sing Sing bis (Flac+titres)",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "multicultural",
+      "pop",
+      "rock",
+      "various"
+    ],
+    "homepage": "https://sing-sing-bis.org/v2/",
+    "favicon": "https://sing-sing-bis.org/v2/assets/bis.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T16:35:13Z"
   },
   {
     "id": "awb_5dd85deeebe9aa7712ad",
@@ -52703,7 +52820,7 @@
     "favicon": "https://assets.radioplayer.org/250/2501931/600/600/m6gk85hg.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-09-02T02:45:59Z"
+    "updatedAt": "2026-12-24T08:41:27Z"
   },
   {
     "id": "awb_b521f8da02a1b197e1a6",
@@ -52992,18 +53109,16 @@
     "country": "FR",
     "subdivision": "Provence-Alpes-Côte-d’Azur",
     "languages": [],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
-      "90s"
+      "1980s",
+      "1990s"
     ],
     "homepage": "https://sunshineradio.fr/",
     "favicon": "https://sunshineradio.fr/wp-content/uploads/2024/08/favicon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:50:52Z"
+    "updatedAt": "2026-12-23T18:36:30Z"
   },
   {
     "id": "awb_af9f3a13b83aa09dc67f",
@@ -53014,12 +53129,11 @@
     "categories": [
       "electronic",
       "news",
-      "oldies",
       "rock"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "news talents",
       "rock",
       "techno",
@@ -53029,7 +53143,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-23T17:57:16Z"
   },
   {
     "id": "awb_3ab9f8235a26e3725b15",
@@ -53418,13 +53532,12 @@
     "subdivision": null,
     "languages": [],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
+      "1980s",
+      "1990s",
       "2000s",
-      "80s",
-      "90s",
       "hits",
       "today",
       "top 40"
@@ -53433,7 +53546,7 @@
     "favicon": "https://tendanceradio.net/images/Logo-Tendance.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-27T16:48:00Z"
+    "updatedAt": "2026-12-23T19:15:13Z"
   },
   {
     "id": "awb_8a2447ea1f52373bd122",
@@ -53897,10 +54010,8 @@
       "pop"
     ],
     "tags": [
-      "2000's",
       "2000s",
       "2010",
-      "2010's",
       "2010s",
       "2020",
       "2020s",
@@ -53916,9 +54027,9 @@
       "latin-pop",
       "latino",
       "latinoamérica",
-      "pop music",
+      "pop",
       "pop-music",
-      "top 40 hits",
+      "top 40",
       "top hits",
       "top-hits"
     ],
@@ -53926,7 +54037,7 @@
     "favicon": "https://medias.preprod.bocir.fr/t:app(web)/t:r(unknown)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/toulousefm/images/logo_kQmQJ1D8OB.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T15:09:04Z"
+    "updatedAt": "2026-12-24T05:05:51Z"
   },
   {
     "id": "awb_a73bcbaef4e34e84c3d4",
@@ -54262,7 +54373,7 @@
   },
   {
     "id": "awb_1cfef3b6daad55befecd",
-    "name": "Ulia.radio",
+    "name": "Ulia.Radio",
     "country": "FR",
     "subdivision": null,
     "languages": [],
@@ -54399,11 +54510,10 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "dance",
       "hits",
       "pop"
@@ -54412,7 +54522,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-19T08:50:06Z"
+    "updatedAt": "2026-12-23T22:05:37Z"
   },
   {
     "id": "awb_e88e1200049c583d61cc",
@@ -54489,14 +54599,14 @@
     ],
     "categories": [],
     "tags": [
-      "80's",
-      "90's"
+      "1980s",
+      "1990s"
     ],
     "homepage": "http://upextra.ovh/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:16:54Z"
+    "updatedAt": "2026-12-23T20:33:44Z"
   },
   {
     "id": "awb_9ed5723dd8b089a2c9a4",
@@ -54715,9 +54825,9 @@
       "rock"
     ],
     "tags": [
-      "2000's",
-      "80's",
-      "90's",
+      "1980s",
+      "1990s",
+      "2000s",
       "pop",
       "pop rock",
       "rock"
@@ -54726,7 +54836,7 @@
     "favicon": "https://live.valiseradio.com/media/associationvaliseradio/station_7/logos/logo_1785489156085.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-10-25T09:15:46Z"
+    "updatedAt": "2026-12-23T20:15:11Z"
   },
   {
     "id": "awb_da24bfd615c55f0355d9",
@@ -55428,18 +55538,17 @@
     "subdivision": null,
     "languages": [],
     "categories": [
-      "oldies",
       "rock"
     ],
     "tags": [
-      "90s",
+      "1990s",
       "rock"
     ],
     "homepage": "http://www.virageradio.com/radio/webradio",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:09Z"
+    "updatedAt": "2026-12-24T02:19:55Z"
   },
   {
     "id": "awb_34d3deb9e599ee01bcc1",
@@ -55755,7 +55864,7 @@
       "pop hits"
     ],
     "homepage": "https://www.voltigeradio.net/",
-    "favicon": "https://www.voltigeradio.net/api/profile-photo.php?id=1",
+    "favicon": "https://image.radioking.io/radios/184318/logo/c526e36e-1f91-40a3-b10e-84a3a6dc24b4.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T08:23:03Z"
@@ -56125,7 +56234,7 @@
       "boom bap",
       "breakbeat",
       "funk",
-      "hip-hop",
+      "hip hop",
       "house",
       "marseille",
       "tech house"
@@ -56134,7 +56243,7 @@
     "favicon": "https://image.radioking.io/radios/962691/logo/dc1ae6c5-c892-4318-897d-7b384e9995c9.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:13:37Z"
+    "updatedAt": "2026-12-24T02:28:56Z"
   },
   {
     "id": "awb_b301ba62a1fe1a29d776",
@@ -56386,13 +56495,13 @@
       "pop"
     ],
     "tags": [
-      "pop music"
+      "pop"
     ],
     "homepage": "https://www.xelradio.fr/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:14:36Z"
+    "updatedAt": "2026-12-24T07:41:11Z"
   },
   {
     "id": "awb_230f3246135e38d748c6",
@@ -56497,13 +56606,13 @@
     "tags": [
       "collaborative",
       "hits",
-      "pop music"
+      "pop"
     ],
     "homepage": "https://youradio.fr/",
     "favicon": "https://youradio.fr/logo%20youradio%20OK%20milla%20sans%20fond.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-18T09:01:25Z"
+    "updatedAt": "2026-12-24T02:09:32Z"
   },
   {
     "id": "awb_da530574890febf26e63",

@@ -28,20 +28,6 @@
     "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
-    "id": "awb_e15fec03d8383e842ba7",
-    "name": "..:: CLUB MUSIC RADIO ::....:: Folk ::..",
-    "country": "HR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://clubmusic-1.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-14T22:54:11Z"
-  },
-  {
     "id": "awb_bda5f1b5dae262f1ed09",
     "name": "..:: CLUB MUSIC RADIO ::....:: TAMBURA ::..",
     "country": "HR",
@@ -334,6 +320,20 @@
     "updatedAt": "2026-01-15T00:21:39Z"
   },
   {
+    "id": "awb_dba6a83a673dd468f1d6",
+    "name": "Bravo Icons (Christmas)",
+    "country": "HR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://bravo.hr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T14:26:38Z"
+  },
+  {
     "id": "awb_828d7b3ca9cabf4d22ec",
     "name": "bravo!",
     "country": "HR",
@@ -514,6 +514,20 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_e15fec03d8383e842ba7",
+    "name": "Club Music Radio - FOLK",
+    "country": "HR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://clubmusic-1.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-01-14T22:54:11Z"
   },
   {
     "id": "awb_91d174fba1c722243b22",
@@ -706,11 +720,10 @@
       "hr"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "dance",
       "disco",
       "pop"
@@ -719,7 +732,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:19:56Z"
+    "updatedAt": "2026-12-23T19:58:34Z"
   },
   {
     "id": "awb_0cd2dc7be87583e0471d",
@@ -792,14 +805,14 @@
     ],
     "tags": [
       "news talk",
-      "pop music",
+      "pop",
       "pop-music"
     ],
     "homepage": "https://dramaradio.hr/",
     "favicon": "https://images.keepone.net/1725392485-2024-09-03.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T22:41:24Z"
+    "updatedAt": "2026-12-24T03:35:27Z"
   },
   {
     "id": "awb_a29f3bfdcb6f18042bc2",
@@ -1167,17 +1180,62 @@
     "languages": [
       "hr"
     ],
-    "categories": [],
+    "categories": [
+      "religious"
+    ],
     "tags": [
       "croatian",
       "culture",
-      "religion"
+      "religious"
     ],
     "homepage": "https://hkr.com/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:30:19Z"
+    "updatedAt": "2026-12-24T01:12:48Z"
+  },
+  {
+    "id": "awb_3acb6995180c706833fa",
+    "name": "HR Hrvatski radio - Božić",
+    "country": "HR",
+    "subdivision": "Grad Zagreb",
+    "languages": [
+      "hr"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "christmas",
+      "christmas music"
+    ],
+    "homepage": "https://radio.hrt.hr/stream/31",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T15:26:53Z"
+  },
+  {
+    "id": "awb_7dcdfba2cebacfb85805",
+    "name": "HR Hrvatski radio - Tambure",
+    "country": "HR",
+    "subdivision": "Grad Zagreb",
+    "languages": [
+      "hr"
+    ],
+    "categories": [
+      "folk"
+    ],
+    "tags": [
+      "folk",
+      "tamburasi",
+      "tamburica"
+    ],
+    "homepage": "https://radio.hrt.hr/stream/28",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T15:24:14Z"
   },
   {
     "id": "awb_8f0743a2b7d2781e3330",
@@ -1581,14 +1639,13 @@
     "tags": [
       "easy listening",
       "pop",
-      "pop music",
       "rock"
     ],
     "homepage": "https://radio.hrt.hr/stream/26",
     "favicon": "https://radio.hrt.hr/static/pop.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:54:13Z"
+    "updatedAt": "2026-12-24T01:34:28Z"
   },
   {
     "id": "awb_025ef04087547c3379c1",
@@ -1796,14 +1853,14 @@
     ],
     "categories": [],
     "tags": [
-      "90's",
+      "1990s",
       "eurodance"
     ],
     "homepage": "https://karlovacki.hr/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:51:18Z"
+    "updatedAt": "2026-12-23T20:38:38Z"
   },
   {
     "id": "awb_982fae687c3d4ce00648",
@@ -3061,7 +3118,7 @@
     "id": "awb_4c02162f9423ff872d1e",
     "name": "Radio Drniš 89,0 MHz",
     "country": "HR",
-    "subdivision": "Šibensko-kninska županija",
+    "subdivision": "Kralja Zvonimira 8, Drniš",
     "languages": [
       "hr"
     ],
@@ -3520,7 +3577,6 @@
       "christian",
       "katholik",
       "katoliška",
-      "religion",
       "religious",
       "talk"
     ],
@@ -3528,7 +3584,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-24T02:44:22Z"
   },
   {
     "id": "awb_51503371cb3c532223fe",
@@ -4140,13 +4196,13 @@
     ],
     "tags": [
       "folklore",
-      "pop music"
+      "pop"
     ],
     "homepage": "https://radio-stubica.hr/",
     "favicon": "https://radio-stubica.hr/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:25:53Z"
+    "updatedAt": "2026-12-23T23:57:05Z"
   },
   {
     "id": "awb_189157cf4a6ea4506a65",
@@ -4401,14 +4457,14 @@
       "pop"
     ],
     "tags": [
-      "pop music",
+      "pop",
       "pop-music"
     ],
     "homepage": "https://radiozelina.hr/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T06:07:00Z"
   },
   {
     "id": "awb_b5da12642f4e9bed14fb",
@@ -4985,12 +5041,11 @@
     "subdivision": "Grad Zagreb",
     "languages": [],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "new wave",
       "synth-pop"
     ],
@@ -4998,7 +5053,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:20:12Z"
+    "updatedAt": "2026-12-23T22:54:46Z"
   },
   {
     "id": "awb_efe6f3d5f0c208c25e0b",
@@ -5009,14 +5064,14 @@
     "categories": [],
     "tags": [
       "groove",
-      "r'n'b",
+      "rnb",
       "soul"
     ],
     "homepage": "https://yammat.fm/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:16:13Z"
+    "updatedAt": "2026-12-24T04:06:23Z"
   },
   {
     "id": "awb_f69c6f2d72b01ef96858",
@@ -5052,14 +5107,14 @@
     "tags": [
       "hits",
       "local news",
-      "pop music",
-      "top40"
+      "pop",
+      "top 40"
     ],
     "homepage": "https://www.zabavni.hr/",
     "favicon": "https://www.zabavni.hr/wp-content/uploads/2019/07/favicon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-03-30T21:31:41Z"
+    "updatedAt": "2026-12-24T07:23:18Z"
   },
   {
     "id": "awb_c538ff5b104ea47b6418",
@@ -5099,6 +5154,7 @@
       "pop"
     ],
     "tags": [
+      "1980s",
       "80s",
       "pop"
     ],
@@ -5106,7 +5162,7 @@
     "favicon": "https://zfm.hr/wp-content/uploads/2020/01/LOGO-2019-MINI.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-23T22:53:34Z"
   },
   {
     "id": "awb_e512b95d73775e859ec0",

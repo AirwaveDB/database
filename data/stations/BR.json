@@ -325,8 +325,7 @@
       "oldies"
     ],
     "tags": [
-      "80's",
-      "80s",
+      "1980s",
       "mpb",
       "musica brasileira",
       "oldies"
@@ -335,7 +334,7 @@
     "favicon": "https://i.ibb.co/5x1yHdR0/LOGO2025.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T11:04:41Z"
+    "updatedAt": "2026-12-24T02:12:11Z"
   },
   {
     "id": "awb_c7dccf09c06f4240178d",
@@ -1376,18 +1375,16 @@
     "languages": [
       "pt"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
-      "90s"
+      "1980s",
+      "1990s"
     ],
     "homepage": null,
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:58:55Z"
+    "updatedAt": "2026-12-23T19:00:03Z"
   },
   {
     "id": "awb_0912570692425a2d398f",
@@ -2850,11 +2847,9 @@
     "languages": [
       "pt"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
+      "1980s",
       "brasil",
       "campinas"
     ],
@@ -2862,7 +2857,7 @@
     "favicon": "https://beatsfm.com.br/assets/logos-radio/anos-80.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-20T03:29:38Z"
+    "updatedAt": "2026-12-24T06:17:41Z"
   },
   {
     "id": "awb_e0a2d19b27b3a63b3d0c",
@@ -2872,11 +2867,9 @@
     "languages": [
       "pt"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "90s",
+      "1990s",
       "brasil",
       "campinas"
     ],
@@ -2884,7 +2877,7 @@
     "favicon": "https://beatsfm.com.br/assets/logos-radio/anos-90.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-20T03:29:31Z"
+    "updatedAt": "2026-12-24T04:54:32Z"
   },
   {
     "id": "awb_477d0166347492c50fa4",
@@ -2977,14 +2970,17 @@
     ],
     "tags": [
       "brasil",
+      "brazil",
       "brazilian gospel",
-      "campinas"
+      "campinas",
+      "christian",
+      "gospel"
     ],
     "homepage": "https://beatsfm.com.br/radio/gospel",
     "favicon": "https://beatsfm.com.br/assets/logos-radio/gospel.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-20T03:30:41Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-23T15:40:10Z"
   },
   {
     "id": "awb_3459c5ef01de079047fa",
@@ -4030,16 +4026,16 @@
       "pop"
     ],
     "tags": [
-      "2000's",
-      "80's",
-      "90's",
+      "1980s",
+      "1990s",
+      "2000s",
       "hits"
     ],
     "homepage": "https://www.redepampa.com.br/radios/capao-fm/",
     "favicon": "https://www.redepampa.com.br/wp-content/uploads/2020/08/CAPAO-1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:55:51Z"
+    "updatedAt": "2026-12-24T04:09:00Z"
   },
   {
     "id": "awb_a805d1b40e95cbd49b77",
@@ -4067,7 +4063,7 @@
       "pop"
     ],
     "tags": [
-      "80",
+      "1980s",
       "90 e 2000.",
       "flash back anos 70",
       "pop"
@@ -4076,7 +4072,7 @@
     "favicon": "https://stream.radionanet.com/player/capital/logo?v=1791751240",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:40:54Z"
+    "updatedAt": "2026-12-24T04:43:09Z"
   },
   {
     "id": "awb_8d858c929889ca85ce84",
@@ -6051,6 +6047,26 @@
     "updatedAt": "2026-01-14T22:54:06Z"
   },
   {
+    "id": "awb_f84d628fac21e59dfe80",
+    "name": "Dia Feliz FM Gospel",
+    "country": "BR",
+    "subdivision": "Rio Grande do Sul",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "gospel"
+    ],
+    "homepage": "https://diafelizfm.com.br/",
+    "favicon": "https://diafelizfm.com.br/assets/app-icon-192.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T16:01:25Z"
+  },
+  {
     "id": "awb_cc35978c78218b246e35",
     "name": "Difusora 93,3 FM Maceió",
     "country": "BR",
@@ -7507,9 +7523,9 @@
       "rock"
     ],
     "tags": [
+      "1980s",
+      "1990s",
       "2000s",
-      "80s",
-      "90s",
       "90s eurodance",
       "classic hits pop rock",
       "dance",
@@ -7520,10 +7536,10 @@
       "trance"
     ],
     "homepage": "https://flashhits.com.br/",
-    "favicon": "https://flashhits.com.br/app/icons/icon-512.png",
+    "favicon": "https://lashhits.com.br/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T16:19:36Z"
+    "updatedAt": "2026-12-24T04:01:54Z"
   },
   {
     "id": "awb_6298ec28b3e02cb5df0c",
@@ -7709,14 +7725,14 @@
       "pop"
     ],
     "tags": [
-      "música pop",
+      "pop",
       "sertanejo"
     ],
     "homepage": "https://www.fmvaleverde.com.br/",
     "favicon": "https://static.wixstatic.com/media/37804f_16136aea1d04418185851832f5b1b2c8%7emv2.png/v1/fit/w_2500,h_1330,al_c/37804f_16136aea1d04418185851832f5b1b2c8%7emv2.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T18:21:15Z"
+    "updatedAt": "2026-12-24T04:37:16Z"
   },
   {
     "id": "awb_488fbd88404e85b26261",
@@ -8532,19 +8548,16 @@
     "country": "BR",
     "subdivision": "Santa Catarina",
     "languages": [],
-    "categories": [
-      "pop"
-    ],
+    "categories": [],
     "tags": [
-      "1980's hits",
       "1980s",
-      "1990's"
+      "1990s"
     ],
     "homepage": "https://www.goldwebradio.com.br/",
     "favicon": "https://static.wixstatic.com/media/688516_938fe22b61ab4ee0b48361821edf456f~mv2.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:40:27Z"
+    "updatedAt": "2026-12-23T19:18:15Z"
   },
   {
     "id": "awb_7bdde0346a322fee0ed7",
@@ -8977,7 +8990,7 @@
       "pop"
     ],
     "tags": [
-      "anos 2000",
+      "2000s",
       "flashback",
       "pop"
     ],
@@ -8985,7 +8998,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:59:09Z"
+    "updatedAt": "2026-12-23T17:58:39Z"
   },
   {
     "id": "awb_8b7f827bb4d71cce1e30",
@@ -9135,21 +9148,20 @@
     "subdivision": "Rio Grande do Sul",
     "languages": [],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
+      "1980s",
+      "1990s",
       "2000s",
       "2010s",
-      "80s",
-      "90's",
       "hits"
     ],
     "homepage": "https://www.redepampa.com.br/radios/imbe-fm/",
     "favicon": "https://www.redepampa.com.br/wp-content/uploads/2020/08/Imbe-FM-1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:23:21Z"
+    "updatedAt": "2026-12-24T01:57:56Z"
   },
   {
     "id": "awb_87b5f78752fda0652636",
@@ -9304,6 +9316,22 @@
     "updatedAt": "2026-12-13T15:36:35Z"
   },
   {
+    "id": "awb_ad1106cd874d80dd52a9",
+    "name": "Imperatriz Web",
+    "country": "BR",
+    "subdivision": "Santa Catarina",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "eclectic"
+    ],
+    "homepage": "https://imperatrizweb.com/",
+    "favicon": "https://imperatrizweb.com/",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T17:54:25Z"
+  },
+  {
     "id": "awb_d024e710000dee2acc91",
     "name": "Imperial FM 104.5",
     "country": "BR",
@@ -9375,11 +9403,9 @@
     "languages": [
       "pt"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
+      "1980s",
       "adulto",
       "comtemporanea"
     ],
@@ -9387,7 +9413,7 @@
     "favicon": "https://inspirafm.com.br/wp-content/uploads/2025/12/Logo-double-click-to-edit.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-14T21:03:49Z"
+    "updatedAt": "2026-12-24T08:24:03Z"
   },
   {
     "id": "awb_c17b4bb332953cfa9eed",
@@ -10372,12 +10398,11 @@
       "pt"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "music",
       "pop"
     ],
@@ -10385,7 +10410,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T09:37:12Z"
+    "updatedAt": "2026-12-23T22:56:07Z"
   },
   {
     "id": "awb_10179a1d9fbaaf54fe9b",
@@ -10638,13 +10663,12 @@
     "languages": [],
     "categories": [
       "news",
-      "oldies",
       "rock"
     ],
     "tags": [
+      "1990s",
       "2000s",
       "2010s",
-      "90s",
       "noticias",
       "rock"
     ],
@@ -10652,7 +10676,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlALeBErv6OLhaMLhA0hYXVdz6JhM7drb5_Q&s",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:04:35Z"
+    "updatedAt": "2026-12-23T21:08:29Z"
   },
   {
     "id": "awb_57030ec28e7e9a168cff",
@@ -11079,6 +11103,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:59:37Z"
+  },
+  {
+    "id": "awb_9fbcde994b3346bcd3b1",
+    "name": "Lil Hype",
+    "country": "BR",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "highrise",
+      "lil-hype",
+      "musica"
+    ],
+    "homepage": "https://japa.taila03d0e.ts.net:8443/",
+    "favicon": "https://japa.taila03d0e.ts.net:8443/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T21:56:43Z"
   },
   {
     "id": "awb_441ce050ce7c7c2f5b61",
@@ -11877,6 +11921,24 @@
     "updatedAt": "2026-06-09T15:08:42Z"
   },
   {
+    "id": "awb_466e8840ef11909051c3",
+    "name": "Master Web Rádio",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "eclética"
+    ],
+    "homepage": "https://www.masterwebradio.com.br/",
+    "favicon": "https://www.masterwebradio.com.br/master.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T18:02:38Z"
+  },
+  {
     "id": "awb_5736e464eaab0203bce9",
     "name": "Máxima FM",
     "country": "BR",
@@ -12342,16 +12404,15 @@
       "oldies"
     ],
     "tags": [
-      "80's",
+      "1980s",
       "80s",
-      "anos 80",
       "mgt"
     ],
     "homepage": "https://www.mgtradio.net/",
     "favicon": "https://www.mgtradio.net/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-12T00:22:50Z"
+    "updatedAt": "2026-12-24T02:57:45Z"
   },
   {
     "id": "awb_453e166807f84e07946f",
@@ -13412,13 +13473,10 @@
       "pop"
     ],
     "tags": [
-      "70s",
+      "1970s",
+      "1980s",
+      "1990s",
       "70s 80s 90s music",
-      "80s",
-      "90s",
-      "anos 70",
-      "anos 80",
-      "anos 90",
       "flashback",
       "music 70s 80s 90s",
       "musica romantica",
@@ -13429,7 +13487,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:03:28Z"
+    "updatedAt": "2026-12-23T20:01:13Z"
   },
   {
     "id": "awb_70f7210c6859415e9429",
@@ -14251,14 +14309,14 @@
     "tags": [
       "music",
       "oldies",
-      "pop music",
+      "pop",
       "pop rock"
     ],
     "homepage": "https://novaondafm.com.br/",
     "favicon": "https://novaondafm.com.br/wp-content/uploads/2023/04/Nova-Onda-logo-colorido-300x169.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:57:08Z"
+    "updatedAt": "2026-12-24T07:44:34Z"
   },
   {
     "id": "awb_6c37fa30020d87a1de0d",
@@ -15028,8 +15086,8 @@
       "pop"
     ],
     "tags": [
-      "anos 2000",
-      "anos 2010",
+      "2000s",
+      "2010s",
       "dance",
       "hits",
       "hits brasileiros",
@@ -15041,7 +15099,7 @@
     "favicon": "https://radios.rmaisbr.com/assets/logos/p8-riobranco/p8-the-anthemz-rio-branco-600.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-30T16:00:26Z"
+    "updatedAt": "2026-12-23T20:41:52Z"
   },
   {
     "id": "awb_0498224be56a51a4d669",
@@ -15506,13 +15564,12 @@
       "pt"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "00s",
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
+      "2000s",
       "classic hits",
       "flashback"
     ],
@@ -15520,7 +15577,7 @@
     "favicon": "https://pistadasantigas.com.br/public/30971-2026-04-07.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:48:56Z"
+    "updatedAt": "2026-12-24T08:13:47Z"
   },
   {
     "id": "awb_b4afe2625e65337ac95a",
@@ -15732,10 +15789,8 @@
     "tags": [
       "1970s",
       "1980s",
-      "70s",
       "70s dance",
       "70s disco",
-      "80s",
       "80s dance",
       "80s disco",
       "dance",
@@ -15748,7 +15803,7 @@
     "favicon": "https://www.poolfm.com.br/wp-content/uploads/2017/01/pool-fm_600x600.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-04-11T09:48:31Z"
+    "updatedAt": "2026-12-24T06:55:19Z"
   },
   {
     "id": "awb_11c8804f8e2ae8a9cb32",
@@ -16442,14 +16497,13 @@
       "pt"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "00s",
-      "70s",
-      "80s",
-      "90s",
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s",
       "adult contemporary",
       "brazilian music",
       "classic hits",
@@ -16461,7 +16515,7 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/133/radio-021-brazil.1898abd3.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:15:21Z"
+    "updatedAt": "2026-12-23T18:30:00Z"
   },
   {
     "id": "awb_8e23ee24b7cb7fe87615",
@@ -16579,14 +16633,14 @@
     ],
     "tags": [
       "mpb",
-      "pop music",
+      "pop",
       "pop rock"
     ],
     "homepage": "https://www.radios.com.br/aovivo/radio-104-fm/42",
     "favicon": "https://img.radios.com.br/radio/lg/radio42_1439400388.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:54:35Z"
+    "updatedAt": "2026-12-24T08:29:09Z"
   },
   {
     "id": "awb_b28791dd12707e4f09f5",
@@ -16635,14 +16689,14 @@
     ],
     "tags": [
       "flashback",
-      "música pop",
+      "pop",
       "sertanejo"
     ],
     "homepage": "https://click105.com.br/",
     "favicon": "https://click105.com.br/wp-content/uploads/2025/03/anuncie-aqui.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:31:08Z"
+    "updatedAt": "2026-12-24T03:06:00Z"
   },
   {
     "id": "awb_0595d04417abde8b186a",
@@ -16689,13 +16743,12 @@
     "categories": [
       "electronic",
       "latin",
-      "oldies",
       "pop",
       "rock"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "brazilian music",
       "charme",
       "edm",
@@ -16709,7 +16762,6 @@
       "miami bass",
       "national",
       "pop",
-      "r&b",
       "rnb",
       "rock"
     ],
@@ -16717,7 +16769,7 @@
     "favicon": "https://play-lh.googleusercontent.com/SRyINe6Tu9JsYL_42Vjnw9mCz9Ypj5NF8TmxJVpTKvnC2xqlmg7hmqFTetwGmOt-d1R7FvWbPH-v7u3jPnnS9Q",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:59:56Z"
+    "updatedAt": "2026-12-24T03:33:46Z"
   },
   {
     "id": "awb_1bc419ef54a7ea27b34d",
@@ -16833,17 +16885,15 @@
     "country": "BR",
     "subdivision": "São Paulo",
     "languages": [],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s"
+      "1980s"
     ],
     "homepage": "https://radio80fm.com.br/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-19T21:57:02Z"
+    "updatedAt": "2026-12-23T22:17:34Z"
   },
   {
     "id": "awb_f28926aa28cc1d273d4c",
@@ -17122,7 +17172,7 @@
       "rock"
     ],
     "tags": [
-      "música pop",
+      "pop",
       "pop rock",
       "pop-rock"
     ],
@@ -17130,7 +17180,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-12T03:39:57Z"
+    "updatedAt": "2026-12-24T06:45:47Z"
   },
   {
     "id": "awb_f452207636c20b2e7602",
@@ -17717,26 +17767,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:31:35Z"
-  },
-  {
-    "id": "awb_538722938cc9cd80287a",
-    "name": "Rádio Agita Planeta",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "br",
-      "brazil",
-      "south-america"
-    ],
-    "homepage": "https://5cf4a2c2512a2.streamlock.net/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Agita+Planeta&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:34:32Z"
   },
   {
     "id": "awb_45686d4742e985fc2584",
@@ -18936,14 +18966,14 @@
     "tags": [
       "adult contemporary",
       "pop",
-      "r&b",
+      "rnb",
       "soft adult contemporary"
     ],
     "homepage": "https://www.antena1.com.br/",
     "favicon": "https://www.antena1.com.br/favicon-32x32.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:12:16Z"
+    "updatedAt": "2026-12-24T01:52:03Z"
   },
   {
     "id": "awb_00713454270d281907a5",
@@ -18960,6 +18990,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_1725ef56c75036b00cce",
+    "name": "Rádio Antena 1 Brasil 99.5 FM",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "brazilian music",
+      "mpb",
+      "musica brasileira"
+    ],
+    "homepage": "http://antena1brasil.com.br/",
+    "favicon": "https://img.radios.com.br/radio/lg/radio34926_1797509557.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T23:01:01Z"
   },
   {
     "id": "awb_5c612dfa224ec40c88a6",
@@ -19874,14 +19922,10 @@
     "languages": [
       "pt"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80's",
-      "90s",
-      "anos 80",
-      "anos 90",
+      "1980s",
+      "1990s",
       "flashback",
       "love songs",
       "lovesongs",
@@ -19892,7 +19936,7 @@
     "favicon": "https://www.radiobateusaudade.com.br/favicon.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:57:56Z"
+    "updatedAt": "2026-12-24T02:02:18Z"
   },
   {
     "id": "awb_74d9bce2c81db311c876",
@@ -20847,8 +20891,8 @@
     "languages": [],
     "categories": [],
     "tags": [
-      "anos 80",
-      "anos 90",
+      "1980s",
+      "1990s",
       "brazilian music",
       "moda de viola",
       "romantica",
@@ -20860,7 +20904,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:13:33Z"
+    "updatedAt": "2026-12-23T20:48:06Z"
   },
   {
     "id": "awb_9bbe1d034c49e6c58f52",
@@ -21024,13 +21068,13 @@
       "pop"
     ],
     "tags": [
-      "pop music"
+      "pop"
     ],
     "homepage": "https://www.radiocaicara.com.br/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:57:50Z"
+    "updatedAt": "2026-12-24T08:44:13Z"
   },
   {
     "id": "awb_7d0cc095f1a57951df30",
@@ -21493,7 +21537,7 @@
       "pop"
     ],
     "tags": [
-      "pop music",
+      "pop",
       "sertanejo",
       "sertanejo raiz"
     ],
@@ -21501,7 +21545,7 @@
     "favicon": "https://www.radiocapitaldopapel.com.br/imagens/logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:06:09Z"
+    "updatedAt": "2026-12-24T03:53:56Z"
   },
   {
     "id": "awb_995969168f60089f7bcb",
@@ -21655,15 +21699,14 @@
     ],
     "categories": [],
     "tags": [
-      "anos 80",
-      "old school",
-      "the best of 80's"
+      "1980s",
+      "old school"
     ],
     "homepage": "https://radiocasa.net/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:27:47Z"
+    "updatedAt": "2026-12-23T22:44:45Z"
   },
   {
     "id": "awb_64d4f45a9fc689cc7b26",
@@ -22112,16 +22155,16 @@
     "languages": [],
     "categories": [],
     "tags": [
-      "anos 70",
-      "anos80",
-      "anos90",
+      "1970s",
+      "1980s",
+      "1990s",
       "flash back"
     ],
     "homepage": "https://www.radiochaveco.com.br/",
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240120_054206399.jpg?alt=media&token=a05d705a-5eb6-41cd-ba58-467a1163a2ad",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-24T08:06:48Z"
   },
   {
     "id": "awb_2bdcb314fcd87fba015e",
@@ -22633,6 +22676,23 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
+    "id": "awb_c213f79aea26bcab0121",
+    "name": "Rádio Cidade Xanxerê",
+    "country": "BR",
+    "subdivision": "Santa Catarina",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "gaucha",
+      "sertanejo raiz"
+    ],
+    "homepage": "https://cidadexxe.blogspot.com/",
+    "favicon": "https://cidadexxe.blogspot.com/logo.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T12:11:30Z"
   },
   {
     "id": "awb_964096163d70b69c9407",
@@ -24195,7 +24255,7 @@
       "electronic"
     ],
     "tags": [
-      "00s",
+      "2000s",
       "dance",
       "edm",
       "electronic",
@@ -24206,7 +24266,7 @@
     "favicon": "https://gerador.cdnseguro.com/uploads/a47db5e2840d0a3d0a6280c0356bf1e2-1613775519.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T20:27:35Z"
+    "updatedAt": "2026-12-23T23:10:46Z"
   },
   {
     "id": "awb_7f7020ce9cd5acdd5254",
@@ -24227,6 +24287,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T01:34:47Z"
+  },
+  {
+    "id": "awb_f1a0af217205f367df62",
+    "name": "Rádio de hype",
+    "country": "BR",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "highrise",
+      "musica",
+      "radio-de-hype"
+    ],
+    "homepage": "https://japa.taila03d0e.ts.net:8443/",
+    "favicon": "https://japa.taila03d0e.ts.net:8443/icons/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T22:32:51Z"
   },
   {
     "id": "awb_60862af7c955d8e62370",
@@ -24768,12 +24848,10 @@
     "country": "BR",
     "subdivision": null,
     "languages": [],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "disco",
       "disco funk",
       "funk"
@@ -24782,7 +24860,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
+    "updatedAt": "2026-12-23T23:09:01Z"
   },
   {
     "id": "awb_9bf9625b9bb22e219d60",
@@ -24883,26 +24961,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T12:10:12Z"
-  },
-  {
-    "id": "awb_c33759cbac9850e86f71",
-    "name": "Radio DJ Lobin",
-    "country": "BR",
-    "subdivision": "Bahia",
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "dj lobin",
-      "highrise",
-      "musica"
-    ],
-    "homepage": "https://japa.taila03d0e.ts.net/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-21T13:04:50Z"
   },
   {
     "id": "awb_0a62288c3043722f3904",
@@ -25610,6 +25668,7 @@
       "oldies"
     ],
     "tags": [
+      "1990s",
       "90s",
       "dance"
     ],
@@ -25617,7 +25676,7 @@
     "favicon": "https://radioenergiadance.com/wp-content/uploads/2023/02/cropped-iconipar4d-180x180.webp",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T04:01:58Z"
   },
   {
     "id": "awb_df217c164e726b6c9bd5",
@@ -25894,6 +25953,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-19T12:26:18Z"
+  },
+  {
+    "id": "awb_134f3a8891830a6730a5",
+    "name": "Rádio Estação Gospel Camaçari",
+    "country": "BR",
+    "subdivision": "Bahia",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristã",
+      "evangélica",
+      "gospel",
+      "religiosa"
+    ],
+    "homepage": "https://estacaogospelcamacari.suawebradio.com/",
+    "favicon": "https://cdn.voxapps.app/emissoras/estacaogospelcamacari-rt261220081936-1200.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T21:26:56Z"
   },
   {
     "id": "awb_4f54f0d1613e1e717d04",
@@ -26179,13 +26261,13 @@
       "jazz",
       "mpb",
       "pop rock",
-      "r&b"
+      "rnb"
     ],
     "homepage": "http://radioexecutiva.com.br/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-23T11:20:15Z"
+    "updatedAt": "2026-12-24T08:38:28Z"
   },
   {
     "id": "awb_71c77379ae59fb18f94f",
@@ -26382,6 +26464,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:00:29Z"
+  },
+  {
+    "id": "awb_ab13ae6bac32b25b90e1",
+    "name": "Rádio Ferraz Brasil",
+    "country": "BR",
+    "subdivision": "Bahia",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristã",
+      "evangélica",
+      "gospel",
+      "religiosa"
+    ],
+    "homepage": "https://ferrazbrasil.suawebradio.com/",
+    "favicon": "https://cdn.voxapps.app/emissoras/radioferrazbrasil-rt261023134704-1200.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T21:26:57Z"
   },
   {
     "id": "awb_70ccb03fc08bc98ca1f3",
@@ -28963,15 +29068,15 @@
       "rock"
     ],
     "tags": [
+      "1980s",
       "alternative rock",
-      "anos 80",
       "romantic"
     ],
     "homepage": "https://radioiloveanos80.blogspot.com/",
     "favicon": "https://uploaddeimagens.com.br/images/004/753/770/thumb/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T19:04:20Z"
+    "updatedAt": "2026-12-23T20:49:35Z"
   },
   {
     "id": "awb_7a05ecc6114cf6389bc5",
@@ -29741,7 +29846,7 @@
       "pop"
     ],
     "tags": [
-      "pop music",
+      "pop",
       "sertanejo",
       "sertanejo raiz"
     ],
@@ -29749,7 +29854,7 @@
     "favicon": "https://radioitay.com.br/wp-content/uploads/2023/07/image-removebg-preview-14.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:24:53Z"
+    "updatedAt": "2026-12-24T02:28:49Z"
   },
   {
     "id": "awb_1d33bba1f56a296e4069",
@@ -29849,13 +29954,13 @@
     "tags": [
       "hits",
       "pop",
-      "top40"
+      "top 40"
     ],
     "homepage": "https://radiojandaia.com.br/",
     "favicon": "https://radiojandaia.com.br/favicon.ico",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T00:24:22Z"
   },
   {
     "id": "awb_1038bb50272f19cc6312",
@@ -30072,6 +30177,29 @@
     "updatedAt": "2026-12-12T00:17:13Z"
   },
   {
+    "id": "awb_d1d60dcd3107071fbd90",
+    "name": "Rádio João Pessoa Gospel",
+    "country": "BR",
+    "subdivision": "Paraíba",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristã",
+      "evangélica",
+      "gospel",
+      "religiosa"
+    ],
+    "homepage": "https://joaopessoagospel.suawebradio.com/",
+    "favicon": "https://cdn.voxapps.app/emissoras/radiojoaopessoagospel-rt261218172012-1200.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T21:26:58Z"
+  },
+  {
     "id": "awb_ed858975ebb278f1e7ec",
     "name": "Radio João Sá Samba",
     "country": "BR",
@@ -30179,7 +30307,7 @@
       "jornalismo",
       "jornalismo(all news)"
     ],
-    "homepage": "https://www.radiojornalfm.com.br/",
+    "homepage": "http://www.radiojornalfm.com.br/",
     "favicon": "https://img.radios.com.br/radio/lg/radio13492_1693568264.png",
     "type": null,
     "sourceCount": 2,
@@ -30399,6 +30527,7 @@
       "rock"
     ],
     "tags": [
+      "1990s",
       "90s",
       "pop",
       "rock"
@@ -30407,7 +30536,7 @@
     "favicon": "https://s.jpimg.com.br/wp-content/themes/jovempan/assets/build/images/favicons/favicon-32x32.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T21:34:25Z"
+    "updatedAt": "2026-12-23T18:10:17Z"
   },
   {
     "id": "awb_3348cb7ebf8ef29f914e",
@@ -30875,15 +31004,15 @@
     "languages": [],
     "categories": [],
     "tags": [
-      "80",
-      "90 e 2.000",
-      "anos 70"
+      "1970s",
+      "1980s",
+      "90 e 2.000"
     ],
     "homepage": "https://toligado.net.br/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-24T00:16:47Z"
   },
   {
     "id": "awb_511d2353dc5375061ccc",
@@ -34099,13 +34228,13 @@
       "pop"
     ],
     "tags": [
-      "pop music"
+      "pop"
     ],
     "homepage": "https://radio.colegiomundodosaber.com.br/",
     "favicon": "https://radio.colegiomundodosaber.com.br/static/uploads/browser_icon/192.1793908569.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-07T17:25:32Z"
+    "updatedAt": "2026-12-24T04:09:55Z"
   },
   {
     "id": "awb_3be51e7846e8905cf455",
@@ -34212,9 +34341,9 @@
     ],
     "categories": [],
     "tags": [
-      "anos 2000",
-      "anos 80",
-      "anos 90",
+      "1980s",
+      "1990s",
+      "2000s",
       "eclética",
       "musica romantica",
       "músicas atuais"
@@ -34223,7 +34352,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:26:29Z"
+    "updatedAt": "2026-12-23T17:56:18Z"
   },
   {
     "id": "awb_a7ac05124434557bd277",
@@ -35462,8 +35591,8 @@
       "religious"
     ],
     "tags": [
+      "1980s",
       "90 e 2000",
-      "anos 80",
       "gospel",
       "pop",
       "sertanejo"
@@ -35472,7 +35601,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:43:09Z"
+    "updatedAt": "2026-12-23T18:12:34Z"
   },
   {
     "id": "awb_8cc910fe6eadfeba4c6f",
@@ -36386,13 +36515,13 @@
     "languages": [],
     "categories": [],
     "tags": [
-      "80's"
+      "1980s"
     ],
     "homepage": "https://www.radioparanoia.com.br/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-21T21:49:13Z"
+    "updatedAt": "2026-12-23T21:49:25Z"
   },
   {
     "id": "awb_ff3053e3a7a674e18e44",
@@ -37719,6 +37848,22 @@
     "updatedAt": "2026-12-11T21:58:19Z"
   },
   {
+    "id": "awb_5e09f1f354afe606bd77",
+    "name": "Rádio Princesa FM 98.5",
+    "country": "BR",
+    "subdivision": "Santa Catarina",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "eclectic"
+    ],
+    "homepage": "https://www.redeprincesa.com.br/streaming/1-radio-princesa",
+    "favicon": "https://www.redeprincesa.com.br/arquivos_personalizados/gera_foto/streaming_logo_topo/arquivos_personalizados/uploads/streaming/Design_sem_nome_12_6876bacd4adad.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T17:31:35Z"
+  },
+  {
     "id": "awb_037a73ca16eb9b3cd5fd",
     "name": "Rádio Profecia Expresso",
     "country": "BR",
@@ -38717,9 +38862,9 @@
       "pop"
     ],
     "tags": [
-      "70s",
-      "80s",
-      "90s",
+      "1970s",
+      "1980s",
+      "1990s",
       "classic hits",
       "oldies"
     ],
@@ -38727,7 +38872,7 @@
     "favicon": "https://player.retroativa.com/logo-radio.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:16:20Z"
+    "updatedAt": "2026-12-23T19:38:35Z"
   },
   {
     "id": "awb_f134fa7f3315d6f337e5",
@@ -38871,8 +39016,8 @@
       "pop"
     ],
     "tags": [
+      "1990s",
       "70 80 hits",
-      "90's",
       "adult contemporary",
       "oldies",
       "pop"
@@ -38881,7 +39026,7 @@
     "favicon": "https://img1.wsimg.com/isteam/ip/6f1d2653-b246-41b5-a567-81f3d7deef16/favicon/0a09de53-7d5e-42f3-8d7c-61e5c575a688.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T13:00:49Z"
+    "updatedAt": "2026-12-24T01:22:35Z"
   },
   {
     "id": "awb_610ba90f09be1fec2e7c",
@@ -39222,13 +39367,13 @@
       "local news",
       "mpb",
       "música religiosa",
-      "pop music"
+      "pop"
     ],
     "homepage": "https://www.radios.com.br/aovivo/radio-rural-de-natal-919-fm/78700",
     "favicon": "https://www.radios.com.br/aovivo/radio-rural-de-natal-919-fm/78700",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:15:24Z"
+    "updatedAt": "2026-12-24T03:33:32Z"
   },
   {
     "id": "awb_539ab1b1ea06af9b3244",
@@ -39342,6 +39487,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T17:43:53Z"
+  },
+  {
+    "id": "awb_ba6fdf3a21bb88583b03",
+    "name": "Rádio Salvaterra Gospel",
+    "country": "BR",
+    "subdivision": "Pará",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristã",
+      "evangélica",
+      "gospel",
+      "religiosa"
+    ],
+    "homepage": "https://salvaterragospel.suawebradio.com/",
+    "favicon": "https://cdn.voxapps.app/emissoras/radiosalvaterragospel-rt261218162635-1200.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T21:26:59Z"
   },
   {
     "id": "awb_cb9bee82aa17db8e3fdf",
@@ -39458,8 +39626,8 @@
       "pop"
     ],
     "tags": [
+      "1990s",
       "70 80 hits",
-      "90's",
       "adult contemporary",
       "oldies",
       "pop"
@@ -39468,7 +39636,7 @@
     "favicon": "https://img1.wsimg.com/isteam/ip/6f1d2653-b246-41b5-a567-81f3d7deef16/favicon/0a09de53-7d5e-42f3-8d7c-61e5c575a688.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:08:55Z"
+    "updatedAt": "2026-12-23T20:36:25Z"
   },
   {
     "id": "awb_69efecf8c462e12ea7f5",
@@ -40926,16 +41094,10 @@
       "rock"
     ],
     "tags": [
-      "00's",
-      "00s",
-      "2000's",
+      "1970s",
+      "1980s",
+      "1990s",
       "2000s",
-      "70's",
-      "70s",
-      "80's",
-      "80s",
-      "90's",
-      "90s",
       "adult contemporary",
       "adult hits",
       "classic hits",
@@ -40953,7 +41115,7 @@
     "favicon": "https://pbs.twimg.com/media/GE7jNgZWQAEcxNb?format=png&name=240x240",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T13:32:06Z"
+    "updatedAt": "2026-12-23T23:03:01Z"
   },
   {
     "id": "awb_d12050f60dac841097d5",
@@ -41216,7 +41378,7 @@
     ],
     "tags": [
       "flash back",
-      "pop music",
+      "pop",
       "pop rock",
       "sertanejo"
     ],
@@ -41224,7 +41386,7 @@
     "favicon": "https://i.ibb.co/93nvqcMq/photo-output.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-06T02:32:13Z"
+    "updatedAt": "2026-12-24T05:10:44Z"
   },
   {
     "id": "awb_9c96ffe122c535160232",
@@ -41308,46 +41470,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T01:02:53Z"
-  },
-  {
-    "id": "awb_5dc012720069cae2abe2",
-    "name": "Rádio T",
-    "country": "BR",
-    "subdivision": "Paraná",
-    "languages": [
-      "pt"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "pop",
-      "sertanejo"
-    ],
-    "homepage": "http://www.radiot.fm/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-09T19:20:24Z"
-  },
-  {
-    "id": "awb_8224060cac247b5fb541",
-    "name": "Rádio T (Curitiba - PR)",
-    "country": "BR",
-    "subdivision": "Paraná",
-    "languages": [],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "pop",
-      "sertanejo"
-    ],
-    "homepage": "http://www.radiot.fm/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-09T20:15:10Z"
   },
   {
     "id": "awb_6377b0736c6509830ba8",
@@ -41515,7 +41637,7 @@
     "homepage": "http://www.radiot.fm/",
     "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-12-10T17:09:59Z"
   },
   {
@@ -41572,7 +41694,7 @@
     "homepage": "http://www.radiot.fm/",
     "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-12-10T16:50:44Z"
   },
   {
@@ -41705,7 +41827,7 @@
     "homepage": "http://www.radiot.fm/",
     "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-12-10T15:19:19Z"
   },
   {
@@ -41724,7 +41846,7 @@
     "homepage": "http://www.radiot.fm/",
     "favicon": "https://i.postimg.cc/RZS816rb/Logo-T-2.jpg",
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-12-10T16:53:58Z"
   },
   {
@@ -41942,11 +42064,10 @@
       "pt"
     ],
     "categories": [
-      "oldies",
       "rock"
     ],
     "tags": [
-      "80s",
+      "1980s",
       "classic rock",
       "hard rock",
       "rock",
@@ -41956,7 +42077,7 @@
     "favicon": "https://radiotatuapefm.bolt.host/logo_site_radio_tatuape_fm_.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-15T19:26:05Z"
+    "updatedAt": "2026-12-23T23:46:56Z"
   },
   {
     "id": "awb_1880a3941a531592afe3",
@@ -42320,13 +42441,13 @@
       "pop"
     ],
     "tags": [
-      "top40"
+      "top 40"
     ],
     "homepage": "http://www.peperi.com.br/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:18:48Z"
+    "updatedAt": "2026-12-24T02:04:20Z"
   },
   {
     "id": "awb_a2f9aa1a236159fa00a2",
@@ -42680,7 +42801,7 @@
       "eclética",
       "noticiários"
     ],
-    "homepage": "http://www.radiotrianon.com.br/",
+    "homepage": "https://radiotrianon.com.br/",
     "favicon": "https://img.radios.com.br/radio/lg/radio14495_1508409250.jpg",
     "type": null,
     "sourceCount": 2,
@@ -43153,7 +43274,7 @@
       "classic hits",
       "local news",
       "news",
-      "pop music",
+      "pop",
       "rock",
       "samba pagode"
     ],
@@ -43161,7 +43282,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:51:54Z"
+    "updatedAt": "2026-12-24T00:31:41Z"
   },
   {
     "id": "awb_6c3945a5cac03b50701a",
@@ -44048,13 +44169,13 @@
   },
   {
     "id": "awb_13526dba636939f0e478",
-    "name": "Rádio Videira - FM 102.9",
+    "name": "Rádio Videira FM 102.9",
     "country": "BR",
     "subdivision": "Santa Catarina",
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.radiov102.com.br/",
+    "homepage": "http://www.radiov102.com.br/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -44073,6 +44194,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T03:41:05Z"
+  },
+  {
+    "id": "awb_4d6bec3cba5bcef55044",
+    "name": "Rádio Vila Nova do Piauí Gospel",
+    "country": "BR",
+    "subdivision": "Piauí",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristã",
+      "evangélica",
+      "gospel",
+      "religiosa"
+    ],
+    "homepage": "https://vilanovadopiauigospel.suawebradio.com/",
+    "favicon": "https://cdn.voxapps.app/emissoras/radiovilanovadopiauigospel-rt261218162654-1200.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T21:27:00Z"
   },
   {
     "id": "awb_05ce3eba597454f28c64",
@@ -44465,6 +44609,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T17:51:03Z"
+  },
+  {
+    "id": "awb_b4a26c0d4cafc5b6cad1",
+    "name": "Rádio Wall Ferraz Gospel",
+    "country": "BR",
+    "subdivision": "Piauí",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristã",
+      "evangélica",
+      "gospel",
+      "religiosa"
+    ],
+    "homepage": "https://wallferrazgospel.suawebradio.com/",
+    "favicon": "https://cdn.voxapps.app/emissoras/radiowallferrazgospel-rt261218164128-1200.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T21:27:01Z"
   },
   {
     "id": "awb_b2e83eb9f0d0881ce83c",
@@ -46466,16 +46633,16 @@
     "tags": [
       "black music",
       "hip hop",
-      "r&b",
       "rap",
       "rap nacional",
+      "rnb",
       "soul"
     ],
     "homepage": "https://rcpfm.com.br/",
     "favicon": "https://rcpfm.com.br/img/icone-512.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:13:23Z"
+    "updatedAt": "2026-12-24T05:34:15Z"
   },
   {
     "id": "awb_701d5fd88b252df3d8c3",
@@ -47445,13 +47612,13 @@
     "tags": [
       "eletronic",
       "flashback",
-      "música pop"
+      "pop"
     ],
     "homepage": "https://hfnews.com.br/spacesex/",
     "favicon": "https://hfnews.com.br/wp-content/uploads/2026/02/Untitled-1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:51:07Z"
+    "updatedAt": "2026-12-24T00:05:18Z"
   },
   {
     "id": "awb_42b78182fec49af0561e",
@@ -47463,13 +47630,13 @@
       "pop"
     ],
     "tags": [
-      "pop music"
+      "pop"
     ],
     "homepage": "https://spacofm.com.br/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:07:37Z"
+    "updatedAt": "2026-12-24T01:34:27Z"
   },
   {
     "id": "awb_d3182df60aa1fd340717",
@@ -47664,6 +47831,29 @@
     "updatedAt": "2026-12-11T22:37:22Z"
   },
   {
+    "id": "awb_bb7b3720265dad0ea179",
+    "name": "Sua Web Rádio",
+    "country": "BR",
+    "subdivision": "Pará",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristã",
+      "evangélica",
+      "gospel",
+      "religiosa"
+    ],
+    "homepage": "https://www.suawebradio.com/",
+    "favicon": "https://cdn.voxapps.app/emissoras/suawebradio-rt261222141045-1200.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T21:27:03Z"
+  },
+  {
     "id": "awb_02e5c1433139dadef85a",
     "name": "sucesso fm 101,5",
     "country": "BR",
@@ -47808,6 +47998,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:47:12Z"
+  },
+  {
+    "id": "awb_71c82fd932ff1bfe3f94",
+    "name": "Super Mix Gospel",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "cristã",
+      "evangélica",
+      "gospel",
+      "religiosa"
+    ],
+    "homepage": "https://supermixgospel.suawebradio.com/",
+    "favicon": "https://cdn.voxapps.app/emissoras/supermixgospel-rt261223175848.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T21:27:04Z"
   },
   {
     "id": "awb_80ea116ce13d8e6db585",
@@ -48239,13 +48452,13 @@
       "hip-hop"
     ],
     "tags": [
-      "hip-hop"
+      "hip hop"
     ],
     "homepage": "https://zeno.fm/the-brothers-fm/",
     "favicon": "https://img.radios.com.br/radio/lg/radio156919_1598040403.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:07:07Z"
+    "updatedAt": "2026-12-24T05:38:28Z"
   },
   {
     "id": "awb_d4a23f27b21a048aa0aa",
@@ -48525,14 +48738,14 @@
       "pop"
     ],
     "tags": [
-      "pop music",
+      "pop",
       "sertanejo"
     ],
     "homepage": "https://www.topmaiswebradio.com.br/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:06:23Z"
+    "updatedAt": "2026-12-24T00:52:39Z"
   },
   {
     "id": "awb_9635eb57670d41227c56",
@@ -48636,16 +48849,16 @@
       "oldies"
     ],
     "tags": [
-      "80's",
+      "1980s",
+      "1990s",
       "80s",
-      "90's",
       "90s"
     ],
     "homepage": "https://www.redepampa.com.br/radios/torres-fm/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-12T01:09:53Z"
+    "updatedAt": "2026-12-24T01:27:17Z"
   },
   {
     "id": "awb_59f68223818a2b2b9e6d",
@@ -48701,16 +48914,16 @@
       "pop"
     ],
     "tags": [
-      "2000's",
-      "80's",
-      "90's",
+      "1980s",
+      "1990s",
+      "2000s",
       "hits"
     ],
     "homepage": "https://www.redepampa.com.br/radios/tramandai-fm/",
     "favicon": "https://www.redepampa.com.br/wp-content/uploads/2020/08/TRAMANDAI-1-e1734930665883.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:28:01Z"
+    "updatedAt": "2026-12-23T22:28:58Z"
   },
   {
     "id": "awb_28a0c4a626006038246a",
@@ -52611,8 +52824,8 @@
       "rock"
     ],
     "tags": [
-      "60's",
-      "70's",
+      "1960s",
+      "1970s",
       "classic rock",
       "obscure"
     ],
@@ -52620,7 +52833,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:50:09Z"
+    "updatedAt": "2026-12-23T22:57:08Z"
   },
   {
     "id": "awb_9c6aab0ab86b8af75d18",
@@ -52735,14 +52948,14 @@
     ],
     "categories": [],
     "tags": [
-      "anos 70",
-      "anos 80"
+      "1970s",
+      "1980s"
     ],
     "homepage": "https://www.webvintageradio.com/",
     "favicon": "https://static.wixstatic.com/media/968b35_5eec78e1465e4cc6886ecfab8dc316b9~mv2.png/v1/fit/w_480,h_480,q_90,enc_avif,quality_auto/968b35_5eec78e1465e4cc6886ecfab8dc316b9~mv2.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:30:22Z"
+    "updatedAt": "2026-12-24T01:30:11Z"
   },
   {
     "id": "awb_0d5aa8b4d4a9bec98f06",
@@ -54132,13 +54345,13 @@
       "pop"
     ],
     "tags": [
-      "pop music"
+      "pop"
     ],
     "homepage": "https://stream.zeno.fm/9vs3cfayczquv",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:55:16Z"
+    "updatedAt": "2026-12-24T02:53:27Z"
   },
   {
     "id": "awb_3f8366ac9e6e90cf4ddb",
@@ -54184,14 +54397,14 @@
       "pop"
     ],
     "tags": [
-      "80's",
+      "1980s",
       "hits"
     ],
     "homepage": "https://www.redepampa.com.br/radios/xangri-la-fm/",
     "favicon": "https://www.redepampa.com.br/wp-content/uploads/2020/08/XANGRI-LA-1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:08:57Z"
+    "updatedAt": "2026-12-23T19:00:30Z"
   },
   {
     "id": "awb_01043d996f0f9e5a7f6a",
