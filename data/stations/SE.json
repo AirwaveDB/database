@@ -1108,7 +1108,7 @@
     "id": "awb_2fa776d53aeabbad20dc",
     "name": "Guldkanalen 60-tal",
     "country": "SE",
-    "subdivision": "Skåne län [SE-12]",
+    "subdivision": "Skåne",
     "languages": [
       "sv"
     ],
@@ -1363,16 +1363,12 @@
       "sv"
     ],
     "categories": [],
-    "tags": [
-      "rest-europe",
-      "se",
-      "sweden"
-    ],
+    "tags": [],
     "homepage": null,
     "favicon": "https://ui-avatars.com/api/?name=Hoganas+Narradio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:55:43Z"
+    "updatedAt": "2026-12-24T10:31:03Z"
   },
   {
     "id": "awb_c8be28e746e5bc63d6bf",
@@ -3946,12 +3942,11 @@
       "sv"
     ],
     "categories": [
-      "electronic",
-      "oldies"
+      "electronic"
     ],
     "tags": [
-      "00s",
-      "90s",
+      "1990s",
+      "2000s",
       "dance",
       "edm",
       "eurodance"
@@ -3960,7 +3955,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-28T13:42:49Z"
+    "updatedAt": "2026-12-24T09:51:18Z"
   },
   {
     "id": "awb_9c6ceee1aad7ae4e6eb6",
@@ -4333,6 +4328,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_c107e127e62f6e5f7e2b",
+    "name": "Sierra Radio Broadcast Network",
+    "country": "SE",
+    "subdivision": "Stockholms län [SE-01]",
+    "languages": [],
+    "categories": [
+      "reggae"
+    ],
+    "tags": [
+      "african",
+      "dancehall",
+      "reggae",
+      "rnb"
+    ],
+    "homepage": "https://www.nobexradio.com/radio/ns-sierrabroadcastnetwork/sierra-radio-broadcast-network",
+    "favicon": "https://api.nobexradio.com/public/stations/sierrabroadcastnetwork/logo",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T16:16:06Z"
   },
   {
     "id": "awb_ac329ae437a5da801285",
@@ -5364,7 +5380,7 @@
     "tags": [
       "public service"
     ],
-    "homepage": "https://sverigesradio.se/tabla.aspx?programid=207",
+    "homepage": "https://www.sverigesradio.se/kanaler",
     "favicon": "https://image-proxy.clipsource.com/eyJidWNrZXQiOiJjbGlwc291cmNlLXNvdXJjZS1pbWFnZXMtYW5kLWZpbGVzIiwia2V5IjoiNjlhYWJkOWRlNmE5MFwvc3ZlLTY5YWFiZGI3MTgyYjVcLzIwMjZcLzA0XC8xN1wvNjllMjA1OTIyMmZjZC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyODAsImhlaWdodCI6bnVsbH19fQ==?format=webp",
     "type": null,
     "sourceCount": 3,
@@ -5440,15 +5456,13 @@
     ],
     "categories": [],
     "tags": [
-      "radio",
-      "sr",
-      "sweden"
+      "sr"
     ],
     "homepage": "https://www.radio-sveriges.se/p4-vasterbotten",
     "favicon": "https://static.mytuner.mobi/media/radios-150px/477/sveriges-radio-p4-vasterbotten.cacc1f69.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-22T19:17:05Z"
+    "updatedAt": "2026-12-24T19:21:04Z"
   },
   {
     "id": "awb_b8d95cbb996dad7cb2d9",

@@ -945,6 +945,24 @@
     "updatedAt": "2026-02-04T18:08:08Z"
   },
   {
+    "id": "awb_7332c67dc6fceaf09e21",
+    "name": "AIR Solapur",
+    "country": "IN",
+    "subdivision": "Mahārāshtra",
+    "languages": [
+      "mr"
+    ],
+    "categories": [],
+    "tags": [
+      "regional"
+    ],
+    "homepage": "https://newsonair.gov.in/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T02:30:33Z"
+  },
+  {
     "id": "awb_06f93f4c56c4bd630e68",
     "name": "Air telugu",
     "country": "IN",
@@ -7504,12 +7522,14 @@
     "languages": [
       "sa"
     ],
-    "categories": [],
+    "categories": [
+      "religious"
+    ],
     "tags": [
       "ethnic",
       "hinduism",
       "new age",
-      "religion",
+      "religious",
       "world music",
       "yoga"
     ],
@@ -7517,7 +7537,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:29:44Z"
+    "updatedAt": "2026-12-24T10:30:57Z"
   },
   {
     "id": "awb_1941dc325981177e2788",
@@ -8232,14 +8252,13 @@
     ],
     "tags": [
       "fm rainbow",
-      "music",
       "public radio"
     ],
     "homepage": "https://newsonair.gov.in/regional-units/vijayawada/",
     "favicon": "https://airdco.pc.cdn.bitgravity.com/images/fmrainvijayawada.jpg",
     "type": "public",
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:09:56Z"
+    "updatedAt": "2026-12-24T10:26:58Z"
   },
   {
     "id": "awb_84ba020bff96ce1ebda2",
@@ -9595,14 +9614,12 @@
       "hi"
     ],
     "categories": [],
-    "tags": [
-      "music"
-    ],
+    "tags": [],
     "homepage": "https://onlineradiobox.com/json/in/indifun/play?platform=web",
     "favicon": "https://onlineradiobox.com/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:27:13Z"
+    "updatedAt": "2026-12-24T10:27:08Z"
   },
   {
     "id": "awb_d025aac524ce0fa01e57",
@@ -12253,7 +12270,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T10:33:34Z"
   },
   {
     "id": "awb_605bacbcdf4e6c143955",

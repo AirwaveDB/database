@@ -426,20 +426,21 @@
     ],
     "categories": [
       "oldies",
-      "pop"
+      "pop",
+      "rock"
     ],
     "tags": [
-      "128 kbps",
+      "classic hits",
       "estereo clase",
-      "music",
       "oldies",
-      "pop"
+      "pop",
+      "rock"
     ],
     "homepage": "https://estereoclase.com/",
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/052/estereo-clase.a99aaac8.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:11:20Z"
+    "updatedAt": "2026-12-24T18:00:53Z"
   },
   {
     "id": "awb_d3db91c708a95ac7bc11",
@@ -528,47 +529,13 @@
     "languages": [
       "es"
     ],
-    "categories": [
-      "latin",
-      "pop"
-    ],
-    "tags": [
-      "américa",
-      "centroamérica",
-      "choluteca",
-      "en todas partes",
-      "entretenimiento",
-      "español",
-      "estación",
-      "exa",
-      "exa fm",
-      "fm",
-      "honduras",
-      "juvenil",
-      "la estación exacta",
-      "la estación naranja",
-      "latin pop",
-      "latinoamérica",
-      "litoral",
-      "moi merino",
-      "mvs",
-      "mvs radio",
-      "música",
-      "música en español",
-      "música pop",
-      "música urbana",
-      "ponte exa",
-      "pop",
-      "pop music",
-      "radio",
-      "san pedro sula",
-      "tegucigalpa"
-    ],
+    "categories": [],
+    "tags": [],
     "homepage": "https://exafm.com/",
     "favicon": "https://exafm.com/u/plantillas/p/exa-fm/imgs/favicons//apple-touch-icon.png?v2",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:48:31Z"
+    "updatedAt": "2026-12-24T18:00:53Z"
   },
   {
     "id": "awb_bd9fec60c7ba50380b9f",
@@ -966,39 +933,20 @@
       "latin"
     ],
     "tags": [
-      "102.9 fm",
-      "américa",
-      "centroamérica",
       "entretenimiento",
       "español",
-      "estación",
-      "fm",
-      "honduras",
       "juvenil",
       "la top",
       "latin urban",
       "latino urbano",
-      "latinoamérica",
       "mainstream urban",
-      "moi merino",
-      "music",
-      "música",
-      "música en español",
-      "música urbana",
-      "radio",
-      "reggaetón",
-      "reguetón",
-      "san pedro sula",
-      "urban",
-      "urban contemporary",
-      "urbana",
-      "urbano"
+      "music"
     ],
     "homepage": "https://www.latop.hn/",
     "favicon": "https://d32139y4w3ahij.cloudfront.net/wp-content/uploads/2021/02/LA-TOP-102.9.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T19:37:15Z"
+    "updatedAt": "2026-12-24T19:00:48Z"
   },
   {
     "id": "awb_8cd0d497f8800980748f",
@@ -1134,16 +1082,20 @@
     ],
     "categories": [],
     "tags": [
-      "93.3 fm",
+      "banda",
+      "corridos",
+      "grupera",
       "musiquera",
       "parrandeando",
-      "rancheras"
+      "ranchera",
+      "rancheras",
+      "regional mexican"
     ],
     "homepage": "http://musiquera.com/",
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/516/musiquera.5a9c0d95.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-17T10:08:08Z"
+    "updatedAt": "2026-12-24T19:00:48Z"
   },
   {
     "id": "awb_3354dc36adedfaf3c222",
@@ -1692,19 +1644,18 @@
       "es"
     ],
     "categories": [
-      "news",
-      "talk"
+      "latin"
     ],
     "tags": [
-      "information",
-      "news",
-      "talk radio"
+      "670",
+      "golpistas",
+      "reggaeton"
     ],
     "homepage": "https://radiohrn.hn/",
     "favicon": "https://static-media.streema.com/media/cache/b5/7c/b57cc9f082d754de8d1cbdec4ac2bde7.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T15:57:58Z"
+    "updatedAt": "2026-12-24T18:00:53Z"
   },
   {
     "id": "awb_3b1bd7425794b2a76ca7",
@@ -2019,6 +1970,35 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_c85354c779a1abd1ed5e",
+    "name": "Radio Radical HN",
+    "country": "HN",
+    "subdivision": "Francisco Morazán",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "categories": [
+      "metal",
+      "rock"
+    ],
+    "tags": [
+      "groove",
+      "heavy metal",
+      "metal",
+      "nu metal",
+      "radio radical",
+      "rock",
+      "thrash",
+      "thrash metal"
+    ],
+    "homepage": "https://radioradicalhn.wixsite.com/radio",
+    "favicon": "https://static2.mytuner.mobi/media/tvos_radios/554/radio-radical-honduras.25986928.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T16:58:30Z"
+  },
+  {
     "id": "awb_8b2d51aa981d24d5a326",
     "name": "Radio Rhema",
     "country": "HN",
@@ -2167,16 +2147,12 @@
       "es"
     ],
     "categories": [],
-    "tags": [
-      "central-america",
-      "hn",
-      "honduras"
-    ],
+    "tags": [],
     "homepage": null,
     "favicon": "https://ui-avatars.com/api/?name=Radio+Unidad+Evangelica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:31:59Z"
+    "updatedAt": "2026-12-24T10:19:47Z"
   },
   {
     "id": "awb_7f63e1ab9754a3e1688c",

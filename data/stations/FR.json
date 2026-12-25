@@ -82,6 +82,29 @@
     "updatedAt": "2026-12-13T18:35:45Z"
   },
   {
+    "id": "awb_7963b57de75968b22fba",
+    "name": "@Magic Radio",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "flac",
+      "pop",
+      "sanspub"
+    ],
+    "homepage": "https://magic-radio.net/",
+    "favicon": "https://cdn-profiles.tunein.com/s9527/images/logod.jpg",
+    "type": null,
+    "sourceCount": 3,
+    "updatedAt": "2026-12-24T02:29:29Z"
+  },
+  {
     "id": "awb_571d1ac056fcda1f432f",
     "name": "* Meme dans les orties *",
     "country": "FR",
@@ -805,8 +828,8 @@
       "hot adult contemporary",
       "pop"
     ],
-    "homepage": "https://www.centpourcent.com/",
-    "favicon": "https://images.lesindesradios.fr/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/centpourcent/images/logo_HuGMY5WoOm.png",
+    "homepage": "http://www.centpourcent.com/",
+    "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T15:08:54Z"
@@ -2406,7 +2429,7 @@
       "pop"
     ],
     "homepage": "https://airconnectradio.com/",
-    "favicon": "https://airconnectradio.com/img/logo.png",
+    "favicon": "https://airconnectradio.com/wp-content/uploads/2025/01/ac-grand.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T01:40:41Z"
@@ -2732,14 +2755,13 @@
     "categories": [],
     "tags": [
       "contemporary",
-      "music",
       "remixes"
     ],
     "homepage": "https://www.allzicradio.com/player/listen/4307/allzic-french-mix",
     "favicon": "https://www.allzicradio.com/media/radios/thumb/195x195_65d4a0817a09d-french-mix.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:22:11Z"
+    "updatedAt": "2026-12-24T10:16:37Z"
   },
   {
     "id": "awb_6e851596ac01547c698b",
@@ -3009,7 +3031,7 @@
     ],
     "tags": [
       "black",
-      "hiphop",
+      "hip hop",
       "oldschool",
       "rap"
     ],
@@ -3017,7 +3039,7 @@
     "favicon": "https://www.allzicradio.com/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-24T09:58:02Z"
   },
   {
     "id": "awb_ade8a1150a20ef1ca870",
@@ -4720,12 +4742,9 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
-      "80s live radio",
+      "1980s",
       "disco",
       "funk",
       "funky"
@@ -4734,7 +4753,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:35:33Z"
+    "updatedAt": "2026-12-24T09:23:45Z"
   },
   {
     "id": "awb_8e27f5d0b43349fe3a79",
@@ -5071,16 +5090,12 @@
       "fr"
     ],
     "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
+    "tags": [],
     "homepage": "https://radio10.pro-fhi.net/",
     "favicon": "https://ui-avatars.com/api/?name=Big+Cactus+Country&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:44:20Z"
+    "updatedAt": "2026-12-24T10:29:43Z"
   },
   {
     "id": "awb_15aa33f85e7cca39d013",
@@ -5380,17 +5395,13 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop",
       "rock"
     ],
     "tags": [
-      "00s",
       "1980s",
       "1990s",
       "2000s",
-      "80s",
-      "90s",
       "disco",
       "eurodance",
       "funk",
@@ -5400,7 +5411,7 @@
     "favicon": "https://boomboe.cluster129.hosting.ovh.net/logo-boombox.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-23T18:23:48Z"
+    "updatedAt": "2026-12-24T09:15:33Z"
   },
   {
     "id": "awb_6f03d2809751fc92077e",
@@ -5634,7 +5645,7 @@
   },
   {
     "id": "awb_2b999fc12da6a2d4320e",
-    "name": "C Lab",
+    "name": "C-Lab",
     "country": "FR",
     "subdivision": "Ille-et-Vilaine",
     "languages": [
@@ -5659,7 +5670,7 @@
       "world music"
     ],
     "homepage": "https://www.c-lab.fr/",
-    "favicon": "https://www.c-lab.fr/apple-icon-120x120.png",
+    "favicon": "https://www.c-lab.fr/apple-icon-57x57.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T10:36:12Z"
@@ -5773,7 +5784,7 @@
   },
   {
     "id": "awb_d4bfb7345ded7206638c",
-    "name": "Cacao Radio",
+    "name": "Cacao-Radio",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -10049,16 +10060,12 @@
       "fr"
     ],
     "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
+    "tags": [],
     "homepage": "https://vestaradio.com/",
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fvestaradio.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T11:09:43Z"
+    "updatedAt": "2026-12-24T10:39:50Z"
   },
   {
     "id": "awb_46e7deda2dab3b80c5a0",
@@ -10095,6 +10102,36 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T16:53:11Z"
+  },
+  {
+    "id": "awb_33c6e94ce3b74611c62e",
+    "name": "Djam Radio - AAC128LC",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop",
+      "jazz",
+      "pop",
+      "reggae",
+      "rock"
+    ],
+    "tags": [
+      "disco",
+      "eclectic",
+      "funk",
+      "hip hop",
+      "jazz",
+      "pop",
+      "reggae",
+      "rock",
+      "soul"
+    ],
+    "homepage": "https://djam.radio/",
+    "favicon": "https://api.radiosolution.fr/data/img/afe470cb467808d3fbe4988289598d08.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T01:20:11Z"
   },
   {
     "id": "awb_cb107f9a086625af2df6",
@@ -10765,14 +10802,14 @@
     ],
     "tags": [
       "pop",
-      "r&b",
-      "rap"
+      "rap",
+      "rnb"
     ],
     "homepage": "https://elysiumradio.vestaradio.eu/",
     "favicon": "https://elysiumradio.vestaradio.eu/uploads/user-music/3056/site-logo/sitelogo_204_1796726249_3317ad.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T08:19:59Z"
+    "updatedAt": "2026-12-25T08:20:31Z"
   },
   {
     "id": "awb_5066f7893c6e703b5c67",
@@ -12590,11 +12627,9 @@
     "languages": [
       "fr"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s",
+      "1980s",
       "new wave",
       "synthpop"
     ],
@@ -12602,7 +12637,7 @@
     "favicon": "https://bocir-medias-prod.s3.fr-par.scw.cloud/radios/radiofg/radiostream/A5xqPuMNdI/vignette_s67MM7PcS9.jpeg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T08:48:56Z"
+    "updatedAt": "2026-12-24T09:57:51Z"
   },
   {
     "id": "awb_617f360b2605261d4398",
@@ -13692,7 +13727,7 @@
       "radio france"
     ],
     "homepage": "https://www.radiofrance.fr/fip/radio-sacre-francais",
-    "favicon": "https://www.radiofrance.fr/pikapi/images/1641a25c-e8c8-49f8-b5e1-cffd8b722231/2048",
+    "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/FIP_logo_2021.svg/2048px-FIP_logo_2021.svg.png",
     "type": "public",
     "sourceCount": 3,
     "updatedAt": "2026-09-02T01:52:16Z"
@@ -14235,14 +14270,13 @@
     ],
     "categories": [],
     "tags": [
-      "music",
       "regional"
     ],
     "homepage": "https://www.francebleu.fr/armorique",
     "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/France_Bleu_2021.svg/800px-France_Bleu_2021.svg.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T18:41:20Z"
+    "updatedAt": "2026-12-24T10:29:52Z"
   },
   {
     "id": "awb_cdc3dc3198e90ea6bed4",
@@ -18173,6 +18207,20 @@
     "updatedAt": "2026-12-13T17:25:35Z"
   },
   {
+    "id": "awb_bab3d901008b3ad241ed",
+    "name": "Grand Sud Carcassonne",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T16:59:29Z"
+  },
+  {
     "id": "awb_380ad1554b37ac5c1a21",
     "name": "Grand Sud FM",
     "country": "FR",
@@ -18191,6 +18239,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-09-18T19:05:19Z"
+  },
+  {
+    "id": "awb_d82adbcf62d947806b8b",
+    "name": "Grand Sud FM Perpignan",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T16:59:30Z"
   },
   {
     "id": "awb_222a94c81644bb89265d",
@@ -18864,14 +18926,13 @@
       "hits",
       "house",
       "pop",
-      "top 40",
-      "top40"
+      "top 40"
     ],
     "homepage": "https://www.hits1radio.com/",
     "favicon": "https://www.hits1radio.com/wp-content/uploads/2019/03/cropped-1024-5-180x180.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-13T19:21:23Z"
+    "updatedAt": "2026-12-24T09:52:58Z"
   },
   {
     "id": "awb_ee8c28ef92d2a2b2cf28",
@@ -20017,10 +20078,12 @@
     "country": "FR",
     "subdivision": null,
     "languages": [],
-    "categories": [],
+    "categories": [
+      "oldies"
+    ],
     "tags": [
       "golden music",
-      "golden oldie's",
+      "golden oldies",
       "goldies",
       "only the golden classics"
     ],
@@ -20028,7 +20091,7 @@
     "favicon": "https://cdn.hotmixradio.com/hotmix-gold-fr-mp3.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-08T11:15:53Z"
+    "updatedAt": "2026-12-24T10:19:44Z"
   },
   {
     "id": "awb_3bf1eb39c3383e223017",
@@ -20434,8 +20497,8 @@
       "love-songs",
       "pop"
     ],
-    "homepage": "https://hotmixradio.com/",
-    "favicon": "https://cdn.hotmixradio.com/hotmix-love-fr-mp3.jpg",
+    "homepage": "https://www.hotmixradio.com/",
+    "favicon": "https://www.hotmixradio.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-18T18:14:54Z"
@@ -22016,7 +22079,6 @@
       "entertainment",
       "football",
       "movies",
-      "music",
       "sports",
       "talk"
     ],
@@ -22024,7 +22086,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-16T13:29:21Z"
+    "updatedAt": "2026-12-24T13:30:03Z"
   },
   {
     "id": "awb_fadb56bc22563a2829ff",
@@ -23798,7 +23860,7 @@
       "chiptunes",
       "retro games"
     ],
-    "homepage": "http://www.kohina.com/",
+    "homepage": "https://kohina.com/",
     "favicon": "https://kohina.com/favicon/favicon-192.png",
     "type": null,
     "sourceCount": 2,
@@ -24580,16 +24642,12 @@
       "fr"
     ],
     "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
+    "tags": [],
     "homepage": "https://radioking.com/",
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:44:48Z"
+    "updatedAt": "2026-12-24T10:27:39Z"
   },
   {
     "id": "awb_1a589bd9b1efdaff5581",
@@ -24729,14 +24787,13 @@
     ],
     "categories": [],
     "tags": [
-      "dj sets",
-      "various"
+      "dj sets"
     ],
     "homepage": "https://www.lemellotron.com/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:50:53Z"
+    "updatedAt": "2026-12-24T10:19:56Z"
   },
   {
     "id": "awb_c2e8263a6128a9b83b49",
@@ -24868,8 +24925,8 @@
     "tags": [
       "latin"
     ],
-    "homepage": "https://www.latina.fr/",
-    "favicon": "https://medias.lesindesradios.fr/t:app(web)/t:r(4zBp8fj7Rq)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/latina/images/logo_m1iLvmwBrF.png",
+    "homepage": "http://www.latina.fr/",
+    "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/latina/images/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-06-28T12:31:14Z"
@@ -25023,6 +25080,35 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
+    "id": "awb_d879a8c9e6e14fd34089",
+    "name": "Le Bon Mix - AAC128LC",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "hip-hop",
+      "jazz",
+      "rock"
+    ],
+    "tags": [
+      "disco",
+      "eclectic",
+      "funk",
+      "hip hop",
+      "jazz",
+      "rock",
+      "soul",
+      "world music"
+    ],
+    "homepage": "https://www.lebonmix.radio/",
+    "favicon": "https://api.radiosolution.fr/data/img/989aa6612e4547e8e7c1eb99fd3df4d7.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T01:15:41Z"
+  },
+  {
     "id": "awb_1f86fcd6c4dbab4ba2c3",
     "name": "Le Bon Mix - AAC320LC",
     "country": "FR",
@@ -25050,6 +25136,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T07:47:33Z"
+  },
+  {
+    "id": "awb_61b33954b589b1564d83",
+    "name": "Le Bon Mix Dynamic - AAC128LC",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "electro",
+      "electro techno",
+      "electronic dance music",
+      "melodic house",
+      "melodic house & techno"
+    ],
+    "homepage": "https://www.lebonmix.radio/",
+    "favicon": "https://api.radiosolution.fr/data/img/de928b92fdf8ea4c12c910b3172f4673.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T01:23:25Z"
   },
   {
     "id": "awb_c93e63e13760f75a688f",
@@ -25148,6 +25256,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
+    "id": "awb_d636e173a9a07e6197c1",
+    "name": "Le Bon Mix Soft - AAC128LC",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chill out",
+      "lounge",
+      "slow",
+      "soundtracks"
+    ],
+    "homepage": "https://www.lebonmix.radio/",
+    "favicon": "https://api.radiosolution.fr/data/img/2fcfb53b93f2a53e461a48c502d56f28.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T01:26:58Z"
   },
   {
     "id": "awb_117820a0362b2dada37e",
@@ -25341,6 +25470,24 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-23T18:37:37Z"
+  },
+  {
+    "id": "awb_54d51aa7ccc263350e8d",
+    "name": "Le Poste Parisien - AAC128LC",
+    "country": "FR",
+    "subdivision": "Paris",
+    "languages": [],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "jazz"
+    ],
+    "homepage": "https://www.posteparisien.fr/",
+    "favicon": "https://api.radiosolution.fr/data/img/fba689e26b376d9e471336b72765d334.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T01:29:48Z"
   },
   {
     "id": "awb_4b29bffb914b4a08c900",
@@ -26819,29 +26966,6 @@
     "updatedAt": "2026-01-15T07:04:00Z"
   },
   {
-    "id": "awb_7963b57de75968b22fba",
-    "name": "Magic radio",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "1980s",
-      "flac",
-      "pop",
-      "sanspub"
-    ],
-    "homepage": "https://magic-radio.net/",
-    "favicon": "https://cdn-profiles.tunein.com/s9527/images/logod.jpg",
-    "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-12-24T02:29:29Z"
-  },
-  {
     "id": "awb_d9ad4d2468622aa07c83",
     "name": "Magic Radio - Proxima",
     "country": "FR",
@@ -28075,6 +28199,20 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_a63124d034c747a7b72c",
+    "name": "Mon Petit France Inter",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T16:59:18Z"
+  },
+  {
     "id": "awb_c6aab76abd34cdf78a19",
     "name": "Mon Petit France Inter",
     "country": "FR",
@@ -28646,14 +28784,13 @@
     "languages": [],
     "categories": [],
     "tags": [
-      "ai music",
-      "music"
+      "ai music"
     ],
     "homepage": "https://radio.musicradio.ai/public/music_radio_disco",
     "favicon": "https://musicradio.ai/wp-content/uploads/2025/03/logo_musicradio.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-26T07:53:14Z"
+    "updatedAt": "2026-12-24T10:38:44Z"
   },
   {
     "id": "awb_4705867c424c67f3a623",
@@ -29158,16 +29295,12 @@
       "fr"
     ],
     "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
+    "tags": [],
     "homepage": "https://hosting.radiomedia.fr/",
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhosting.radiomedia.fr&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:35:41Z"
+    "updatedAt": "2026-12-24T10:23:25Z"
   },
   {
     "id": "awb_2bbca9dc4d3287b26d9f",
@@ -29430,6 +29563,31 @@
     "updatedAt": "2026-09-04T18:23:13Z"
   },
   {
+    "id": "awb_19d501c5d86c8a43d885",
+    "name": "NOK La Radio",
+    "country": "FR",
+    "subdivision": "Provence-Alpes-Côte-d’Azur",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "hip-hop",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "electro",
+      "hip hop",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nok-la-radio.fr/",
+    "favicon": "https://www.nok-la-radio.fr/logo-600.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T15:57:53Z"
+  },
+  {
     "id": "awb_c176df178fe40da959de",
     "name": "NOK La Radio",
     "country": "FR",
@@ -29533,7 +29691,7 @@
       "oldies"
     ],
     "homepage": "https://www.nostalgie.fr/",
-    "favicon": "https://img.nrj.fr/L3zosrZkW7lmgFtxF9yG8USZq6c=/medias%2F2022%2F02%2F62150f1f4ce26_62150f240ef6d.svg",
+    "favicon": "https://www.nostalgie.fr/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T14:54:10Z"
@@ -31361,7 +31519,7 @@
       "soul",
       "webradio"
     ],
-    "homepage": "https://www.nostalgie.fr/webradios/mur-des-radios/nostalgie-soul",
+    "homepage": "https://www.nostalgie.fr/",
     "favicon": null,
     "type": "internet",
     "sourceCount": 2,
@@ -31612,7 +31770,7 @@
       "128 kbps",
       "new music"
     ],
-    "homepage": "https://www.nova.fr/radios/nouvo-nova/",
+    "homepage": "https://www.nova.fr/",
     "favicon": "https://www.nova.fr/wp-content/thumbnails/uploads/sites/2/2024/04/NOVA-NOUVO-400x496-1-t-1260x1260.png",
     "type": null,
     "sourceCount": 3,
@@ -37216,7 +37374,7 @@
       "christian",
       "chrétien"
     ],
-    "homepage": "http://www.pharefm.com/",
+    "homepage": "http://pharefm.com/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -38860,9 +39018,8 @@
       "hip-hop"
     ],
     "tags": [
-      "hip-hop",
+      "hip hop",
       "libre antenne",
-      "musique",
       "paris",
       "rap",
       "rap français"
@@ -38871,7 +39028,7 @@
     "favicon": "https://linterviewstreet.net/assets/logo-quartier-parisien.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-16T15:54:26Z"
+    "updatedAt": "2026-12-24T15:54:52Z"
   },
   {
     "id": "awb_78fc254ac54fc9c287bf",
@@ -39116,6 +39273,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:09:15Z"
+  },
+  {
+    "id": "awb_7b1c98660ea1177e4d58",
+    "name": "Radio 6 Montreuil",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T16:59:27Z"
   },
   {
     "id": "awb_ed6947a6d000f7916930",
@@ -42779,12 +42950,7 @@
       "1970s",
       "1980s",
       "1990s",
-      "2000's",
       "2000s",
-      "60's",
-      "70's",
-      "80's",
-      "90's",
       "disco funk",
       "future funk",
       "modern soul",
@@ -42796,7 +42962,7 @@
     "favicon": "https://www.radiogoodlife.com/img/ico/icon-512.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-24T01:12:21Z"
+    "updatedAt": "2026-12-24T09:26:29Z"
   },
   {
     "id": "awb_14e844fbc8e738bf4094",
@@ -43097,6 +43263,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:41:45Z"
+  },
+  {
+    "id": "awb_6cc870056a26383bb6eb",
+    "name": "Radio Imagine Grand Gap",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T16:59:28Z"
   },
   {
     "id": "awb_5731bf98d6d3dedfa245",
@@ -43942,7 +44122,7 @@
     ],
     "categories": [],
     "tags": [
-      "eclectic music",
+      "eclectic",
       "independent artists",
       "variety",
       "web radio"
@@ -43951,7 +44131,7 @@
     "favicon": "https://radiomichigan.fr/wp-content/uploads/2026/11/exec-188a1069-de3b-4ab9-b510-6d5fb8dfdc15.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T09:18:48Z"
+    "updatedAt": "2026-12-24T10:35:47Z"
   },
   {
     "id": "awb_f827c10ea94f1a94197a",
@@ -45588,14 +45768,12 @@
       "fr"
     ],
     "categories": [],
-    "tags": [
-      "musica"
-    ],
+    "tags": [],
     "homepage": "https://radiorcu.fr/",
     "favicon": "https://radiorcu.fr/img/logo/transparent-small.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:37:31Z"
+    "updatedAt": "2026-12-24T10:38:48Z"
   },
   {
     "id": "awb_5ba08642fb40db8722dc",
@@ -46710,7 +46888,6 @@
     "languages": [],
     "categories": [],
     "tags": [
-      "france",
       "french",
       "local radio",
       "vierzon"
@@ -46719,7 +46896,7 @@
     "favicon": "https://www.radiotintouin.org/wp-content/uploads/2025/03/logo-radio-tintouin-fond-cercle.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-16T22:23:19Z"
+    "updatedAt": "2026-12-24T10:21:38Z"
   },
   {
     "id": "awb_a58cb07facd55c2ad063",
@@ -46967,16 +47144,12 @@
       "fr"
     ],
     "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
+    "tags": [],
     "homepage": "https://radioking.com/",
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:53:21Z"
+    "updatedAt": "2026-12-24T10:19:51Z"
   },
   {
     "id": "awb_6d46ad090224903a3d35",
@@ -48049,16 +48222,12 @@
       "fr"
     ],
     "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
+    "tags": [],
     "homepage": "https://radioking.com/",
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:28:50Z"
+    "updatedAt": "2026-12-24T10:38:35Z"
   },
   {
     "id": "awb_2e8853da85dd2eeb7647",
@@ -48499,16 +48668,12 @@
       "fr"
     ],
     "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
+    "tags": [],
     "homepage": null,
     "favicon": "https://ui-avatars.com/api/?name=RCB+-+Radio+C%C3%B4te+Bleue&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T09:39:38Z"
+    "updatedAt": "2026-12-24T10:16:31Z"
   },
   {
     "id": "awb_7f70bb01ac91f66ebed0",
@@ -48896,7 +49061,7 @@
       "musique",
       "pop"
     ],
-    "homepage": "http://www.rcvfm.fr/",
+    "homepage": "https://www.rcvfm.fr/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -52310,7 +52475,7 @@
       "jazz"
     ],
     "tags": [
-      "hip-hop",
+      "hip hop",
       "jazz",
       "soul"
     ],
@@ -52318,7 +52483,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T13:58:14Z"
+    "updatedAt": "2026-12-24T09:00:35Z"
   },
   {
     "id": "awb_7ebc13775f4ec277dab5",
@@ -52891,16 +53056,12 @@
       "fr"
     ],
     "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
+    "tags": [],
     "homepage": "https://radiola.me/",
     "favicon": "https://ui-avatars.com/api/?name=Sun+Mix+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:08:38Z"
+    "updatedAt": "2026-12-24T10:18:04Z"
   },
   {
     "id": "awb_c8925fdedf73d6925d89",
@@ -54533,11 +54694,10 @@
       "fr"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "90s",
+      "1990s",
       "dance",
       "hits",
       "pop"
@@ -54546,7 +54706,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-19T08:50:07Z"
+    "updatedAt": "2026-12-24T10:16:37Z"
   },
   {
     "id": "awb_d2cf4bb71e481f80a99c",
@@ -55864,7 +56024,7 @@
       "pop hits"
     ],
     "homepage": "https://www.voltigeradio.net/",
-    "favicon": "https://image.radioking.io/radios/184318/logo/c526e36e-1f91-40a3-b10e-84a3a6dc24b4.png",
+    "favicon": "https://www.voltigeradio.net/api/profile-photo.php?id=1",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T08:23:03Z"
@@ -56029,13 +56189,13 @@
     ],
     "tags": [
       "news",
-      "top40"
+      "top 40"
     ],
     "homepage": "https://vsd.fr/",
     "favicon": "https://i.postimg.cc/340qKbd7/Vsd-Radio-Logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:15:00Z"
+    "updatedAt": "2026-12-24T09:19:55Z"
   },
   {
     "id": "awb_c0409e774568be87766c",

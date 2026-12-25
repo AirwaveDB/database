@@ -625,7 +625,7 @@
     "id": "awb_df8681a04c3ed889f0d3",
     "name": "80 Hits Barcelona",
     "country": "ES",
-    "subdivision": "Barcelona",
+    "subdivision": "Barcelona [Barcelona]",
     "languages": [
       "de",
       "en",
@@ -1690,15 +1690,14 @@
       "es"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
+      "1970s",
+      "1980s",
+      "1990s",
       "2000s",
       "2010s",
-      "70s",
-      "80s",
-      "90s",
       "dance",
       "hits",
       "música actual",
@@ -1708,7 +1707,7 @@
     "favicon": "https://aquaradio.es/images/tc_logo_web.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:14:13Z"
+    "updatedAt": "2026-12-24T09:09:48Z"
   },
   {
     "id": "awb_3bacfb1269ef9962f728",
@@ -1724,7 +1723,7 @@
       "local",
       "spain"
     ],
-    "homepage": "https://www.aragonplay.es/radios/aragon-radio-teruel",
+    "homepage": "https://www.aragonplay.es/radios/aragon-radio",
     "favicon": "https://graph.facebook.com/aragonradio/picture?width=200&height=200",
     "type": null,
     "sourceCount": 3,
@@ -1814,7 +1813,6 @@
     ],
     "tags": [
       "culture",
-      "music",
       "regional",
       "sport"
     ],
@@ -1822,7 +1820,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVfsFPpjO_UdvZL1ChYFzOAT_I0Kry2Pa5Ap1VZyRk2A&s=10",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-06T01:23:33Z"
+    "updatedAt": "2026-12-24T10:33:54Z"
   },
   {
     "id": "awb_89a38f360f5360eed38e",
@@ -2163,7 +2161,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.bayradio.fm/",
-    "favicon": "https://www.bayradio.fm/wp-content/uploads/2023/09/bayradio_spain.webp",
+    "favicon": "https://www.bayradio.fm/wp-content/uploads/2024/01/bayradio_spain.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:12Z"
@@ -3652,6 +3650,34 @@
     "updatedAt": "2026-01-14T22:54:11Z"
   },
   {
+    "id": "awb_8431b00bf21207b29ab5",
+    "name": "Cadena Ser + Santander",
+    "country": "ES",
+    "subdivision": "Cantabria",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news",
+      "sports"
+    ],
+    "tags": [
+      "debates y deportes",
+      "live",
+      "local news",
+      "local radio",
+      "news",
+      "noticias",
+      "noticias locales",
+      "talks"
+    ],
+    "homepage": "https://cadenaser.com/",
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240620_210054883.jpg?alt=media&token=175e5ab8-cd0d-47e3-a6cb-6bf5bf6edec2",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T15:13:24Z"
+  },
+  {
     "id": "awb_9fd2e34dcd2a267da14a",
     "name": "Cadena Ser + Tenerife",
     "country": "ES",
@@ -4200,34 +4226,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T22:16:15Z"
-  },
-  {
-    "id": "awb_8431b00bf21207b29ab5",
-    "name": "Cadena SER Santander",
-    "country": "ES",
-    "subdivision": "Cantabria",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "news",
-      "sports"
-    ],
-    "tags": [
-      "debates y deportes",
-      "live",
-      "local news",
-      "local radio",
-      "news",
-      "noticias",
-      "noticias locales",
-      "talks"
-    ],
-    "homepage": "https://cadenaser.com/radio-santander/",
-    "favicon": "https://cadenaser00.epimg.net/favicon.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T15:13:24Z"
   },
   {
     "id": "awb_33b069ae81a2a8945f2a",
@@ -4873,14 +4871,13 @@
     "categories": [],
     "tags": [
       "andalucía",
-      "local",
-      "spain"
+      "local"
     ],
     "homepage": "https://www.canalsurmas.es/videos/20767-canal-sur-radio-jerez",
     "favicon": "https://graph.facebook.com/canalsurradioytv/picture?width=200&height=200",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:30:28Z"
+    "updatedAt": "2026-12-24T10:16:43Z"
   },
   {
     "id": "awb_ed08c76db138d4b23832",
@@ -5270,14 +5267,13 @@
     "tags": [
       "catalunya",
       "cataluña",
-      "local",
-      "spain"
+      "local"
     ],
     "homepage": "https://www.3cat.cat/3cat/directes/catalunya-radio/",
     "favicon": "https://graph.facebook.com/catradio/picture?width=200&height=200",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T18:52:06Z"
+    "updatedAt": "2026-12-24T18:53:11Z"
   },
   {
     "id": "awb_19b5dbf5bc4a4c7f70dd",
@@ -5940,14 +5936,13 @@
     "categories": [],
     "tags": [
       "castilla-la mancha",
-      "local",
-      "spain"
+      "local"
     ],
     "homepage": "https://los40.com/tag/provincia_cuenca/a/",
     "favicon": "https://graph.facebook.com/los40/picture?width=200&height=200",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:05:30Z"
+    "updatedAt": "2026-12-24T10:21:30Z"
   },
   {
     "id": "awb_f733ce08b7aaa96abf8d",
@@ -6411,18 +6406,19 @@
       "es"
     ],
     "categories": [
-      "news"
+      "news",
+      "religious"
     ],
     "tags": [
       "culture",
       "news",
-      "religion"
+      "religious"
     ],
     "homepage": "https://www.cope.es/emisoras/region-de-murcia/murcia-provincia/cartagena",
     "favicon": "https://www.cope.es/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:11:06Z"
+    "updatedAt": "2026-12-24T09:47:16Z"
   },
   {
     "id": "awb_7da2635417e11845df20",
@@ -6915,14 +6911,13 @@
     "categories": [],
     "tags": [
       "cataluña",
-      "local",
-      "spain"
+      "local"
     ],
     "homepage": "https://www.cope.es/directos/lleida",
     "favicon": "https://graph.facebook.com/copelleida/picture?width=200&height=200",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:41:09Z"
+    "updatedAt": "2026-12-24T10:35:49Z"
   },
   {
     "id": "awb_9a9e13a84ca3914f3f43",
@@ -7700,14 +7695,13 @@
     "categories": [],
     "tags": [
       "local",
-      "país vasco",
-      "spain"
+      "país vasco"
     ],
     "homepage": "https://www.cope.es/directos/vitoria",
     "favicon": "https://graph.facebook.com/CopeEuskadi/picture?width=200&height=200",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:19:20Z"
+    "updatedAt": "2026-12-24T10:35:31Z"
   },
   {
     "id": "awb_654d5ff1815d32535710",
@@ -9544,12 +9538,11 @@
       "oldies"
     ],
     "tags": [
-      "50s",
-      "60s",
-      "70s",
-      "80s",
-      "90s",
-      "music",
+      "1950s",
+      "1960s",
+      "1970s",
+      "1980s",
+      "1990s",
       "oldies",
       "retro"
     ],
@@ -9557,7 +9550,7 @@
     "favicon": "https://energiaflamenca.com/images/energiavintage.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:32:06Z"
+    "updatedAt": "2026-12-24T10:31:12Z"
   },
   {
     "id": "awb_e27663e4b59c689fe8cb",
@@ -16465,15 +16458,12 @@
       "es"
     ],
     "categories": [],
-    "tags": [
-      "music",
-      "spain"
-    ],
+    "tags": [],
     "homepage": "https://mdtradio.com/canales-tematicos/",
     "favicon": "https://mdtradio.com/wp-content/uploads/2024/08/Logo-MDT-Radio-2000-300x300.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-01T09:33:03Z"
+    "updatedAt": "2026-12-24T10:35:47Z"
   },
   {
     "id": "awb_97d60112ae85f8bef517",
@@ -16627,6 +16617,20 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_0db410f487f530a094e8",
+    "name": "Memorias Classics Benidorm",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T16:59:08Z"
   },
   {
     "id": "awb_22dcaa07cab92ac7655d",
@@ -17770,6 +17774,29 @@
     "updatedAt": "2026-12-13T17:12:06Z"
   },
   {
+    "id": "awb_e7d075126750976c3332",
+    "name": "Onda 4 Ronda",
+    "country": "ES",
+    "subdivision": "Andalucía",
+    "languages": [],
+    "categories": [
+      "college",
+      "rock"
+    ],
+    "tags": [
+      "alternative / indie",
+      "college radio",
+      "cultural",
+      "educativa",
+      "indie rock"
+    ],
+    "homepage": "https://onda4.org/",
+    "favicon": "https://onda4.org/wp-content/uploads/2023/05/onda4_logo2022.jpeg",
+    "type": "college",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T08:21:43Z"
+  },
+  {
     "id": "awb_9ce0af8c2a04cb99070b",
     "name": "Onda 40 music",
     "country": "ES",
@@ -17940,14 +17967,13 @@
     "categories": [],
     "tags": [
       "andalucía",
-      "local",
-      "spain"
+      "local"
     ],
     "homepage": "https://ondacapital.es/",
     "favicon": "https://graph.facebook.com/ondacapitalfm/picture?width=200&height=200",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T11:34:03Z"
+    "updatedAt": "2026-12-24T10:23:25Z"
   },
   {
     "id": "awb_ebd7a15c268388662765",
@@ -19858,13 +19884,13 @@
       "andalucía",
       "informativa",
       "noticias locales",
-      "pop music"
+      "pop"
     ],
     "homepage": "https://ondalocaldeandalucia.es/",
     "favicon": "https://ondalocaldeandalucia.es/wp-content/uploads/2025/02/Logo-cabecera-web-pequeno.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-22T23:22:23Z"
+    "updatedAt": "2026-12-24T23:22:42Z"
   },
   {
     "id": "awb_cfb4e4f7c3b6924b901b",
@@ -20302,7 +20328,7 @@
       "rock"
     ],
     "homepage": "https://onda-wantuki-wc.webnode.es/",
-    "favicon": "https://d1di2lzuh97fh2.cloudfront.net/files/1j/1j3/1j3767.ico?ph=a8c8871dd5",
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20220923_223554634.png?alt=media&token=b0543e7b-d4d1-478d-b305-6120a41b0692",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T01:57:06Z"
@@ -24850,7 +24876,7 @@
       "spain"
     ],
     "homepage": "http://www.radiolider.com/inicio",
-    "favicon": "https://graph.facebook.com/radiolidereuskadi/picture?width=200&height=200",
+    "favicon": "https://graph.facebook.com/radiolidergalicia/picture?width=200&height=200",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-13T18:35:51Z"
@@ -25470,7 +25496,7 @@
     "id": "awb_07b14453a759a00034ba",
     "name": "Radio MARCA, escucha la radio que hace afición",
     "country": "ES",
-    "subdivision": "Galicia [Galicia]",
+    "subdivision": "Andalucía",
     "languages": [
       "es",
       "eu",
@@ -25486,7 +25512,7 @@
       "spain"
     ],
     "homepage": "https://www.marca.com/radio.html",
-    "favicon": "https://pbs.twimg.com/profile_images/2016095581370765312/RnTun6kd_200x200.jpg",
+    "favicon": "https://pbs.twimg.com/profile_images/830439040218439682/M7-5RkWu_200x200.jpg",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-13T16:55:14Z"
@@ -28296,14 +28322,13 @@
     "categories": [],
     "tags": [
       "c de madrid",
-      "local",
-      "spain"
+      "local"
     ],
     "homepage": "https://www.ruah.es/emision-online/",
     "favicon": "https://graph.facebook.com/ruahradio/picture?width=200&height=200",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:37:53Z"
+    "updatedAt": "2026-12-24T10:27:53Z"
   },
   {
     "id": "awb_461363fdce22cb4e11ab",
@@ -29815,7 +29840,7 @@
       "today"
     ],
     "homepage": "http://www.rfcradio.es/",
-    "favicon": "https://www.wix.com/favicon.ico",
+    "favicon": "https://cdn.onlineradiobox.com/img/l/9/6419.v13.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-23T20:23:39Z"
@@ -33321,14 +33346,13 @@
     "categories": [],
     "tags": [
       "andalucía",
-      "local",
-      "spain"
+      "local"
     ],
     "homepage": "https://sportdirectradio.es/",
     "favicon": "https://graph.facebook.com/SportDirectRadio/picture?width=200&height=200",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:17:24Z"
+    "updatedAt": "2026-12-24T10:35:44Z"
   },
   {
     "id": "awb_0ba365e1997704209ff7",
@@ -34404,14 +34428,13 @@
     "categories": [],
     "tags": [
       "c valenciana",
-      "local",
-      "spain"
+      "local"
     ],
     "homepage": "https://www.radio.uji.es/",
     "favicon": "https://pbs.twimg.com/profile_images/915478760299868160/FACNin_P_200x200.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:00:27Z"
+    "updatedAt": "2026-12-24T10:18:07Z"
   },
   {
     "id": "awb_c2dbde1526ddc8adae2d",

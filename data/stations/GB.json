@@ -1349,14 +1349,14 @@
   },
   {
     "id": "awb_3658c8ff851ce71e461b",
-    "name": "242 Radio",
+    "name": "242 RADIO",
     "country": "GB",
     "subdivision": "Scotland",
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.242radio.com/",
-    "favicon": "https://www.242radio.com/index_htm_files/21614@2x.jpg",
+    "homepage": "http://www.242radio.com/",
+    "favicon": "http://www.242radio.com/index_htm_files/tileicon.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-13T18:40:19Z"
@@ -1826,7 +1826,7 @@
     "id": "awb_b7ef8f53652bac37a923",
     "name": "95.6 BRFM",
     "country": "GB",
-    "subdivision": "England",
+    "subdivision": "Kent",
     "languages": [
       "en"
     ],
@@ -1840,7 +1840,7 @@
       "contemporary",
       "local"
     ],
-    "homepage": "https://www.brfm.net/",
+    "homepage": "https://brfm.net/",
     "favicon": "https://www.brfm.net/wp-content/uploads/2025/01/cropped-en-GB_largeIconUri.png",
     "type": "community",
     "sourceCount": 2,
@@ -1930,7 +1930,7 @@
     "favicon": "https://aajamusic.com/_nuxt/icons/icon_64x64.fafdcd.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-12T01:33:54Z"
+    "updatedAt": "2026-12-24T10:35:39Z"
   },
   {
     "id": "awb_767e7c9e6067a15b3e35",
@@ -4176,7 +4176,6 @@
       "moi merino",
       "music",
       "pop",
-      "pop music",
       "pop rock",
       "public",
       "public radio",
@@ -4191,7 +4190,7 @@
     "favicon": "https://cdn-profiles.tunein.com/s347239/images/logod.png",
     "type": "public",
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:06:26Z"
+    "updatedAt": "2026-12-24T10:05:53Z"
   },
   {
     "id": "awb_9f60c05811bd40fc28f1",
@@ -9489,7 +9488,6 @@
       "dab+",
       "floptok",
       "floptropica",
-      "fm",
       "pop",
       "stan twitter",
       "top 40"
@@ -9498,7 +9496,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-22T17:46:48Z"
+    "updatedAt": "2026-12-24T17:46:56Z"
   },
   {
     "id": "awb_b23e9c77c05a3e44ccfb",
@@ -9989,16 +9987,16 @@
     ],
     "tags": [
       "dance",
-      "hip-hop",
+      "hip hop",
       "non-stop old skool & anthems",
       "old skool",
-      "r&b"
+      "rnb"
     ],
     "homepage": "https://www.capitalxtra.com/reloaded/",
     "favicon": "https://www.globalplayer.com/assets/track-placeholders/capitalxtrareloaded.jpg",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-16T23:52:02Z"
+    "updatedAt": "2026-12-24T23:52:35Z"
   },
   {
     "id": "awb_150a7b725b648a0d9908",
@@ -11624,12 +11622,10 @@
     "languages": [
       "en"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "00s",
-      "90s",
+      "1990s",
+      "2000s",
       "dance",
       "old skool"
     ],
@@ -11637,7 +11633,7 @@
     "favicon": "https://www.celsoazevedo.com/files/2026/cool-old-skool.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-17T05:09:04Z"
+    "updatedAt": "2026-12-25T05:09:58Z"
   },
   {
     "id": "awb_24d47cc88b4b485d4ad0",
@@ -13153,14 +13149,13 @@
     "tags": [
       "creative commons",
       "free music",
-      "instrumental",
-      "various"
+      "instrumental"
     ],
     "homepage": "https://radio.umar.app/",
     "favicon": "https://radio.umar.app/logo.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-18T17:29:19Z"
+    "updatedAt": "2026-12-24T17:29:47Z"
   },
   {
     "id": "awb_e81a3dfa27fdb83a1a61",
@@ -15915,6 +15910,8 @@
       "oldies"
     ],
     "tags": [
+      "1970s",
+      "1980s",
       "70s",
       "80s",
       "disco",
@@ -15927,7 +15924,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T09:32:02Z"
   },
   {
     "id": "awb_da7043e4d27cc251f8b8",
@@ -17681,12 +17678,11 @@
       "en"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "classic hits",
       "local radio"
     ],
@@ -17694,7 +17690,7 @@
     "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/384.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-17T08:45:16Z"
+    "updatedAt": "2026-12-24T09:22:24Z"
   },
   {
     "id": "awb_788809e2b56ce990e86c",
@@ -17797,12 +17793,11 @@
       "en"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "classic hits",
       "local radio"
     ],
@@ -17810,7 +17805,7 @@
     "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/940.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-17T08:46:12Z"
+    "updatedAt": "2026-12-25T08:47:01Z"
   },
   {
     "id": "awb_001cefaa2d336508d90b",
@@ -17867,12 +17862,11 @@
       "en"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "classic hits",
       "local radio"
     ],
@@ -17880,7 +17874,7 @@
     "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1023.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-17T08:47:15Z"
+    "updatedAt": "2026-12-25T08:48:05Z"
   },
   {
     "id": "awb_118d556a02ab9e8ce80e",
@@ -18006,12 +18000,11 @@
       "en"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "classic hits",
       "local radio"
     ],
@@ -18019,7 +18012,7 @@
     "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/511.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-17T08:48:23Z"
+    "updatedAt": "2026-12-25T08:51:34Z"
   },
   {
     "id": "awb_92ce25d774e9437c5dfa",
@@ -18053,12 +18046,11 @@
       "en"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "classic hits",
       "local radio"
     ],
@@ -18066,7 +18058,7 @@
     "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/525.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-17T08:48:45Z"
+    "updatedAt": "2026-12-25T08:51:48Z"
   },
   {
     "id": "awb_71d8d9a8bf6725f9c3fc",
@@ -18238,12 +18230,11 @@
       "en"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "classic hits",
       "local radio"
     ],
@@ -18251,7 +18242,7 @@
     "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/939.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-17T08:50:24Z"
+    "updatedAt": "2026-12-24T10:12:10Z"
   },
   {
     "id": "awb_d33d8d500104ff211018",
@@ -18308,12 +18299,11 @@
       "en"
     ],
     "categories": [
-      "oldies",
       "pop"
     ],
     "tags": [
-      "80s",
-      "90s",
+      "1980s",
+      "1990s",
       "classic hits",
       "local radio"
     ],
@@ -18321,7 +18311,7 @@
     "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/383.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-17T08:51:10Z"
+    "updatedAt": "2026-12-24T09:25:59Z"
   },
   {
     "id": "awb_9cd93ae5825c0ee26e27",
@@ -19415,13 +19405,13 @@
       "elegant",
       "general",
       "melodic",
-      "piano music"
+      "piano"
     ],
     "homepage": "https://hearme.fm/radio/piano-works/",
     "favicon": "https://hearme.fm/wp-content/uploads/2026/02/8238-Piano-Works.webp",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-22T23:33:44Z"
+    "updatedAt": "2026-12-24T23:34:05Z"
   },
   {
     "id": "awb_847470c2f5cd946212c8",
@@ -21088,14 +21078,13 @@
     "tags": [
       "christian",
       "christian music",
-      "religion",
       "religious"
     ],
     "homepage": "https://heartsonglive.co.uk/",
     "favicon": "https://www.heartsonglive.co.uk/wp-content/uploads/2022/07/heartsonglive-radiofeeds-600.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:58:39Z"
+    "updatedAt": "2026-12-24T10:15:29Z"
   },
   {
     "id": "awb_44f833de2a56437aa6fa",
@@ -21331,13 +21320,13 @@
       "pop"
     ],
     "tags": [
-      "pop music"
+      "pop"
     ],
     "homepage": "https://hellorayo.co.uk/hits-radio/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:10Z"
+    "updatedAt": "2026-12-24T10:11:54Z"
   },
   {
     "id": "awb_7ebc49a56da3add9f334",
@@ -22343,13 +22332,13 @@
     "tags": [
       "2000s",
       "pop",
-      "r&b"
+      "rnb"
     ],
     "homepage": "https://www.hellorayo.co.uk/hits-radio-00s",
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1743072699/brand_manager/stations/tuxncoynsapk2niqtcfk.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-23T22:07:46Z"
+    "updatedAt": "2026-12-25T08:28:34Z"
   },
   {
     "id": "awb_0539b8e52f594014d2cd",
@@ -24506,7 +24495,7 @@
   },
   {
     "id": "awb_d4a8a74ebbe3d338cc32",
-    "name": "Kaos Sound",
+    "name": "KAOS Sound",
     "country": "GB",
     "subdivision": "Kent",
     "languages": [],
@@ -25036,6 +25025,22 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_625fbfd76576bc48f598",
+    "name": "KL1 - Town and Around Radio",
+    "country": "GB",
+    "subdivision": "Norfolk",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://kl1radio.co.uk/",
+    "favicon": "https://kl1radio.co.uk/assets/uploads/logos/town-and-around-radio-logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T12:40:05Z"
+  },
+  {
     "id": "awb_5b66e7d5e79bf4a1209e",
     "name": "KM Radio — Global Indie Rock, Pop & Country",
     "country": "GB",
@@ -25468,17 +25473,15 @@
     "languages": [
       "en"
     ],
-    "categories": [
-      "oldies"
-    ],
+    "categories": [],
     "tags": [
-      "80s"
+      "1980s"
     ],
     "homepage": "https://laser558.live/",
     "favicon": "https://i0.wp.com/laser558.live/wp-content/uploads/2023/06/cropped-820eb3aa2e08a58fcf16db6aebbbdcb4_2000x.png?fit=180%2c180&#038;ssl=1",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:52:39Z"
+    "updatedAt": "2026-12-24T09:31:00Z"
   },
   {
     "id": "awb_4628a0e6e7e941471043",
@@ -27829,14 +27832,14 @@
     "categories": [],
     "tags": [
       "motown",
-      "r&b",
+      "rnb",
       "soul"
     ],
     "homepage": "https://www.hellorayo.co.uk/magic-soul",
     "favicon": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1747286700/brand_manager/stations/kqrxg9ld3aoutvdzk8rt.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-17T08:30:29Z"
+    "updatedAt": "2026-12-25T08:31:14Z"
   },
   {
     "id": "awb_afcb0b54d5e9700cc703",
@@ -27924,6 +27927,8 @@
       "oldies"
     ],
     "tags": [
+      "1960s",
+      "1970s",
       "60s",
       "70s",
       "oldies",
@@ -27933,7 +27938,7 @@
     "favicon": "https://static.wixstatic.com/media/83e446_a77f5ab906b7455689b82789c523e616~mv2.jpg/v1/fit/w_2500,h_1330,al_c/83e446_a77f5ab906b7455689b82789c523e616~mv2.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T09:31:31Z"
   },
   {
     "id": "awb_453fc0dbc938822b0b8e",
@@ -28140,7 +28145,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.mazoozie.com/",
-    "favicon": "https://www.mazoozie.com/img/logo-mazoozie-mashup.c4c3588a.png",
+    "favicon": "https://www.mazoozie.com/images/loader.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-06-28T13:32:35Z"
@@ -29527,7 +29532,7 @@
       "adult contemporary",
       "middle of the road"
     ],
-    "homepage": "https://www.nationplayer.com/",
+    "homepage": "https://www.nationplayer.com/nation-love/",
     "favicon": "https://mmo.aiircdn.com/677/69cd285a9a357.png",
     "type": null,
     "sourceCount": 2,
@@ -31907,13 +31912,13 @@
       "rock"
     ],
     "tags": [
+      "1960s",
+      "1970s",
+      "1980s",
+      "1990s",
       "2000s",
       "2010s",
       "2020s",
-      "60s",
-      "70s",
-      "80s",
-      "90s",
       "adult contemporary",
       "classic hits",
       "contemporary hits",
@@ -31921,7 +31926,6 @@
       "hot adult contemporary",
       "oldies",
       "pop",
-      "pop music",
       "radio",
       "retro",
       "singer-songwriter",
@@ -31933,7 +31937,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:31:29Z"
+    "updatedAt": "2026-12-24T09:57:58Z"
   },
   {
     "id": "awb_5dae128c2457b19cb2c9",
@@ -32851,7 +32855,7 @@
     "tags": [
       "british comedy"
     ],
-    "homepage": "https://www.internet-radio.com/station/britcom2/",
+    "homepage": "https://www.internet-radio.com/station/britcom3/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -37163,7 +37167,7 @@
       "rock"
     ],
     "homepage": "https://rock.scot/",
-    "favicon": "https://rock.scot/assets/images/logo.webp",
+    "favicon": "https://rf.broadcast.radio/api/image/a47741f3-6103-40c4-9e21-0453a30fc67e.png?g=center&w=600&h=600&f=png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T17:15:39Z"
@@ -38784,7 +38788,7 @@
     "id": "awb_24ab40a4630244acc157",
     "name": "Smooth Bristol and Bath",
     "country": "GB",
-    "subdivision": "England",
+    "subdivision": "Bath and North East Somerset",
     "languages": [
       "en"
     ],
@@ -38797,7 +38801,7 @@
       "smooth"
     ],
     "homepage": "https://www.smoothradio.com/bristol/",
-    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-bristol.png",
+    "favicon": "http://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-16T22:39:02Z"
@@ -40698,8 +40702,8 @@
     "tags": [
       "hospital radio"
     ],
-    "homepage": "https://www.smhr.co.uk/",
-    "favicon": "https://www.smhr.co.uk/favicon.ico",
+    "homepage": "http://www.smhr.co.uk/",
+    "favicon": "https://www.smhr.co.uk/api/image/65cf38bc-43ea-4df3-89c7-f3207ca0fb0f.png?g=center&h=200",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T16:59:09Z"
@@ -41404,14 +41408,13 @@
       "islamic",
       "masjid",
       "mosque",
-      "religion",
       "religious"
     ],
     "homepage": "https://www.taiyabahmasjid.com/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:29:57Z"
+    "updatedAt": "2026-12-24T08:59:04Z"
   },
   {
     "id": "awb_7884fb392c6c128f1cbd",
@@ -41521,6 +41524,32 @@
     "type": "community",
     "sourceCount": 1,
     "updatedAt": "2026-12-17T07:39:27Z"
+  },
+  {
+    "id": "awb_7599ef3ed98d4a89d0f3",
+    "name": "Tamil AI Voice",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "24/7 live",
+      "ai radio",
+      "entertainment",
+      "news",
+      "talk",
+      "tamil"
+    ],
+    "homepage": "https://tamilaivoice.com/",
+    "favicon": "https://tamilaivoice.com/logo/logo-mark.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T23:02:50Z"
   },
   {
     "id": "awb_38fcd490ac38e7b59f80",
@@ -41827,13 +41856,13 @@
   },
   {
     "id": "awb_46964fa6e794ea54acd2",
-    "name": "THE BOTTOM LINE LIBERIA",
+    "name": "The Bottom Line Liberia",
     "country": "GB",
     "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "http://bottomlineliberia.com/",
+    "homepage": "https://www.bottomlineliberia.com/",
     "favicon": "https://www.bottomlineliberia.com/sitepad-data/uploads/2025/11/WhatsApp-Image-2025-11-20-at-23.24.42_9d5a4ac1.jpg",
     "type": null,
     "sourceCount": 2,
@@ -42101,7 +42130,6 @@
       "classic rock",
       "classic-rock",
       "pop",
-      "pop music",
       "pop rock",
       "pop-music",
       "pop-rock",
@@ -42111,7 +42139,7 @@
     "favicon": "https://static.mytuner.mobi/media/tvos_radios/390/the-mix-radio-80s.dd4413ea.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-23T18:56:50Z"
+    "updatedAt": "2026-12-24T09:31:08Z"
   },
   {
     "id": "awb_a9423fa95f22ff1e0b25",
@@ -42984,13 +43012,13 @@
     ],
     "tags": [
       "music",
-      "pop music"
+      "pop"
     ],
     "homepage": "https://www.40mediagroup.com/",
     "favicon": "https://static.elektamedia.com/ch/tmc_00s.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:43:03Z"
+    "updatedAt": "2026-12-24T09:42:32Z"
   },
   {
     "id": "awb_1b8c2c9909a2c1604771",
@@ -43452,16 +43480,16 @@
       "community radio",
       "local talk",
       "political talk",
-      "r & b",
       "r&b/urban",
       "rhythm and blues",
+      "rnb",
       "soul"
     ],
     "homepage": "https://radio.canstream.co.uk:8037/live.mp3",
     "favicon": "https://www.ujimaradio.com/favicon.ico",
     "type": "community",
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-24T10:19:45Z"
   },
   {
     "id": "awb_757f8c0343b0da4cae49",
@@ -43939,8 +43967,8 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.v2radio.co.uk/",
-    "favicon": "https://mmo.aiircdn.com/452/6613b13f417cc.png",
+    "homepage": "https://v2radio.co.uk/",
+    "favicon": "https://mmo.aiircdn.com/452/6560940f41678.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-01-15T01:00:36Z"

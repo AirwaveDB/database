@@ -617,14 +617,13 @@
     "tags": [
       "alternative",
       "community radio",
-      "miscellaneous",
-      "music"
+      "miscellaneous"
     ],
     "homepage": "http://www.2bobradio.org.au/",
     "favicon": "https://i.ibb.co/Bq2Nrmt/2bob-logo-with-omni-mic-clear-1.jpg",
     "type": "community",
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:44:27Z"
+    "updatedAt": "2026-12-24T10:31:01Z"
   },
   {
     "id": "awb_bf5893e6cf41fe98c641",
@@ -2566,7 +2565,7 @@
       "classical"
     ],
     "homepage": "https://3mbs.org.au/",
-    "favicon": "https://3mbs.org.au/favicon.ico",
+    "favicon": "https://3mbs.org.au/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-13T12:46:45Z"
@@ -2940,16 +2939,12 @@
       "en"
     ],
     "categories": [],
-    "tags": [
-      "au",
-      "australia",
-      "oceania"
-    ],
+    "tags": [],
     "homepage": null,
     "favicon": "https://ui-avatars.com/api/?name=4CRB&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:49:28Z"
+    "updatedAt": "2026-12-24T10:35:31Z"
   },
   {
     "id": "awb_601cb5767a5e3e6ee3de",
@@ -4232,20 +4227,6 @@
     "type": "community",
     "sourceCount": 1,
     "updatedAt": "2026-01-15T02:32:41Z"
-  },
-  {
-    "id": "awb_eda95c2a6b8a6071c544",
-    "name": "89.9 4DDD Dalby",
-    "country": "AU",
-    "subdivision": "Queensland",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.radio4ddd.com.au/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-18T05:00:37Z"
   },
   {
     "id": "awb_f767edcd7605376431ff",
@@ -6772,7 +6753,7 @@
       "public radio",
       "talk"
     ],
-    "homepage": "https://www.abc.net.au/listen/live/goulburnmurray",
+    "homepage": "https://www.abc.net.au/listen/live/goulburnmurray/",
     "favicon": "https://live-production.wcms.abc-cdn.net.au/dcb14254d898b30957b98605ea57385f",
     "type": "public",
     "sourceCount": 2,
@@ -10720,6 +10701,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T12:46:43Z"
+  },
+  {
+    "id": "awb_adb97c220922f20ed6dc",
+    "name": "Australian Digital Radio Network - Country - 2010s (MP3)",
+    "country": "AU",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "2010s",
+      "country"
+    ],
+    "homepage": "http://www.australiandigitalradio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T07:16:54Z"
   },
   {
     "id": "awb_56d86b3240f09b7f302d",
@@ -14829,14 +14831,12 @@
       "en"
     ],
     "categories": [],
-    "tags": [
-      "music"
-    ],
+    "tags": [],
     "homepage": "http://www.australiandigitalradio.com/",
     "favicon": "http://www.australiandigitalradio.com/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:19:44Z"
+    "updatedAt": "2026-12-24T10:16:42Z"
   },
   {
     "id": "awb_1b09197e108a803b188b",
@@ -15125,6 +15125,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:54:36Z"
+  },
+  {
+    "id": "awb_a96fc509d0967c6c667d",
+    "name": "Australian Digital Radio Network - Top 200 Country (MP3)",
+    "country": "AU",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "country"
+    ],
+    "homepage": "http://www.australiandigitalradio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T07:16:56Z"
   },
   {
     "id": "awb_f2eaaa503b0bb728291e",
@@ -15827,14 +15847,13 @@
     ],
     "categories": [],
     "tags": [
-      "all music",
-      "music"
+      "all music"
     ],
     "homepage": "http://www.beachsidefm.com.au/",
     "favicon": "https://i.ibb.co/XDszXXy/image.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:00:31Z"
+    "updatedAt": "2026-12-24T10:27:42Z"
   },
   {
     "id": "awb_f8bd3f76292e93cbf1af",
@@ -16827,16 +16846,12 @@
       "en"
     ],
     "categories": [],
-    "tags": [
-      "au",
-      "australia",
-      "oceania"
-    ],
+    "tags": [],
     "homepage": "https://classic876.com/",
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fclassic876.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:41:18Z"
+    "updatedAt": "2026-12-24T10:37:37Z"
   },
   {
     "id": "awb_49f59cc0cf1c4d2c9989",
@@ -18518,16 +18533,12 @@
       "en"
     ],
     "categories": [],
-    "tags": [
-      "au",
-      "australia",
-      "oceania"
-    ],
+    "tags": [],
     "homepage": null,
     "favicon": "https://ui-avatars.com/api/?name=Flash+Back+Favourites&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:27:40Z"
+    "updatedAt": "2026-12-24T10:38:41Z"
   },
   {
     "id": "awb_aa320c6c6946df2cba9a",
@@ -21463,7 +21474,6 @@
     ],
     "categories": [
       "community",
-      "oldies",
       "talk"
     ],
     "tags": [
@@ -21471,10 +21481,6 @@
       "1960s",
       "1970s",
       "1980s",
-      "50s",
-      "60s",
-      "70s",
-      "80s",
       "community radio",
       "local",
       "miscellaneous",
@@ -21484,7 +21490,7 @@
     "favicon": "https://i.ibb.co/symGjB1/60fd3dca11a963a6033d557a.jpg",
     "type": "community",
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:48:58Z"
+    "updatedAt": "2026-12-24T09:06:34Z"
   },
   {
     "id": "awb_f9d3b726c8b2f9702cfd",
@@ -27397,7 +27403,7 @@
       "retro",
       "rock"
     ],
-    "homepage": "http://www.purehitsretro.com/",
+    "homepage": "https://www.purehitsretro.com/",
     "favicon": "https://www.purehitsretro.com/branding/customer/www.purehitsretro.com/station/Pure-Hits-RETRO-400x400-logo-01.png",
     "type": null,
     "sourceCount": 2,

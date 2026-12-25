@@ -3963,31 +3963,6 @@
     "updatedAt": "2026-12-11T23:32:58Z"
   },
   {
-    "id": "awb_47f45dbfe14040f9f1ba",
-    "name": "Exclusively - Joan Jett",
-    "country": "AE",
-    "subdivision": "Dubayy",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "punk",
-      "rock"
-    ],
-    "tags": [
-      "exclusive",
-      "hard rock",
-      "joan jett",
-      "punk rock",
-      "rock"
-    ],
-    "homepage": "https://play.you.radio/",
-    "favicon": "https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/9e3484f5-ec1e-4d74-8539-1e6189f6e4ec.jpg",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-11T20:06:33Z"
-  },
-  {
     "id": "awb_d36961d30aa61b3dcf4e",
     "name": "Exclusively - Kasabian",
     "country": "AE",
@@ -4643,14 +4618,13 @@
     ],
     "tags": [
       "pop",
-      "pop music",
       "pop-music"
     ],
     "homepage": "https://exclusive.radio/",
     "favicon": "https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/05/11/127542/1/c300.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-24T10:39:47Z"
   },
   {
     "id": "awb_7979bbefe636eb67ee8a",
@@ -5210,7 +5184,7 @@
     "languages": [],
     "categories": [],
     "tags": [
-      "r&b",
+      "rnb",
       "singer-songwriter",
       "soul"
     ],
@@ -5218,7 +5192,7 @@
     "favicon": "https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/19558440-200a-47cb-8b6b-38d6b857c971.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-24T10:29:51Z"
   },
   {
     "id": "awb_6cd5c8b9bb4e73665ef9",
@@ -7096,6 +7070,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:04Z"
+  },
+  {
+    "id": "awb_47f45dbfe14040f9f1ba",
+    "name": "Exclusively Joan Jett",
+    "country": "AE",
+    "subdivision": "Dubayy",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "punk",
+      "rock"
+    ],
+    "tags": [
+      "exclusive",
+      "hard rock",
+      "joan jett",
+      "punk rock",
+      "rock"
+    ],
+    "homepage": "https://play.you.radio/station/328",
+    "favicon": "https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/9e3484f5-ec1e-4d74-8539-1e6189f6e4ec.jpg",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T20:06:33Z"
   },
   {
     "id": "awb_d7b6a706a2e02de07a73",
@@ -12957,14 +12956,12 @@
       "hi"
     ],
     "categories": [],
-    "tags": [
-      "music"
-    ],
+    "tags": [],
     "homepage": "https://2.mystreaming.net/uber/sportifybollywood/icecast.audio",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:35:26Z"
+    "updatedAt": "2026-12-24T10:27:43Z"
   },
   {
     "id": "awb_c0b64c9d0ff2cc89eda9",
@@ -13266,7 +13263,7 @@
       "world middle east"
     ],
     "homepage": "https://www.tag911.ae/",
-    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxe8zHHBMv4_MOvbp1Q6SCs-hUhxc8LLf7D45JwCrIVw&s=10",
+    "favicon": "https://www.tag911.ae/favicon",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-13T17:37:40Z"
@@ -13671,5 +13668,40 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T15:19:19Z"
+  },
+  {
+    "id": "awb_bec5d000cee4c3b0f27e",
+    "name": "أوّاب زمان دبي - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Dubai",
+    "country": "AE",
+    "subdivision": null,
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "adhan",
+      "awwab",
+      "classic",
+      "holy quran",
+      "islam",
+      "islamic",
+      "quran",
+      "religious",
+      "أواب",
+      "ابتهالات",
+      "الحصري",
+      "القرآن الكريم",
+      "المنشاوي",
+      "اواب",
+      "تلاوات نادرة",
+      "عبد الباسط عبد الصمد"
+    ],
+    "homepage": "https://awwabradio.com/?ch=classic",
+    "favicon": "https://awwabradio.com/icon-zaman.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T13:35:30Z"
   }
 ]

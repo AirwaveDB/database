@@ -8602,15 +8602,17 @@
     "languages": [
       "pt"
     ],
-    "categories": [],
+    "categories": [
+      "religious"
+    ],
     "tags": [
-      "religion"
+      "religious"
     ],
     "homepage": "https://felizfm.fm/feliz-ao-vivo/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:59:15Z"
+    "updatedAt": "2026-12-24T09:32:27Z"
   },
   {
     "id": "awb_64cff41c16fd6deaef66",
@@ -10250,7 +10252,7 @@
     "tags": [
       "2000s",
       "classic hits",
-      "hiphop",
+      "hip hop",
       "hits",
       "pop",
       "rnb",
@@ -10260,7 +10262,7 @@
     "favicon": "https://www.facebook.com/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-23T22:55:55Z"
+    "updatedAt": "2026-12-24T09:03:32Z"
   },
   {
     "id": "awb_1e511a9342c490ea5bb6",
@@ -12054,6 +12056,20 @@
     "updatedAt": "2026-01-14T22:54:06Z"
   },
   {
+    "id": "awb_958b2e4e515294f0759c",
+    "name": "Radio Regenbogen - in the Mix",
+    "country": "ZZ",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://www.regenbogen.de/radio",
+    "favicon": "https://cdn.regenbogen.de/sites/all/themes/regenbogen/favicon.ico",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
     "id": "awb_3d2e3fe9ca244e7bdabc",
     "name": "Radio Regenbogen - Indie-Rock",
     "country": "ZZ",
@@ -12062,7 +12078,7 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.regenbogen.de/radio",
-    "favicon": "https://file.atsw.de/production/static/1693298469007/icons/icon_64.b8wxo2c0800.png",
+    "favicon": "https://cdn.regenbogen.de/sites/all/themes/regenbogen/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:04Z"
@@ -12188,7 +12204,7 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.regenbogen.de/radio",
-    "favicon": "https://cdn.regenbogen.de/sites/all/themes/regenbogen/favicon.ico",
+    "favicon": "https://file.atsw.de/production/static/1693298469007/icons/icon_64.b8wxo2c0800.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:04Z"
@@ -12216,7 +12232,7 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.regenbogen.de/radio",
-    "favicon": "https://file.atsw.de/production/static/1688454070419/icons/icon_64.b8wxo2c0800.png",
+    "favicon": "https://file.atsw.de/production/static/1713539071784/icons/icon_64.b8wxo2c0800.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:06Z"
@@ -12303,20 +12319,6 @@
     "favicon": "https://cdn.regenbogen.de/sites/all/themes/regenbogen/src/assets/img/logos/logo-desktop.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
-  },
-  {
-    "id": "awb_958b2e4e515294f0759c",
-    "name": "Radio Regenbogen in the Mix",
-    "country": "ZZ",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://www.regenbogen.de/radio",
-    "favicon": "https://cdn.regenbogen.de/sites/all/themes/regenbogen/favicon.ico",
-    "type": null,
-    "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
@@ -14003,7 +14005,7 @@
     "tags": [
       "mix"
     ],
-    "homepage": "http://www.rtlradio.de/",
+    "homepage": "https://www.rtlradio.de/",
     "favicon": "https://www.rtlradio.de/assets/icons/icon-167x167.png",
     "type": null,
     "sourceCount": 3,

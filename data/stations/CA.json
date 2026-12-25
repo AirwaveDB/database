@@ -7438,6 +7438,26 @@
     "updatedAt": "2026-12-11T21:50:27Z"
   },
   {
+    "id": "awb_190c1166fa52c0e51c4c",
+    "name": "CFMI101.1",
+    "country": "CA",
+    "subdivision": "British Columbia",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "classic rock"
+    ],
+    "homepage": "https://rock101.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T00:11:09Z"
+  },
+  {
     "id": "awb_552137a3f027e17da056",
     "name": "CFMK \"Big 96.3\" Kingston, ON",
     "country": "CA",
@@ -17885,9 +17905,9 @@
       "oldies"
     ],
     "tags": [
-      "50s",
-      "60s",
-      "70s",
+      "1950s",
+      "1960s",
+      "1970s",
       "commercial",
       "oldies",
       "westaskiwin"
@@ -17896,7 +17916,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:57:58Z"
+    "updatedAt": "2026-12-24T10:33:50Z"
   },
   {
     "id": "awb_25de785c66a86849ccdc",
@@ -22141,7 +22161,6 @@
     ],
     "tags": [
       "bc ferries",
-      "canada",
       "chill",
       "dance",
       "indie",
@@ -22155,7 +22174,26 @@
     "favicon": "https://fanvancouver.com/radio/icon-512.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-21T02:53:58Z"
+    "updatedAt": "2026-12-25T02:54:32Z"
+  },
+  {
+    "id": "awb_7b7bf2d7553310eebd8e",
+    "name": "Flow 106",
+    "country": "CA",
+    "subdivision": "Quebec",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "rnb",
+      "soul"
+    ],
+    "homepage": "https://www.flowmtl.linkpc.net/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T22:15:46Z"
   },
   {
     "id": "awb_24ab94fab6399b82daeb",
@@ -22337,6 +22375,36 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T17:18:51Z"
+  },
+  {
+    "id": "awb_9ae89ae5b399256933c6",
+    "name": "Fréquence Mediapaou",
+    "country": "CA",
+    "subdivision": "Quebec",
+    "languages": [
+      "en",
+      "es",
+      "fr"
+    ],
+    "categories": [
+      "latin",
+      "religious"
+    ],
+    "tags": [
+      "afrobeats",
+      "caribbean",
+      "gospel",
+      "kompa",
+      "konpa",
+      "latin",
+      "world music",
+      "zouk"
+    ],
+    "homepage": "https://frequence.mediapaou.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T11:59:43Z"
   },
   {
     "id": "awb_6eaf054035c347d98183",
@@ -23500,7 +23568,7 @@
     ],
     "tags": [
       "funk",
-      "hiphop",
+      "hip hop",
       "jazz",
       "toronto"
     ],
@@ -23508,7 +23576,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:36:10Z"
+    "updatedAt": "2026-12-24T10:27:43Z"
   },
   {
     "id": "awb_841261e67b8a216137cf",
@@ -24986,9 +25054,9 @@
       "religious"
     ],
     "tags": [
-      "50s",
-      "60s",
-      "70s",
+      "1950s",
+      "1960s",
+      "1970s",
       "gospel",
       "oldies"
     ],
@@ -24996,7 +25064,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-10T18:51:58Z"
+    "updatedAt": "2026-12-24T10:18:06Z"
   },
   {
     "id": "awb_8886dc7a7c982fb700de",
@@ -25450,14 +25518,13 @@
     "tags": [
       "arabic",
       "arabic music",
-      "lebanese",
-      "lebanon"
+      "lebanese"
     ],
     "homepage": "https://lebcaradio.com/",
     "favicon": "https://lebcaradio.com/icon-512.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T07:32:36Z"
+    "updatedAt": "2026-12-25T07:33:36Z"
   },
   {
     "id": "awb_6c02b1a73fe64c780028",
@@ -26744,7 +26811,6 @@
     "categories": [],
     "tags": [
       "freeform",
-      "music",
       "open submissions",
       "variety"
     ],
@@ -26752,7 +26818,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-18T22:46:58Z"
+    "updatedAt": "2026-12-24T22:47:28Z"
   },
   {
     "id": "awb_6be93ac1dfdb3637b66b",
@@ -26957,7 +27023,7 @@
       "ofw",
       "saudi arabia"
     ],
-    "homepage": "https://tambayan.app/",
+    "homepage": "https://tambayan.app/livestream-map",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -27037,7 +27103,6 @@
     "tags": [
       "community",
       "information",
-      "music",
       "news",
       "talk"
     ],
@@ -27045,7 +27110,7 @@
     "favicon": null,
     "type": "community",
     "sourceCount": 1,
-    "updatedAt": "2026-12-10T15:47:03Z"
+    "updatedAt": "2026-12-24T15:49:36Z"
   },
   {
     "id": "awb_8a6e6ca80ba3f81e6e0d",
@@ -29767,7 +29832,6 @@
     ],
     "categories": [],
     "tags": [
-      "canada",
       "canadian",
       "ontario"
     ],
@@ -29775,7 +29839,7 @@
     "favicon": "https://ui-avatars.com/api/?name=RadioClubGR&background=c8102e&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T13:58:05Z"
+    "updatedAt": "2026-12-24T10:16:45Z"
   },
   {
     "id": "awb_693c018e7949002e9ad0",
@@ -29787,14 +29851,13 @@
     ],
     "categories": [],
     "tags": [
-      "canada",
       "canadian"
     ],
     "homepage": "https://radioking.com/",
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T01:06:32Z"
+    "updatedAt": "2026-12-24T10:20:03Z"
   },
   {
     "id": "awb_cf9fd29b6c5ee84cd4af",
@@ -30013,7 +30076,7 @@
       "videogame music"
     ],
     "homepage": "https://rainwave.cc/ocremix/",
-    "favicon": "https://rainwave.cc/static/favicon.ico",
+    "favicon": "https://www.allradio.net/500/XATSMuXCcOMBZ81Gg115-.webp",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-06T20:07:19Z"

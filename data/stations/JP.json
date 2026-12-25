@@ -542,16 +542,12 @@
       "ja"
     ],
     "categories": [],
-    "tags": [
-      "far-east",
-      "japan",
-      "jp"
-    ],
+    "tags": [],
     "homepage": "https://radio.kahoku.net/",
     "favicon": "https://ui-avatars.com/api/?name=FM+Kahoku&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:43:08Z"
+    "updatedAt": "2026-12-24T10:23:20Z"
   },
   {
     "id": "awb_406cf47bd9821f02256c",
@@ -949,7 +945,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-23"
+    "updatedAt": "2026-12-24T10:35:47Z"
   },
   {
     "id": "awb_39f77f9a3f0ea8172f92",
@@ -1244,6 +1240,33 @@
     "updatedAt": "2026-03-05T15:25:29Z"
   },
   {
+    "id": "awb_202418c46d4d34904bf5",
+    "name": "Knob Bear FM - Ambience",
+    "country": "JP",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "ja"
+    ],
+    "categories": [
+      "ambient",
+      "electronic"
+    ],
+    "tags": [
+      "ambient",
+      "ambient electronic",
+      "experimental",
+      "experimental electronic music",
+      "field recordings",
+      "soundscape"
+    ],
+    "homepage": "https://fm.knobbear.com/public/knobbear.fm",
+    "favicon": "https://raw.githubusercontent.com/knobbearfm/knobbearfm_assets/e2cfad6333d6d40123b6b267a63a16f60ae8b7a2/knob%20bear.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T13:21:12Z"
+  },
+  {
     "id": "awb_04b699f37a9a5938c7e8",
     "name": "Listen.moe J-Pop (MP3)",
     "country": "JP",
@@ -1310,24 +1333,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-05-19T13:09:29Z"
-  },
-  {
-    "id": "awb_e6e3f72ffe9f9cd56a78",
-    "name": "MONTMORORADIO",
-    "country": "JP",
-    "subdivision": "Tokyo",
-    "languages": [],
-    "categories": [
-      "hip-hop"
-    ],
-    "tags": [
-      "rap"
-    ],
-    "homepage": "https://euroasia-radio.ai.studio/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-22T21:20:57Z"
   },
   {
     "id": "awb_ee6ae551b51db54741a1",

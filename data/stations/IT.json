@@ -1920,6 +1920,25 @@
     "updatedAt": "2026-12-13T13:08:06Z"
   },
   {
+    "id": "awb_2326674df17dd19c3425",
+    "name": "Dance 80",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [
+      "it"
+    ],
+    "categories": [],
+    "tags": [
+      "1980s",
+      "italo disco"
+    ],
+    "homepage": "https://www.dance80.com/",
+    "favicon": "https://play-lh.googleusercontent.com/hgeSCklLMpHwiMu_Wl9SZk5UTzMkD0C6TyT9MGvasemRBKS_wvr4re2GeIxLmbRq-UQnWDfd2EOIDWNemo2g=w480-h960",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T19:51:55Z"
+  },
+  {
     "id": "awb_bf7d44bdf38f56b2400e",
     "name": "Dance Zone - Musical Factory",
     "country": "IT",
@@ -4242,7 +4261,7 @@
   },
   {
     "id": "awb_c729821b3f17367ac987",
-    "name": "Hey DJ Radio",
+    "name": "HEY DJ RADIO",
     "country": "IT",
     "subdivision": null,
     "languages": [
@@ -4259,7 +4278,7 @@
       "eurodance"
     ],
     "homepage": "https://www.heydjradio.com/",
-    "favicon": "https://www.heydjradio.com/favicon.ico",
+    "favicon": "https://www.heydjradio.com/new/wp-content/uploads/2018/11/heyDJ_logo_index_small.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-30T06:58:16Z"
@@ -4697,6 +4716,7 @@
       "oldies"
     ],
     "tags": [
+      "1970s",
       "70s",
       "italian",
       "mediaset"
@@ -4705,7 +4725,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T13:25:43Z"
+    "updatedAt": "2026-12-24T09:58:01Z"
   },
   {
     "id": "awb_b16566373d853e97d7c0",
@@ -5437,6 +5457,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T18:17:41Z"
+  },
+  {
+    "id": "awb_6c0cb173c57ba6e7fae5",
+    "name": "LatteMiele Italy",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [
+      "it"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://www.ascoltare-in-diretta.com/lattemiele/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T08:14:11Z"
   },
   {
     "id": "awb_ba923e139dd22f3604ac",
@@ -7597,14 +7637,14 @@
       "oldies"
     ],
     "tags": [
-      "80's",
+      "1980s",
       "oldies"
     ],
-    "homepage": "https://www.ottofm.com/",
-    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241011_201042060.jpg?alt=media&token=cc76cad0-2b8b-49d9-825d-a7c8a4a7a1b1",
+    "homepage": "https://ottofm.com/",
+    "favicon": "https://ottofm.com/assets/images/otto-fm-ico.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-03-10T15:28:17Z"
+    "updatedAt": "2026-12-24T09:02:38Z"
   },
   {
     "id": "awb_b3193fe2e3726207df31",
@@ -7721,14 +7761,13 @@
       "christian",
       "katholic",
       "katholik",
-      "religion",
       "religious"
     ],
     "homepage": "https://www.pfarrei-kaltern.it/de/pfarrliche-medien/pfarrsender",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
+    "updatedAt": "2026-12-24T09:03:19Z"
   },
   {
     "id": "awb_1e1bd739d09820fc61e8",
@@ -9103,16 +9142,12 @@
       "it"
     ],
     "categories": [],
-    "tags": [
-      "it",
-      "italy",
-      "western-europe"
-    ],
+    "tags": [],
     "homepage": null,
     "favicon": "https://ui-avatars.com/api/?name=Radio+5+Network&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:41:06Z"
+    "updatedAt": "2026-12-24T10:20:04Z"
   },
   {
     "id": "awb_83c987691cc7ad86ca6e",
@@ -9971,7 +10006,7 @@
       "gruppo radio amore",
       "napoli"
     ],
-    "homepage": "https://www.radioamore.it/",
+    "homepage": "http://www.radioamore.it/",
     "favicon": "https://www.radioamore.it/content/media/template/logo.png",
     "type": null,
     "sourceCount": 2,
@@ -10480,7 +10515,7 @@
   },
   {
     "id": "awb_a6c916814417d73810e2",
-    "name": "Radio Appalla",
+    "name": "RADIO APPALLA",
     "country": "IT",
     "subdivision": null,
     "languages": [],
@@ -12029,7 +12064,7 @@
       "capri",
       "pop"
     ],
-    "homepage": "http://www.radiocapri.it/",
+    "homepage": "http://radiocapri.it/",
     "favicon": null,
     "type": null,
     "sourceCount": 3,
@@ -12574,7 +12609,7 @@
       "radio comunitaria"
     ],
     "homepage": "https://ciroma.org/",
-    "favicon": "https://ciroma.org/images/ciroma_small.png",
+    "favicon": "https://ciroma.org/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T13:43:45Z"
@@ -13001,13 +13036,13 @@
       "hits",
       "musica italiana",
       "pop",
-      "top40"
+      "top 40"
     ],
     "homepage": "https://radiocolor.it/",
     "favicon": "https://radiocolor.it/favicon.ico",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:48:52Z"
+    "updatedAt": "2026-12-24T09:19:23Z"
   },
   {
     "id": "awb_fc79aaf3618f645c7883",
@@ -13547,7 +13582,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://radiocrt.it/",
+    "homepage": "https://www.radiocrt.it/",
     "favicon": "https://www.radiocrt.it/wp-content/uploads/2020/06/RADIO-CRT-1.png",
     "type": null,
     "sourceCount": 2,
@@ -16218,7 +16253,7 @@
       "adult contemporary",
       "pop"
     ],
-    "homepage": "https://www.radiogelosa.it/ascolta-radio-gelosa/",
+    "homepage": "http://www.radiogelosa.it/",
     "favicon": "http://www.radiogelosa.it/favicon.ico",
     "type": null,
     "sourceCount": 2,
@@ -16307,7 +16342,7 @@
       "classic italian pop",
       "pop"
     ],
-    "homepage": "http://www.radiogibson.net/",
+    "homepage": "https://www.radiogibson.net/smartdevice/#index",
     "favicon": "http://listen.radiogibson.net/images/logo.png",
     "type": null,
     "sourceCount": 2,
@@ -22438,15 +22473,13 @@
       "pop"
     ],
     "tags": [
-      "musica pop",
-      "pop",
-      "pop music"
+      "pop"
     ],
     "homepage": "https://www.radioprimarete.it/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-22T16:35:07Z"
+    "updatedAt": "2026-12-24T16:38:35Z"
   },
   {
     "id": "awb_95a71f5f71582180c05c",
@@ -22464,13 +22497,13 @@
       "hits",
       "musica italiana",
       "pop",
-      "top40"
+      "top 40"
     ],
     "homepage": "https://radioprl.it/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:25:56Z"
+    "updatedAt": "2026-12-24T08:48:22Z"
   },
   {
     "id": "awb_06666edd56a6aa6aadd6",
@@ -24759,13 +24792,13 @@
     ],
     "tags": [
       "contemporary hits",
-      "pop music"
+      "pop"
     ],
     "homepage": "https://www.radiostellaazzurra.com/",
     "favicon": "https://www.radiostellaazzurra.com/wp-content/uploads/2024/06/cropped-cropped-Radio-Stella-Azzurra-300x300.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T10:38:05Z"
+    "updatedAt": "2026-12-24T10:18:03Z"
   },
   {
     "id": "awb_bb9fa9e82972fc2f0629",
@@ -26097,14 +26130,12 @@
       "sl"
     ],
     "categories": [],
-    "tags": [
-      "various"
-    ],
+    "tags": [],
     "homepage": "https://www.raiplaysound.it/radiotrsta",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:33:56Z"
+    "updatedAt": "2026-12-24T10:16:34Z"
   },
   {
     "id": "awb_2046d6907446fbd59f3d",
@@ -26364,7 +26395,7 @@
   },
   {
     "id": "awb_03d9a9e39dbd2aab079e",
-    "name": "Radio Vallebelbo",
+    "name": "RADIO VALLEBELBO",
     "country": "IT",
     "subdivision": "Liguria",
     "languages": [
@@ -26379,8 +26410,8 @@
       "electronica",
       "news"
     ],
-    "homepage": "http://www.radiovallebelbo.it/",
-    "favicon": "http://www.radiovallebelbo.it/sites/all/themes/radiovallebelbo/graphics/favicons/apple-touch-icon.png",
+    "homepage": "https://www.radiovallebelbo.it/it/diretta-radio",
+    "favicon": "https://play5.newradio.it/contents/uploads/logo-447.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T02:14:09Z"
@@ -26625,7 +26656,7 @@
       "talk",
       "top 40"
     ],
-    "homepage": "https://www.radioverona.it/",
+    "homepage": "http://www.radioverona.it/",
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4Y0tor8Yl0aFC8btM1pYcUuDppV5MOuYF_g_rROousA&s=10",
     "type": null,
     "sourceCount": 2,
@@ -27910,6 +27941,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:30:13Z"
+  },
+  {
+    "id": "awb_ef1808dcd9624c2ba1de",
+    "name": "radiotreaac",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.raiplaysound.it/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T07:55:15Z"
   },
   {
     "id": "awb_608a149bcb1fd2c6a1eb",
@@ -30516,8 +30561,6 @@
       "talk"
     ],
     "tags": [
-      "am 1575",
-      "music",
       "news",
       "radio nizza",
       "talk"
@@ -30526,7 +30569,7 @@
     "favicon": "https://www.francia24.com/CentraleMilano/player/logo-rn.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-20T23:24:15Z"
+    "updatedAt": "2026-12-24T23:24:39Z"
   },
   {
     "id": "awb_303fcbd712b7e74335f5",
@@ -34461,6 +34504,25 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T20:23:57Z"
+  },
+  {
+    "id": "awb_70cdc151635e369c927d",
+    "name": "YOURADIO80",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [
+      "it"
+    ],
+    "categories": [],
+    "tags": [
+      "1980s",
+      "italo disco"
+    ],
+    "homepage": "https://yuradio80.it/",
+    "favicon": "https://yuradio80.it/assets/logo-yuradio80-CeCzre5_.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T17:47:20Z"
   },
   {
     "id": "awb_99d58d79398504429e6b",

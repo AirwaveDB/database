@@ -124,7 +124,7 @@
     "favicon": "https://zip.wf/chfm.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-20T14:22:39Z"
+    "updatedAt": "2026-12-24T14:22:57Z"
   },
   {
     "id": "awb_fff3d9c0c82030e4784b",
@@ -163,7 +163,7 @@
       "trance"
     ],
     "homepage": "https://doubleclap.dance/",
-    "favicon": "https://doubleclap.dance/wp-content/uploads/2020/05/logo.png",
+    "favicon": "https://doubleclap.dance/wp-content/uploads/2021/05/Doubleclap-Radio-logo-white.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
@@ -439,6 +439,26 @@
     "updatedAt": "2026-11-01T18:06:05Z"
   },
   {
+    "id": "awb_528477f93a4b7112a1ca",
+    "name": "Julradion (Jouluradio)",
+    "country": "FI",
+    "subdivision": null,
+    "languages": [
+      "sv"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "christmas music"
+    ],
+    "homepage": "https://www.jouluradio.fi/kanavat/julradion-fi/",
+    "favicon": "https://jouluradio-wp.production.geniem.io/uploads/2018/08/f6ced2a4-julradion_v23.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T01:50:32Z"
+  },
+  {
     "id": "awb_757f325b925e09724287",
     "name": "Kaaos Radio 24h Chill",
     "country": "FI",
@@ -676,6 +696,28 @@
     "updatedAt": "2026-12-13T15:50:12Z"
   },
   {
+    "id": "awb_ba285c0af067d6e6ad15",
+    "name": "Klassinen joulu (Jouluradio)",
+    "country": "FI",
+    "subdivision": null,
+    "languages": [
+      "fi"
+    ],
+    "categories": [
+      "christmas",
+      "classical"
+    ],
+    "tags": [
+      "christmas music",
+      "classical music"
+    ],
+    "homepage": "https://www.jouluradio.fi/kanavat/klassinen-joulu/",
+    "favicon": "https://jouluradio-wp.production.geniem.io/uploads/2018/08/6f161d7f-klassinenjoulu.svg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T02:07:48Z"
+  },
+  {
     "id": "awb_a63cd02a1a0859aadd7a",
     "name": "Kohina - Old School Game and Demo Music",
     "country": "FI",
@@ -688,6 +730,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-04-05T06:12:29Z"
+  },
+  {
+    "id": "awb_0bc075aa0dd7282e3f8e",
+    "name": "Lasten jouluradio",
+    "country": "FI",
+    "subdivision": null,
+    "languages": [
+      "fi"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "childrens music",
+      "christmas music"
+    ],
+    "homepage": "https://www.jouluradio.fi/kanavat/lasten-jouluradio/",
+    "favicon": "https://jouluradio-wp.production.geniem.io/uploads/2018/08/cd5ea2f2-lastenjouluradio.svg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T02:00:28Z"
   },
   {
     "id": "awb_01ef083a21e767ae5983",
@@ -1441,7 +1504,7 @@
     "id": "awb_d379adb7bc45bf1f0fa1",
     "name": "Radio Mega",
     "country": "FI",
-    "subdivision": "Northern Ostrobothnia (Pohjois-Pohjanmaa)",
+    "subdivision": "Pohjois-Pohjanmaa",
     "languages": [
       "fi"
     ],
@@ -2457,6 +2520,22 @@
     "updatedAt": "2026-12-13T14:10:58Z"
   },
   {
+    "id": "awb_06eb1cfa30eb52b20945",
+    "name": "Yle radio suomi helsinki 2026-12",
+    "country": "FI",
+    "subdivision": null,
+    "languages": [
+      "fi"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.yle.fi/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T09:41:59Z"
+  },
+  {
     "id": "awb_21df908cc996e1adf9ca",
     "name": "Yle Radio Suomi Kajaani",
     "country": "FI",
@@ -2820,13 +2899,14 @@
       "pop"
     ],
     "tags": [
+      "1990s",
       "90s",
       "pop"
     ],
     "homepage": "https://radioplay.fi/ysari",
-    "favicon": "https://media.bauerradio.com/image/upload/q_auto/c_crop,g_custom/v1632725925/brand_manager/stations/zjgpsi5wjubhaer63x0j.png",
+    "favicon": "https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/426.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-13T13:31:59Z"
+    "updatedAt": "2026-12-24T09:51:28Z"
   }
 ]
