@@ -1618,6 +1618,31 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_4a65d90dc43012b35389",
+    "name": "KINGSVANE ELITE",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "electronic"
+    ],
+    "tags": [
+      "chillout",
+      "deep house",
+      "electronic",
+      "house",
+      "lounge"
+    ],
+    "homepage": "https://kingsvane.com/",
+    "favicon": "https://kingsvane.com/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T21:30:07Z"
+  },
+  {
     "id": "awb_d2185b48d91b8f333b2e",
     "name": "La French Radio Portugal",
     "country": "PT",
@@ -1630,22 +1655,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_a1c9962861cc8ee31643",
-    "name": "Lisboa",
-    "country": "PT",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://sonicpanel.oficialserver.com/",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.oficialserver.com&size=128",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T12:44:01Z"
   },
   {
     "id": "awb_78600f87929c78088f59",
@@ -2794,7 +2803,7 @@
     "id": "awb_ee706552e7ec7d2f7447",
     "name": "Posto Emissor do Funchal (PEF) - Canal 2 FM",
     "country": "PT",
-    "subdivision": "Madeira",
+    "subdivision": "Região Autónoma da Madeira",
     "languages": [
       "pt"
     ],
@@ -4549,26 +4558,6 @@
     "updatedAt": "2026-12-26T05:14:15Z"
   },
   {
-    "id": "awb_766d11a1843c63ccc185",
-    "name": "Rádio de São Miguel 93.4",
-    "country": "PT",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "local radio",
-      "música portuguesa",
-      "regional"
-    ],
-    "homepage": "https://www.radiosaomiguel.pt/",
-    "favicon": "https://www.celsoazevedo.com/files/2026/radio-sao-miguel.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-14T00:54:08Z"
-  },
-  {
     "id": "awb_fc86b18fd9a4fc1f06f5",
     "name": "Radio Despertar",
     "country": "PT",
@@ -5357,16 +5346,12 @@
       "pt"
     ],
     "categories": [],
-    "tags": [
-      "portugal",
-      "pt",
-      "western-europe"
-    ],
+    "tags": [],
     "homepage": null,
     "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Horizonte+A%C3%A7ores+Terceira&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:54:15Z"
+    "updatedAt": "2026-12-26T09:33:57Z"
   },
   {
     "id": "awb_aa9c6a19accfcafa7abc",
@@ -5600,8 +5585,8 @@
       "viseu",
       "world music"
     ],
-    "homepage": "http://www.radiolimite.net/",
-    "favicon": "http://cdn-radiotime-logos.tunein.com/s84216q.png",
+    "homepage": "https://radiolimite.net/",
+    "favicon": "https://radiolimite.net/wp-content/uploads/2025/03/mainlogo-300x208.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T13:24:57Z"

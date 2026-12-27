@@ -294,26 +294,6 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
-    "id": "awb_3624ed2c641188d13caf",
-    "name": "Antenna Web SLESIA",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [
-      "pl"
-    ],
-    "categories": [],
-    "tags": [
-      "central-europe",
-      "pl",
-      "poland"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:27:22Z"
-  },
-  {
     "id": "awb_f2345347d1577e6dbf57",
     "name": "Anty Radio",
     "country": "PL",
@@ -348,6 +328,26 @@
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-13T12:22:38Z"
+  },
+  {
+    "id": "awb_77f416f044cc94d4b9be",
+    "name": "Antyradio (Katowice)",
+    "country": "PL",
+    "subdivision": "Śląskie",
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://www.antyradio.pl/",
+    "favicon": "https://prowly-prod.s3.eu-west-1.amazonaws.com/uploads/4587/assets/32515/large_Logo_podstawowe_Antyradio.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T20:47:59Z"
   },
   {
     "id": "awb_e8ab1f6d65219e66c2dc",
@@ -470,26 +470,6 @@
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_77f416f044cc94d4b9be",
-    "name": "Antyradio Katowice",
-    "country": "PL",
-    "subdivision": "Śląskie",
-    "languages": [
-      "pl"
-    ],
-    "categories": [
-      "rock"
-    ],
-    "tags": [
-      "rock"
-    ],
-    "homepage": "https://www.antyradio.pl/",
-    "favicon": "https://prowly-prod.s3.eu-west-1.amazonaws.com/uploads/4587/assets/32515/large_Logo_podstawowe_Antyradio.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-11T20:47:59Z"
   },
   {
     "id": "awb_458f3295a66fc6368ab8",
@@ -4030,6 +4010,36 @@
     "updatedAt": "2026-01-15T03:17:37Z"
   },
   {
+    "id": "awb_2e5be615c84ef3fe40b4",
+    "name": "Monty Sounds Radio",
+    "country": "PL",
+    "subdivision": "Śląskie",
+    "languages": [
+      "en",
+      "pl"
+    ],
+    "categories": [
+      "ambient",
+      "electronic",
+      "folk",
+      "jazz"
+    ],
+    "tags": [
+      "ambient",
+      "easy listening",
+      "folk",
+      "house",
+      "jazz",
+      "original music",
+      "rnb"
+    ],
+    "homepage": "https://montysoundsradio.com/",
+    "favicon": "https://montysoundsradio.com/artwork/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T12:17:16Z"
+  },
+  {
     "id": "awb_1f96b4b74188d5e4620a",
     "name": "MS RADIO 90",
     "country": "PL",
@@ -5660,7 +5670,6 @@
     "tags": [
       "folk",
       "local radio",
-      "poland",
       "polish highlands",
       "zakopane"
     ],
@@ -5668,7 +5677,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-12T01:07:43Z"
+    "updatedAt": "2026-12-26T08:49:10Z"
   },
   {
     "id": "awb_01de86471a4da893ff7c",

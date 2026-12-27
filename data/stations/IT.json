@@ -3102,8 +3102,8 @@
       "siracusa",
       "top 40"
     ],
-    "homepage": "http://www.radiofmitalia.it/",
-    "favicon": "https://cdn-radiotime-logos.tunein.com/s73498q.png",
+    "homepage": "https://radiofmitalia.it/",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhi7A9SgjFDaVWz6VaMev6zGnoY5jJ4lPT6alD6XZSWA&s=10",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T16:42:46Z"
@@ -3324,7 +3324,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://freeradioconselve.it/",
-    "favicon": "https://players.fluidstream.it/Conselve/images/512.jpg",
+    "favicon": "https://ios.fluidstream.it/conselve_v3/fontanabianco.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T13:31:59Z"
@@ -4121,7 +4121,7 @@
   },
   {
     "id": "awb_c729821b3f17367ac987",
-    "name": "HEY DJ RADIO",
+    "name": "Hey DJ Radio",
     "country": "IT",
     "subdivision": null,
     "languages": [
@@ -4138,7 +4138,7 @@
       "eurodance"
     ],
     "homepage": "https://www.heydjradio.com/",
-    "favicon": "https://www.heydjradio.com/new/wp-content/uploads/2018/11/heyDJ_logo_index_small.png",
+    "favicon": "https://www.heydjradio.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-30T06:58:16Z"
@@ -8081,25 +8081,6 @@
     "updatedAt": "2026-12-24T00:52:33Z"
   },
   {
-    "id": "awb_1f495865fa1b2023ff25",
-    "name": "R101 '80",
-    "country": "IT",
-    "subdivision": "Lombardia",
-    "languages": [
-      "it"
-    ],
-    "categories": [],
-    "tags": [
-      "1980s",
-      "mediaset"
-    ],
-    "homepage": "http://www.r101.it/",
-    "favicon": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucjEwMS5pdC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8xMS9XZWJSYWRpb19Bbm5pODAucG5n/-/0/0?r=2d1acc3a439e0e6bd267c06144ef8248",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-24T05:01:05Z"
-  },
-  {
     "id": "awb_5f2f76f9d53191d14bdf",
     "name": "R101 '90",
     "country": "IT",
@@ -8117,6 +8098,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T04:24:02Z"
+  },
+  {
+    "id": "awb_1f495865fa1b2023ff25",
+    "name": "R101 80",
+    "country": "IT",
+    "subdivision": "Lombardia",
+    "languages": [
+      "it"
+    ],
+    "categories": [],
+    "tags": [
+      "1980s",
+      "mediaset"
+    ],
+    "homepage": "https://www.r101.it/web-radio/r101-80/",
+    "favicon": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucjEwMS5pdC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8xMS9XZWJSYWRpb19Bbm5pODAucG5n/-/0/0?r=2d1acc3a439e0e6bd267c06144ef8248",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-24T05:01:05Z"
   },
   {
     "id": "awb_d1751e52acffdaf06894",
@@ -10172,28 +10172,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:39:03Z"
-  },
-  {
-    "id": "awb_8a4d750cb5302a2371df",
-    "name": "Radio Antenna Uno",
-    "country": "IT",
-    "subdivision": "Campania",
-    "languages": [
-      "it"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "pop",
-      "somma vesuviana",
-      "top 40"
-    ],
-    "homepage": "http://www.radioantennauno.it/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:02:54Z"
   },
   {
     "id": "awb_f9c5380c183f0a6c4e72",
@@ -15876,7 +15854,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "http://www.radiogemini.net/",
+    "homepage": "https://radiogemini.net/",
     "favicon": "https://radiogemini.net/wp-content/uploads/elementor/thumbs/cropped-ICONA-PLAYER-r96dm9mmdtcz2rw3w1bjko074hlyoe0yly8q43n5q0.png",
     "type": null,
     "sourceCount": 2,
@@ -24568,6 +24546,33 @@
     "updatedAt": "2026-12-13T18:14:32Z"
   },
   {
+    "id": "awb_3f2097383319996614da",
+    "name": "RADIO STUDIO ONE",
+    "country": "IT",
+    "subdivision": "Sardegna",
+    "languages": [
+      "it"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "1990s",
+      "2000s",
+      "dance",
+      "dance top40",
+      "hits",
+      "italian music",
+      "pop"
+    ],
+    "homepage": "https://www.radiostudioone.it/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T10:27:54Z"
+  },
+  {
     "id": "awb_33889f7a65fbe404fcfb",
     "name": "Radio Studio Piu",
     "country": "IT",
@@ -25122,8 +25127,8 @@
       "pop",
       "retro"
     ],
-    "homepage": "http://www.radiotime.it/",
-    "favicon": "https://www.radiotime.it/wp-content/uploads/2020/01/cropped-logo_time_512-180x180.png",
+    "homepage": "https://www.radiotime.it/time-90/",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUwaKxgXZU3ofYOSL9yw-iRw40I0p-8kOPLATmFeM1pA&s=10",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T04:15:58Z"
@@ -25423,7 +25428,7 @@
   },
   {
     "id": "awb_4e1d84a24891e7ec25ad",
-    "name": "RADIO TUA",
+    "name": "Radio Tua",
     "country": "IT",
     "subdivision": "Marche",
     "languages": [
@@ -25440,7 +25445,7 @@
       "talk"
     ],
     "homepage": "http://www.radiotua.com/",
-    "favicon": "http://www.radiotua.com/images/radiolina.jpg",
+    "favicon": "http://www.radiotua.com/images/radiotualogo2.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T01:42:13Z"
@@ -25828,7 +25833,7 @@
       "pop",
       "top 40"
     ],
-    "homepage": "https://radiovenerebologna.it/",
+    "homepage": "http://radiovenerebologna.it/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -28385,9 +28390,9 @@
   },
   {
     "id": "awb_74d197c111da4d522134",
-    "name": "REGIONAL RADIO",
+    "name": "Regional Radio",
     "country": "IT",
-    "subdivision": "Umbria",
+    "subdivision": "Lazio",
     "languages": [
       "it"
     ],

@@ -4484,22 +4484,6 @@
     "updatedAt": "2026-12-13T17:50:50Z"
   },
   {
-    "id": "awb_944ceed05cfa02701288",
-    "name": "Shanghai Traffic",
-    "country": "CN",
-    "subdivision": null,
-    "languages": [
-      "zh"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://lhttp.qingting.fm/",
-    "favicon": "https://ui-avatars.com/api/?name=Shanghai+Traffic&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-26T05:51:18Z"
-  },
-  {
     "id": "awb_db37e2376243a2fa09f9",
     "name": "Shangyu News TV",
     "country": "CN",
@@ -11426,6 +11410,26 @@
     "updatedAt": "2026-12-12T01:40:38Z"
   },
   {
+    "id": "awb_7dfa271a8c84c1e7e524",
+    "name": "卧龙区台",
+    "country": "CN",
+    "subdivision": "Henan Sheng",
+    "languages": [
+      "zh"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio"
+    ],
+    "homepage": "http://www.wolong.gov.cn/",
+    "favicon": null,
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T12:50:34Z"
+  },
+  {
     "id": "awb_c95407f57b034f2c6715",
     "name": "卧龙区台（HLS）",
     "country": "CN",
@@ -14507,7 +14511,7 @@
       "traffic radio broadcast"
     ],
     "homepage": "http://www.dltv.cn/channel/jtgb/",
-    "favicon": "https://pic.qtfm.cn/2024/1216/20241216092705.jpeg",
+    "favicon": "http://m.mlzhongguo.com/uploads/image/06/15923808974481.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T02:29:10Z"
@@ -15584,6 +15588,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T16:07:31Z"
+  },
+  {
+    "id": "awb_e1d0232a1c4adfc36883",
+    "name": "宁波交通广播",
+    "country": "CN",
+    "subdivision": "Zhejiang Sheng",
+    "languages": [
+      "zh"
+    ],
+    "categories": [],
+    "tags": [
+      "traffic information"
+    ],
+    "homepage": "https://www.nbgdjt.com/",
+    "favicon": "http://pic.qingting.fm/2026/0422/20260422021039.jpeg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T09:37:09Z"
   },
   {
     "id": "awb_abedd617595088f157ed",
@@ -20021,7 +20043,7 @@
       "lounge",
       "tourism"
     ],
-    "homepage": "https://www.zjkgdcs.com/",
+    "homepage": "http://www.zjkgdcs.com/",
     "favicon": "https://upload-up.qtfm.cn/user/bb5aed386caf4ea09e90a59508b63671/ce7d982489822f693d75b8d83913476e.jpg",
     "type": null,
     "sourceCount": 2,
@@ -21264,14 +21286,12 @@
       "zh"
     ],
     "categories": [],
-    "tags": [
-      "music"
-    ],
+    "tags": [],
     "homepage": "http://www.yzntv.com/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:32:02Z"
+    "updatedAt": "2026-12-26T09:27:28Z"
   },
   {
     "id": "awb_c9e653b21affbeb92982",
@@ -25625,7 +25645,7 @@
       "public radio",
       "shopping"
     ],
-    "homepage": "https://www.jxntv.cn/",
+    "homepage": "https://www.jxntv.cn/?mnlhl=16821",
     "favicon": "https://pic.qtfm.cn/device/e8b7c0db119448519c00e06d2e85d3f8/1647400893279_FVZJhoDAh.png",
     "type": "public",
     "sourceCount": 2,
@@ -30558,22 +30578,6 @@
     "updatedAt": "2026-12-24T15:06:17Z"
   },
   {
-    "id": "awb_a3a745915afaf28fb638",
-    "name": "濮阳县FM1053快乐调频",
-    "country": "CN",
-    "subdivision": null,
-    "languages": [
-      "zh"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.qtfm.cn/radios/20206",
-    "favicon": "https://pic.qtfm.cn/2023/0113/20230113093442.jpeg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T01:38:48Z"
-  },
-  {
     "id": "awb_d2e9337610552a607f55",
     "name": "濮阳综合广播",
     "country": "CN",
@@ -32767,26 +32771,6 @@
     "updatedAt": "2026-12-14T11:28:28Z"
   },
   {
-    "id": "awb_2af9ae5c83e84ff6cb36",
-    "name": "娄底交通广播",
-    "country": "CN",
-    "subdivision": "Hunan Sheng",
-    "languages": [
-      "zh"
-    ],
-    "categories": [
-      "ambient"
-    ],
-    "tags": [
-      "lounge"
-    ],
-    "homepage": "http://www.ldntv.cn/Portal/Html/option/com_content/ItemId/58/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:19:46Z"
-  },
-  {
     "id": "awb_739a4f010a46f8c70102",
     "name": "娄底综合广播",
     "country": "CN",
@@ -32817,22 +32801,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T15:16:31Z"
-  },
-  {
-    "id": "awb_6ed0bd14a89239eb3c10",
-    "name": "红安县电台（HLS）",
-    "country": "CN",
-    "subdivision": "Hubei Sheng",
-    "languages": [
-      "zh"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://www.redhongan.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-24T15:15:51Z"
   },
   {
     "id": "awb_8b6a1bb61103ace4d269",
@@ -34234,26 +34202,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T09:55:11Z"
-  },
-  {
-    "id": "awb_524f8f1cacc76799837d",
-    "name": "蒙自市广播电台（HLS）",
-    "country": "CN",
-    "subdivision": "Yunnan Sheng",
-    "languages": [
-      "zh"
-    ],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "news"
-    ],
-    "homepage": "https://www.mz.yn.cn/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T15:13:51Z"
   },
   {
     "id": "awb_b6585236935a894271e1",
@@ -36729,7 +36677,7 @@
       "pop"
     ],
     "homepage": "https://www.lyg1.com/index.html",
-    "favicon": "https://img-ossimg-qn.ajmide.com/program/1KtiF2.png@350w_1l",
+    "favicon": "https://m.mlzhongguo.com/uploads/image/05/15901171693455.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T23:17:46Z"

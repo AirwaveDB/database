@@ -1217,14 +1217,13 @@
     ],
     "categories": [],
     "tags": [
-      "canada",
       "canadian"
     ],
     "homepage": null,
     "favicon": "https://ui-avatars.com/api/?name=1510+The+Wave+Internet+Radio&background=c8102e&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T00:52:55Z"
+    "updatedAt": "2026-12-26T09:24:46Z"
   },
   {
     "id": "awb_d2cef3c2123553a19333",
@@ -2168,6 +2167,28 @@
     "updatedAt": "2026-12-25T15:56:08Z"
   },
   {
+    "id": "awb_827b6d953777f09c0c7e",
+    "name": "96.3 The Breeze (CKRA-FM)",
+    "country": "CA",
+    "subdivision": "Alberta",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "soft adult contemporary",
+      "top hits"
+    ],
+    "homepage": "https://www.963thebreeze.com/",
+    "favicon": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/910/files/2026/07/breeze963-parent-menu-icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:51:44Z"
+  },
+  {
     "id": "awb_8a1cfb85bcd7718e6bed",
     "name": "96.5 \"The Ranch\" Olds, AB",
     "country": "CA",
@@ -3029,12 +3050,14 @@
       "en"
     ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "mittelalter"
+    ],
     "homepage": "https://mediaserv73.live-streams.nl:18058/stream",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-04T18:44:52Z"
+    "updatedAt": "2026-12-26T20:01:27Z"
   },
   {
     "id": "awb_3fa4ddec3f6e9c92dfd4",
@@ -6526,14 +6549,13 @@
     ],
     "categories": [],
     "tags": [
-      "canada",
       "canadian"
     ],
     "homepage": null,
     "favicon": "https://ui-avatars.com/api/?name=CFCW+840&background=c8102e&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T00:56:01Z"
+    "updatedAt": "2026-12-26T09:34:35Z"
   },
   {
     "id": "awb_083b53dda7dac62d5dd5",
@@ -8044,6 +8066,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:05:31Z"
+  },
+  {
+    "id": "awb_e73493e6a67a0ebdf5ba",
+    "name": "CFRH-FM 88.1 / 106.7 \"Vague FM\" Penetanguishene, ON",
+    "country": "CA",
+    "subdivision": "Ontario",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community",
+      "english",
+      "french",
+      "local"
+    ],
+    "homepage": "https://radiocfrh.ca/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T16:07:32Z"
   },
   {
     "id": "awb_07132a2c084415e3e6bb",
@@ -17352,6 +17398,29 @@
     "updatedAt": "2026-12-11T20:06:43Z"
   },
   {
+    "id": "awb_7ab074c5d2d35947835f",
+    "name": "CKGA 650 AM - VOCM Gander",
+    "country": "CA",
+    "subdivision": "Newfoundland and Labrador",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "local",
+      "news",
+      "talk"
+    ],
+    "homepage": "https://vocm.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T23:53:20Z"
+  },
+  {
     "id": "awb_2cfc659c36bedf69f7ae",
     "name": "CKGB-FM 99.3 \"Kiss 99.3 Timmins\"",
     "country": "CA",
@@ -19243,24 +19312,6 @@
     "type": "community",
     "sourceCount": 1,
     "updatedAt": "2026-12-12T01:49:16Z"
-  },
-  {
-    "id": "awb_2ab282926f3bc70630f2",
-    "name": "CKRP-FM 95.7 \"Nord Ouest FM\" Falher, AB",
-    "country": "CA",
-    "subdivision": "Alberta",
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [
-      "radio communautaire"
-    ],
-    "homepage": "https://www.nordouestfm.ca/",
-    "favicon": "https://www.nordouestfm.ca/wp-content/uploads/2020/08/logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:22:41Z"
   },
   {
     "id": "awb_62d144c7a849a13f9d83",
@@ -21295,6 +21346,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-26T00:24:44Z"
+  },
+  {
+    "id": "awb_d62390c36fac58f5c7d5",
+    "name": "DIG FM",
+    "country": "CA",
+    "subdivision": "British Columbia",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local"
+    ],
+    "homepage": "https://digfm.ca/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T21:48:09Z"
   },
   {
     "id": "awb_0a888e9edbb03657fa23",
@@ -24900,14 +24972,13 @@
     ],
     "categories": [],
     "tags": [
-      "canada",
       "canadian"
     ],
     "homepage": "https://radiodesfestivals.ca/",
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiodesfestivals.ca&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-02T01:05:10Z"
+    "updatedAt": "2026-12-26T09:08:35Z"
   },
   {
     "id": "awb_c26dd8467168366b0ca4",
@@ -27709,6 +27780,31 @@
     "updatedAt": "2026-12-13T12:28:00Z"
   },
   {
+    "id": "awb_8d7d67f3f23d5aca2dca",
+    "name": "Radio Bigfatbaloney",
+    "country": "CA",
+    "subdivision": "Quebec",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "metal",
+      "punk",
+      "rock"
+    ],
+    "tags": [
+      "indie",
+      "metal",
+      "punk",
+      "rock"
+    ],
+    "homepage": "https://bigfatbaloney.ca/#radio",
+    "favicon": "https://bigfatbaloney.ca/icons/bfb-512-v2.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T22:02:29Z"
+  },
+  {
     "id": "awb_ff9c650d874b043da833",
     "name": "Radio Bizzz",
     "country": "CA",
@@ -28449,16 +28545,12 @@
     ],
     "categories": [
       "blues",
-      "classical",
       "electronic",
-      "folk",
-      "rock"
+      "folk"
     ],
     "tags": [
       "alternative",
-      "and classical into one eclectic soundscape.",
       "blues",
-      "commercial-free station that defies labels. we mix rock",
       "electronic",
       "folk",
       "listener-supported",
@@ -28469,7 +28561,7 @@
     "favicon": "https://radiocomet.com/wp-content/uploads/2026/10/Radio-Comet-Logo-Text.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-25T21:17:49Z"
+    "updatedAt": "2026-12-26T09:21:03Z"
   },
   {
     "id": "awb_70626b86bef951b1d373",
@@ -30555,20 +30647,6 @@
     "updatedAt": "2026-12-12T03:21:54Z"
   },
   {
-    "id": "awb_bc68e02ceadb06f18557",
-    "name": "SayRadio",
-    "country": "CA",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.sayradio.ca/",
-    "favicon": "https://media-cdn.socastsrm.com/uploads/station/169/fbShare.png?r=53599",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-05-10T22:48:09Z"
-  },
-  {
     "id": "awb_8dac716f665c1582602b",
     "name": "sci.radio",
     "country": "CA",
@@ -32509,25 +32587,6 @@
     "updatedAt": "2026-12-13T11:30:34Z"
   },
   {
-    "id": "awb_723190427b9d3678d065",
-    "name": "Toronto Urbano Radio",
-    "country": "CA",
-    "subdivision": "Ontario",
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "canadian",
-      "ontario"
-    ],
-    "homepage": "https://usa4.fastcast4u.com/",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fusa4.fastcast4u.com&size=128",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T18:27:11Z"
-  },
-  {
     "id": "awb_7e418787a1a8ae6c351f",
     "name": "Trik Trak Radio",
     "country": "CA",
@@ -32760,31 +32819,6 @@
     "type": "community",
     "sourceCount": 1,
     "updatedAt": "2026-12-24T05:16:51Z"
-  },
-  {
-    "id": "awb_85906267b23ac8abd32d",
-    "name": "UMFM 101.5 (CJUM)",
-    "country": "CA",
-    "subdivision": "Manitoba",
-    "languages": [
-      "en",
-      "fr"
-    ],
-    "categories": [
-      "college",
-      "community"
-    ],
-    "tags": [
-      "campus radio",
-      "college radio",
-      "community radio",
-      "university radio"
-    ],
-    "homepage": "https://umfm.com/",
-    "favicon": "https://umfm.com/favicon.ico",
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:03:50Z"
   },
   {
     "id": "awb_f228e6cbb32132c97b79",

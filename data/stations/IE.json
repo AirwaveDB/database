@@ -30,6 +30,27 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_ea853a7259e071b85597",
+    "name": "103.2 Dublin City FM",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "dublin"
+    ],
+    "homepage": "http://www.dublincityfm.ie/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:22Z"
+  },
+  {
     "id": "awb_ccc83ac31720a978c2e1",
     "name": "80s Rewind",
     "country": "IE",
@@ -42,6 +63,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_0b38bc795db9adfc109f",
+    "name": "80sFM",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "1980s",
+      "dublin"
+    ],
+    "homepage": "https://80sfm.ie/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:23Z"
   },
   {
     "id": "awb_4a94ce13eb27f26853ff",
@@ -115,6 +155,25 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_662a680670fcd61402eb",
+    "name": "98FM OldSkool",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "dublin",
+      "rnb"
+    ],
+    "homepage": "https://www.goloudplayer.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:25Z"
+  },
+  {
     "id": "awb_cfee8b1cda5c7dd0327c",
     "name": "98FM Throwback",
     "country": "IE",
@@ -184,6 +243,25 @@
     "updatedAt": "2026-12-25T13:35:18Z"
   },
   {
+    "id": "awb_cee9deca63f4ae900bcb",
+    "name": "All Irish (Today FM)",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "dublin",
+      "irish music"
+    ],
+    "homepage": "https://www.goloudplayer.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:26Z"
+  },
+  {
     "id": "awb_96c992ee32b8f45280dd",
     "name": "Ambient Lounge on MixLive.ie",
     "country": "IE",
@@ -240,6 +318,28 @@
     "updatedAt": "2026-12-26T02:22:01Z"
   },
   {
+    "id": "awb_133855c16f05a75300fd",
+    "name": "Bass FM Ireland",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "dublin",
+      "electronic"
+    ],
+    "homepage": "https://linktr.ee/Bassfmireland",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:32Z"
+  },
+  {
     "id": "awb_44659350b3cc9f0e2454",
     "name": "Bass Station DnB on MixLive.ie",
     "country": "IE",
@@ -260,7 +360,7 @@
     "id": "awb_1de70909f93144e14f1c",
     "name": "Beat 102-103",
     "country": "IE",
-    "subdivision": "Waterford",
+    "subdivision": "Dublin",
     "languages": [
       "en",
       "ga"
@@ -276,7 +376,7 @@
       "pop",
       "pop dance"
     ],
-    "homepage": "https://www.beat102103.com/",
+    "homepage": "http://www.beat102103.com/",
     "favicon": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource122/v4/d0/c0/db/d0c0dbf6-cbee-ed1f-7a47-f7ae868d87f9/70aabc5c-2d63-43ab-ad31-12d2592c7c32.png/1200x1200bf-60.jpg",
     "type": null,
     "sourceCount": 4,
@@ -761,6 +861,26 @@
     "updatedAt": "2026-10-31T15:18:48Z"
   },
   {
+    "id": "awb_1d569bd0cd0f00800399",
+    "name": "Cork Music Station",
+    "country": "IE",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "country"
+    ],
+    "homepage": "https://corkmusicstation.com/",
+    "favicon": "https://corkmusicstation.com/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T19:40:26Z"
+  },
+  {
     "id": "awb_9432eb0ecb6168c091bb",
     "name": "Cork's 96 FM",
     "country": "IE",
@@ -796,6 +916,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T13:54:11Z"
+  },
+  {
+    "id": "awb_e9064d8df9878d3029e8",
+    "name": "Country Hits - 90s To Now",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "country",
+      "dublin"
+    ],
+    "homepage": "https://www.countryhits.ie/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:33Z"
   },
   {
     "id": "awb_d48006eef2ef01567805",
@@ -1087,6 +1228,25 @@
     "updatedAt": "2026-12-13T01:13:44Z"
   },
   {
+    "id": "awb_f1836280fdf473902dee",
+    "name": "Easy Radio Ireland",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "dublin",
+      "easy listening"
+    ],
+    "homepage": "https://easyradioireland.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:36Z"
+  },
+  {
     "id": "awb_7f29e3ffd87e0f047aa2",
     "name": "Easy Radio Ireland, Easy Mix",
     "country": "IE",
@@ -1220,6 +1380,25 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_96478b74cf2c3b3a747c",
+    "name": "FM104 Fit Mix",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "dance",
+      "dublin"
+    ],
+    "homepage": "https://www.fm104.ie/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:37Z"
   },
   {
     "id": "awb_c12753cc607fba489810",
@@ -1426,6 +1605,27 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_f5c03cc15c00dc46a498",
+    "name": "Greatest Hits - Feel Good Flashbacks",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "dublin"
+    ],
+    "homepage": "https://www.greatesthits.ie/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:34Z"
+  },
+  {
     "id": "awb_3539f684619612e3bbb6",
     "name": "Halloween FM",
     "country": "IE",
@@ -1473,7 +1673,7 @@
       "smooth"
     ],
     "homepage": "https://heartbeatfm.net/",
-    "favicon": "https://heartbeatfm.net/wp-content/uploads/2021/02/cropped-cropped-cropped-Heartbeat-Logo-Master-5.png",
+    "favicon": "https://static.mytuner.mobi/media/tvos_radios/KpTMbhCTjy.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-25T20:04:22Z"
@@ -1519,6 +1719,49 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T12:05:22Z"
+  },
+  {
+    "id": "awb_46ac0ff87a3832318463",
+    "name": "Hits Radio Ireland",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dublin",
+      "pop",
+      "top 40"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:38Z"
+  },
+  {
+    "id": "awb_c6a3612b76f8fa3c73df",
+    "name": "HR Country",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "country",
+      "dublin"
+    ],
+    "homepage": "https://www.hrcountry.ie/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:40Z"
   },
   {
     "id": "awb_028d5d1ab8882e0c5838",
@@ -1681,6 +1924,25 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_030be528d9ba2d63ac45",
+    "name": "Legends Radio Ireland",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "1970s",
+      "dublin"
+    ],
+    "homepage": "https://legendsradio.net/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:41Z"
   },
   {
     "id": "awb_df5551125d8712043851",
@@ -2371,6 +2633,67 @@
     "updatedAt": "2026-10-20T21:14:48Z"
   },
   {
+    "id": "awb_5dd820a93bc1d25da884",
+    "name": "Nova 80s",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "1980s",
+      "dublin"
+    ],
+    "homepage": "https://www.nova.ie/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:49Z"
+  },
+  {
+    "id": "awb_f31b1b0406aa0fba1b14",
+    "name": "Nova Chill",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chillout",
+      "dublin"
+    ],
+    "homepage": "https://www.nova.ie/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:53Z"
+  },
+  {
+    "id": "awb_2a35d7821cbbb9c06a81",
+    "name": "Nova Classic Rock",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "classic rock",
+      "dublin"
+    ],
+    "homepage": "https://www.nova.ie/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:54Z"
+  },
+  {
     "id": "awb_3699a3052248078bca9b",
     "name": "Ocean FM",
     "country": "IE",
@@ -2391,15 +2714,22 @@
     "id": "awb_7ba44b42735efbbea0ee",
     "name": "Off The Ball",
     "country": "IE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "sports"
+    ],
+    "tags": [
+      "dublin",
+      "sports"
+    ],
     "homepage": "https://www.offtheball.com/",
     "favicon": null,
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-27T01:26:30Z"
   },
   {
     "id": "awb_a04dbef41d63522e7417",
@@ -2966,6 +3296,25 @@
     "updatedAt": "2026-12-25T16:48:08Z"
   },
   {
+    "id": "awb_89107096508062b72c63",
+    "name": "Radio Hy",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "1980s",
+      "dublin"
+    ],
+    "homepage": "https://radiohy.info/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:56Z"
+  },
+  {
     "id": "awb_3f8dd01f4788b497256b",
     "name": "Radio Kerry",
     "country": "IE",
@@ -3481,7 +3830,7 @@
     "id": "awb_61c70bb20d66725f9377",
     "name": "Scariff Bay Community Radio",
     "country": "IE",
-    "subdivision": "Co. Clare",
+    "subdivision": "Clare",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -3616,6 +3965,25 @@
     "type": "community",
     "sourceCount": 2,
     "updatedAt": "2026-12-25T17:06:39Z"
+  },
+  {
+    "id": "awb_449a9a5328fa61404ef8",
+    "name": "SPIN 00s",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "2000s",
+      "dublin"
+    ],
+    "homepage": "https://www.goloudplayer.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:29Z"
   },
   {
     "id": "awb_b7daa873c495a2be1bc4",
@@ -3766,6 +4134,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T20:34:36Z"
+  },
+  {
+    "id": "awb_e1a46e4e5664dc682922",
+    "name": "Sunshine Country",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "country",
+      "dublin"
+    ],
+    "homepage": "http://www.countrymix.ie/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:57Z"
   },
   {
     "id": "awb_177471f54a73937d86f1",
@@ -4059,6 +4448,27 @@
     "updatedAt": "2026-12-12T01:22:34Z"
   },
   {
+    "id": "awb_b7c1871768ac1e65f016",
+    "name": "Today FM Country Hits",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "country",
+      "dublin"
+    ],
+    "homepage": "https://www.goloudplayer.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:27Z"
+  },
+  {
     "id": "awb_6022d7baddf8f6552b77",
     "name": "TodayFm",
     "country": "IE",
@@ -4151,6 +4561,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_8c9c4931bfc39ec9836f",
+    "name": "UCB Ireland",
+    "country": "IE",
+    "subdivision": "Dublin",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "dublin"
+    ],
+    "homepage": "http://www.ucbireland.ie/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T01:26:58Z"
   },
   {
     "id": "awb_d4baf48651e135be2a33",

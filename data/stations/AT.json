@@ -2428,7 +2428,7 @@
     "tags": [
       "freies radio salzkammergut"
     ],
-    "homepage": "https://freiesradio.at/",
+    "homepage": "http://www.freiesradio.at/",
     "favicon": "https://freiesradio.at/wp-content/uploads/2016/11/cropped-favicon-180x180.png",
     "type": null,
     "sourceCount": 3,
@@ -4026,15 +4026,19 @@
     "languages": [
       "de"
     ],
-    "categories": [],
+    "categories": [
+      "classical"
+    ],
     "tags": [
-      "at_orf"
+      "classical",
+      "culture",
+      "information"
     ],
     "homepage": "https://oe1.orf.at/",
     "favicon": "https://oe1.orf.at/static/img/logo_oe1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:36:09Z"
+    "updatedAt": "2026-12-26T13:01:21Z"
   },
   {
     "id": "awb_f037e1e4e1d67cd57915",
@@ -4044,15 +4048,19 @@
     "languages": [
       "de"
     ],
-    "categories": [],
+    "categories": [
+      "classical"
+    ],
     "tags": [
-      "at_orf"
+      "classical",
+      "culture",
+      "information"
     ],
     "homepage": "https://oe1.orf.at/",
     "favicon": "https://oe1.orf.at/static/img/logo_oe1.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:57:38Z"
+    "updatedAt": "2026-12-26T13:01:21Z"
   },
   {
     "id": "awb_d58abfd357646c7f63f4",
@@ -5739,16 +5747,12 @@
       "de"
     ],
     "categories": [],
-    "tags": [
-      "at",
-      "austria",
-      "central-europe"
-    ],
+    "tags": [],
     "homepage": null,
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:31:52Z"
+    "updatedAt": "2026-12-26T08:57:46Z"
   },
   {
     "id": "awb_32259442ff9b74919626",
@@ -6613,7 +6617,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "http://servusradio.at/",
+    "homepage": "https://servusradio.at/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,

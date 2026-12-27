@@ -2742,29 +2742,6 @@
     "updatedAt": "2026-12-13T14:12:33Z"
   },
   {
-    "id": "awb_618b91efb15fcf3adabc",
-    "name": "Antenna Star 103.5",
-    "country": "GR",
-    "subdivision": "Dytikí Elláda",
-    "languages": [
-      "el"
-    ],
-    "categories": [
-      "news",
-      "talk"
-    ],
-    "tags": [
-      "greek music",
-      "news",
-      "news talk"
-    ],
-    "homepage": "https://antenna-star.gr/",
-    "favicon": "https://resources.live24.gr/resources/images/stations/786b7d09-640f-46e3-9755-a10200f3bc52.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:05:31Z"
-  },
-  {
     "id": "awb_5361555958be51bc9920",
     "name": "Antennes Καστοριά",
     "country": "GR",
@@ -8033,20 +8010,6 @@
     "updatedAt": "2026-01-15T01:12:03Z"
   },
   {
-    "id": "awb_2473ed322b47b92bc1ed",
-    "name": "European School Radio",
-    "country": "GR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://europeanschoolradio.eu/",
-    "favicon": "https://europeanschoolradio.eu/img/pop-up-player.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
-  },
-  {
     "id": "awb_9592c95215c018cc37b8",
     "name": "Evolution Radio",
     "country": "GR",
@@ -9869,31 +9832,15 @@
       "oldies"
     ],
     "tags": [
-      "1980s",
-      "1990s",
       "2000s",
       "80s",
       "90s"
     ],
     "homepage": "https://www.grooveradio.rf.gd/",
-    "favicon": "https://www.grooveradio.rf.gd/wp-content/uploads/2024/02/groove-radio-Photoroom.png-Photoroom.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-23T23:40:04Z"
-  },
-  {
-    "id": "awb_b47dcfc197bd57fe104b",
-    "name": "Groove Radio Lounge",
-    "country": "GR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.grooveradio.rf.gd/",
-    "favicon": "https://www.grooveradio.rf.gd/wp-content/uploads/2024/02/groove-radio-Photoroom.png-Photoroom.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-08-24"
   },
   {
     "id": "awb_b4320b8a51c189656080",
@@ -10338,7 +10285,7 @@
       "trance"
     ],
     "homepage": "https://www.home891.gr/",
-    "favicon": "http://resources.live24.gr/resources/images/stations/506cebee-9bb7-4f39-9d98-40d9c3cd2612.png",
+    "favicon": "https://www.home891.gr/media/logo-white-small.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T05:51:55Z"
@@ -17571,6 +17518,31 @@
     "updatedAt": "2026-12-25T21:38:30Z"
   },
   {
+    "id": "awb_af2c2afc0f81c8169239",
+    "name": "PLANET RADIO 128k",
+    "country": "GR",
+    "subdivision": null,
+    "languages": [
+      "el",
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "disco",
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://bestgreek.info/",
+    "favicon": "https://bestgreek.info/logo-planetradio-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T17:17:10Z"
+  },
+  {
     "id": "awb_48faad13e448df6b77ea",
     "name": "Play 91.5",
     "country": "GR",
@@ -17760,7 +17732,7 @@
   },
   {
     "id": "awb_508fc4dac57140de0b4d",
-    "name": "Point-Radio",
+    "name": "Point Radio",
     "country": "GR",
     "subdivision": "Kentrikí Makedonía",
     "languages": [
@@ -22752,16 +22724,12 @@
       "el"
     ],
     "categories": [],
-    "tags": [
-      "gr",
-      "greece",
-      "rest-europe"
-    ],
+    "tags": [],
     "homepage": null,
     "favicon": "https://ui-avatars.com/api/?name=Radio+DIVA&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:53:21Z"
+    "updatedAt": "2026-12-26T09:51:21Z"
   },
   {
     "id": "awb_606d8d5b86fb7eb09e24",
@@ -30864,6 +30832,24 @@
     "updatedAt": "2026-12-13T11:24:34Z"
   },
   {
+    "id": "awb_5920ac1b84574af7f7b2",
+    "name": "Άρτεμις",
+    "country": "GR",
+    "subdivision": "Attikí",
+    "languages": [
+      "el"
+    ],
+    "categories": [],
+    "tags": [
+      "pet radio"
+    ],
+    "homepage": "https://www.artemis-strays.gr/",
+    "favicon": "https://resources.live24.gr/resources/images/stations/01a05fd4-5c3d-4a98-8ac4-6cb49da32375.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T17:33:47Z"
+  },
+  {
     "id": "awb_0ba75693fe43b57c1433",
     "name": "Αρχάγγελος 94.1",
     "country": "GR",
@@ -31907,25 +31893,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:09:35Z"
-  },
-  {
-    "id": "awb_c04564abf2ad2ed5e468",
-    "name": "Ελληνάδικο 102",
-    "country": "GR",
-    "subdivision": "Attikí",
-    "languages": [],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "greek pop",
-      "mainstream"
-    ],
-    "homepage": "https://ellinadikofm.gr/",
-    "favicon": "https://ellinadikofm.gr/wp-content/uploads/2021/10/logo-2-e1635543792780.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-28T18:39:49Z"
   },
   {
     "id": "awb_b8f0acdfd05320bfbb32",
@@ -34374,8 +34341,8 @@
       "orthodox christian",
       "religious"
     ],
-    "homepage": "https://radiolydia.com/",
-    "favicon": "https://radiolydia.com/wp-content/uploads/2024/12/radio-lidia-logo-2024.jpg",
+    "homepage": "http://www.radiolydia.com/",
+    "favicon": "https://resources.live24.gr/resources/images/stations/32467e44-f554-4493-9c40-64bc44e070fb.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T08:49:26Z"
@@ -34413,7 +34380,7 @@
       "pop",
       "rock"
     ],
-    "homepage": "https://www.lihnarifm.gr/",
+    "homepage": "http://www.lihnarifm.gr/",
     "favicon": "https://resources.live24.gr/resources/images/stations/67df9a42-33f9-4ce0-842a-d39310db1a9c.jpg",
     "type": null,
     "sourceCount": 2,
@@ -35257,24 +35224,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T10:24:21Z"
-  },
-  {
-    "id": "awb_27500e950c9f438ed50b",
-    "name": "Ο σταθμός των εργαζομένων 96.5",
-    "country": "GR",
-    "subdivision": "Stereá Elláda",
-    "languages": [
-      "el"
-    ],
-    "categories": [],
-    "tags": [
-      "workers union"
-    ],
-    "homepage": "http://www.965fm.gr/",
-    "favicon": "https://resources.live24.gr/resources/images/stations/8d25af43-d052-4dbc-834b-e0f87d25e040.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:34:38Z"
   },
   {
     "id": "awb_0e8163fe41eb0a7a8e54",

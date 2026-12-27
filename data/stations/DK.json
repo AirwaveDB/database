@@ -261,10 +261,8 @@
     "id": "awb_ada5fbcb5ec3573e18d9",
     "name": "Charlie Classical",
     "country": "DK",
-    "subdivision": "Syddanmark",
-    "languages": [
-      "da"
-    ],
+    "subdivision": null,
+    "languages": [],
     "categories": [
       "classical"
     ],
@@ -274,24 +272,8 @@
     "homepage": "https://charlie.nu/",
     "favicon": "https://charlie.nu/",
     "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-12-12T08:20:50Z"
-  },
-  {
-    "id": "awb_8f6342f6bca80c7a129a",
-    "name": "Charlie Min Efterskole Radio",
-    "country": "DK",
-    "subdivision": "Syddanmark",
-    "languages": [
-      "da"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://charlie.nu/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T13:07:34Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-08-24"
   },
   {
     "id": "awb_7d676721dd560311a9c7",
@@ -900,7 +882,7 @@
   },
   {
     "id": "awb_6da0c54cfc95b7fc3981",
-    "name": "DR P4 København",
+    "name": "DR p4 København",
     "country": "DK",
     "subdivision": null,
     "languages": [
@@ -910,8 +892,8 @@
     "tags": [
       "regional radio"
     ],
-    "homepage": "http://www.dr.dk/p4kbh",
-    "favicon": "http://www.dr.dk/favicon.ico",
+    "homepage": "https://www.dr.dk/lyd/programmer",
+    "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T01:07:32Z"
@@ -964,7 +946,7 @@
       "adult-contemporary",
       "regional radio"
     ],
-    "homepage": "http://www.dr.dk/p4vest",
+    "homepage": "https://www.dr.dk/lyd/p4vest",
     "favicon": "http://www.dr.dk/favicon.ico",
     "type": null,
     "sourceCount": 4,

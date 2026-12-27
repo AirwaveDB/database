@@ -5573,7 +5573,7 @@
   },
   {
     "id": "awb_d4bfb7345ded7206638c",
-    "name": "Cacao-Radio",
+    "name": "Cacao Radio",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -12938,7 +12938,7 @@
   },
   {
     "id": "awb_87e4ca1405efdd70daed",
-    "name": "FIP Electro",
+    "name": "Fip Electro",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -12952,7 +12952,7 @@
       "electronic"
     ],
     "homepage": "https://www.radiofrance.fr/fip/radio-electro",
-    "favicon": "https://www.radiofrance.fr/pikapi/images/bf85964f-395a-4e6a-beb4-6cc0590d20bb/2048",
+    "favicon": "https://dbs.radioline.fr/pictures/radio_aceab763e567bd2f18c4ccf1c084298f/logo600.jpg",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-25T19:42:41Z"
@@ -14784,6 +14784,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-06T12:18:56Z"
+  },
+  {
+    "id": "awb_cf3a08f557451d96f448",
+    "name": "France Hits Radio",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits"
+    ],
+    "homepage": "https://www.francehitsradio.fr/",
+    "favicon": "https://www.francehitsradio.fr/medias/site/logos/logo-france-hits-radio-2025.jpg?v=1",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T08:39:00Z"
   },
   {
     "id": "awb_1dc8ef586f413c40f241",
@@ -18861,8 +18881,8 @@
       "hotmix",
       "pop"
     ],
-    "homepage": "https://www.hotmixradio.com/",
-    "favicon": "https://www.hotmixradio.com/favicon.ico",
+    "homepage": "https://hotmixradio.com/",
+    "favicon": "https://cdn.hotmixradio.com/hotmix-2000s-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-18T18:14:54Z"
@@ -19374,8 +19394,8 @@
       "hotmix",
       "pop"
     ],
-    "homepage": "https://www.hotmixradio.com/",
-    "favicon": "https://www.hotmixradio.com/favicon.ico",
+    "homepage": "https://hotmixradio.com/",
+    "favicon": "https://cdn.hotmixradio.com/hotmix-dance-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-18T18:14:54Z"
@@ -21502,6 +21522,27 @@
     "updatedAt": "2026-01-14T22:54:11Z"
   },
   {
+    "id": "awb_886c7bd1b01d0be775f1",
+    "name": "IN2MIXX",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "club",
+      "hits"
+    ],
+    "homepage": "https://in2mixxradio.com/",
+    "favicon": "https://in2mixxradio.com/uploads/6b228d400bf34/site/1797708341_8d95e208824c9a0f9c0e.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T07:56:42Z"
+  },
+  {
     "id": "awb_ea7a00cbaa6ac3f5a607",
     "name": "InDi RaDio",
     "country": "FR",
@@ -23085,24 +23126,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T15:07:52Z"
-  },
-  {
-    "id": "awb_34cb218ce0f3dd0507c3",
-    "name": "KFM",
-    "country": "FR",
-    "subdivision": "Guyane (française)",
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [
-      "outre-mer"
-    ],
-    "homepage": "http://kfmguyane.fr/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:53:03Z"
   },
   {
     "id": "awb_7470107e13ffbec5ec15",
@@ -26699,7 +26722,7 @@
     "tags": [
       "1980s"
     ],
-    "homepage": "https://www.maxi80.com/",
+    "homepage": "http://www.maxi80.com/",
     "favicon": "https://cdn-radiotime-logos.tunein.com/s108907d.png",
     "type": null,
     "sourceCount": 2,
@@ -26707,7 +26730,7 @@
   },
   {
     "id": "awb_aa7e713993dc04c5b80b",
-    "name": "MAXI FRANCE",
+    "name": "Maxi France",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -31126,7 +31149,7 @@
     "tags": [
       "new music"
     ],
-    "homepage": "https://www.nova.fr/radios/nouvo-nova/",
+    "homepage": "https://www.nova.fr/",
     "favicon": "https://www.nova.fr/wp-content/thumbnails/uploads/sites/2/2024/04/NOVA-NOUVO-400x496-1-t-1260x1260.png",
     "type": null,
     "sourceCount": 3,
@@ -31336,7 +31359,7 @@
       "soul"
     ],
     "homepage": "https://www.nova.fr/radios/nova-soul/",
-    "favicon": "https://www.nova.fr/favicon.ico",
+    "favicon": "https://www.nova.fr/wp-content/thumbnails/uploads/sites/2/2024/04/NOVA-SOUL-400x496-1-t-1006x1006.png",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-12T01:06:59Z"
@@ -37956,20 +37979,6 @@
     "updatedAt": "2026-12-11T21:44:58Z"
   },
   {
-    "id": "awb_4242dc875d1bdd4fe48f",
-    "name": "Puissance Max la Radio",
-    "country": "FR",
-    "subdivision": "Auvergne-Rhône-Alpes",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://puissance-max-la-radio.fr/",
-    "favicon": "https://www.image-heberg.fr/files/17675323612993863926.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:20:52Z"
-  },
-  {
     "id": "awb_142ddd7b8f645bc9d71b",
     "name": "Puls Radio",
     "country": "FR",
@@ -38959,7 +38968,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://www.radioarialongwy54.com/",
+    "homepage": "https://www.radioarialongwy54.com/invites-du-jour-podcast",
     "favicon": "https://www.wix.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
@@ -40538,7 +40547,7 @@
       "classical",
       "talk & speech"
     ],
-    "homepage": "http://www.radiocourtoisie.fr/",
+    "homepage": "https://www.radiocourtoisie.fr/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -41669,14 +41678,13 @@
     "categories": [],
     "tags": [
       "relax",
-      "relax associative",
       "relaxation"
     ],
     "homepage": "http://www.radioflemme.com/",
-    "favicon": "http://www.radioflemme.com/__ovh/common/img/favicon.ico",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-15T03:34:16Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-01-15T02:41:59Z"
   },
   {
     "id": "awb_cafb6647642a64c6072f",
@@ -41872,7 +41880,7 @@
   },
   {
     "id": "awb_5478f63cd5230bb69cfd",
-    "name": "Radio G",
+    "name": "Radio G!",
     "country": "FR",
     "subdivision": null,
     "languages": [],
@@ -44713,7 +44721,7 @@
   },
   {
     "id": "awb_783f7bd5d0e0d9d88795",
-    "name": "Radio Pulsar",
+    "name": "RADIO PULSAR",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -45178,22 +45186,6 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
-    "id": "awb_cef9b68ecb475452bb62",
-    "name": "Radio SCOOP - Bourg",
-    "country": "FR",
-    "subdivision": "Auvergne-Rhône-Alpes",
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.radioscoop.com/",
-    "favicon": "https://www.radioscoop.com/favicon.ico",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-11T22:48:22Z"
-  },
-  {
     "id": "awb_cc454c2e80a90b30f0c5",
     "name": "Radio SCOOP - Lyon",
     "country": "FR",
@@ -45252,6 +45244,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:06Z"
+  },
+  {
+    "id": "awb_cef9b68ecb475452bb62",
+    "name": "Radio Scoop Bourg",
+    "country": "FR",
+    "subdivision": "Auvergne-Rhône-Alpes",
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://radioscoop.com/",
+    "favicon": "https://www.radioscoop.com/favicon.ico",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T22:48:22Z"
   },
   {
     "id": "awb_c8e3016f622babe1415e",
@@ -46654,14 +46662,12 @@
       "fr"
     ],
     "categories": [],
-    "tags": [
-      "various"
-    ],
+    "tags": [],
     "homepage": "https://radiozinzine.org/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-25T21:05:41Z"
+    "updatedAt": "2026-12-26T08:46:58Z"
   },
   {
     "id": "awb_3184303c9e1059ff5d5d",
@@ -47951,7 +47957,7 @@
     "tags": [
       "pop"
     ],
-    "homepage": "http://www.rcvfm.fr/",
+    "homepage": "https://www.rcvfm.fr/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -48012,16 +48018,12 @@
       "fr"
     ],
     "categories": [],
-    "tags": [
-      "fr",
-      "france",
-      "western-europe"
-    ],
+    "tags": [],
     "homepage": "https://ecmanager5.pro-fhi.net/",
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fecmanager5.pro-fhi.net&size=128",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:26:20Z"
+    "updatedAt": "2026-12-26T09:16:15Z"
   },
   {
     "id": "awb_51b15c71255d9b013e12",
@@ -50375,22 +50377,6 @@
     "updatedAt": "2026-12-18T10:26:02Z"
   },
   {
-    "id": "awb_d584504f2362d91a27aa",
-    "name": "Rv7 Mix",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=Rv7+Mix&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T17:22:46Z"
-  },
-  {
     "id": "awb_98e54951f8fdd2edf5ad",
     "name": "RVA radio",
     "country": "FR",
@@ -52004,6 +51990,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T03:45:13Z"
+  },
+  {
+    "id": "awb_fdc2e22d639e16ef58dd",
+    "name": "Sunny One",
+    "country": "FR",
+    "subdivision": "Pyrénées-Atlantiques",
+    "languages": [
+      "eu"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "disco",
+      "new wave",
+      "pop",
+      "top 40",
+      "variety"
+    ],
+    "homepage": "http://sunny-one.net/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T07:08:35Z"
   },
   {
     "id": "awb_231fb1f53e6e665f21bc",
@@ -54711,7 +54722,7 @@
       "pop hits"
     ],
     "homepage": "https://www.voltigeradio.net/",
-    "favicon": "https://image.radioking.io/radios/184318/logo/c526e36e-1f91-40a3-b10e-84a3a6dc24b4.png",
+    "favicon": "https://www.voltigeradio.net/api/profile-photo.php?id=1",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T08:23:03Z"
