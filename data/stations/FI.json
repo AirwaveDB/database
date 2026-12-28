@@ -1035,7 +1035,7 @@
     "id": "awb_6df4ae1937d0cc33e057",
     "name": "Radio Auran Aallot",
     "country": "FI",
-    "subdivision": "Southwest Finland (Varsinais-Suomi)",
+    "subdivision": "Varsinais-Suomi",
     "languages": [
       "fi"
     ],
@@ -2259,15 +2259,22 @@
       "fi",
       "sv"
     ],
-    "categories": [],
+    "categories": [
+      "news",
+      "public"
+    ],
     "tags": [
-      "music"
+      "finnish",
+      "music",
+      "news",
+      "public radio",
+      "sveriges radio"
     ],
     "homepage": "https://sverigesradio.se/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-24"
+    "favicon": "https://sverigesradio.se/dist/images/apple-touch-icon-default.png",
+    "type": "public",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-25T19:05:25Z"
   },
   {
     "id": "awb_0c6fc4f3614c195b3bba",

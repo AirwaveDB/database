@@ -1366,10 +1366,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.242radio.com/",
-    "favicon": "https://www.242radio.com/index_htm_files/25526@2x.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-22T13:30:26Z"
+    "updatedAt": "2026-12-28T09:43:33Z"
   },
   {
     "id": "awb_751ce899b980e3e62aa2",
@@ -1788,7 +1788,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.bradio.co.uk/",
-    "favicon": "https://mmo.aiircdn.com/347/5f5f74965d55b.png",
+    "favicon": "https://mmo.aiircdn.com/347/62b4dc758ba9d.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-04-25T14:01:33Z"
@@ -3004,20 +3004,6 @@
     "updatedAt": "2026-12-17T07:11:41Z"
   },
   {
-    "id": "awb_bd340511739f6e4b5908",
-    "name": "Arabika Radio - راديو أرابيكا",
-    "country": "GB",
-    "subdivision": "England",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://arabika.co.uk/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:26:38Z"
-  },
-  {
     "id": "awb_5e0665c873becb45cbbe",
     "name": "Archive Radio",
     "country": "GB",
@@ -3504,7 +3490,7 @@
       "pop",
       "trance"
     ],
-    "homepage": "https://banitamaxx.pl/",
+    "homepage": "http://banitamaxx.pl/",
     "favicon": "http://banitamaxx.pl/favicon.ico",
     "type": null,
     "sourceCount": 2,
@@ -4868,7 +4854,7 @@
       "bbc",
       "bristol"
     ],
-    "homepage": "https://www.bbc.co.uk/sounds/play/live/bbc_radio_bristol",
+    "homepage": "https://www.bbc.co.uk/sounds/schedules/bbc_radio_bristol",
     "favicon": "https://sounds.files.bbci.co.uk/3.9.4/networks/bbc_radio_bristol/colour_default.svg",
     "type": null,
     "sourceCount": 2,
@@ -7392,10 +7378,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.forces.net/radio/stations/bfbs-radio-2",
-    "favicon": "http://www.forces.net//themes/custom/forcesnet/mstile-144x144.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:34:17Z"
+    "updatedAt": "2026-12-28T09:20:31Z"
   },
   {
     "id": "awb_fe1755f57141f2506fa4",
@@ -8208,7 +8194,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://bouncy-vibes.co.uk/",
-    "favicon": "https://bouncy-vibes.co.uk/images/favicon.ico",
+    "favicon": "https://bouncy-vibes.co.uk/img/play.gif",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-04-28T01:28:15Z"
@@ -8738,15 +8724,25 @@
     "id": "awb_921746df7583ee5fb875",
     "name": "Brooklands Radio",
     "country": "GB",
-    "subdivision": null,
+    "subdivision": "Surrey",
     "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.brooklandsradio.co.uk/index.html",
+    "categories": [
+      "community",
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "local talk",
+      "pop"
+    ],
+    "homepage": "https://www.brooklandsradio.co.uk/",
     "favicon": "https://www.brooklandsradio.co.uk/images/brooklandsradio_logo2019.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "type": "community",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-24T02:21:59Z"
   },
   {
     "id": "awb_01afce9613995a7063a0",
@@ -9170,6 +9166,28 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T10:38:40Z"
+  },
+  {
+    "id": "awb_6b22e476ce61fe389888",
+    "name": "Capital (Nottinghamshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "nottinghamshire",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/",
+    "favicon": "https://www.capitalfm.com/assets_v4r/capital/img/favicon-196x196.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T23:39:33Z"
   },
   {
     "id": "awb_320c76261d500789e676",
@@ -9686,28 +9704,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-26T23:07:00Z"
-  },
-  {
-    "id": "awb_6b22e476ce61fe389888",
-    "name": "Capital Nottinghamshire",
-    "country": "GB",
-    "subdivision": "England",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "nottinghamshire",
-      "pop",
-      "top 40"
-    ],
-    "homepage": "https://www.capitalfm.com/nottinghamshire/",
-    "favicon": "https://www.celsoazevedo.com/files/2026/capital-nottinghamshire.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-16T23:39:33Z"
   },
   {
     "id": "awb_5bb80c02a2d35a9625a6",
@@ -12912,29 +12908,6 @@
     "updatedAt": "2026-12-24T08:21:49Z"
   },
   {
-    "id": "awb_129f138a31ec7c8a094c",
-    "name": "Deveron FM",
-    "country": "GB",
-    "subdivision": "Scotland",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "community",
-      "news"
-    ],
-    "tags": [
-      "community radio",
-      "local news",
-      "variety"
-    ],
-    "homepage": "https://deveron.fm/",
-    "favicon": "https://deveron.fm/wp-content/uploads/2020/09/Deveron-FM-600x600-1.png",
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-17T06:04:14Z"
-  },
-  {
     "id": "awb_189d2008e73ee6d313e2",
     "name": "DevonAir Radio",
     "country": "GB",
@@ -15114,10 +15087,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://fogpointradio.com/",
-    "favicon": "https://fogpointradio.com/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-11T05:39:54Z"
+    "updatedAt": "2026-12-28T09:38:47Z"
   },
   {
     "id": "awb_506a1cb51d64daee82a7",
@@ -16501,7 +16474,7 @@
       "pop"
     ],
     "homepage": "https://www.glitterbeam.co.uk/",
-    "favicon": "https://usercontent.one/wp/www.glitterbeam.co.uk/wp-content/uploads/2023/09/GBRECSMALL4.png",
+    "favicon": "https://www.glitterbeam.co.uk/wp-content/uploads/2023/09/G-flat-color-scaled.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T17:18:51Z"
@@ -18579,10 +18552,10 @@
       "local radio"
     ],
     "homepage": "https://www.hailshamfm.com/",
-    "favicon": "https://www.hailshamfm.com/wp-content/uploads/2021/03/Hailsham-95.9FM-logo-NO-STRAP.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-28T09:10:30Z"
   },
   {
     "id": "awb_133e110f15b9f2c24cb3",
@@ -18679,6 +18652,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:08Z"
+  },
+  {
+    "id": "awb_c28997f2506166668185",
+    "name": "Hardcore Vibes Radio",
+    "country": "GB",
+    "subdivision": "Liverpool",
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "bouncy house and hard dance",
+      "hands-up anthems",
+      "old skool rave classics",
+      "uk hardcore and happy hardcore"
+    ],
+    "homepage": "https://hardcorevibes.tech/",
+    "favicon": "https://hardcorevibes.tech/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T23:32:42Z"
   },
   {
     "id": "awb_6fa40b36075d1e76332f",
@@ -24348,10 +24342,10 @@
       "klassic"
     ],
     "homepage": "http://hearme.fm/",
-    "favicon": "http://hearme.fm/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-12T07:31:41Z"
+    "updatedAt": "2026-12-28T09:41:57Z"
   },
   {
     "id": "awb_8bbac9c854bd67d3240b",
@@ -25238,7 +25232,7 @@
       "pop"
     ],
     "homepage": "https://www.heart.co.uk/gloucestershire/",
-    "favicon": "https://i.imgur.com/edFiUtK.jpg",
+    "favicon": "https://www.celsoazevedo.com/files/2026/heart-gloucestershire.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-17T00:25:00Z"
@@ -26177,7 +26171,7 @@
       "pop",
       "yorkshire"
     ],
-    "homepage": "https://www.heart.co.uk/yorkshire/",
+    "homepage": "https://www.heart.co.uk/yorkshire/radio/player/",
     "favicon": "https://www.celsoazevedo.com/files/2026/heart-yorkshire.png",
     "type": null,
     "sourceCount": 2,
@@ -28461,9 +28455,9 @@
   },
   {
     "id": "awb_020c8f41263519898368",
-    "name": "Impact Digital Radio",
+    "name": "Impact-Digital-Radio",
     "country": "GB",
-    "subdivision": "Renfrewshire",
+    "subdivision": "Scotland",
     "languages": [
       "en"
     ],
@@ -29625,7 +29619,7 @@
   },
   {
     "id": "awb_d4a8a74ebbe3d338cc32",
-    "name": "KAOS Sound",
+    "name": "Kaos Sound",
     "country": "GB",
     "subdivision": "Kent",
     "languages": [],
@@ -30855,39 +30849,6 @@
     "type": "community",
     "sourceCount": 1,
     "updatedAt": "2026-12-17T07:38:45Z"
-  },
-  {
-    "id": "awb_c11b8bf6d85dbf225374",
-    "name": "Leandra's Grooves Radio",
-    "country": "GB",
-    "subdivision": "England",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "electronic",
-      "hip-hop",
-      "pop",
-      "reggae",
-      "rock"
-    ],
-    "tags": [
-      "classic hits",
-      "disco",
-      "funk",
-      "hip hop",
-      "house",
-      "lovers rock",
-      "rare groove",
-      "reggae",
-      "soul",
-      "ukg"
-    ],
-    "homepage": "https://www.leandrasgrooves.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-24T00:29:09Z"
   },
   {
     "id": "awb_9a02d663d175143a1e86",
@@ -33191,7 +33152,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.mazoozie.com/",
-    "favicon": "https://www.mazoozie.com/img/logo-mazoozie-mashup.c4c3588a.png",
+    "favicon": "https://www.mazoozie.com/images/loader.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-06-28T13:32:35Z"
@@ -34183,8 +34144,8 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.movedahouse.com/",
-    "favicon": "https://www.movedahouse.com/wp-content/uploads/2018/01/mdh-172x172.jpg",
+    "homepage": "http://movedahouse.com/",
+    "favicon": "http://movedahouse.com/favicon.ico",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-06-14T13:54:36Z"
@@ -35342,7 +35303,7 @@
   },
   {
     "id": "awb_52a89c4daed787235f88",
-    "name": "NoiseBox Radio",
+    "name": "NOISEBOX RADIO",
     "country": "GB",
     "subdivision": null,
     "languages": [],
@@ -36443,10 +36404,10 @@
       "rock"
     ],
     "homepage": "https://www.ostm.co.uk/",
-    "favicon": "https://www.ostm.co.uk/img/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:17:13Z"
+    "updatedAt": "2026-12-28T09:37:11Z"
   },
   {
     "id": "awb_6b14ea162a70fce88e56",
@@ -36839,7 +36800,7 @@
     "tags": [
       "20s"
     ],
-    "homepage": "https://www.pastperfect.com/",
+    "homepage": "http://pastperfect.com/",
     "favicon": "https://www.pastperfect.com/wp-content/uploads/2023/07/Past-Perfect-Radio-e1688392518104-768x473.png",
     "type": null,
     "sourceCount": 2,
@@ -37149,7 +37110,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-12T04:32:27Z"
+    "updatedAt": "2026-12-28T09:33:58Z"
   },
   {
     "id": "awb_194a3e7342ce033f0664",
@@ -37940,7 +37901,7 @@
     "tags": [
       "british comedy"
     ],
-    "homepage": "https://www.internet-radio.com/station/britcom2/",
+    "homepage": "https://www.internet-radio.com/station/britcom3/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -41415,7 +41376,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:08:10Z"
+    "updatedAt": "2026-12-28T09:39:14Z"
   },
   {
     "id": "awb_2a1a63a4f9eca59aff83",
@@ -41555,6 +41516,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T15:35:02Z"
+  },
+  {
+    "id": "awb_8573557991f8387932a5",
+    "name": "Real Bubble Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T19:55:20Z"
   },
   {
     "id": "awb_1c17f33ab7f9fa105001",
@@ -43121,10 +43098,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://sanskarradio.com/",
-    "favicon": "http://sanskarradio.com/wp-content/uploads/2018/10/logo-01.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:56:48Z"
+    "updatedAt": "2026-12-28T09:06:53Z"
   },
   {
     "id": "awb_35da215b54e752c716d9",
@@ -43933,7 +43910,7 @@
     "id": "awb_24ab40a4630244acc157",
     "name": "Smooth Bristol and Bath",
     "country": "GB",
-    "subdivision": "Bath and North East Somerset",
+    "subdivision": "England",
     "languages": [
       "en"
     ],
@@ -43946,7 +43923,7 @@
       "smooth"
     ],
     "homepage": "https://www.smoothradio.com/bristol/",
-    "favicon": "http://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
+    "favicon": "https://www.celsoazevedo.com/files/2026/smooth-bristol.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-16T22:39:02Z"
@@ -44665,7 +44642,7 @@
     "favicon": "https://www.celsoazevedo.com/files/2026/smooth-west-midlands.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-16T22:39:08Z"
+    "updatedAt": "2026-12-28T09:13:40Z"
   },
   {
     "id": "awb_c67067fd55a1f498001e",
@@ -45428,10 +45405,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.sohba.org/",
-    "favicon": "https://www.sohba.org/static/35df7ec86d.android-icon-192x192.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-28T09:39:14Z"
   },
   {
     "id": "awb_01d692b83de181a338c2",
@@ -46031,10 +46008,10 @@
       "uk garage"
     ],
     "homepage": "https://www.subjam.co.uk/",
-    "favicon": "https://www.subjam.co.uk/wp-content/uploads/2021/09/cropped-pr-demo3-favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:31:27Z"
+    "updatedAt": "2026-12-28T09:35:01Z"
   },
   {
     "id": "awb_f0cd65ba92be134a6cd5",
@@ -46740,6 +46717,33 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
+    "id": "awb_1ff5b945669e4774fde6",
+    "name": "Technique Radio",
+    "country": "GB",
+    "subdivision": "Derbyshire",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1980s",
+      "1990s",
+      "engineering",
+      "podcast",
+      "pop",
+      "rock",
+      "training"
+    ],
+    "homepage": "https://zeno.fm/radio/technique-radio/",
+    "favicon": "https://proxy.zeno.fm/content/stations/0db2c703-25f1-4971-99b1-945c9774dde5/image?u=1798371438000",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T18:31:38Z"
+  },
+  {
     "id": "awb_a14bd7f429401f1dfca0",
     "name": "Techno on Party Vibe Radio",
     "country": "GB",
@@ -46828,7 +46832,7 @@
   },
   {
     "id": "awb_731b891cf74346df72cc",
-    "name": "Teknival Radio",
+    "name": "TEKnival Radio",
     "country": "GB",
     "subdivision": null,
     "languages": [],
@@ -46852,7 +46856,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-12T00:17:08Z"
+    "updatedAt": "2026-12-28T09:04:32Z"
   },
   {
     "id": "awb_89b4ac71b561b88da3ea",
@@ -46942,13 +46946,13 @@
   },
   {
     "id": "awb_46964fa6e794ea54acd2",
-    "name": "The Bottom Line Liberia",
+    "name": "THE BOTTOM LINE LIBERIA",
     "country": "GB",
     "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.bottomlineliberia.com/",
+    "homepage": "http://bottomlineliberia.com/",
     "favicon": "https://www.bottomlineliberia.com/sitepad-data/uploads/2025/11/WhatsApp-Image-2025-11-20-at-23.24.42_9d5a4ac1.jpg",
     "type": null,
     "sourceCount": 2,
@@ -48363,7 +48367,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://truckstopradio.co.uk/",
-    "favicon": "https://truckstopradio.co.uk/favicon.ico",
+    "favicon": "https://truckstopradio.co.uk/autodj.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T07:15:37Z"
@@ -48945,10 +48949,10 @@
       "university radio"
     ],
     "homepage": "https://www.urfonline.com/",
-    "favicon": "https://www.urfonline.com/favicon-256x256.png",
+    "favicon": null,
     "type": "college",
     "sourceCount": 1,
-    "updatedAt": "2026-12-26T03:22:20Z"
+    "updatedAt": "2026-12-28T09:06:53Z"
   },
   {
     "id": "awb_d3ab4605b6b24a45d355",
@@ -49655,10 +49659,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://weblackradio.org/",
-    "favicon": "https://weblackradio.org/images/1534de6bf1609559b708e82ef57c76b2.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:09Z"
+    "updatedAt": "2026-12-28T09:04:32Z"
   },
   {
     "id": "awb_1a6546f53dc4e7075481",
@@ -50579,27 +50583,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T16:14:34Z"
-  },
-  {
-    "id": "awb_978be6a2eeb2627b6f94",
-    "name": "Zenith Classic Rock",
-    "country": "GB",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "rock"
-    ],
-    "tags": [
-      "art rock",
-      "classic rock"
-    ],
-    "homepage": "https://www.zenithclassicrock.com/",
-    "favicon": "https://pea.fm/uploads/posts/2020-08/1597928797_zenith-classic-rock.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:58:06Z"
   },
   {
     "id": "awb_70e00331ebac925eb5a8",

@@ -306,24 +306,6 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
-    "id": "awb_3b703052101094e6c35d",
-    "name": "Better Radio",
-    "country": "IL",
-    "subdivision": null,
-    "languages": [
-      "ar",
-      "en",
-      "he"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radio.betteradio.live/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T10:19:47Z"
-  },
-  {
     "id": "awb_9f981d3218ecca815a4c",
     "name": "Blue Greece",
     "country": "IL",
@@ -849,13 +831,13 @@
   },
   {
     "id": "awb_d4a9b492231a62dd1019",
-    "name": "Kan Tarbut",
+    "name": "KAN TARBUT",
     "country": "IL",
     "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.kan.org.il/content/kan/kan-tarbut/",
+    "homepage": "https://www.kan.org.il/live/#",
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/720/kan-tarbut.17461622.png",
     "type": null,
     "sourceCount": 2,
@@ -2688,17 +2670,25 @@
   },
   {
     "id": "awb_edd3c8ed05ea39330569",
-    "name": "TIMBR Radio",
+    "name": "TIMBR RADIO 24/7",
     "country": "IL",
     "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "languages": [
+      "ar",
+      "en",
+      "he"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "edm"
+    ],
     "homepage": "https://timbr.music/",
     "favicon": "https://timbr.music/apple-touch-icon.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-10-27T10:43:33Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-28T07:04:25Z"
   },
   {
     "id": "awb_1aabe939c9eecee91e3d",

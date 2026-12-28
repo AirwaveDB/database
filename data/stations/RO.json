@@ -433,15 +433,14 @@
       "rock"
     ],
     "tags": [
-      "adult contemporary",
       "adult-contemporary",
       "pop",
       "rock"
     ],
     "homepage": "https://antennaweb.it/antenna-web-oradea/",
-    "favicon": "https://antennaweb.it/wp-content/uploads/2024/07/Antenna-Web-Oradea-romania.png",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -2204,6 +2203,31 @@
     "updatedAt": "2026-12-25T12:10:17Z"
   },
   {
+    "id": "awb_a6d901b992070d334fea",
+    "name": "DeepSound Radio",
+    "country": "RO",
+    "subdivision": "Maramureș",
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "ambient",
+      "electronic"
+    ],
+    "tags": [
+      "chillout",
+      "deep house",
+      "electronic",
+      "house",
+      "relaxing"
+    ],
+    "homepage": "https://www.deepsound-radio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T14:01:57Z"
+  },
+  {
     "id": "awb_a098df8b945002b0842a",
     "name": "DejaVuMusic -MG Kollyma",
     "country": "RO",
@@ -3407,10 +3431,10 @@
       "country"
     ],
     "homepage": "http://www.focusfm.ro/",
-    "favicon": "http://www.focusfm.ro/wp-content/uploads/2017/01/focus_fm_sigla_decembrie_2016-e1485617733611.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-24T09:26:36Z"
+    "updatedAt": "2026-12-28T09:29:25Z"
   },
   {
     "id": "awb_524eb9912692a83a78f4",
@@ -4295,7 +4319,6 @@
     ],
     "categories": [],
     "tags": [
-      "adult contemporany",
       "cultural",
       "dezbateri diverse",
       "stiri"
@@ -4304,7 +4327,7 @@
     "favicon": "https://jurnalfm.ro/wp-content/uploads/2020/02/jurnal-fm-logo-fara-fereastra-300x103.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-25T20:05:58Z"
+    "updatedAt": "2026-12-27T10:00:52Z"
   },
   {
     "id": "awb_3194aeb9c3066791ed8e",
@@ -6589,13 +6612,15 @@
       "pop"
     ],
     "tags": [
+      "local radio",
       "pop",
+      "top 40",
       "top-40"
     ],
     "homepage": "https://www.profm.ro/",
-    "favicon": null,
+    "favicon": "https://www.profm.ro/static/theme-repo/bin/images/logo-profm.png",
     "type": null,
-    "sourceCount": 1,
+    "sourceCount": 2,
     "updatedAt": "2026-08-24"
   },
   {
@@ -15844,22 +15869,6 @@
     "updatedAt": "2026-02-22T06:04:55Z"
   },
   {
-    "id": "awb_9512d4aef0914e3e9f79",
-    "name": "Stil România -Radio Stil Dance",
-    "country": "RO",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "dance"
-    ],
-    "homepage": "https://www.facebook.com/people/Radio-Stil-Oficial/100092264674282/",
-    "favicon": "https://play-lh.googleusercontent.com/iP4ePfGMfG3juEavcLE8lazbWBE9xmq3pFj0DHLS5qOAtHku4GbAAfrPT_UtXxE2gg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-22T05:52:37Z"
-  },
-  {
     "id": "awb_04e8f68c852b801492c3",
     "name": "Stil România -Radio Stil Manele",
     "country": "RO",
@@ -16121,25 +16130,20 @@
     ],
     "tags": [
       "blues",
-      "classic rock",
       "classic-rock",
       "country",
       "folk",
-      "folk music",
       "pop",
-      "pop rock",
       "pop-music",
       "pop-rock",
-      "rhythm",
-      "rhythm and blues",
       "rock",
       "soul"
     ],
     "homepage": "https://supersonicradio.ro/",
-    "favicon": "https://supersonicradio.ro/wp-content/uploads/2020/10/cropped-Favicon-Supersonic-white-512x512px-1-300x300.jpg",
+    "favicon": null,
     "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-12-24T05:56:32Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-08-24"
   },
   {
     "id": "awb_95310da7c23057d91caa",
@@ -17606,6 +17610,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T20:48:35Z"
+  },
+  {
+    "id": "awb_da15179eeaeb5d2999ad",
+    "name": "Vivi FM",
+    "country": "RO",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "dance",
+      "etno",
+      "populară"
+    ],
+    "homepage": "http://www.radiovivi.ro/",
+    "favicon": "https://play-lh.googleusercontent.com/pLShCCYfCKLle9yUpzL-EQ04H2JgF22SWaSv5GCvoAO7aly5KBH-bsrRnqJGkrezpDF7",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-02-07T11:45:27Z"
   },
   {
     "id": "awb_bfa85b4ebc0cf4691194",

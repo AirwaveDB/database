@@ -523,6 +523,20 @@
     "updatedAt": "2026-12-25T16:02:23Z"
   },
   {
+    "id": "awb_cbaefe6e777c3436db7b",
+    "name": "FM POPULAR 103.1",
+    "country": "PY",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://www.hoy.com.py/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T01:20:32Z"
+  },
+  {
     "id": "awb_f9c07ff71e57a25c3745",
     "name": "FM Rio 105.1",
     "country": "PY",
@@ -555,7 +569,7 @@
     "homepage": "http://goradio.com.py/",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-23"
   },
   {
@@ -935,6 +949,23 @@
     "updatedAt": "2026-12-25T23:12:00Z"
   },
   {
+    "id": "awb_0ffacd5c9aacd00b83c3",
+    "name": "Partido Colorado",
+    "country": "PY",
+    "subdivision": null,
+    "languages": [
+      "es",
+      "gn"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://rds3.desdeparaguay.net/",
+    "favicon": "https://ui-avatars.com/api/?name=Partido+Colorado&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T17:10:08Z"
+  },
+  {
     "id": "awb_80409599f3ed17c1f105",
     "name": "Polca Paraguaya Online",
     "country": "PY",
@@ -1105,6 +1136,27 @@
     "updatedAt": "2026-01-15T08:27:11Z"
   },
   {
+    "id": "awb_d9b37f55b8dfae44e502",
+    "name": "Radio Aranduka 87.9 FM",
+    "country": "PY",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "pop",
+      "talk",
+      "world"
+    ],
+    "homepage": "https://m.desdeparaguay.com/aranduka",
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240809_152448137.jpg?alt=media&token=c2f91e77-f1e2-4779-aefc-625153c140a5",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T20:56:06Z"
+  },
+  {
     "id": "awb_e92c87f6ae016701d78f",
     "name": "Radio Arasuncion",
     "country": "PY",
@@ -1131,6 +1183,30 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T17:12:23Z"
+  },
+  {
+    "id": "awb_95240474c8e99cd0809c",
+    "name": "Radio Aspen 102.7 FM",
+    "country": "PY",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "dance",
+      "hip hop",
+      "pop",
+      "rock",
+      "top 40"
+    ],
+    "homepage": "http://www.radioaspen.com.py/",
+    "favicon": "https://www.radioaspen.com.py/wp-content/uploads/2021/05/cropped-android-chrome-512x512-1-1-180x180.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T00:34:39Z"
   },
   {
     "id": "awb_492d9aac86835746295c",
@@ -1471,19 +1547,22 @@
       "es"
     ],
     "categories": [
+      "latin",
       "pop"
     ],
     "tags": [
       "dance",
       "latina",
+      "latino",
       "pop",
-      "top 40"
+      "top 40",
+      "varios"
     ],
     "homepage": "http://www.estacion40.com.py/",
-    "favicon": null,
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240930_211923664.jpg?alt=media&token=754b957d-19bb-49d6-8748-4da589fb8939",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:22:03Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-25T18:00:37Z"
   },
   {
     "id": "awb_30538c7e0bd93cb2ad81",
@@ -1730,6 +1809,27 @@
     "updatedAt": "2026-12-26T07:02:05Z"
   },
   {
+    "id": "awb_744236c6a3bde3cfc9eb",
+    "name": "Radio Mix 90.1 FM",
+    "country": "PY",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "rock",
+      "soft"
+    ],
+    "homepage": "https://radiomix.com.py/",
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240809_152219338.jpg?alt=media&token=75e6cd7a-5213-4c68-afe8-fbe9968b6dc8",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T01:17:07Z"
+  },
+  {
     "id": "awb_6b8bb0b8f04193adc503",
     "name": "Radio Montecarlo",
     "country": "PY",
@@ -1888,18 +1988,20 @@
     "subdivision": null,
     "languages": [],
     "categories": [
+      "latin",
       "pop"
     ],
     "tags": [
       "dance",
       "latina",
+      "latino",
       "pop",
       "spanish"
     ],
     "homepage": "http://www.palma.com.py/",
-    "favicon": null,
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240930_212416672.jpg?alt=media&token=fb9395f8-389a-4d42-ac12-0e7da655b528",
     "type": null,
-    "sourceCount": 1,
+    "sourceCount": 2,
     "updatedAt": "2026-12-26T05:02:15Z"
   },
   {
@@ -1958,6 +2060,30 @@
     "updatedAt": "2026-11-29T21:07:57Z"
   },
   {
+    "id": "awb_697e7604d0751e4f7a66",
+    "name": "Radio Sagrados Online",
+    "country": "PY",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "rock",
+      "soft",
+      "top 40"
+    ],
+    "homepage": "http://rsonline.com.py/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-15T01:19:21Z"
+  },
+  {
     "id": "awb_2eebf38bf490a9e1e7ec",
     "name": "Radio Sonica Paraguay",
     "country": "PY",
@@ -1990,6 +2116,23 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T22:48:47Z"
+  },
+  {
+    "id": "awb_c296e58098307005b244",
+    "name": "Radio StudioFm 92.1",
+    "country": "PY",
+    "subdivision": null,
+    "languages": [
+      "es",
+      "gn"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://rds3.desdeparaguay.net/",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+StudioFm+92.1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T18:33:31Z"
   },
   {
     "id": "awb_0cde2230eea63605451c",
@@ -2040,28 +2183,11 @@
       "pop",
       "rap"
     ],
-    "homepage": "http://www.urbana.com.py/",
-    "favicon": null,
+    "homepage": "https://urbana.com.py/",
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240930_212316657.jpg?alt=media&token=19071bd7-a09d-492a-8c04-5faf673b3c09",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T13:02:34Z"
-  },
-  {
-    "id": "awb_ee13beef472f6b700cef",
-    "name": "Radio Urundey 103.3",
-    "country": "PY",
-    "subdivision": null,
-    "languages": [
-      "es",
-      "gn"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://hostipar.com/",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhostipar.com&size=128",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T17:57:16Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-25T20:26:14Z"
   },
   {
     "id": "awb_d1da3030f6150e55fad2",
@@ -2181,6 +2307,46 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T13:31:39Z"
+  },
+  {
+    "id": "awb_4a5beb8a3c6dce612249",
+    "name": "Radio Ysapy",
+    "country": "PY",
+    "subdivision": null,
+    "languages": [
+      "es",
+      "gn"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://streamsoymedios.com/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamsoymedios.com&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T01:58:57Z"
+  },
+  {
+    "id": "awb_43d44542b2e1594191e4",
+    "name": "Radio Ysapy 90.7 FM",
+    "country": "PY",
+    "subdivision": null,
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "pop",
+      "spanish",
+      "top 40"
+    ],
+    "homepage": "http://radioysapy.com.py/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-15T00:50:24Z"
   },
   {
     "id": "awb_24209f49b51d421c64c9",

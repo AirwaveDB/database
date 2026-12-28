@@ -1890,7 +1890,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://goldfm.be/#!",
-    "favicon": "https://goldfm.be/wp-content/uploads/2020/09/GOLDFMNEWLOGO3-170x170.png",
+    "favicon": "http://www.goldfm.be/favicon.ico",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-11T20:06:32Z"
@@ -2513,7 +2513,7 @@
   },
   {
     "id": "awb_2975664e262473fb4b1b",
-    "name": "Joe Gold",
+    "name": "JOE Gold",
     "country": "BE",
     "subdivision": "Vlaams Gewest",
     "languages": [],
@@ -2523,7 +2523,7 @@
     "tags": [
       "oldies"
     ],
-    "homepage": "https://www.joe.be/",
+    "homepage": "https://joe.be/",
     "favicon": "https://cdn-radio.dpgmedia.net/7/32/78/a4/113/JOE_GOLD-7-WEBSITE-220x220.png",
     "type": null,
     "sourceCount": 3,
@@ -2889,7 +2889,7 @@
       "classical",
       "classical music"
     ],
-    "homepage": "https://www.laclassica.be/",
+    "homepage": "https://laclassica.be/",
     "favicon": "https://laclassica.be/favicon.ico",
     "type": null,
     "sourceCount": 3,
@@ -6653,24 +6653,6 @@
     "updatedAt": "2026-12-12T00:30:07Z"
   },
   {
-    "id": "awb_a41571a35557db7d1f7f",
-    "name": "Radio Passion FM",
-    "country": "BE",
-    "subdivision": null,
-    "languages": [
-      "de",
-      "fr",
-      "nl"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-26T08:35:36Z"
-  },
-  {
     "id": "awb_881f448f72674a732342",
     "name": "Radio Phébus",
     "country": "BE",
@@ -6743,6 +6725,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T01:46:49Z"
+  },
+  {
+    "id": "awb_c1427b17124fdb50fc97",
+    "name": "Radio PSJC",
+    "country": "BE",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "fr",
+      "nl"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T02:20:52Z"
   },
   {
     "id": "awb_56085f5327be72884d03",
@@ -7328,7 +7328,7 @@
     "id": "awb_bb6587e3c219f246e9a3",
     "name": "Radio Victoria",
     "country": "BE",
-    "subdivision": "Vlaanderen",
+    "subdivision": "Vlaams Gewest",
     "languages": [
       "nl"
     ],
@@ -8020,7 +8020,7 @@
       "rtbf"
     ],
     "homepage": "https://www.rtbf.be/classic21/",
-    "favicon": "https://www.radio.fr/300/classic21.jpeg",
+    "favicon": "https://www.rtbf.be/favicon.ico",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-25T17:11:46Z"
@@ -10462,10 +10462,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.willy.radio/",
-    "favicon": "https://www.willy.radio/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-28T09:02:48Z"
   },
   {
     "id": "awb_8dc60e8a51de4fb2af51",

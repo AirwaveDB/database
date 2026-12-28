@@ -1170,10 +1170,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://alleenklassiek.nl/",
-    "favicon": "https://postimg.cc/tYHwZ27g",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:07:10Z"
+    "updatedAt": "2026-12-28T09:02:17Z"
   },
   {
     "id": "awb_78e53a514cf1ad73f6ab",
@@ -1440,7 +1440,7 @@
       "top-40"
     ],
     "homepage": "http://www.anzoradio.com/",
-    "favicon": "https://i0.wp.com/anzoradio.com/wp-content/uploads/2024/08/2023anzoradiologo_300px.png",
+    "favicon": "https://anzoradio.com/wp-content/uploads/2023/09/2023anzoradiologo_600px.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-25T20:58:51Z"
@@ -3585,6 +3585,22 @@
     "updatedAt": "2026-12-12T00:28:20Z"
   },
   {
+    "id": "awb_9cf40b07880755201b2d",
+    "name": "Dance.FM",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "nl"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://dancefm.net/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fdancefm.net&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T21:54:05Z"
+  },
+  {
     "id": "awb_5135c4c047cbcf1edc6c",
     "name": "DANCE.FM :: The Beat of Amsterdam ::",
     "country": "NL",
@@ -5450,7 +5466,7 @@
       "regional news"
     ],
     "homepage": "https://glowfm.nl/",
-    "favicon": "https://www.glowfm.nl/img/logo.svg",
+    "favicon": "https://glowfm.nl/favicon.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-25T10:51:51Z"
@@ -5776,6 +5792,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T07:45:36Z"
+  },
+  {
+    "id": "awb_548a609d192cbb82e732",
+    "name": "greenhell",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "sonic the hedgehog"
+    ],
+    "homepage": "https://greenhell.ddns.net/",
+    "favicon": "https://greenhell.ddns.net/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T20:29:11Z"
   },
   {
     "id": "awb_57382458bb7a67f0d7ca",
@@ -6582,31 +6614,6 @@
     "updatedAt": "2026-08-31T17:23:44Z"
   },
   {
-    "id": "awb_cc4946c998ed6f8c3cfc",
-    "name": "Hollands Geluid",
-    "country": "NL",
-    "subdivision": "Gelderland",
-    "languages": [
-      "nl"
-    ],
-    "categories": [
-      "christmas"
-    ],
-    "tags": [
-      "christmas",
-      "dutch",
-      "hollands",
-      "kerst",
-      "levenslied",
-      "nederlandstalig"
-    ],
-    "homepage": "https://hollandsgeluid.netlify.app/",
-    "favicon": "https://hollandsgeluid.netlify.app/icoon-512.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:54:40Z"
-  },
-  {
     "id": "awb_33eaf118b0e61e7b452d",
     "name": "Hollands Op Zijn Best",
     "country": "NL",
@@ -6980,7 +6987,7 @@
   },
   {
     "id": "awb_e323d039870b38474d96",
-    "name": "i-turn Radio",
+    "name": "i-turn radio",
     "country": "NL",
     "subdivision": null,
     "languages": [
@@ -6998,7 +7005,7 @@
       "rock",
       "soul"
     ],
-    "homepage": "https://i-turnradio.nl/",
+    "homepage": "http://i-turnradio.nl/",
     "favicon": "https://i-turnradio.nl/images/icon-192x192.webp",
     "type": null,
     "sourceCount": 3,
@@ -8193,30 +8200,6 @@
     "updatedAt": "2026-07-18T06:10:07Z"
   },
   {
-    "id": "awb_a4d48793c1d741b251bb",
-    "name": "K-Void FM",
-    "country": "NL",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "ai",
-      "funk",
-      "mystery",
-      "news",
-      "void"
-    ],
-    "homepage": "https://fm.lazers.st/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-06T22:28:44Z"
-  },
-  {
     "id": "awb_a62e7a6ac9fb1301619d",
     "name": "Kaas FM",
     "country": "NL",
@@ -8498,10 +8481,10 @@
       "alternative rock"
     ],
     "homepage": "https://kink.nl/kink90s",
-    "favicon": "https://kink.nl/_next/image?url=https%3A%2F%2Fapi.kink.nl%2Fcache%2Fi%2F4000%2Fimages%2F4414.w1600.b80bbb6.c013fc6.q90.jpg&w=1920&q=75",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-24T08:45:10Z"
+    "updatedAt": "2026-12-28T09:22:16Z"
   },
   {
     "id": "awb_c682151263d5176cd22b",
@@ -9668,8 +9651,8 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://ai-metal-radio-station.nl/",
-    "favicon": "https://ai-metal-radio-station.nl/favicon.png",
+    "homepage": "https://www.ai-metal-radio-station.nl/",
+    "favicon": "https://www.ai-metal-radio-station.nl/img/ai-radio.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-05-31T18:29:57Z"
@@ -10568,6 +10551,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T03:00:03Z"
+  },
+  {
+    "id": "awb_9d9e6eb3494cd7ce6310",
+    "name": "NPO 2 Radio",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "nl"
+    ],
+    "categories": [],
+    "tags": [
+      "dutch",
+      "english"
+    ],
+    "homepage": "https://www.nporadio2.nl/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T14:17:55Z"
   },
   {
     "id": "awb_e89710fa0eae35f5010a",
@@ -11847,7 +11849,7 @@
       "dutch music",
       "piratenhits"
     ],
-    "homepage": "http://www.oudepiratenhits.nl/",
+    "homepage": "https://oudepiratenhits.nl/",
     "favicon": "https://oudepiratenhits.nl/wp-content/uploads/2020/09/logo-27.png",
     "type": null,
     "sourceCount": 2,
@@ -13043,6 +13045,103 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-23T01:32:10Z"
+  },
+  {
+    "id": "awb_321513999b69def03b2c",
+    "name": "Platinum 90's",
+    "country": "NL",
+    "subdivision": "Zuid-Holland",
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1990s",
+      "eurodance",
+      "pop",
+      "rnb",
+      "rock"
+    ],
+    "homepage": "https://platinumradio.nl/",
+    "favicon": "https://platinumradio.nl/android-chrome-512x512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:15:57Z"
+  },
+  {
+    "id": "awb_ad4e5b2fac2adb1376ba",
+    "name": "Platinum Dance",
+    "country": "NL",
+    "subdivision": "Zuid-Holland",
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "disco",
+      "electro",
+      "house",
+      "trance"
+    ],
+    "homepage": "https://platinumradio.nl/",
+    "favicon": "https://platinumradio.nl/android-chrome-512x512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:15:58Z"
+  },
+  {
+    "id": "awb_d1b1649f087cc9a5c27a",
+    "name": "Platinum Radio",
+    "country": "NL",
+    "subdivision": "Zuid-Holland",
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "1990s",
+      "hits",
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://platinumradio.nl/",
+    "favicon": "https://platinumradio.nl/android-chrome-512x512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:15:56Z"
+  },
+  {
+    "id": "awb_4319f308e962492c1d57",
+    "name": "Platinum Rock",
+    "country": "NL",
+    "subdivision": "Zuid-Holland",
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "alternative",
+      "classic rock",
+      "indie",
+      "rock"
+    ],
+    "homepage": "https://platinumradio.nl/",
+    "favicon": "https://platinumradio.nl/android-chrome-512x512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:15:59Z"
   },
   {
     "id": "awb_b341f81aa1ee3ccff68c",
@@ -15476,20 +15575,6 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
-    "id": "awb_651e065bdef54cda6dbe",
-    "name": "Radio Halloo",
-    "country": "NL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.radiohalloo.nl/",
-    "favicon": "https://www.radiohalloo.nl/wp-content/uploads/2022/01/cropped-icon-radio-halloo-180x180.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:37:17Z"
-  },
-  {
     "id": "awb_68f36b0c0cb3285fd371",
     "name": "Radio Hanzestad Etherpiraten",
     "country": "NL",
@@ -17214,7 +17299,7 @@
     "favicon": "https://cmde4gpbhib.b-cdn.net/w_320,h_320,q_85/4k3hucsw1kfn-radio-veronica-programma-thumbnail.jpg",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-01-15T04:22:03Z"
+    "updatedAt": "2026-12-28T09:38:47Z"
   },
   {
     "id": "awb_3b818be40d3f39294eb0",
@@ -17365,22 +17450,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_adfbf889481073bdcaca",
-    "name": "Radio Zuyd",
-    "country": "NL",
-    "subdivision": "Limburg",
-    "languages": [
-      "nl"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://radiozuyd.nl/",
-    "favicon": "http://radiozuyd.nl/wp-content/uploads/2018/11/Logo-Radio-Zuyd-2.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T19:49:18Z"
   },
   {
     "id": "awb_e6df3c36d513a28ca764",
@@ -17900,25 +17969,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T17:11:02Z"
-  },
-  {
-    "id": "awb_ac6256ecc6197116b0b3",
-    "name": "Rara Radio",
-    "country": "NL",
-    "subdivision": null,
-    "languages": [
-      "en",
-      "nl"
-    ],
-    "categories": [],
-    "tags": [
-      "alternative"
-    ],
-    "homepage": "https://rararadio.org/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:15:01Z"
   },
   {
     "id": "awb_89d9a16a686a88be7266",
@@ -18564,10 +18614,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.robintimo.nl/",
-    "favicon": "https://www.robintimo.nl/wp-content/uploads/2022/10/Logo-van-Robintimo-Radio.webp",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-28T09:28:17Z"
   },
   {
     "id": "awb_5e861603883a9420d91a",
@@ -20284,6 +20334,22 @@
     "updatedAt": "2026-01-14T22:54:12Z"
   },
   {
+    "id": "awb_b54e38db1c6f53539b5e",
+    "name": "Soulbox Radio",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "nl"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://soulboxradio.com/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsoulboxradio.com&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T03:37:20Z"
+  },
+  {
     "id": "awb_1fbaf0d5c85b4e4c121b",
     "name": "SoulRadio",
     "country": "NL",
@@ -20640,8 +20706,8 @@
     "homepage": null,
     "favicon": null,
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-15T14:38:05Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T06:54:46Z"
   },
   {
     "id": "awb_8dfd1d8506c4a3f3f1b2",
@@ -22554,8 +22620,8 @@
       "pop",
       "top 40"
     ],
-    "homepage": "https://www.x1043.com/",
-    "favicon": "https://cdn.radoxo.com/images/sint-maarten/x-1043.avif?v=1790766001",
+    "homepage": "https://x1043.com/",
+    "favicon": "https://cdn.radio-addict.com/media/stream/96339c1c-0601-11e8-ae97-52543be04c81_4691101CF87A9722738E6EC71885FEE5_5218a9_a6b816efe4ba450682e490d509934b92.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-23T01:13:07Z"

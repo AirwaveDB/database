@@ -1683,7 +1683,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-24T06:21:52Z"
+    "updatedAt": "2026-12-28T09:02:48Z"
   },
   {
     "id": "awb_7e67546ec7121404dbb3",
@@ -2813,25 +2813,6 @@
     "updatedAt": "2026-12-24T04:34:05Z"
   },
   {
-    "id": "awb_ca8aa951f967bbdbd7b2",
-    "name": "Avtoradio-Balakovo",
-    "country": "RU",
-    "subdivision": "Saratovskaja oblast'",
-    "languages": [],
-    "categories": [
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "pop rock"
-    ],
-    "homepage": "https://www.avtoradio.ru/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:24:42Z"
-  },
-  {
     "id": "awb_915e5223b34dd5edd10a",
     "name": "B гостях у Бpюнеточки",
     "country": "RU",
@@ -2864,6 +2845,29 @@
     "updatedAt": "2026-12-13T10:24:22Z"
   },
   {
+    "id": "awb_67539144870dbff9d2e3",
+    "name": "BADfmRadio",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://badfm.ru/",
+    "favicon": "https://badfm.ru/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T16:59:52Z"
+  },
+  {
     "id": "awb_0c97493bade4daf3ba3a",
     "name": "Baltiyskiy Bereg",
     "country": "RU",
@@ -2887,6 +2891,35 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T01:13:18Z"
+  },
+  {
+    "id": "awb_40b2559b6b9a4428a3b4",
+    "name": "Banan4e FM",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1970s",
+      "1990s",
+      "disco",
+      "music 80s 90s",
+      "party hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://radio.banan4e.duckdns.org/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:38:15Z"
   },
   {
     "id": "awb_6007e0b0598773082aca",
@@ -3242,6 +3275,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-12T10:35:16Z"
+  },
+  {
+    "id": "awb_a22e2c0cbe52cef505bd",
+    "name": "bTuner's station",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "deep house",
+      "disco",
+      "disco house",
+      "italo disco",
+      "nu disco",
+      "soulful house"
+    ],
+    "homepage": "https://www.btuner.ru/",
+    "favicon": "https://www.btuner.ru/images/btuner-logo.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T22:37:32Z"
   },
   {
     "id": "awb_e747e3d872270d8596f0",
@@ -6747,10 +6805,10 @@
       "world wide ethno music & reports"
     ],
     "homepage": "https://ethnoradio.ru/",
-    "favicon": "https://ethnoradio.ru/wp-content/uploads/2023/01/logo_new00.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:46:56Z"
+    "updatedAt": "2026-12-28T09:18:14Z"
   },
   {
     "id": "awb_1e9b8b419100c3e75533",
@@ -9839,7 +9897,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-02-22T15:46:04Z"
+    "updatedAt": "2026-12-28T09:02:48Z"
   },
   {
     "id": "awb_6d11ff0edaebc1b13970",
@@ -10273,7 +10331,6 @@
     ],
     "tags": [
       "2023",
-      "adult conterporary",
       "best",
       "club",
       "club house",
@@ -10298,7 +10355,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T19:10:36Z"
+    "updatedAt": "2026-12-27T11:01:34Z"
   },
   {
     "id": "awb_a21bc6865fb1da0fea93",
@@ -15775,7 +15832,7 @@
       "rock"
     ],
     "homepage": "http://radcap.ru/artrock.html",
-    "favicon": "http://radcap.ru/apple-touch-icon.png",
+    "favicon": "http://radcap.ru/stylegraf/artrock2.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:03Z"
@@ -16396,8 +16453,8 @@
     "tags": [
       "chillout"
     ],
-    "homepage": "http://radcap.ru/chillout.html",
-    "favicon": "http://radcap.ru/stylegraf/chillout-c.jpg",
+    "homepage": "https://radcap.ru/chillout.html",
+    "favicon": "https://radcap.ru/apple-touch-icon.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-25T21:50:37Z"
@@ -16548,6 +16605,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:45Z"
+  },
+  {
+    "id": "awb_a74fc84e4bbb7c4d3f8d",
+    "name": "Radio Caprice - Classical Piano",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "classical"
+    ],
+    "tags": [
+      "classical",
+      "piano"
+    ],
+    "homepage": "http://radcap.ru/classicalpiano.html",
+    "favicon": "http://radcap.ru/apple-touch-icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T09:20:48Z"
   },
   {
     "id": "awb_b05197b585c44515cba6",
@@ -19782,7 +19860,7 @@
   },
   {
     "id": "awb_9441478c7278df1a5958",
-    "name": "Radio Caprice - Piano",
+    "name": "Radio Caprice - PIANO",
     "country": "RU",
     "subdivision": null,
     "languages": [],
@@ -19793,7 +19871,7 @@
       "piano"
     ],
     "homepage": "http://radcap.ru/piano.html",
-    "favicon": "http://radcap.ru/graf2/rclogo.png",
+    "favicon": "http://radcap.ru/apple-touch-icon.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-24T10:38:40Z"
@@ -19874,6 +19952,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
+    "id": "awb_3b62d6fe4c0a56df9597",
+    "name": "Radio Caprice - Post Grunge",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "post grunge"
+    ],
+    "homepage": "http://radcap.ru/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:09Z"
   },
   {
     "id": "awb_d3360c160e745e91a591",
@@ -22082,10 +22176,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radiokult.ru/",
-    "favicon": "https://radiokult.ru/wp-content/uploads/2024/05/cropped-a1733ee4-1022-49ab-9108-38e1061d4cbc-180x180.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:07:07Z"
+    "updatedAt": "2026-12-28T09:41:57Z"
   },
   {
     "id": "awb_8d620b8033c5628dccc2",
@@ -22611,26 +22705,6 @@
     "updatedAt": "2026-10-20T14:51:37Z"
   },
   {
-    "id": "awb_9269704cc4e0c771bccf",
-    "name": "Radio Melodiya",
-    "country": "RU",
-    "subdivision": null,
-    "languages": [
-      "ru"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "hits"
-    ],
-    "homepage": "https://radiomelody.ru/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:11:33Z"
-  },
-  {
     "id": "awb_1ae2d61b4af4df735e6e",
     "name": "Radio METRO",
     "country": "RU",
@@ -22864,6 +22938,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T07:21:49Z"
+  },
+  {
+    "id": "awb_d38ca3044dc76c0e5d45",
+    "name": "Radio Novaya Rossiya",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "dance",
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://radionovaya.ru/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T18:04:56Z"
   },
   {
     "id": "awb_951ecb8004ff12b7b3c8",
@@ -23461,10 +23559,10 @@
       "electro house"
     ],
     "homepage": "https://www.radiorecord.ru/station/elect",
-    "favicon": "https://www.radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-28T09:22:16Z"
   },
   {
     "id": "awb_c03a11786683c93c9b72",
@@ -23591,10 +23689,10 @@
       "electronic"
     ],
     "homepage": "https://radiorecord.ru/",
-    "favicon": "https://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-28T09:44:41Z"
   },
   {
     "id": "awb_e470c414e97e4865f6fe",
@@ -23866,10 +23964,10 @@
       "oldies"
     ],
     "homepage": "https://salyutfm.ru/",
-    "favicon": "https://www.salyutfm.ru/wp-content/uploads/2023/11/cropped-logotip-180x180.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-24T09:32:31Z"
+    "updatedAt": "2026-12-28T09:37:11Z"
   },
   {
     "id": "awb_ae36969d72761af09e16",
@@ -24501,7 +24599,7 @@
     "homepage": "https://radonezh.ru/",
     "favicon": "https://radonezh.ru/sites/default/files/favicon.ico",
     "type": null,
-    "sourceCount": 1,
+    "sourceCount": 2,
     "updatedAt": "2026-01-14T23:15:05Z"
   },
   {
@@ -25349,22 +25447,8 @@
     "updatedAt": "2026-01-15T00:49:40Z"
   },
   {
-    "id": "awb_f4895deda29ceb8cf659",
-    "name": "Rock FM 95.2 ver.2",
-    "country": "RU",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://streema.com/radios/Rock_FM_5",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-09T00:01:43Z"
-  },
-  {
     "id": "awb_acb220a2b061df732688",
-    "name": "ROCK FM, 00s",
+    "name": "Rock FM 00s",
     "country": "RU",
     "subdivision": null,
     "languages": [
@@ -25381,6 +25465,20 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T05:25:40Z"
+  },
+  {
+    "id": "awb_f4895deda29ceb8cf659",
+    "name": "Rock FM 95.2 ver.2",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://streema.com/radios/Rock_FM_5",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-09T00:01:43Z"
   },
   {
     "id": "awb_e53aac1c077f566fc2e0",
@@ -28403,7 +28501,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-28T09:06:53Z"
   },
   {
     "id": "awb_415bbed7ee17b5e9798a",
@@ -31014,7 +31112,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:33:22Z"
+    "updatedAt": "2026-12-28T09:20:31Z"
   },
   {
     "id": "awb_186c83549e68d650fb96",
@@ -32607,7 +32705,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T23:12:51Z"
+    "updatedAt": "2026-12-28T09:37:11Z"
   },
   {
     "id": "awb_c58630d5bf65848975a6",
@@ -35078,22 +35176,6 @@
     "updatedAt": "2026-01-15T02:12:24Z"
   },
   {
-    "id": "awb_676a798a22e9596affe1",
-    "name": "Ноябрьск 24",
-    "country": "RU",
-    "subdivision": "Jamalo-Neneckij avtonomnyj okrug",
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "информационное"
-    ],
-    "homepage": "https://topradio.me/noyabrsk-24",
-    "favicon": "https://topradio.me/assets/image/radio/180/noyabrsk-24.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:48:38Z"
-  },
-  {
     "id": "awb_779c9889f6e9678d7a43",
     "name": "НХА",
     "country": "RU",
@@ -35425,7 +35507,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:33:41Z"
+    "updatedAt": "2026-12-28T09:39:14Z"
   },
   {
     "id": "awb_fa28d33e0f8f56667216",
@@ -36508,7 +36590,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T23:57:38Z"
+    "updatedAt": "2026-12-28T09:02:49Z"
   },
   {
     "id": "awb_f25eb35eb54438c23b85",
@@ -37152,6 +37234,20 @@
     "updatedAt": "2026-12-26T02:53:12Z"
   },
   {
+    "id": "awb_bcb3ce26abd9826e53b1",
+    "name": "радио дача Магнитогорск",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://radio.o2promo.ru:8030/radio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
     "id": "awb_f973aee310999f92364b",
     "name": "Радио Дача Смоленск 89.9 FM",
     "country": "RU",
@@ -37759,26 +37855,6 @@
     "updatedAt": "2026-12-12T00:04:03Z"
   },
   {
-    "id": "awb_5da9a031915ab8c376d8",
-    "name": "Радио Мелодия Воронеж 106.8 FM",
-    "country": "RU",
-    "subdivision": null,
-    "languages": [
-      "ru"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "pop"
-    ],
-    "homepage": "https://top-radio.ru/voronezh/melodiya",
-    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240821_192027471.jpg?alt=media&token=27e2ae46-af80-45e8-a422-8c0f73f85c6f",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T21:28:39Z"
-  },
-  {
     "id": "awb_4b26622f229064f19dc8",
     "name": "Радио МЕТРО 102,4",
     "country": "RU",
@@ -37878,7 +37954,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:10Z"
+    "updatedAt": "2026-12-28T09:33:04Z"
   },
   {
     "id": "awb_4bd1cf5b2cba6a9da677",
@@ -39743,10 +39819,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://radiorecord.ru/",
-    "favicon": "http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:43:41Z"
+    "updatedAt": "2026-12-28T09:41:35Z"
   },
   {
     "id": "awb_5b28562f005c7215cd9d",
@@ -40667,6 +40743,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T07:43:38Z"
+  },
+  {
+    "id": "awb_6588b31de82193e46b55",
+    "name": "радио сердце Хакасии",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://xn----7sbbtifn7bjeha.xn--p1ai/news/novoe-radio-serdtse-hakasii-/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T09:10:30Z"
   },
   {
     "id": "awb_3fb3bfad9c96d6bb1798",
@@ -41679,6 +41769,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T17:29:24Z"
+  },
+  {
+    "id": "awb_b847ae3db2b7eed21f28",
+    "name": "Радонеж",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "religious",
+      "talk"
+    ],
+    "tags": [
+      "christian",
+      "talk"
+    ],
+    "homepage": "http://radonezh.ru/radio/",
+    "favicon": "https://lh3.ggpht.com/mbSvb2pszUx49gNzpgO6kE_U9xmG1gCm5s6ZiVBdiaTTo0v4r2kkQNXoAuJ7wJ-c8w=w300",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-15T03:56:47Z"
   },
   {
     "id": "awb_87571a0aac5506687186",
@@ -43844,6 +43956,22 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_fe7e1d45307164a4ce98",
+    "name": "Стан",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://4m3.ru/radio#stan",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T21:07:59Z"
+  },
+  {
     "id": "awb_f9c05bc773227779242c",
     "name": "Станция Кассиопея",
     "country": "RU",
@@ -44864,7 +44992,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T07:54:20Z"
+    "updatedAt": "2026-12-28T09:30:09Z"
   },
   {
     "id": "awb_95ba86722955355357a9",

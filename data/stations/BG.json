@@ -3481,32 +3481,6 @@
     "updatedAt": "2026-12-26T04:12:48Z"
   },
   {
-    "id": "awb_600874e55f8545eae18e",
-    "name": "Radio Fresh",
-    "country": "BG",
-    "subdivision": "Sofia",
-    "languages": [
-      "bg"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "commercial",
-      "dance",
-      "fresh",
-      "hits",
-      "pop",
-      "top",
-      "top30"
-    ],
-    "homepage": "http://radiofresh.bg/",
-    "favicon": "http://radiofresh.bg/i/logo.png",
-    "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-12-13T16:06:28Z"
-  },
-  {
     "id": "awb_a1a961d5c3c5f7dc47dc",
     "name": "Radio Fresh -Ruse 93,6 FM",
     "country": "BG",
@@ -3532,6 +3506,32 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_600874e55f8545eae18e",
+    "name": "Radio Fresh!",
+    "country": "BG",
+    "subdivision": "Sofia",
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "commercial",
+      "dance",
+      "fresh",
+      "hits",
+      "pop",
+      "top",
+      "top30"
+    ],
+    "homepage": "https://radiofresh.bg/",
+    "favicon": "https://radiofresh.bg/i/favicon.png",
+    "type": null,
+    "sourceCount": 3,
+    "updatedAt": "2026-12-13T16:06:28Z"
   },
   {
     "id": "awb_af3a967ccd110bea5165",
@@ -4660,9 +4660,9 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radiozara.bg/",
-    "favicon": null,
+    "favicon": "https://www.radiozara.bg/logo.png",
     "type": null,
-    "sourceCount": 1,
+    "sourceCount": 2,
     "updatedAt": "2026-08-24"
   },
   {
@@ -6564,7 +6564,7 @@
     "id": "awb_ceac03347026f81dacb7",
     "name": "��� � ����� �����",
     "country": "BG",
-    "subdivision": "Sofia (stolitsa)",
+    "subdivision": "Shumen",
     "languages": [
       "bg"
     ],
@@ -6578,7 +6578,7 @@
       "public radio",
       "talk"
     ],
-    "homepage": "https://bnrnews.bg/sofia",
+    "homepage": "https://bnrnews.bg/shumen",
     "favicon": null,
     "type": "public",
     "sourceCount": 6,

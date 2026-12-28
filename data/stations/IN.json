@@ -159,6 +159,24 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_b1568ec12172a4276458",
+    "name": "90s Super Hits (Telugu Big FM)",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:35Z"
+  },
+  {
     "id": "awb_75636d186ea4bc7812cd",
     "name": "90s-tamil-melodies",
     "country": "IN",
@@ -845,6 +863,25 @@
     "updatedAt": "2026-12-05T13:33:50Z"
   },
   {
+    "id": "awb_49e1fe700fde7516dc1e",
+    "name": "AIR Nagercoil",
+    "country": "IN",
+    "subdivision": "Tamil Nādu",
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "nagercoil",
+      "tamil"
+    ],
+    "homepage": "https://www.radioindialive.com/air-nagercoil-live-all-india-radio",
+    "favicon": "https://www.radioindialive.com//uploads/radios/nagercoilkumarifm.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T15:46:02Z"
+  },
+  {
     "id": "awb_812c3cc2721024752912",
     "name": "AIR News 24/7",
     "country": "IN",
@@ -1522,12 +1559,12 @@
     "updatedAt": "2026-12-23T11:35:48Z"
   },
   {
-    "id": "awb_90cddde3457aacfc6f91",
-    "name": "Akashvani Baripada",
+    "id": "awb_0af13e8c3ccf85df4d48",
+    "name": "Akashvani Barmer",
     "country": "IN",
-    "subdivision": "Odisha",
+    "subdivision": "Rājasthān",
     "languages": [
-      "or"
+      "hi"
     ],
     "categories": [
       "public"
@@ -1538,10 +1575,10 @@
       "public radio"
     ],
     "homepage": "https://akashvani.gov.in/radio/live.php",
-    "favicon": "https://dt89je83l7epy.cloudfront.net/images/RADIO_705237.jpg",
+    "favicon": "https://dt89je83l7epy.cloudfront.net/images/RADIO_742300.jpg",
     "type": "public",
     "sourceCount": 1,
-    "updatedAt": "2026-12-23T11:34:49Z"
+    "updatedAt": "2026-12-27T15:02:22Z"
   },
   {
     "id": "awb_28ff34ede6b4cc2a7421",
@@ -2179,6 +2216,28 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-12-23T11:33:17Z"
+  },
+  {
+    "id": "awb_0a849aa6075fdf906a9c",
+    "name": "Akashvani Dhule",
+    "country": "IN",
+    "subdivision": "Mahārāshtra",
+    "languages": [
+      "mr"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "akashvani",
+      "all india radio",
+      "public radio"
+    ],
+    "homepage": "https://akashvani.gov.in/radio/live.php",
+    "favicon": "https://dt89je83l7epy.cloudfront.net/images/RADIO_868166.jpg",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:24Z"
   },
   {
     "id": "awb_8d7dc4888a41add66693",
@@ -2912,6 +2971,28 @@
     "updatedAt": "2026-12-23T11:35:20Z"
   },
   {
+    "id": "awb_1e36d7f8623eb690d15a",
+    "name": "Akashvani Joranda",
+    "country": "IN",
+    "subdivision": "Odisha",
+    "languages": [
+      "or"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "akashvani",
+      "all india radio",
+      "public radio"
+    ],
+    "homepage": "https://akashvani.gov.in/radio/live.php",
+    "favicon": "https://dt89je83l7epy.cloudfront.net/images/RADIO_980324.jpg",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T11:34:56Z"
+  },
+  {
     "id": "awb_df2b79eb9fb928174726",
     "name": "Akashvani Jorhat",
     "country": "IN",
@@ -2994,6 +3075,28 @@
     "updatedAt": "2026-12-23T11:35:47Z"
   },
   {
+    "id": "awb_2b7e3848490e55d9ca69",
+    "name": "Akashvani Kalaburgi (Gulbarga)",
+    "country": "IN",
+    "subdivision": "Karnātaka",
+    "languages": [
+      "kn"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "akashvani",
+      "all india radio",
+      "public radio"
+    ],
+    "homepage": "https://akashvani.gov.in/radio/live.php",
+    "favicon": "https://dt89je83l7epy.cloudfront.net/images/RADIO_797239.jpg",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:13Z"
+  },
+  {
     "id": "awb_1f1112447a8168e9a718",
     "name": "Akashvani Kanpur",
     "country": "IN",
@@ -3014,26 +3117,6 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-12-23T11:35:52Z"
-  },
-  {
-    "id": "awb_afc3b86f8956f5c829fa",
-    "name": "Akashvani Kargil",
-    "country": "IN",
-    "subdivision": "Ladākh",
-    "languages": [],
-    "categories": [
-      "public"
-    ],
-    "tags": [
-      "akashvani",
-      "all india radio",
-      "public radio"
-    ],
-    "homepage": "https://akashvani.gov.in/radio/live.php",
-    "favicon": "https://dt89je83l7epy.cloudfront.net/images/RADIO_389223.jpg",
-    "type": "public",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-23T11:33:40Z"
   },
   {
     "id": "awb_dedd3756db66f604f952",
@@ -3267,29 +3350,6 @@
     "updatedAt": "2026-12-23T11:35:21Z"
   },
   {
-    "id": "awb_f15620dbdf61fe89cbc1",
-    "name": "Akashvani Kothagudem",
-    "country": "IN",
-    "subdivision": "Telangāna",
-    "languages": [
-      "te"
-    ],
-    "categories": [
-      "news",
-      "public",
-      "talk"
-    ],
-    "tags": [
-      "news talk",
-      "public radio"
-    ],
-    "homepage": "https://newsonair.gov.in/regional-units/hyderabad/",
-    "favicon": null,
-    "type": "public",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:52:03Z"
-  },
-  {
     "id": "awb_1831f4aab1bc9d3a64d9",
     "name": "Akashvani Kotputli",
     "country": "IN",
@@ -3435,6 +3495,26 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-12-23T11:35:09Z"
+  },
+  {
+    "id": "awb_012a51e800dc16f464cb",
+    "name": "Akashvani Lunglei",
+    "country": "IN",
+    "subdivision": "Mizoram",
+    "languages": [],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "akashvani",
+      "all india radio",
+      "public radio"
+    ],
+    "homepage": "https://akashvani.gov.in/radio/live.php",
+    "favicon": "https://dt89je83l7epy.cloudfront.net/images/RADIO_236171.jpg",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:29Z"
   },
   {
     "id": "awb_8e0a2359c0cf6bb8dfb4",
@@ -3583,6 +3663,48 @@
     "updatedAt": "2026-12-23T11:31:51Z"
   },
   {
+    "id": "awb_f6da3fea1b4b59f9d597",
+    "name": "Akashvani Mathura",
+    "country": "IN",
+    "subdivision": "Uttar Pradesh",
+    "languages": [
+      "hi"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "akashvani",
+      "all india radio",
+      "public radio"
+    ],
+    "homepage": "https://akashvani.gov.in/radio/live.php",
+    "favicon": "https://dt89je83l7epy.cloudfront.net/images/airmathura.jpg",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:18Z"
+  },
+  {
+    "id": "awb_0e33b5d5b4742f070367",
+    "name": "Akashvani Mhadei Panaji",
+    "country": "IN",
+    "subdivision": "Goa",
+    "languages": [],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "akashvani",
+      "all india radio",
+      "public radio"
+    ],
+    "homepage": "https://akashvani.gov.in/radio/live.php",
+    "favicon": "https://dt89je83l7epy.cloudfront.net/images/airmhadei.jpg",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:15Z"
+  },
+  {
     "id": "awb_1063b56c1851a784d631",
     "name": "Akashvani Mokokchung",
     "country": "IN",
@@ -3645,6 +3767,26 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-12-23T11:36:14Z"
+  },
+  {
+    "id": "awb_18b369af61257aa3a678",
+    "name": "Akashvani Nagaon",
+    "country": "IN",
+    "subdivision": "Assam",
+    "languages": [],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "akashvani",
+      "all india radio",
+      "public radio"
+    ],
+    "homepage": "https://akashvani.gov.in/radio/live.php",
+    "favicon": "https://dt89je83l7epy.cloudfront.net/images/RADIO_706896.jpg",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T11:32:17Z"
   },
   {
     "id": "awb_5f9c9260c40959ec0d9b",
@@ -3866,26 +4008,6 @@
     "updatedAt": "2026-12-23T11:34:26Z"
   },
   {
-    "id": "awb_a5fb769195dd3e4f8247",
-    "name": "Akashvani Pasighat",
-    "country": "IN",
-    "subdivision": "Arunāchal Pradesh",
-    "languages": [],
-    "categories": [
-      "public"
-    ],
-    "tags": [
-      "akashvani",
-      "all india radio",
-      "public radio"
-    ],
-    "homepage": "https://akashvani.gov.in/radio/live.php",
-    "favicon": "https://dt89je83l7epy.cloudfront.net/images/RADIO_941772.jpg",
-    "type": "public",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-23T11:31:58Z"
-  },
-  {
     "id": "awb_11a8f14b5481f752a416",
     "name": "Akashvani Patiala",
     "country": "IN",
@@ -3930,6 +4052,26 @@
     "updatedAt": "2026-12-23T11:36:05Z"
   },
   {
+    "id": "awb_abda4979b3013db54f14",
+    "name": "Akashvani Poonch",
+    "country": "IN",
+    "subdivision": "Jammu and Kashmīr",
+    "languages": [],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "akashvani",
+      "all india radio",
+      "public radio"
+    ],
+    "homepage": "https://akashvani.gov.in/radio/live.php",
+    "favicon": "https://i3.ytimg.com/vi/cdNMg3-pX1I/hqdefault.jpg",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:28Z"
+  },
+  {
     "id": "awb_a1d6caa999d9f4d71453",
     "name": "Akashvani Prayagraj",
     "country": "IN",
@@ -3960,18 +4102,44 @@
       "hi",
       "mr"
     ],
-    "categories": [],
+    "categories": [
+      "public"
+    ],
     "tags": [
       "air pune",
       "akashvani",
+      "all india radio",
       "marathi",
+      "public radio",
       "pune"
     ],
     "homepage": "https://akashvani.gov.in/radio/live.php",
-    "favicon": null,
-    "type": null,
+    "favicon": "https://dt89je83l7epy.cloudfront.net/images/airpune.jpg",
+    "type": "public",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-27T15:02:05Z"
+  },
+  {
+    "id": "awb_108d0b566227e4c45aa6",
+    "name": "Akashvani Pune FM",
+    "country": "IN",
+    "subdivision": "Mahārāshtra",
+    "languages": [
+      "mr"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "akashvani",
+      "all india radio",
+      "public radio"
+    ],
+    "homepage": "https://akashvani.gov.in/radio/live.php",
+    "favicon": "https://dt89je83l7epy.cloudfront.net/images/airpunefm.jpg",
+    "type": "public",
     "sourceCount": 1,
-    "updatedAt": "2026-11-29T16:06:01Z"
+    "updatedAt": "2026-12-27T15:02:06Z"
   },
   {
     "id": "awb_14e51ed3477d11c875f9",
@@ -4038,6 +4206,28 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-12-23T11:32:24Z"
+  },
+  {
+    "id": "awb_7270877f405a1865f744",
+    "name": "Akashvani Raichur",
+    "country": "IN",
+    "subdivision": "Karnātaka",
+    "languages": [
+      "kn"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "akashvani",
+      "all india radio",
+      "public radio"
+    ],
+    "homepage": "https://akashvani.gov.in/radio/live.php",
+    "favicon": "https://dt89je83l7epy.cloudfront.net/images/RADIO_919759.jpg",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:20Z"
   },
   {
     "id": "awb_a0913fadf34e197714aa",
@@ -4148,6 +4338,28 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-12-23T11:36:31Z"
+  },
+  {
+    "id": "awb_a7846ba102f5108551d3",
+    "name": "Akashvani Rewa",
+    "country": "IN",
+    "subdivision": "Madhya Pradesh",
+    "languages": [
+      "hi"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "akashvani",
+      "all india radio",
+      "public radio"
+    ],
+    "homepage": "https://akashvani.gov.in/radio/live.php",
+    "favicon": "https://dt89je83l7epy.cloudfront.net/images/RADIO_671538.jpg",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:10Z"
   },
   {
     "id": "awb_708fd2b236306cb513ea",
@@ -4935,26 +5147,6 @@
     "updatedAt": "2026-12-23T11:34:31Z"
   },
   {
-    "id": "awb_e06ca3cd4b22270dfa7f",
-    "name": "Akashvani Ziro",
-    "country": "IN",
-    "subdivision": "Arunāchal Pradesh",
-    "languages": [],
-    "categories": [
-      "public"
-    ],
-    "tags": [
-      "akashvani",
-      "all india radio",
-      "public radio"
-    ],
-    "homepage": "https://akashvani.gov.in/radio/live.php",
-    "favicon": "https://dt89je83l7epy.cloudfront.net/images/ZIRO.jpeg",
-    "type": "public",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-23T11:32:03Z"
-  },
-  {
     "id": "awb_ced4e76b16bca59ca743",
     "name": "akashvanikarnataka",
     "country": "IN",
@@ -5461,6 +5653,44 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_6851392315aa54242c4a",
+    "name": "AR Rahman Telugu",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:37Z"
+  },
+  {
+    "id": "awb_d23aaedf08d073203c03",
+    "name": "Arijit Hits",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "hi"
+    ],
+    "categories": [],
+    "tags": [
+      "arijit singh",
+      "bollywood",
+      "hindi"
+    ],
+    "homepage": "https://zeno.fm/radio/arijit-hits/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:45:50Z"
+  },
+  {
     "id": "awb_1990d937d4d8aaa98791",
     "name": "Arijit Singh",
     "country": "IN",
@@ -5567,6 +5797,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T03:11:24Z"
+  },
+  {
+    "id": "awb_cdd13e2fdeefa07304da",
+    "name": "Asha Bhosle",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "hi"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "asha bhosle",
+      "bollywood",
+      "hindi",
+      "oldies"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:47:06Z"
   },
   {
     "id": "awb_9f9c3794960a3763f41f",
@@ -5798,6 +6051,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T10:30:16Z"
+  },
+  {
+    "id": "awb_90e36db5abd50c9db46d",
+    "name": "Back 2 Back Hindi Songs",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "hi"
+    ],
+    "categories": [],
+    "tags": [
+      "bollywood",
+      "hindi"
+    ],
+    "homepage": "https://sites.google.com/view/classicradionetwork",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:45:59Z"
   },
   {
     "id": "awb_86566f768522de3ed295",
@@ -6319,6 +6591,28 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_b508c91ee4bc66953e2a",
+    "name": "Bolly Top 100",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "hi"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "bollywood",
+      "hindi",
+      "hits"
+    ],
+    "homepage": "https://zeno.fm/radio/bolly-top-100/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:45:52Z"
+  },
+  {
     "id": "awb_797500c823b784aad816",
     "name": "Bolly vibes radio",
     "country": "IN",
@@ -6666,6 +6960,28 @@
     "updatedAt": "2026-12-25T17:42:35Z"
   },
   {
+    "id": "awb_42395a5f6b5dc8fb1faa",
+    "name": "Bollywood Super Cool Hits",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "hi"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "bollywood",
+      "hindi",
+      "hits"
+    ],
+    "homepage": "https://zeno.fm/radio/bollywood-super-cool-hits/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:45:57Z"
+  },
+  {
     "id": "awb_2cc1839ec16fca8f553f",
     "name": "Bollywood Vishal Shekhar",
     "country": "IN",
@@ -6886,6 +7202,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T06:28:17Z"
+  },
+  {
+    "id": "awb_5963902d2ffb9f3de2bf",
+    "name": "Budhlada City Radio",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "pa"
+    ],
+    "categories": [],
+    "tags": [
+      "punjabi"
+    ],
+    "homepage": "https://budhladacityradio.weebly.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:22Z"
   },
   {
     "id": "awb_7e034fbd3df077d53b5d",
@@ -7365,6 +7699,24 @@
     "updatedAt": "2026-01-15T07:51:28Z"
   },
   {
+    "id": "awb_40fd590dfcfc6fbe8a36",
+    "name": "Dindigul City FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "tamil"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:47:08Z"
+  },
+  {
     "id": "awb_006d381425a1bf985ac9",
     "name": "Dipak",
     "country": "IN",
@@ -7685,6 +8037,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_9e0b56d1305920525d55",
+    "name": "Fidaa FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:38Z"
   },
   {
     "id": "awb_5f5348de0862dca3eb1d",
@@ -8543,6 +8913,42 @@
     "updatedAt": "2026-01-15T00:02:44Z"
   },
   {
+    "id": "awb_615aa000aeb8326c7200",
+    "name": "Ghantasala Hits",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:40Z"
+  },
+  {
+    "id": "awb_68477298cc4a8edd1f21",
+    "name": "Godavari Radio",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:41Z"
+  },
+  {
     "id": "awb_1b2d25dcddb2550a1e52",
     "name": "Golden Voice Radio",
     "country": "IN",
@@ -8575,6 +8981,22 @@
     "updatedAt": "2026-01-15T07:35:30Z"
   },
   {
+    "id": "awb_78386f7efc655cda4a36",
+    "name": "Goldy Aaradhna",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "devotional"
+    ],
+    "homepage": "https://zeno.fm/radio/goldy-aaradhna/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:05Z"
+  },
+  {
     "id": "awb_3ff145309acbe402fab5",
     "name": "Goldy Bhal",
     "country": "IN",
@@ -8603,6 +9025,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
+    "id": "awb_85add5d7d33daf73e89a",
+    "name": "Goldy Classic",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "classic",
+      "oldies"
+    ],
+    "homepage": "https://zeno.fm/radio/goldy-classic/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:04Z"
   },
   {
     "id": "awb_bb690f2b2c3632559434",
@@ -8645,6 +9086,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_4aa239f3f5ca29936fdf",
+    "name": "Goldy Gujarati",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "gu"
+    ],
+    "categories": [],
+    "tags": [
+      "gujarati"
+    ],
+    "homepage": "https://zeno.fm/radio/goldy-gujarati/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:02Z"
   },
   {
     "id": "awb_129f0f6589337d3b1f78",
@@ -8712,8 +9171,24 @@
     "homepage": "https://streamasiacdn.atc-labs.com/gunjanradio.aac",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-25T15:56:50Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_74c3d9daa92ad79c7666",
+    "name": "GupShup Internet Radio",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "assamese"
+    ],
+    "homepage": "https://gupshupradio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:59Z"
   },
   {
     "id": "awb_e86ef8d7058567a41d28",
@@ -8951,6 +9426,42 @@
     "updatedAt": "2026-12-25T20:30:15Z"
   },
   {
+    "id": "awb_eb37240c4a3bec53c330",
+    "name": "Hello Radio 90.8",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ml"
+    ],
+    "categories": [],
+    "tags": [
+      "malayalam"
+    ],
+    "homepage": "http://www.helloradio.in/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:47:12Z"
+  },
+  {
+    "id": "awb_6dedd10b1cc341f484ef",
+    "name": "Hello Telugu Radio",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:43Z"
+  },
+  {
     "id": "awb_4ad8fe1ec3298df9b4e0",
     "name": "Highrise 24/7 Radio - NAMASTE",
     "country": "IN",
@@ -9118,6 +9629,29 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_30f5de9930be5326200d",
+    "name": "Hits Of Asha Bhosle",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "hi"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "asha bhosle",
+      "bollywood",
+      "hindi",
+      "oldies"
+    ],
+    "homepage": "https://www.hitsofbollywood.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:45:54Z"
+  },
+  {
     "id": "awb_aa381c94d46ecdf72b24",
     "name": "Hits Of Bollywood",
     "country": "IN",
@@ -9206,7 +9740,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T12:51:55Z"
+    "updatedAt": "2026-12-28T09:29:25Z"
   },
   {
     "id": "awb_fd10ee6a72dfcadc645f",
@@ -9304,6 +9838,24 @@
     "updatedAt": "2026-12-26T01:07:07Z"
   },
   {
+    "id": "awb_2a4d50666aa152241914",
+    "name": "Ilayaraja Hits",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:44Z"
+  },
+  {
     "id": "awb_14084a9dbf2d9f1dd520",
     "name": "Ilayaraja Lite Radio",
     "country": "IN",
@@ -9366,6 +9918,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T04:36:26Z"
+  },
+  {
+    "id": "awb_ff45c164a03f81a7b368",
+    "name": "iLove FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:23Z"
   },
   {
     "id": "awb_26c49175aa03b77a9453",
@@ -9484,6 +10054,24 @@
     "updatedAt": "2026-12-24T10:27:08Z"
   },
   {
+    "id": "awb_a91c3ece86a68ea18d9f",
+    "name": "Indra Music Masti",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:46Z"
+  },
+  {
     "id": "awb_d025aac524ce0fa01e57",
     "name": "Indraprastha",
     "country": "IN",
@@ -9518,6 +10106,24 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_62838abe27a6cae711a6",
+    "name": "Isai Thentral Tamil Radio",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "tamil"
+    ],
+    "homepage": "https://zeno.fm/isai-thentral-tamil/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:41Z"
   },
   {
     "id": "awb_3277418ed1656c7ec6e2",
@@ -9566,6 +10172,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T04:11:16Z"
+  },
+  {
+    "id": "awb_5f8d142ecedc66299483",
+    "name": "Isha FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:48Z"
   },
   {
     "id": "awb_3ceceb47c3a7485dc15d",
@@ -9789,6 +10413,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T23:29:03Z"
+  },
+  {
+    "id": "awb_a705bb70a7bcf755276f",
+    "name": "Jesus Coming FM - Telugu",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:49Z"
   },
   {
     "id": "awb_c4b8d020f3b329f9cdf0",
@@ -10080,6 +10725,24 @@
     "updatedAt": "2026-12-26T04:30:16Z"
   },
   {
+    "id": "awb_0fb500f9ddfa26e47901",
+    "name": "Kathiravan FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "tamil"
+    ],
+    "homepage": "https://zeno.fm/radio/kathiravan-fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:13Z"
+  },
+  {
     "id": "awb_2b9e2fbb35c66593cd49",
     "name": "Kishore Kumar Radio",
     "country": "IN",
@@ -10126,6 +10789,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:02:44Z"
+  },
+  {
+    "id": "awb_21931f76f7c4b41c0266",
+    "name": "Kodairagam FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "tamil"
+    ],
+    "homepage": "https://kodairagamradio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:47Z"
   },
   {
     "id": "awb_144d797bc699744bccc3",
@@ -10240,6 +10921,20 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_66a4984b325dcb5b60cc",
+    "name": "Kushi FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://thamizhinifm.com/our-channels/kushi-fm",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:53Z"
+  },
+  {
     "id": "awb_05e711b0ad7ec30a4ef9",
     "name": "lankasrifm",
     "country": "IN",
@@ -10334,6 +11029,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:18:06Z"
+  },
+  {
+    "id": "awb_66c91e90a166cf964171",
+    "name": "Listen Gurbani",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "pa"
+    ],
+    "categories": [],
+    "tags": [
+      "devotional",
+      "gurbani",
+      "sikh"
+    ],
+    "homepage": "https://listengurbani.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:57Z"
   },
   {
     "id": "awb_b206663fff45c3b82fab",
@@ -10850,6 +11565,24 @@
     "updatedAt": "2026-01-15T06:46:22Z"
   },
   {
+    "id": "awb_6b64cde773c13c703015",
+    "name": "Melody Radio",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:53Z"
+  },
+  {
     "id": "awb_23cdf6e9006e3724b3db",
     "name": "Minnal FM",
     "country": "IN",
@@ -10952,6 +11685,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:51:12Z"
+  },
+  {
+    "id": "awb_58d35895128ab0d510ef",
+    "name": "MITS Radio 90.8 FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:51Z"
   },
   {
     "id": "awb_bb4bba519c5f7e059b6c",
@@ -11062,6 +11813,33 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_a0be7dc5df843797ab65",
+    "name": "mmi catholic media St. Xavier Province",
+    "country": "IN",
+    "subdivision": "Tamil Nādu",
+    "languages": [],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "24/7 catholic radio featuring holy mass",
+      "and catechism in tamil and english.",
+      "bible reflections",
+      "catholic tamil music",
+      "christian music",
+      "divine mercy chaplet",
+      "family programs",
+      "gospel readings",
+      "rosary",
+      "youth programs"
+    ],
+    "homepage": "https://divinewisdomministries.com/mmicatholicradio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T11:47:37Z"
   },
   {
     "id": "awb_6501108fe115008f1929",
@@ -11314,6 +12092,24 @@
     "updatedAt": "2026-12-12T00:13:44Z"
   },
   {
+    "id": "awb_5265cafb6c8e55de35e4",
+    "name": "MY FM - Jiyo Dil Se",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "hi"
+    ],
+    "categories": [],
+    "tags": [
+      "hindi"
+    ],
+    "homepage": "https://zeno.fm/radio/my-fm-jiyo-dil-se/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:33Z"
+  },
+  {
     "id": "awb_5b5f00706345b8b7d3c6",
     "name": "MY RADIO DJ",
     "country": "IN",
@@ -11360,6 +12156,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T04:45:19Z"
+  },
+  {
+    "id": "awb_1a3ee8d8c5a26f10f91e",
+    "name": "NAAN FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "tamil"
+    ],
+    "homepage": "https://naanmedia.in/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:39Z"
   },
   {
     "id": "awb_3e1b38ed37ddde3a69b2",
@@ -11506,6 +12320,24 @@
     "updatedAt": "2026-01-15T05:36:39Z"
   },
   {
+    "id": "awb_e467a91202a41680c33a",
+    "name": "Natham City FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "tamil"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:47:10Z"
+  },
+  {
     "id": "awb_bf0a425197810e703c31",
     "name": "ndtv",
     "country": "IN",
@@ -11548,6 +12380,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T03:38:28Z"
+  },
+  {
+    "id": "awb_be46fdf7066ac0c5713b",
+    "name": "Nee Swaram",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:55Z"
   },
   {
     "id": "awb_aa694ed955607e1307e7",
@@ -11646,6 +12499,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:51:15Z"
+  },
+  {
+    "id": "awb_50b0a907697429f44a91",
+    "name": "Nireekshana",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:57Z"
   },
   {
     "id": "awb_ecf85697bb9345753b83",
@@ -11982,6 +12856,24 @@
     "updatedAt": "2026-01-15T00:44:56Z"
   },
   {
+    "id": "awb_9433c4021b4a5d98488e",
+    "name": "Pop FM 2k23",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://zeno.fm/radio/pop-fm-2k23/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:19Z"
+  },
+  {
     "id": "awb_a77021b515d40c749fd5",
     "name": "pozhil-fm",
     "country": "IN",
@@ -12012,6 +12904,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T08:48:40Z"
+  },
+  {
+    "id": "awb_4fa838cb064c93c4c468",
+    "name": "Prema FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:58Z"
   },
   {
     "id": "awb_ecb533b7b027b60a04a5",
@@ -12229,6 +13139,24 @@
     "updatedAt": "2026-12-25T18:39:47Z"
   },
   {
+    "id": "awb_d6d86120d132c57153e0",
+    "name": "Radio Ala 90.8 FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:00Z"
+  },
+  {
     "id": "awb_86a6882798ace72b6604",
     "name": "Radio AmchiKONKANI",
     "country": "IN",
@@ -12268,6 +13196,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T04:47:12Z"
+  },
+  {
+    "id": "awb_65a60fad8bf5f8ebf873",
+    "name": "Radio Angelos",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ml"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "malayalam"
+    ],
+    "homepage": "https://radioangelos.org/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:29Z"
   },
   {
     "id": "awb_2058d4bf51bbb56b96cd",
@@ -12312,6 +13261,24 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_426d11ec625409a38173",
+    "name": "Radio Beat Love",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "tamil"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:47:16Z"
   },
   {
     "id": "awb_75109f61f0f8afc2b8b5",
@@ -12661,6 +13628,22 @@
     "updatedAt": "2026-12-26T03:20:41Z"
   },
   {
+    "id": "awb_6ef821ad05d1e7c46efd",
+    "name": "Radio Fresh Athani",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "bollywood"
+    ],
+    "homepage": "https://zeno.fm/radio/radio-fresh-athani/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:09Z"
+  },
+  {
     "id": "awb_1d91b9145c0ebb87f642",
     "name": "RADIO FUERZA 3",
     "country": "IN",
@@ -12727,6 +13710,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_a6e5dcaa570cfc749a74",
+    "name": "Radio Gramoday",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "hi"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "hindi"
+    ],
+    "homepage": "https://gramoday.com/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:31Z"
   },
   {
     "id": "awb_da8066f8d1286454cdb3",
@@ -12840,6 +13844,28 @@
     "updatedAt": "2026-12-24T03:49:09Z"
   },
   {
+    "id": "awb_37ff28be18975617b6ad",
+    "name": "Radio Indradhanush",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "hi"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "bollywood",
+      "hindi",
+      "oldies"
+    ],
+    "homepage": "https://www.radioindradhanush.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:37Z"
+  },
+  {
     "id": "awb_8ad26800cd68631b8279",
     "name": "Radio Ishara",
     "country": "IN",
@@ -12887,6 +13913,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:27:01Z"
+  },
+  {
+    "id": "awb_021ee28aff46897ad962",
+    "name": "Radio Jay Bhim",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "hi"
+    ],
+    "categories": [],
+    "tags": [
+      "bollywood",
+      "hindi"
+    ],
+    "homepage": "https://riggrodigital.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:35Z"
   },
   {
     "id": "awb_20cc696ec125b01d5af8",
@@ -13266,6 +14311,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T23:50:09Z"
+  },
+  {
+    "id": "awb_164b3ba4c081cf850497",
+    "name": "Radio Mirchi 98.3 Delhi",
+    "country": "IN",
+    "subdivision": "Delhi",
+    "languages": [
+      "hi"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "bollywood",
+      "hindi",
+      "hits"
+    ],
+    "homepage": "https://mirchi.in/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:45:48Z"
   },
   {
     "id": "awb_b76c3dff129d034e2ca0",
@@ -13653,6 +14720,24 @@
     "updatedAt": "2026-01-15T01:00:36Z"
   },
   {
+    "id": "awb_f24c7cce11bc7d1b89a2",
+    "name": "Radio Ranjan 90.4 FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:02Z"
+  },
+  {
     "id": "awb_a7f6570710cae7b88b4f",
     "name": "Radio Retro Bollywood",
     "country": "IN",
@@ -13935,6 +15020,24 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_9b96ca54c888ce38ac1f",
+    "name": "Radio Sangam",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:04Z"
+  },
+  {
     "id": "awb_ed4595482009ea08d205",
     "name": "Radio Sangwari",
     "country": "IN",
@@ -14094,6 +15197,24 @@
     "updatedAt": "2026-12-13T14:36:14Z"
   },
   {
+    "id": "awb_56f60058047ecec19455",
+    "name": "Radio Sphoorty",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:06Z"
+  },
+  {
     "id": "awb_8a842d1b58192f1c225a",
     "name": "Radio Suno 1024 FM",
     "country": "IN",
@@ -14237,6 +15358,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-09-01T08:31:22Z"
+  },
+  {
+    "id": "awb_a19437df744d90a42134",
+    "name": "Radio Vitasta FM 90.0",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radiovitasta.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:49Z"
   },
   {
     "id": "awb_6cfa45e4d28f14e37ba3",
@@ -14863,6 +15998,22 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_28b9ee554a1c9e23758e",
+    "name": "Red FM 93.5",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "red fm"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:02:32Z"
+  },
+  {
     "id": "awb_3391b4a3d3b6a743f585",
     "name": "RED FM Toronto 88.9 FM",
     "country": "IN",
@@ -15338,6 +16489,27 @@
     "updatedAt": "2026-12-25T19:58:14Z"
   },
   {
+    "id": "awb_4683289d1594d8ae9a41",
+    "name": "ShalomBeats Radio - Telugu",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:09Z"
+  },
+  {
     "id": "awb_776ba2e7d96e556e2f83",
     "name": "Shiva Tattvam",
     "country": "IN",
@@ -15354,6 +16526,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:34:37Z"
+  },
+  {
+    "id": "awb_caa80e733f3a28296cc7",
+    "name": "Shree Shambav Radio",
+    "country": "IN",
+    "subdivision": "Tamil Nādu",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://www.nobexradio.com/radio/ns-shreeshambavradio/shree-shambav-radio",
+    "favicon": "https://api.nobexradio.com/public/stations/shreeshambavradio/logo",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T05:56:10Z"
   },
   {
     "id": "awb_fdd8de31bf7e8abcfa64",
@@ -15511,6 +16701,24 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
+    "id": "awb_f34bc0c388c13086c4ce",
+    "name": "Snehatheeeam Madeena",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ml"
+    ],
+    "categories": [],
+    "tags": [
+      "malayalam"
+    ],
+    "homepage": "https://zeno.fm/radio/snehatheeeam-madeena/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:15Z"
+  },
+  {
     "id": "awb_96d2325bb85a012e934f",
     "name": "Sooriyan FM",
     "country": "IN",
@@ -15559,6 +16767,40 @@
     "updatedAt": "2026-01-15T04:30:45Z"
   },
   {
+    "id": "awb_a01133109b29b4fc6b1e",
+    "name": "SPB Hits",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:07Z"
+  },
+  {
+    "id": "awb_8dc4f8151a93220df9ee",
+    "name": "SPB Radio",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "s. p. balasubrahmanyam"
+    ],
+    "homepage": "https://zeno.fm/radio/spb-radio-g04y/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:47:04Z"
+  },
+  {
     "id": "awb_5b8ec1c83d6b08d783d9",
     "name": "Spice FM",
     "country": "IN",
@@ -15605,6 +16847,41 @@
     "updatedAt": "2026-01-14T22:54:06Z"
   },
   {
+    "id": "awb_16fe37c79d91890a455d",
+    "name": "Sri Ramana - Voice of Arunachala",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "devotional",
+      "spiritual"
+    ],
+    "homepage": "https://www.gururamana.org/Resources/radio-station",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:51Z"
+  },
+  {
+    "id": "awb_62aa38fa6a23b16b0ed8",
+    "name": "SS Radio Natham",
+    "country": "IN",
+    "subdivision": "Tamil Nādu",
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "tamil songs"
+    ],
+    "homepage": "https://ssradionatham.online/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T16:05:32Z"
+  },
+  {
     "id": "awb_4c9ccfe7718025e291d6",
     "name": "subikshafm",
     "country": "IN",
@@ -15644,13 +16921,20 @@
     "languages": [
       "hi"
     ],
-    "categories": [],
-    "tags": [],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "added by shivam",
+      "hindi",
+      "noida",
+      "talk"
+    ],
     "homepage": "https://www.sharda.ac.in/connect/radiofm",
     "favicon": null,
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T23:44:39Z"
   },
   {
     "id": "awb_da6bbc9ea171d18450ca",
@@ -15975,6 +17259,27 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_77f8bbc417935bdde348",
+    "name": "Tamil Top 100",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "tamil"
+    ],
+    "homepage": "https://zeno.fm/radio/tamil-top-100/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:45:56Z"
+  },
+  {
     "id": "awb_d85a5b216dabf7de558a",
     "name": "tamil-2021-latest-hits",
     "country": "IN",
@@ -16297,6 +17602,153 @@
     "updatedAt": "2026-01-27T07:11:11Z"
   },
   {
+    "id": "awb_d1d0371798b0db6647d3",
+    "name": "Telugu Christian Radio - Firstborn Ministries",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:10Z"
+  },
+  {
+    "id": "awb_4260dc9b1dcba0374e5d",
+    "name": "Telugu Folk",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:12Z"
+  },
+  {
+    "id": "awb_ce7edba2ea298661c379",
+    "name": "Telugu Hits",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:13Z"
+  },
+  {
+    "id": "awb_6bd92d9a205a42d2fdde",
+    "name": "Telugu Indie Radio",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:15Z"
+  },
+  {
+    "id": "awb_672ce49b43e61f4a68f8",
+    "name": "Telugu Junction",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:17Z"
+  },
+  {
+    "id": "awb_881274df3dc412c78aaa",
+    "name": "Telugu NRI Radio",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:18Z"
+  },
+  {
+    "id": "awb_a1a93866edd262ef3164",
+    "name": "Telugu Time Machine",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:20Z"
+  },
+  {
+    "id": "awb_4aebb0ecf20a3ae51150",
+    "name": "Thaman Hits",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "te"
+    ],
+    "categories": [],
+    "tags": [
+      "telugu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:03:21Z"
+  },
+  {
     "id": "awb_dd7263fa78be8594a05d",
     "name": "thambi-fm",
     "country": "IN",
@@ -16327,6 +17779,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T02:01:25Z"
+  },
+  {
+    "id": "awb_b24cda031a7131325b9d",
+    "name": "Thamizhini FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "tamil"
+    ],
+    "homepage": "https://thamizhinifm.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:56Z"
   },
   {
     "id": "awb_535bc28f8985a73d24e5",
@@ -16398,6 +17868,24 @@
     "updatedAt": "2026-01-15T04:13:13Z"
   },
   {
+    "id": "awb_767e7488943d81d5fc8f",
+    "name": "Thedal FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "tamil"
+    ],
+    "homepage": "https://www.thedalfm.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:33Z"
+  },
+  {
     "id": "awb_0e4f303dfcdcea577869",
     "name": "thenaruvifm",
     "country": "IN",
@@ -16428,6 +17916,42 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T06:00:57Z"
+  },
+  {
+    "id": "awb_a190f8e49cdfb86fa197",
+    "name": "THENI FM",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "tamil"
+    ],
+    "homepage": "http://thenifm.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:45Z"
+  },
+  {
+    "id": "awb_5758ecbe7c81acde8769",
+    "name": "Thenisai Tamil Thendral",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [],
+    "tags": [
+      "tamil"
+    ],
+    "homepage": "https://zeno.fm/radio/thenisai-tamil-thendral/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:07Z"
   },
   {
     "id": "awb_304165a098bae114b789",
@@ -17441,6 +18965,24 @@
     "updatedAt": "2026-10-13T05:37:08Z"
   },
   {
+    "id": "awb_d62fbc360994ca7f877d",
+    "name": "Vismaya Kerala Malayalam Radio",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [
+      "ml"
+    ],
+    "categories": [],
+    "tags": [
+      "malayalam"
+    ],
+    "homepage": "https://vismayaradio.blogspot.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:43Z"
+  },
+  {
     "id": "awb_9e6698c45acb9422d752",
     "name": "Vividh Bharati",
     "country": "IN",
@@ -17780,6 +19322,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T10:23:15Z"
+  },
+  {
+    "id": "awb_58c82256f300696655d1",
+    "name": "Zaar Fm",
+    "country": "IN",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://zeno.fm/radio/zaar-fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T13:46:27Z"
   },
   {
     "id": "awb_623408ec9e0e7f5f66c1",

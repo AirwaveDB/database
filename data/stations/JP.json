@@ -1505,6 +1505,22 @@
     "updatedAt": "2026-12-12T00:15:08Z"
   },
   {
+    "id": "awb_f7e0fe1be43d26d4d089",
+    "name": "NHK WORLD RADIO 5",
+    "country": "JP",
+    "subdivision": "Tokyo",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "international"
+    ],
+    "homepage": "https://www3.nhk.or.jp/nhkworld/",
+    "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T14:46:08Z"
+  },
+  {
     "id": "awb_86fe9dc3e20a339654b7",
     "name": "NHK WORLD RADIO 6",
     "country": "JP",
@@ -1599,22 +1615,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T15:24:09Z"
-  },
-  {
-    "id": "awb_f7e0fe1be43d26d4d089",
-    "name": "NHK WORLD RADIO-5",
-    "country": "JP",
-    "subdivision": "Tokyo",
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "international"
-    ],
-    "homepage": "https://www3.nhk.or.jp/nhkworld/",
-    "favicon": "https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T14:46:08Z"
   },
   {
     "id": "awb_4d47502a7be7d761c288",
@@ -1986,6 +1986,26 @@
     "updatedAt": "2026-12-13T19:16:46Z"
   },
   {
+    "id": "awb_3b260eb5a24a67f0bf95",
+    "name": "Radi.fm 中文古典音樂",
+    "country": "JP",
+    "subdivision": "Tokyo",
+    "languages": [
+      "zh"
+    ],
+    "categories": [
+      "classical"
+    ],
+    "tags": [
+      "classical"
+    ],
+    "homepage": "https://radi.fm/ZhongwenGudianYinyueTraditional/",
+    "favicon": "https://www.xpand.website/assets/images/Radifm_0600.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T02:10:11Z"
+  },
+  {
     "id": "awb_31f44811bfc863e398fc",
     "name": "RadiCro",
     "country": "JP",
@@ -2060,6 +2080,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T05:24:02Z"
+  },
+  {
+    "id": "awb_a4c8c27676d77f6add28",
+    "name": "Radio Shiga",
+    "country": "JP",
+    "subdivision": "Shiga",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "culture"
+    ],
+    "homepage": "https://wp.radioshiga.com/",
+    "favicon": "https://cdn.radoxo.com/images/japan/radio-shiga.webp?v=1791194402",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T12:00:34Z"
   },
   {
     "id": "awb_adadd39b1ef948e0dd89",

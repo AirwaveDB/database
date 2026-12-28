@@ -82,6 +82,29 @@
     "updatedAt": "2026-12-13T18:35:45Z"
   },
   {
+    "id": "awb_7963b57de75968b22fba",
+    "name": "@Magic Radio",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "flac",
+      "pop",
+      "sanspub"
+    ],
+    "homepage": "https://magic-radio.net/",
+    "favicon": "https://cdn-profiles.tunein.com/s9527/images/logod.jpg",
+    "type": null,
+    "sourceCount": 3,
+    "updatedAt": "2026-12-24T02:29:29Z"
+  },
+  {
     "id": "awb_571d1ac056fcda1f432f",
     "name": "* Meme dans les orties *",
     "country": "FR",
@@ -760,8 +783,8 @@
       "hot adult contemporary",
       "pop"
     ],
-    "homepage": "https://www.centpourcent.com/",
-    "favicon": "https://images.lesindesradios.fr/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/centpourcent/images/logo_HuGMY5WoOm.png",
+    "homepage": "http://www.centpourcent.com/",
+    "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T15:08:54Z"
@@ -4050,6 +4073,26 @@
     "updatedAt": "2026-09-03T20:55:56Z"
   },
   {
+    "id": "awb_e02b88eb044a527c1422",
+    "name": "Amplitudes Radio",
+    "country": "FR",
+    "subdivision": "Gironde",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "electronic"
+    ],
+    "homepage": "https://amplitudesradio.com/",
+    "favicon": "https://yt3.googleusercontent.com/-y0i6y6ZTLumFzZgdaGcOH6glPJAYd1Fff084HXaGvel_WWXXZWEHz09YhZbYeeQ3IaWwPFW=s900-c-k-c0x00ffffff-no-rj",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T14:41:05Z"
+  },
+  {
     "id": "awb_8d2b59979616bdf4b3fc",
     "name": "Angel City FC | I Heart Radio",
     "country": "FR",
@@ -4624,34 +4667,6 @@
     "updatedAt": "2026-12-13T14:31:34Z"
   },
   {
-    "id": "awb_c9f494b47611adcd5cd9",
-    "name": "BCC Blues Rock Radio",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.bigcactuscountry.fr/player/#BCC-Blues-Rock-Radio",
-    "favicon": "https://www.bccrock.fr/media/yootheme/cache/ba/Logo_BCC_blues_ROCK-baa97e44.webp?src=images/logo/Logo_BCC_blues_ROCK.png&thumbnail=400,400,&type=webp,100&hash=69c0ddd3",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-04-12T14:51:31Z"
-  },
-  {
-    "id": "awb_1303acaf04f460d0025d",
-    "name": "BCC Classic Rock Radio",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.bigcactuscountry.fr/player/#BCC-Classic-Rock-Radio",
-    "favicon": "https://www.bccrock.fr/media/yootheme/cache/e0/Logo_BCC_ROCK_-e037e6ac.webp?src=images/logo/Logo_BCC_ROCK_.png&thumbnail=400,400,&type=webp,100&hash=c6ecc033",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-04-12T14:50:12Z"
-  },
-  {
     "id": "awb_537754dc75fe95d433e9",
     "name": "Beem Boom Radio",
     "country": "FR",
@@ -4813,7 +4828,7 @@
     "tags": [
       "oldies"
     ],
-    "homepage": "https://www.bide-et-musique.com/index.html",
+    "homepage": "http://www.bide-et-musique.com/",
     "favicon": "https://www.bide-et-musique.com/images/logo.png",
     "type": null,
     "sourceCount": 2,
@@ -6427,25 +6442,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-29T10:14:05Z"
-  },
-  {
-    "id": "awb_9272bedfb7e53336eea1",
-    "name": "Chérie FM Afterwork",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [
-      "cherie fm",
-      "webradio"
-    ],
-    "homepage": "https://www.cheriefm.fr/",
-    "favicon": null,
-    "type": "internet",
-    "sourceCount": 1,
-    "updatedAt": "2026-09-18T18:49:18Z"
   },
   {
     "id": "awb_8fad50480f28d1aeaf42",
@@ -10021,10 +10017,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://doucefrance.radio/",
-    "favicon": "https://doucefrance.radio/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:52:00Z"
+    "updatedAt": "2026-12-28T09:06:53Z"
   },
   {
     "id": "awb_7a759f061b3ca9cd75d0",
@@ -12938,7 +12934,7 @@
   },
   {
     "id": "awb_87e4ca1405efdd70daed",
-    "name": "Fip Electro",
+    "name": "FIP Electro",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -12952,7 +12948,7 @@
       "electronic"
     ],
     "homepage": "https://www.radiofrance.fr/fip/radio-electro",
-    "favicon": "https://dbs.radioline.fr/pictures/radio_aceab763e567bd2f18c4ccf1c084298f/logo600.jpg",
+    "favicon": "https://www.radiofrance.fr/pikapi/images/bf85964f-395a-4e6a-beb4-6cc0590d20bb/2048",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-25T19:42:41Z"
@@ -12995,8 +12991,8 @@
       "soul",
       "trip-hop"
     ],
-    "homepage": "https://www.radiofrance.fr/fip",
-    "favicon": "https://www.radiofrance.fr/dist/favicons/logo-120.png",
+    "homepage": "https://www.radiofrance.fr/fip/radio-groove",
+    "favicon": "https://www.radiofrance.fr/pikapi/images/95cf76c3-26bc-404e-be1c-b81666188c3f/2048",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-25T12:56:18Z"
@@ -14071,10 +14067,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.francebleu.fr/bourgogne",
-    "favicon": "https://www.francebleu.fr/favicons/apple-touch-icon-180x180.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:32:14Z"
+    "updatedAt": "2026-12-28T09:17:21Z"
   },
   {
     "id": "awb_dad67a149e289d695af2",
@@ -15747,14 +15743,13 @@
       "pop"
     ],
     "tags": [
-      "adult contmporary",
       "top 40"
     ],
     "homepage": "https://www.frequence3.com/",
     "favicon": "https://www.frequence3.com/wp-content/themes/frequence3/img/logo-frequence3.svghttps://www.frequence3.com/howlisten/",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:17:10Z"
+    "updatedAt": "2026-12-27T11:01:34Z"
   },
   {
     "id": "awb_a79032e21bb86d55f712",
@@ -15902,14 +15897,13 @@
       "pop"
     ],
     "tags": [
-      "adult cotemporary",
       "top 40"
     ],
     "homepage": "https://www.frequence3.com/howlisten/",
     "favicon": "https://www.frequence3.com/wp-content/themes/frequence3/img/logo-frequence3.svg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:32:18Z"
+    "updatedAt": "2026-12-27T11:01:34Z"
   },
   {
     "id": "awb_42166b30cd6e91f70dbe",
@@ -19394,8 +19388,8 @@
       "hotmix",
       "pop"
     ],
-    "homepage": "https://hotmixradio.com/",
-    "favicon": "https://cdn.hotmixradio.com/hotmix-dance-fr-mp3.jpg",
+    "homepage": "https://www.hotmixradio.com/",
+    "favicon": "https://www.hotmixradio.com/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-18T18:14:54Z"
@@ -19825,8 +19819,8 @@
       "top 40",
       "top hits"
     ],
-    "homepage": "https://www.hotmixradio.com/",
-    "favicon": "https://www.hotmixradio.com/favicon.ico",
+    "homepage": "https://hotmixradio.com/",
+    "favicon": "https://cdn.hotmixradio.com/hotmix-hits-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T02:56:52Z"
@@ -20358,8 +20352,8 @@
       "pop rock",
       "poprock"
     ],
-    "homepage": "https://www.hotmixradio.com/",
-    "favicon": "https://www.hotmixradio.com/favicon.ico",
+    "homepage": "https://hotmixradio.com/",
+    "favicon": "https://cdn.hotmixradio.com/hotmix-pop_rock-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-18T18:24:27Z"
@@ -23128,6 +23122,24 @@
     "updatedAt": "2026-12-13T15:07:52Z"
   },
   {
+    "id": "awb_34cb218ce0f3dd0507c3",
+    "name": "KFM",
+    "country": "FR",
+    "subdivision": "Guyane (française)",
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "outre-mer"
+    ],
+    "homepage": "http://kfmguyane.fr/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T22:53:03Z"
+  },
+  {
     "id": "awb_7470107e13ffbec5ec15",
     "name": "Kickdrum",
     "country": "FR",
@@ -23379,7 +23391,7 @@
       "chiptunes",
       "retro games"
     ],
-    "homepage": "https://kohina.com/",
+    "homepage": "http://www.kohina.com/",
     "favicon": "https://kohina.com/favicon/favicon-192.png",
     "type": null,
     "sourceCount": 2,
@@ -26434,29 +26446,6 @@
     "updatedAt": "2026-01-15T07:04:00Z"
   },
   {
-    "id": "awb_7963b57de75968b22fba",
-    "name": "Magic radio",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "1980s",
-      "flac",
-      "pop",
-      "sanspub"
-    ],
-    "homepage": "https://magic-radio.net/",
-    "favicon": "https://cdn-profiles.tunein.com/s9527/images/logod.jpg",
-    "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-12-24T02:29:29Z"
-  },
-  {
     "id": "awb_d9ad4d2468622aa07c83",
     "name": "Magic Radio - Proxima",
     "country": "FR",
@@ -26722,7 +26711,7 @@
     "tags": [
       "1980s"
     ],
-    "homepage": "http://www.maxi80.com/",
+    "homepage": "https://www.maxi80.com/",
     "favicon": "https://cdn-radiotime-logos.tunein.com/s108907d.png",
     "type": null,
     "sourceCount": 2,
@@ -26960,10 +26949,10 @@
       "regional radio"
     ],
     "homepage": "http://www.mcradio.fr/",
-    "favicon": "http://www.mcradio.fr/assets/img/mcr-167.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:56:27Z"
+    "updatedAt": "2026-12-28T09:07:59Z"
   },
   {
     "id": "awb_6162360b7e87d8b37729",
@@ -35485,6 +35474,20 @@
     "updatedAt": "2026-12-13T11:35:55Z"
   },
   {
+    "id": "awb_a5cc8b752a85cd0333a7",
+    "name": "ONAIR66",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.onair66.com/index.html",
+    "favicon": "https://www.onair66.com/assets/images/logo20webradio20onair66.20120x120-120x120.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:04:52Z"
+  },
+  {
     "id": "awb_b81479c45bea22b4aeee",
     "name": "Ondi Radio",
     "country": "FR",
@@ -36699,7 +36702,7 @@
       "christian",
       "chrétien"
     ],
-    "homepage": "http://www.pharefm.com/",
+    "homepage": "http://pharefm.com/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -38374,24 +38377,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T12:18:22Z"
-  },
-  {
-    "id": "awb_dfb747aed13b7a832372",
-    "name": "RABI015-FM",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [
-      "boucled"
-    ],
-    "homepage": "http://rabi015-fm.fr/",
-    "favicon": "http://rabi015-fm.fr/favicon.ico",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-06-28T13:31:30Z"
   },
   {
     "id": "awb_ffccebb0115352c89093",
@@ -41668,25 +41653,6 @@
     "updatedAt": "2026-01-15T05:33:40Z"
   },
   {
-    "id": "awb_d735c4ba7e4459e99d25",
-    "name": "Radio Flemme",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [
-      "relax",
-      "relaxation"
-    ],
-    "homepage": "http://www.radioflemme.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:41:59Z"
-  },
-  {
     "id": "awb_cafb6647642a64c6072f",
     "name": "Radio FM 43",
     "country": "FR",
@@ -41819,7 +41785,7 @@
       "urban"
     ],
     "homepage": "https://radiofuego.fr/",
-    "favicon": "https://radiofuego.fr/_image?href=%2F_astro%2Flogo_radiofuego.bYfbVYJd.png&w=120&h=60&f=webp",
+    "favicon": "https://radiofuego.fr/favicon.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-05-04T12:36:57Z"
@@ -41880,17 +41846,17 @@
   },
   {
     "id": "awb_5478f63cd5230bb69cfd",
-    "name": "Radio G!",
+    "name": "Radio G",
     "country": "FR",
     "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
     "homepage": "https://www.radio-g.fr/internet/index.php",
-    "favicon": "https://www.radio-g.fr/photos/radio%20g%202022%20web%20NOIR.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-28T09:33:04Z"
   },
   {
     "id": "awb_bc632ff45493568f5751",
@@ -42223,7 +42189,7 @@
   },
   {
     "id": "awb_50c2ba10afbe58effcdd",
-    "name": "Radio Grille Ouverte",
+    "name": "Radio Grille ouverte",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -42234,7 +42200,7 @@
       "radio associative",
       "radio locale"
     ],
-    "homepage": "http://radiogrilleouverte.com/",
+    "homepage": "https://radiogrilleouverte.com/",
     "favicon": "http://radiogrilleouverte.com/wp-content/uploads/2022/09/Stickers-RGO-Cadre-Orange-2-e1662559580558.jpg",
     "type": null,
     "sourceCount": 2,
@@ -43346,7 +43312,7 @@
   },
   {
     "id": "awb_6ab9591b8e37d95686ae",
-    "name": "Radio Mont-Blanc",
+    "name": "Radio Mont Blanc",
     "country": "FR",
     "subdivision": "Auvergne-Rhône-Alpes",
     "languages": [
@@ -43359,7 +43325,7 @@
       "locale",
       "savoie"
     ],
-    "homepage": "http://www.radiomontblanc.fr/",
+    "homepage": "https://radiomontblanc.fr/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -44721,7 +44687,7 @@
   },
   {
     "id": "awb_783f7bd5d0e0d9d88795",
-    "name": "RADIO PULSAR",
+    "name": "Radio Pulsar",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -51753,7 +51719,7 @@
       "jazz"
     ],
     "homepage": "https://www.lesonunique.com/",
-    "favicon": "https://assets.radioplayer.org/250/2501927/600/600/mrp1g4v5.png",
+    "favicon": "https://www.lesonunique.com/favicon.ico",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-09-02T03:17:10Z"

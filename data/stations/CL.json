@@ -272,10 +272,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.altafidelidadradio.com/site/",
-    "favicon": "https://www.altafidelidadradio.com/site/wp-content/uploads/2021/08/fidelidad-logo-retina.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-28T09:18:14Z"
   },
   {
     "id": "awb_e8f9eb6f1da57d8523b9",
@@ -513,7 +513,7 @@
     "tags": [
       "classical"
     ],
-    "homepage": "https://www.beethovenfm.cl/player2/",
+    "homepage": "https://www.beethovenfm.cl/",
     "favicon": "https://www.beethovenfm.cl/htdocs/content/themes/uc-radio-beethoven/dist/images/favicon.png",
     "type": null,
     "sourceCount": 2,
@@ -1080,6 +1080,31 @@
     "updatedAt": "2026-12-25T19:04:36Z"
   },
   {
+    "id": "awb_4cf6413bb9858ce0e782",
+    "name": "CLANONE RADIO",
+    "country": "CL",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop",
+      "reggae"
+    ],
+    "tags": [
+      "black music",
+      "dancehall",
+      "hiphop r&b",
+      "rap",
+      "reggae",
+      "roots reggae",
+      "trap"
+    ],
+    "homepage": "https://claone.cl/",
+    "favicon": "https://clanone.cl/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T05:20:47Z"
+  },
+  {
     "id": "awb_9a804a6c42b4839ace52",
     "name": "CLG Radio 93.5 FM",
     "country": "CL",
@@ -1594,28 +1619,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T02:25:37Z"
-  },
-  {
-    "id": "awb_1c33cdd34fabb47362ad",
-    "name": "Digital 97.7 FM - LA SERENA",
-    "country": "CL",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "entretenimiento",
-      "hits",
-      "pop"
-    ],
-    "homepage": "https://www.digitalfm.cl/",
-    "favicon": "https://www.digitalfm.cl/favicon.ico",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T20:09:50Z"
   },
   {
     "id": "awb_ecbcf1df8c8208464907",
@@ -2599,6 +2602,24 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_bd1dd32f7749f39b5d1b",
+    "name": "Frecuencia Tropical FM",
+    "country": "CL",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "musica tropical"
+    ],
+    "homepage": "https://www.radios-chilenas.com/frecuencia-tropical-949-fm",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-07-08T06:53:30Z"
+  },
+  {
     "id": "awb_c39b934593e2b0063620",
     "name": "Futuro",
     "country": "CL",
@@ -3268,22 +3289,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-07-08T07:01:40Z"
-  },
-  {
-    "id": "awb_75b0e47d7761f603bf0e",
-    "name": "La radio de Penco",
-    "country": "CL",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=La+radio+de+Penco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T21:26:30Z"
   },
   {
     "id": "awb_d58a13a3f35f98fbbb1b",
@@ -5746,6 +5751,29 @@
     "updatedAt": "2026-07-07T15:22:48Z"
   },
   {
+    "id": "awb_2cff56ebf906e2d7c227",
+    "name": "Radio Capsula del Tiempo",
+    "country": "CL",
+    "subdivision": "Valparaíso",
+    "languages": [],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "80s 90s y más",
+      "baladas",
+      "dance",
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://sites.google.com/view/radionlinecapsuladeltiempo/p%C3%A1gina-principal",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T19:23:54Z"
+  },
+  {
     "id": "awb_1146fc8ec18eae44b8c0",
     "name": "Radio Carabineros",
     "country": "CL",
@@ -7216,6 +7244,22 @@
     "updatedAt": "2026-12-25T11:22:22Z"
   },
   {
+    "id": "awb_2360fb19d42a4b0e5f4e",
+    "name": "Radio Encanto 88.5 FM",
+    "country": "CL",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://mytuner-radio.com/es/emisora/radio-encanto-501672/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-07-08T18:51:33Z"
+  },
+  {
     "id": "awb_4b8472c5b54b966f6142",
     "name": "Radio Encanto 88.5 FM",
     "country": "CL",
@@ -7278,22 +7322,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T05:09:14Z"
-  },
-  {
-    "id": "awb_bb7b64df201c24894c68",
-    "name": "Radio Epoca",
-    "country": "CL",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://sonic.streamingchilenos.com/",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.streamingchilenos.com&size=128",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-26T00:56:09Z"
   },
   {
     "id": "awb_f32a3d993b2a42c32995",
@@ -8059,22 +8087,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-07-08T19:11:14Z"
-  },
-  {
-    "id": "awb_0798bcc5c8d66e0599c9",
-    "name": "Radio InfoArica Online",
-    "country": "CL",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=Radio+InfoArica+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T09:47:31Z"
   },
   {
     "id": "awb_7c34ca5b8d3bfdbafc32",
@@ -9761,22 +9773,6 @@
     "updatedAt": "2026-07-09T09:58:58Z"
   },
   {
-    "id": "awb_d4d1d774c5b1780f62b6",
-    "name": "Radio Placeres",
-    "country": "CL",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://emisora.cl/placeres-valparaiso/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-07-09T10:01:58Z"
-  },
-  {
     "id": "awb_7976bf1c2bd6fc7517fc",
     "name": "RADIO PODER PENTECOSTAL",
     "country": "CL",
@@ -10476,22 +10472,6 @@
     "updatedAt": "2026-07-09T10:55:55Z"
   },
   {
-    "id": "awb_fb8d1a8942d83bb074ef",
-    "name": "Radio Sembrador",
-    "country": "CL",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://emisora.cl/sembrador/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-07-09T10:59:38Z"
-  },
-  {
     "id": "awb_a5b00a8a04e15e1f5989",
     "name": "Radio Serena",
     "country": "CL",
@@ -11057,6 +11037,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24T14:08:24Z"
+  },
+  {
+    "id": "awb_5492f9a0208f5fd285d9",
+    "name": "Radio Universidad del Bío-Bío",
+    "country": "CL",
+    "subdivision": "Biobío",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://ubiobio.cl/radioubb/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T14:17:30Z"
   },
   {
     "id": "awb_d7938456f337c986be7b",
@@ -11819,6 +11815,22 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_575774bcdabb86e149af",
+    "name": "Ritmo Urbano CL",
+    "country": "CL",
+    "subdivision": "Región Metropolitana de Santiago",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "variada"
+    ],
+    "homepage": "https://ritmourbano25.usuarios.space/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T15:57:49Z"
+  },
+  {
     "id": "awb_21f563b600d906b4b8c8",
     "name": "Ritoque",
     "country": "CL",
@@ -12491,27 +12503,17 @@
       "es"
     ],
     "categories": [
-      "electronic",
-      "jazz",
       "rock"
     ],
     "tags": [
-      "alternative / indie",
       "alternative rock",
-      "experimental electronic music",
-      "indie",
-      "indie electronic",
-      "jazz fusion",
-      "post-rock",
-      "shoegaze",
-      "sophisticated underground music",
-      "trip-hop"
+      "indie"
     ],
     "homepage": "https://super45.fm/",
-    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2G2hrZMZmI0JIFCf0yrQLjyQlpliE6YLU6g&s",
+    "favicon": "https://app.super45.fm/site/station-logo.png",
     "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-12-13T10:12:22Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-12T15:16:49Z"
   },
   {
     "id": "awb_3b9367184e1d1395c694",
@@ -12634,7 +12636,7 @@
     "id": "awb_0c17d56cfa8d81b92734",
     "name": "UC Radio Beethoven",
     "country": "CL",
-    "subdivision": "Santiago, Región Metropolitana",
+    "subdivision": "Región Metropolitana de Santiago",
     "languages": [
       "es"
     ],

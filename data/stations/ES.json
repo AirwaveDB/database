@@ -1085,6 +1085,39 @@
     "updatedAt": "2026-01-14T23:33:22Z"
   },
   {
+    "id": "awb_fa9d5c94849348761dc2",
+    "name": "AGNIUSA FM",
+    "country": "ES",
+    "subdivision": "Madrid",
+    "languages": [],
+    "categories": [
+      "electronic",
+      "latin",
+      "oldies"
+    ],
+    "tags": [
+      "andean music",
+      "bachata",
+      "cumbia",
+      "dance 80s 90s",
+      "electronic",
+      "italo disco",
+      "latin",
+      "melodic techno",
+      "merengue",
+      "radio madrid",
+      "salsa",
+      "slap house",
+      "spanish",
+      "synthpop"
+    ],
+    "homepage": "https://agniusa-fm.pages.dev/#escuchar",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-15T19:31:24Z"
+  },
+  {
     "id": "awb_2011c38dda45b19bca5d",
     "name": "Agro Radio 103.0",
     "country": "ES",
@@ -1203,24 +1236,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T00:52:59Z"
-  },
-  {
-    "id": "awb_d3e82a3058c0e1bdf057",
-    "name": "Alcúdia Ràdio",
-    "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
-    "languages": [
-      "ca"
-    ],
-    "categories": [],
-    "tags": [
-      "alcúdia"
-    ],
-    "homepage": "http://www.alcudia.net/Alcudia-Radio/es",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:56:55Z"
   },
   {
     "id": "awb_6d8876f956c78e107ebc",
@@ -3354,6 +3369,28 @@
     "updatedAt": "2026-01-14T22:54:11Z"
   },
   {
+    "id": "awb_6287f3f41aca136efdf6",
+    "name": "Cadena Ser + Extremadura",
+    "country": "ES",
+    "subdivision": "Extremadura",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news",
+      "sports"
+    ],
+    "tags": [
+      "debates y deportes",
+      "noticias"
+    ],
+    "homepage": "https://cadenaser.com/",
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240620_211937553.jpg?alt=media&token=a9626ab2-247a-4891-ad7e-788edd841a05",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T22:42:20Z"
+  },
+  {
     "id": "awb_4921013165531abf690a",
     "name": "Cadena Ser + Gandia",
     "country": "ES",
@@ -3472,6 +3509,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_f040b7d0f91e86758725",
+    "name": "Cadena Ser + Mallorca",
+    "country": "ES",
+    "subdivision": "Illes Balears [Islas Baleares]",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news",
+      "sports"
+    ],
+    "tags": [
+      "debates y deportes",
+      "noticias"
+    ],
+    "homepage": "https://cadenaser.com/",
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240620_211937553.jpg?alt=media&token=a9626ab2-247a-4891-ad7e-788edd841a05",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-12T02:58:47Z"
   },
   {
     "id": "awb_51f808a790f4c450b082",
@@ -3805,28 +3864,6 @@
     "updatedAt": "2026-12-13T14:48:55Z"
   },
   {
-    "id": "awb_6287f3f41aca136efdf6",
-    "name": "Cadena SER Extremadura",
-    "country": "ES",
-    "subdivision": "Extremadura",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "news",
-      "sports"
-    ],
-    "tags": [
-      "debates y deportes",
-      "noticias"
-    ],
-    "homepage": "https://cadenaser.com/radio-extremadura/",
-    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240620_211937553.jpg?alt=media&token=a9626ab2-247a-4891-ad7e-788edd841a05",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-11T22:42:20Z"
-  },
-  {
     "id": "awb_390960ccc33d48197178",
     "name": "Cadena Ser Guadix",
     "country": "ES",
@@ -3930,28 +3967,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:27:20Z"
-  },
-  {
-    "id": "awb_f040b7d0f91e86758725",
-    "name": "Cadena Ser Mallorca",
-    "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "news",
-      "sports"
-    ],
-    "tags": [
-      "debates y deportes",
-      "noticias"
-    ],
-    "homepage": "http://cadenaser.com/",
-    "favicon": "http://cadenaser.com/pf/resources/img/favicon.png?d=946",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-12T02:58:47Z"
   },
   {
     "id": "awb_d6de639682a689bbfba0",
@@ -6565,29 +6580,6 @@
     "updatedAt": "2026-12-12T01:34:49Z"
   },
   {
-    "id": "awb_e440785d9240175e132c",
-    "name": "COPE Granada-Sta.Fe",
-    "country": "ES",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "actualidad",
-      "cope",
-      "entretenimiento",
-      "granada",
-      "noticias",
-      "opinion"
-    ],
-    "homepage": "https://www.cope.es/emisoras/andalucia/granada-provincia/granada",
-    "favicon": "https://www.cope.es/favicon/cope/apple-touch-icon-192x192.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
-  },
-  {
     "id": "awb_09e3b22201d671d83185",
     "name": "COPE Guadalajara",
     "country": "ES",
@@ -8467,10 +8459,10 @@
       "urbano"
     ],
     "homepage": "https://djgarxradio.com/",
-    "favicon": "https://djgarxradio.com/static/icon-512.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:31:07Z"
+    "updatedAt": "2026-12-28T09:41:35Z"
   },
   {
     "id": "awb_1ec84a6f4ebb8910e64d",
@@ -9162,6 +9154,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T17:53:30Z"
+  },
+  {
+    "id": "awb_9c2103cc047dcfd5603c",
+    "name": "Eme Radio",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "entretenimiento",
+      "hits",
+      "música en español e inglés",
+      "pop"
+    ],
+    "homepage": "https://emeradiofm.com/",
+    "favicon": "http://emeradiofm.com/wp-content/uploads/2019/05/logo-eme-radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T18:35:58Z"
   },
   {
     "id": "awb_e0069307ae153814b32f",
@@ -10460,6 +10475,33 @@
     "updatedAt": "2026-01-14T22:54:12Z"
   },
   {
+    "id": "awb_607f50e358b0cf244523",
+    "name": "Fiesta FM 87.6",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin",
+      "pop"
+    ],
+    "tags": [
+      "cumbia",
+      "latino",
+      "merengue",
+      "pop en español",
+      "salsa",
+      "tropical",
+      "vallenato"
+    ],
+    "homepage": "https://www.fiestamallorca.com/",
+    "favicon": "https://static.wixstatic.com/media/b509c5_9c41550fef434905b4853ca34e471b1b%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/b509c5_9c41550fef434905b4853ca34e471b1b%7Emv2.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T23:56:58Z"
+  },
+  {
     "id": "awb_c51f03406c4567d3c90b",
     "name": "FIESTA FM LEVANTE - ALICANTE 88,4 / ELCHE 95.2",
     "country": "ES",
@@ -10600,7 +10642,7 @@
   },
   {
     "id": "awb_f433e78959235ca1fde4",
-    "name": "Flow Radio",
+    "name": "FLOW RADIO",
     "country": "ES",
     "subdivision": "Madrid",
     "languages": [
@@ -10608,11 +10650,11 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.flowradio.es/",
-    "favicon": "https://flowradio.es/wp-content/uploads/2024/06/cropped-logo_flowradio_web-1.png",
+    "homepage": "https://flowradio.es/",
+    "favicon": "https://flowradio.es/wp-content/uploads/2024/01/flow_cuadrado_50px.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T13:16:32Z"
+    "updatedAt": "2026-12-28T09:35:24Z"
   },
   {
     "id": "awb_b81c6c87953e56d66d36",
@@ -11649,7 +11691,7 @@
       "local"
     ],
     "homepage": "http://www.hitradiofm.es/",
-    "favicon": "https://graph.facebook.com/hit.huesca/picture?width=200&height=200",
+    "favicon": "https://graph.facebook.com/hitpirineos/picture?width=200&height=200",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T22:29:49Z"
@@ -12950,20 +12992,6 @@
     "updatedAt": "2026-11-28T02:18:25Z"
   },
   {
-    "id": "awb_80b3be568048ca907383",
-    "name": "Irola Irratia 107.5 FM Bilbo",
-    "country": "ES",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://irolairratia.org/",
-    "favicon": "https://irolairratia.org/wp-content/uploads/2021/11/Logo-Irola-1.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
-  },
-  {
     "id": "awb_7a796b5730595984fef0",
     "name": "ItacaFM",
     "country": "ES",
@@ -13338,7 +13366,7 @@
       "indie",
       "rock"
     ],
-    "homepage": "https://www.k-rock.eu/",
+    "homepage": "https://www.k-rock.eu/cms/",
     "favicon": "https://www.k-rock.eu/cms/wp-content/uploads/2000x1200-1-copy-1-1536x922.png",
     "type": null,
     "sourceCount": 2,
@@ -15707,28 +15735,6 @@
     "updatedAt": "2026-12-12T02:16:31Z"
   },
   {
-    "id": "awb_f8ddb654c663e6ceb48c",
-    "name": "Makina _ WiFon Fm",
-    "country": "ES",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "electronic"
-    ],
-    "tags": [
-      "dance",
-      "electronic",
-      "makina"
-    ],
-    "homepage": "https://wifonfm.es/",
-    "favicon": "https://play-lh.googleusercontent.com/fsH1q6XjjD42uI-UcbglhhHniU6hZj1J-vVEElIAChsvTYv0EL2v9WM95VpdnbWWQA",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:00:22Z"
-  },
-  {
     "id": "awb_c98159b51b2947d6d559",
     "name": "Makina Fm",
     "country": "ES",
@@ -16802,10 +16808,10 @@
       "society"
     ],
     "homepage": "https://www.negocios.com/",
-    "favicon": "https://www.negocios.com/wp-content/uploads/2022/08/ico-negocios.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:41:28Z"
+    "updatedAt": "2026-12-28T09:28:17Z"
   },
   {
     "id": "awb_eea52a0d77bab09b6ce0",
@@ -21613,7 +21619,7 @@
       "community radio",
       "free radio"
     ],
-    "homepage": "https://www.radioalmaina.org/",
+    "homepage": "https://radioalmaina.org/",
     "favicon": "https://radioalmaina.org/wp-content/uploads/2023/10/cropped-logo_radio_almaina-1-180x180.png",
     "type": "community",
     "sourceCount": 3,
@@ -21823,25 +21829,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T01:38:59Z"
-  },
-  {
-    "id": "awb_7d51c61a6f2e83038609",
-    "name": "Radio Arnedo esRadio. Noticias de la Rioja Baja. Radio online",
-    "country": "ES",
-    "subdivision": "La Rioja",
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [
-      "la rioja",
-      "local"
-    ],
-    "homepage": "https://www.radioarnedo.com/",
-    "favicon": "https://graph.facebook.com/ondarioja.radioarnedo/picture?width=200&height=200",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T12:08:02Z"
   },
   {
     "id": "awb_3bd6433092a7c599afaf",
@@ -22339,25 +22326,19 @@
       "es"
     ],
     "categories": [
-      "news",
       "oldies",
-      "pop",
-      "public"
+      "pop"
     ],
     "tags": [
-      "1980s",
-      "1990s",
       "80s",
       "90s",
-      "news",
-      "pop",
-      "public radio"
+      "pop"
     ],
     "homepage": "http://radiocastelldefels.org/",
-    "favicon": "http://radiocastelldefels.org/radiocastelldefels/favicon-120.png",
-    "type": "public",
-    "sourceCount": 2,
-    "updatedAt": "2026-12-23T22:26:10Z"
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-08-24"
   },
   {
     "id": "awb_8b0a2bfc15f40e0fc597",
@@ -22657,26 +22638,6 @@
     "updatedAt": "2026-12-26T07:10:57Z"
   },
   {
-    "id": "awb_d7050b4a64fbf1048d5b",
-    "name": "Ràdio Cunit",
-    "country": "ES",
-    "subdivision": "Catalunya [Cataluña]",
-    "languages": [
-      "ca",
-      "es"
-    ],
-    "categories": [],
-    "tags": [
-      "cataluña",
-      "local"
-    ],
-    "homepage": "https://www.radiocunit.cat/",
-    "favicon": "https://graph.facebook.com/radiocunit/picture?width=200&height=200",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T22:41:56Z"
-  },
-  {
     "id": "awb_bec82e8a1cc340039403",
     "name": "Radio Dance o Matic",
     "country": "ES",
@@ -22805,10 +22766,10 @@
       "spanish hits"
     ],
     "homepage": "https://radiodiscomelodia.es/",
-    "favicon": "https://radiodiscomelodia.es/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-28T09:22:16Z"
   },
   {
     "id": "awb_62d118814d7713437285",
@@ -23853,26 +23814,6 @@
     "updatedAt": "2026-12-26T05:02:32Z"
   },
   {
-    "id": "awb_05018e2d28fc95d238e9",
-    "name": "Radio Ilíberis",
-    "country": "ES",
-    "subdivision": "Andalucía",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "news"
-    ],
-    "homepage": "http://www.radioiliberis.com.es/",
-    "favicon": "http://www.radioiliberis.com.es/images/LOGO.PNG",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-26T04:14:29Z"
-  },
-  {
     "id": "awb_d023b2c3484010e4921a",
     "name": "Radio Inter",
     "country": "ES",
@@ -24365,26 +24306,6 @@
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-25T22:01:58Z"
-  },
-  {
-    "id": "awb_0c3e7d6c0ad2ea52742c",
-    "name": "Radio Líder Cantabria",
-    "country": "ES",
-    "subdivision": "Cantabria",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "news"
-    ],
-    "homepage": "https://radiolider.com/directo/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T10:14:15Z"
   },
   {
     "id": "awb_3620627e37407079829c",
@@ -25183,6 +25104,23 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T02:18:03Z"
+  },
+  {
+    "id": "awb_c892097f94c517572b51",
+    "name": "Radio Metropolitana",
+    "country": "ES",
+    "subdivision": "Valencia",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "hasta hoy",
+      "lo mejor de los 80"
+    ],
+    "homepage": "https://radiometropolitana.es/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T21:30:29Z"
   },
   {
     "id": "awb_52a78bcd5b4514d708e3",
@@ -26237,6 +26175,26 @@
     "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
+    "id": "awb_63185c0e2764121c0a4b",
+    "name": "Radio Popular Herri Irratia - Bilbao",
+    "country": "ES",
+    "subdivision": "Bizkaia",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "local news"
+    ],
+    "homepage": "https://radiopopular.com/",
+    "favicon": "https://www.facebook.com/188963650252/photos/10163088074660253/",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T00:54:40Z"
+  },
+  {
     "id": "awb_8b8791ccfe6eef93a4aa",
     "name": "Radio Porcuna 80",
     "country": "ES",
@@ -26399,20 +26357,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T03:38:47Z"
-  },
-  {
-    "id": "awb_d2d2d868a1fa28aff7e6",
-    "name": "Radio Radio Network España",
-    "country": "ES",
-    "subdivision": "Andalucía",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radioradio.es/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:02:24Z"
   },
   {
     "id": "awb_cc7f0ea4bf01226dfffb",
@@ -27548,8 +27492,8 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.radiotopo.org/",
-    "favicon": "https://www.radiotopo.org/wp-content/uploads/2024/05/logo-radio-topo.png",
+    "homepage": "https://radiotopo.org/",
+    "favicon": "https://radiotopo.org/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T21:01:17Z"
@@ -29236,6 +29180,22 @@
     "updatedAt": "2026-12-25T13:52:47Z"
   },
   {
+    "id": "awb_9a90e03c71f70b589c1b",
+    "name": "RIBA-ROJA RADIO by Xopo",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "international"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
     "id": "awb_cf9c886e36019d2280a6",
     "name": "Ripollet Ràdio",
     "country": "ES",
@@ -30049,6 +30009,44 @@
     "updatedAt": "2026-12-13T14:10:10Z"
   },
   {
+    "id": "awb_3e7a95ccff294519578e",
+    "name": "Rónaszék Klasszik Rádió",
+    "country": "ES",
+    "subdivision": "Tarragona [Tarragona]",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "clasicos"
+    ],
+    "homepage": "https://radio.ronaszek.org/",
+    "favicon": "https://radio.ronaszek.org/static/uploads/r%C3%B3nasz%C3%A9k_klasszik_r%C3%A1di%C3%B3/background.1796553578.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T11:27:51Z"
+  },
+  {
+    "id": "awb_54abe72cdd2766c9f76e",
+    "name": "Rónaszék Rádió",
+    "country": "ES",
+    "subdivision": "Tarragona [Tarragona]",
+    "languages": [],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "80s rock",
+      "classic hits 60s 70a 80s",
+      "variado"
+    ],
+    "homepage": "https://ronaszek.org/",
+    "favicon": "https://radio.ronaszek.org/static/uploads/ronaszek_radio/album_art.1797978606.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T11:23:09Z"
+  },
+  {
     "id": "awb_5cb043d7129b4494bf1a",
     "name": "RPV Gran Canaria",
     "country": "ES",
@@ -30292,14 +30290,18 @@
     "tags": [
       "adult contemporary",
       "adult-contemporary",
+      "alternative",
+      "indie",
+      "indie pop",
       "pop",
-      "pop-music"
+      "pop-music",
+      "spanish indie"
     ],
     "homepage": "https://www.scannerfm.com/",
-    "favicon": null,
+    "favicon": "https://scannerfm.com/iconos/apple-touch-icon.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-25T19:06:08Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-28T00:20:43Z"
   },
   {
     "id": "awb_5dd36e6384382ebc3f4d",
@@ -33136,6 +33138,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T03:40:42Z"
+  },
+  {
+    "id": "awb_423b41e8b1bf6fe43be5",
+    "name": "Todo Exitos -- Romantico--",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T15:54:20Z"
   },
   {
     "id": "awb_6b5078ec12651a2afe50",

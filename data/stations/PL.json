@@ -330,26 +330,6 @@
     "updatedAt": "2026-12-13T12:22:38Z"
   },
   {
-    "id": "awb_77f416f044cc94d4b9be",
-    "name": "Antyradio (Katowice)",
-    "country": "PL",
-    "subdivision": "Śląskie",
-    "languages": [
-      "pl"
-    ],
-    "categories": [
-      "rock"
-    ],
-    "tags": [
-      "rock"
-    ],
-    "homepage": "https://www.antyradio.pl/",
-    "favicon": "https://prowly-prod.s3.eu-west-1.amazonaws.com/uploads/4587/assets/32515/large_Logo_podstawowe_Antyradio.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-11T20:47:59Z"
-  },
-  {
     "id": "awb_e8ab1f6d65219e66c2dc",
     "name": "Antyradio Ballads",
     "country": "PL",
@@ -472,6 +452,26 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_77f416f044cc94d4b9be",
+    "name": "Antyradio Katowice",
+    "country": "PL",
+    "subdivision": "Śląskie",
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://www.antyradio.pl/",
+    "favicon": "https://prowly-prod.s3.eu-west-1.amazonaws.com/uploads/4587/assets/32515/large_Logo_podstawowe_Antyradio.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T20:47:59Z"
+  },
+  {
     "id": "awb_458f3295a66fc6368ab8",
     "name": "Antyradio Made In Poland",
     "country": "PL",
@@ -541,6 +541,33 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
+  },
+  {
+    "id": "awb_79a907419c26326ce72d",
+    "name": "AP Radio",
+    "country": "PL",
+    "subdivision": "Mazowieckie",
+    "languages": [
+      "en",
+      "pl"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "deep house",
+      "electronic",
+      "house",
+      "tech house",
+      "techno",
+      "trance",
+      "uk garage"
+    ],
+    "homepage": "https://apradio.online/en/",
+    "favicon": "https://apradio.online/assets/apple-touch-icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T09:33:10Z"
   },
   {
     "id": "awb_d8feb3a63ed83d9d1215",
@@ -6770,24 +6797,8 @@
     "homepage": "https://radiodzwiek.slask.pl/",
     "favicon": null,
     "type": null,
-    "sourceCount": 5,
+    "sourceCount": 2,
     "updatedAt": "2026-12-26T07:57:43Z"
-  },
-  {
-    "id": "awb_a14f7ed748ce1e28e7a5",
-    "name": "Radio Dźwięk",
-    "country": "PL",
-    "subdivision": "Śląskie",
-    "languages": [
-      "pl"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radiodzwiek.slask.pl/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:43:39Z"
   },
   {
     "id": "awb_b1f04eee2fe76c24f0ce",
@@ -9128,6 +9139,30 @@
     "updatedAt": "2026-12-23T21:10:38Z"
   },
   {
+    "id": "awb_135d774d0a9994458e09",
+    "name": "Radio Mirage - Prywatka",
+    "country": "PL",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "pl"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.radiomirage.net/kanal-prywatka/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-24T07:33:03Z"
+  },
+  {
     "id": "awb_a2355e314c470d05bdef",
     "name": "Radio Mirage - Prywatka Channel",
     "country": "PL",
@@ -9176,30 +9211,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T17:32:16Z"
-  },
-  {
-    "id": "awb_135d774d0a9994458e09",
-    "name": "Radio Mirage Prywatka",
-    "country": "PL",
-    "subdivision": null,
-    "languages": [
-      "en",
-      "pl"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "classic hits",
-      "hits",
-      "pop",
-      "top 40"
-    ],
-    "homepage": "https://radiomirage.net/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-24T07:33:03Z"
   },
   {
     "id": "awb_474488a97837925c9f02",
@@ -9778,7 +9789,7 @@
     "homepage": "http://radio.opole.pl/19,0,radio-opole-2-dab",
     "favicon": "http://radio.opole.pl/assets/favicon/apple-touch-icon.png",
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-12-13T12:03:10Z"
   },
   {
@@ -10539,7 +10550,7 @@
     "id": "awb_676a45fdd4cde8f4768e",
     "name": "Radio Podlasie 2",
     "country": "PL",
-    "subdivision": "Podlasie",
+    "subdivision": "Podlaskie",
     "languages": [
       "pl"
     ],
@@ -11071,10 +11082,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radio-polska.pl/rmf-fm?gad_source=1&gad_campaignid=20232867998&gbraid=0AAAAADrEBIoPsQSPAf3L5Ev5KaoZsMoca&gclid=EAIaIQobChMIrt3MzaHulgMVSrODBx1jxzG-EAAYASAAEgJlEPD_BwE",
-    "favicon": "https://www.radio-polska.pl/rmf-fm?gad_source=1&gad_campaignid=20232867998&gbraid=0AAAAADrEBIoPsQSPAf3L5Ev5KaoZsMoca&gclid=EAIaIQobChMIrt3MzaHulgMVSrODBx1jxzG-EAAYASAAEgJlEPD_BwE",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-09-14T14:22:39Z"
+    "updatedAt": "2026-12-28T09:02:16Z"
   },
   {
     "id": "awb_8058e383fa275c79468e",
@@ -11770,10 +11781,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.radiostarogard.fm/",
-    "favicon": "http://www.radiostarogard.fm/landingpage.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-06-02T19:34:00Z"
+    "updatedAt": "2026-12-28T09:08:45Z"
   },
   {
     "id": "awb_a0067ec760691e369d69",
@@ -11790,10 +11801,10 @@
       "pop"
     ],
     "homepage": "https://radio-start.panelradiowy.pl/radio",
-    "favicon": "https://radio-start.panelradiowy.pl/images/logos/33085-66.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-28T09:30:10Z"
   },
   {
     "id": "awb_f3161002b678c8dba5e7",
@@ -12042,10 +12053,10 @@
       "variety"
     ],
     "homepage": "http://www.radio.szczecin.pl/",
-    "favicon": "http://radioszczecin.pl/css/logo.svg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:59:15Z"
+    "updatedAt": "2026-12-28T09:20:31Z"
   },
   {
     "id": "awb_fc3ac1219289aaa57fd2",
@@ -13355,32 +13366,6 @@
     "updatedAt": "2026-12-12T00:12:52Z"
   },
   {
-    "id": "awb_95cd269c4c05e765860a",
-    "name": "RadioCmp3.eu - Kanał Główny",
-    "country": "PL",
-    "subdivision": "Warszawa",
-    "languages": [
-      "pl"
-    ],
-    "categories": [
-      "electronic"
-    ],
-    "tags": [
-      "club",
-      "dance",
-      "disco",
-      "house",
-      "party",
-      "polish",
-      "techno"
-    ],
-    "homepage": "https://radiocmp3.eu/",
-    "favicon": "https://radiocmp3.eu/img/avatar-big.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-11T22:14:03Z"
-  },
-  {
     "id": "awb_335d6fd25006609802e3",
     "name": "RadioCmp3.eu - Klubowe Sety Dj, Mix | Kanal DjSet",
     "country": "PL",
@@ -13403,6 +13388,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T01:34:50Z"
+  },
+  {
+    "id": "awb_95cd269c4c05e765860a",
+    "name": "RadioCmp3.eu - Muzyka Klubowa | Kanal Glowny",
+    "country": "PL",
+    "subdivision": "Mazowieckie",
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "club",
+      "dance",
+      "disco",
+      "house",
+      "party",
+      "polish",
+      "techno"
+    ],
+    "homepage": "https://radiocmp3.eu/",
+    "favicon": "https://radiocmp3.eu/img/avatar-big.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-11T22:14:03Z"
   },
   {
     "id": "awb_b293de5c6a53a0d9339f",
@@ -15779,7 +15790,7 @@
     "tags": [
       "party"
     ],
-    "homepage": "https://www.rmfon.pl/play,23#p",
+    "homepage": "http://www.rmfon.pl/play,23",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -16221,7 +16232,7 @@
   },
   {
     "id": "awb_27e5645abeb5fc348ba9",
-    "name": "RMF Smooth jazz",
+    "name": "RMF Smooth Jazz",
     "country": "PL",
     "subdivision": "Małopolskie",
     "languages": [
@@ -16233,7 +16244,7 @@
     "tags": [
       "smooth jazz"
     ],
-    "homepage": "https://www.rmfon.pl/play,16#p",
+    "homepage": "http://www.rmfon.pl/play,16",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -16341,7 +16352,7 @@
   },
   {
     "id": "awb_d0e9692003df83a174b6",
-    "name": "Rmf Szanty",
+    "name": "RMF Szanty",
     "country": "PL",
     "subdivision": "Małopolskie",
     "languages": [

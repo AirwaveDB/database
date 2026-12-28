@@ -209,34 +209,6 @@
     "updatedAt": "2026-01-15T05:45:24Z"
   },
   {
-    "id": "awb_ad8b89e3ec395a95b2b6",
-    "name": "BANKER Cafe Radio",
-    "country": "RS",
-    "subdivision": "Nišavski okrug",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radiobanker.rs/",
-    "favicon": "https://radiobanker.rs/wp-content/uploads/2018/11/cropped-BANKER-radio-LOGO-512px-192x192.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-23T18:14:35Z"
-  },
-  {
-    "id": "awb_077387e0c04c208b9e50",
-    "name": "Bat Radio Batočina",
-    "country": "RS",
-    "subdivision": "Šumadijski okrug",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://fabrikadobrezabave.rs/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-23T18:40:48Z"
-  },
-  {
     "id": "awb_a154cee0cb433c56e806",
     "name": "BB Radio Sombor",
     "country": "RS",
@@ -271,23 +243,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T01:46:55Z"
-  },
-  {
-    "id": "awb_6eeb19c61ef4438f6d17",
-    "name": "Bela Crkva",
-    "country": "RS",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "narodna",
-      "zabavna"
-    ],
-    "homepage": "http://radiobelacrkva.rs/",
-    "favicon": "http://radiobelacrkva.rs/favicon.ico",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:45Z"
   },
   {
     "id": "awb_56c226f148b798ee97ba",
@@ -3655,9 +3610,9 @@
   },
   {
     "id": "awb_28f28e985e03b5728fa1",
-    "name": "RADIO AS FM",
+    "name": "Radio AS FM",
     "country": "RS",
-    "subdivision": "Vojvodina",
+    "subdivision": "Južnobački okrug",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -6242,7 +6197,7 @@
       "pop-rock"
     ],
     "homepage": "http://www.radios.rs/",
-    "favicon": "https://www.radios.rs/media/PNG%20LOGOS/Crna-pozadina-Xtra-350x350px.png",
+    "favicon": "https://www.radiofm.rs/images/radio/sxtra-big.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
@@ -6614,7 +6569,7 @@
       "zabavna - folk"
     ],
     "homepage": "https://radioskay.com/",
-    "favicon": "http://play.radiostanica.com/static/images/logos/1913_logo1394399423.png",
+    "favicon": "http://www.radioskay.com/favicon.ico",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
@@ -8187,6 +8142,34 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T06:36:23Z"
+  },
+  {
+    "id": "awb_d2c8dc5f8dfc001ba7f2",
+    "name": "XDDance eurodance radio",
+    "country": "RS",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic",
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "1990s",
+      "90s dance",
+      "90s eurodance",
+      "dance",
+      "dance pop",
+      "eurodance",
+      "eurohouse",
+      "eurotrance",
+      "techno"
+    ],
+    "homepage": "https://musictimetravel.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-27T12:08:06Z"
   },
   {
     "id": "awb_f58f898f8f5485442745",
