@@ -1666,7 +1666,7 @@
     "id": "awb_3ee84cff80c76bbba429",
     "name": "Controradio",
     "country": "IT",
-    "subdivision": "Toscana,Firenze,Florence",
+    "subdivision": "Toscana",
     "languages": [
       "it"
     ],
@@ -2803,10 +2803,10 @@
       "lounge music"
     ],
     "homepage": "https://www.milanolounge.it/it/come-ascoltare-milano-lounge-radio/",
-    "favicon": "https://www.milanolounge.it/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:46:38Z"
+    "updatedAt": "2026-12-28T10:48:07Z"
   },
   {
     "id": "awb_b8fe556b24af1594d04b",
@@ -9494,8 +9494,8 @@
       "pop",
       "top 40"
     ],
-    "homepage": "https://radioaldebaran.it/",
-    "favicon": "https://radioaldebaran.it/wp-content/uploads/2020/05/logo-radio.png",
+    "homepage": "http://radioaldebaran.it/",
+    "favicon": "http://radioaldebaran.it/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T02:33:10Z"
@@ -10231,10 +10231,10 @@
       "indie rock"
     ],
     "homepage": "http://www.radioantenna1.com/",
-    "favicon": "http://www.radioantenna1.com/wp-content/themes/Elite/images/logonuovo.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:21:20Z"
+    "updatedAt": "2026-12-28T10:41:38Z"
   },
   {
     "id": "awb_79614b476fa81cb142b4",
@@ -12241,10 +12241,10 @@
       "rock"
     ],
     "homepage": "https://radiocheri.altervista.org/",
-    "favicon": "https://ibb.co/MDSdmxBy",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-20T10:48:21Z"
+    "updatedAt": "2026-12-28T10:51:08Z"
   },
   {
     "id": "awb_fe321f00c0f63391806d",
@@ -12338,7 +12338,7 @@
       "radio comunitaria"
     ],
     "homepage": "https://ciroma.org/",
-    "favicon": "https://ciroma.org/images/ciroma_small.png",
+    "favicon": "https://ciroma.org/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T13:43:45Z"
@@ -14662,20 +14662,6 @@
     "updatedAt": "2026-12-12T02:40:13Z"
   },
   {
-    "id": "awb_c8eeedf860f8db556430",
-    "name": "Radio Eustachio",
-    "country": "IT",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://eustachio.indivia.net/blog/",
-    "favicon": "https://eustachio.indivia.net/blog/wp-content/uploads/bartolo_pirata_index.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:45Z"
-  },
-  {
     "id": "awb_4c1a29e977c297c1d5b1",
     "name": "Radio Evangelo Italia",
     "country": "IT",
@@ -15858,7 +15844,7 @@
       "adult contemporary",
       "pop"
     ],
-    "homepage": "http://www.radiogelosa.it/",
+    "homepage": "https://www.radiogelosa.it/ascolta-radio-gelosa/",
     "favicon": "http://www.radiogelosa.it/favicon.ico",
     "type": null,
     "sourceCount": 2,
@@ -17160,7 +17146,7 @@
       "smooth jazz"
     ],
     "homepage": "https://www.radiojazeenjazz.it/",
-    "favicon": "https://www.radiojazeenjazz.it/wp-content/uploads/2020/09/cropped-logo-radio-jazeen-jazz-32x32.png",
+    "favicon": "https://www.radiojazeenjazz.it/images/logo.jpeg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-22T22:47:44Z"
@@ -20279,7 +20265,7 @@
     "favicon": "http://players1.fluidstream.it/RadioNostalgiaPV/images/logo320.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-28T10:31:09Z"
   },
   {
     "id": "awb_0a099c2d1a5f0cf7c628",
@@ -21954,10 +21940,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radiopunto.it/wp/#!",
-    "favicon": "https://www.radiopunto.it/wp/wp-content/uploads/2020/04/cropped-RADIOPUNTOSquare300-1-170x170.png.webp",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-28T10:48:07Z"
   },
   {
     "id": "awb_dace58f1b004984fc628",
@@ -26745,6 +26731,20 @@
     "updatedAt": "2026-01-15T08:46:38Z"
   },
   {
+    "id": "awb_0c4142affda810f30ef0",
+    "name": "Radiobruno",
+    "country": "IT",
+    "subdivision": "Forlì-Cesena",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.radiobruno.it/",
+    "favicon": "https://www.radiobruno.it/wp-content/uploads/2023/10/cropped-logo-radiobruno-favicon-512-512-192x192.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T10:02:33Z"
+  },
+  {
     "id": "awb_93ad60a9406745e68cd5",
     "name": "Radiodance Station",
     "country": "IT",
@@ -26780,10 +26780,10 @@
       "rock"
     ],
     "homepage": "https://www.radiodellaconcia-rock.it/",
-    "favicon": "https://www.radiodellaconcia-rock.it/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:27:58Z"
+    "updatedAt": "2026-12-28T10:09:27Z"
   },
   {
     "id": "awb_882850ba730668d04607",
@@ -26800,6 +26800,36 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T16:50:37Z"
+  },
+  {
+    "id": "awb_17908d156d9dd787f5ed",
+    "name": "radiodrago",
+    "country": "IT",
+    "subdivision": "Lazio",
+    "languages": [
+      "it"
+    ],
+    "categories": [
+      "blues",
+      "jazz",
+      "metal",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "blues",
+      "disco",
+      "jazz",
+      "metal",
+      "podcast",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.radiodrago.it/",
+    "favicon": "https://www.radiodrago.it/wp-content/uploads/2025/12/logo-radiodrago.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T12:15:10Z"
   },
   {
     "id": "awb_8f79ccee6fca6c1c3ad3",
@@ -27158,6 +27188,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:30:13Z"
+  },
+  {
+    "id": "awb_178af338d871cdb25952",
+    "name": "radiotre",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.raiplaysound.it/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T21:41:04Z"
   },
   {
     "id": "awb_ef1808dcd9624c2ba1de",
@@ -27757,6 +27801,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T15:25:38Z"
+  },
+  {
+    "id": "awb_cdc743e05dc7aa3dec4d",
+    "name": "rai radio tre fm",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.raiplaysound.it/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T22:03:18Z"
   },
   {
     "id": "awb_73d69c9dfc930e6c2dc6",
@@ -32689,10 +32747,10 @@
       "pesaro"
     ],
     "homepage": "http://www.veronica.it/",
-    "favicon": "http://www.veronica.it/templates/radiowave/includes/images/ios/icon@2x.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:58:41Z"
+    "updatedAt": "2026-12-28T09:56:16Z"
   },
   {
     "id": "awb_a17fc722fc10ea460add",

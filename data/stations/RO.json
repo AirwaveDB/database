@@ -1872,10 +1872,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.cloudradio.ro/",
-    "favicon": "https://cloudradio.ro/wp-content/uploads/2026/07/CloudRadio-Logo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:11:24Z"
+    "updatedAt": "2026-12-28T10:40:26Z"
   },
   {
     "id": "awb_f826aa9f73817ab66d28",
@@ -4323,7 +4323,7 @@
       "dezbateri diverse",
       "stiri"
     ],
-    "homepage": "https://jurnalfm.ro/tag/moinesti/#",
+    "homepage": "https://jurnalfm.ro/",
     "favicon": "https://jurnalfm.ro/wp-content/uploads/2020/02/jurnal-fm-logo-fara-fereastra-300x103.png",
     "type": null,
     "sourceCount": 2,
@@ -6255,6 +6255,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T18:13:33Z"
+  },
+  {
+    "id": "awb_19c088d7eed4e4153dd2",
+    "name": "Party Radio NetConnect",
+    "country": "RO",
+    "subdivision": "București",
+    "languages": [
+      "ro"
+    ],
+    "categories": [],
+    "tags": [
+      "1990s",
+      "2000s",
+      "dance",
+      "eurodance"
+    ],
+    "homepage": "https://radio.yabtab.com/live/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-29T02:06:11Z"
   },
   {
     "id": "awb_ba226f72041bca629d56",
@@ -9471,7 +9492,7 @@
       "top-hits"
     ],
     "homepage": "https://www.radiogaga.ro/",
-    "favicon": "https://cdn.radiogaga.ro/sounder-child/images/GaGa_Logo-MS.svg",
+    "favicon": "https://www.radiogaga.ro/favicon.ico",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-13T16:59:02Z"
@@ -10243,10 +10264,10 @@
       "populară"
     ],
     "homepage": "https://www.radioliberty.ro/listen/radio-liberty-popular",
-    "favicon": "https://www.radioliberty.ro/images/stations/1752069433.webp",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-20T03:40:41Z"
+    "updatedAt": "2026-12-28T10:19:29Z"
   },
   {
     "id": "awb_180b424030e4d9529ebb",
@@ -10366,10 +10387,10 @@
       "manele și romanian music."
     ],
     "homepage": "https://radio-maele-hit-2026.netlify.app/",
-    "favicon": "https://radio-maele-hit-2026.netlify.app/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-11-28T08:08:01Z"
+    "updatedAt": "2026-12-28T10:12:25Z"
   },
   {
     "id": "awb_6bb3edfacec8489eccb1",
@@ -11780,10 +11801,10 @@
       "manele"
     ],
     "homepage": "https://www.radiopromanele.com/",
-    "favicon": "https://www.radiopromanele.com/assets/images/logo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-15T18:19:10Z"
+    "updatedAt": "2026-12-28T10:12:25Z"
   },
   {
     "id": "awb_635e5f12f092b05bd814",
@@ -11914,7 +11935,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://www.radioresita.ro/radio-online",
+    "homepage": "https://www.radioresita.ro/",
     "favicon": "https://www.radioresita.ro/wp-content/themes/radioresita/images/favicons/favicon-96x96.png",
     "type": null,
     "sourceCount": 2,
@@ -14305,6 +14326,70 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T17:02:20Z"
+  },
+  {
+    "id": "awb_c60c2f9c23918b396460",
+    "name": "Rock FM - Rock Extreme",
+    "country": "RO",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "hard rock",
+      "rock"
+    ],
+    "homepage": "https://www.rockfm.ro/",
+    "favicon": "https://s-cache.s3.cloudworks.ro/rockfm/cache/120/120/1/streams/2026/09/30/rock-extreme_20260930_104219.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T12:45:55Z"
+  },
+  {
+    "id": "awb_36d46adf3ac96a4d871f",
+    "name": "Rock FM - Rock Românesc",
+    "country": "RO",
+    "subdivision": null,
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock",
+      "romanian"
+    ],
+    "homepage": "https://www.rockfm.ro/",
+    "favicon": "https://s-cache.s3.cloudworks.ro/rockfm/cache/640/640/1/streams/2026/09/30/rock-romania_20260930_104148.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T12:43:18Z"
+  },
+  {
+    "id": "awb_aa1599c234ecc40af84f",
+    "name": "Rock FM - Rock The Underground",
+    "country": "RO",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock",
+      "underground",
+      "underground music"
+    ],
+    "homepage": "https://www.rockfm.ro/",
+    "favicon": "https://s-cache.s3.cloudworks.ro/rockfm/cache/120/120/1/streams/2026/09/30/underground_20260930_104415.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T12:47:45Z"
   },
   {
     "id": "awb_6b34d2dce99ac024863b",
@@ -17796,7 +17881,7 @@
       "oldies",
       "pop"
     ],
-    "homepage": "http://www.westcityradio.ro/",
+    "homepage": "https://www.westcityradio.ro/",
     "favicon": "http://www.westcityradio.ro/favicon.ico",
     "type": null,
     "sourceCount": 2,

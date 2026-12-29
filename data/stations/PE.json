@@ -309,7 +309,7 @@
       "radio cristiana",
       "religious"
     ],
-    "homepage": "https://www.bethel.fm/",
+    "homepage": "https://bethel.fm/",
     "favicon": "https://bethel-fm.s3.us-east-1.amazonaws.com/web-assets/player/ICON%20BETHEL%20RADIO.png",
     "type": null,
     "sourceCount": 2,
@@ -443,6 +443,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T16:10:57Z"
+  },
+  {
+    "id": "awb_86c51e2b2385fb273c9f",
+    "name": "CJ Music Station",
+    "country": "PE",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "pop"
+    ],
+    "tags": [
+      "chillout",
+      "dream pop",
+      "indie",
+      "shoegaze"
+    ],
+    "homepage": "https://cj-music-station-live.surge.sh/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T18:52:02Z"
   },
   {
     "id": "awb_6939f4e551b178212118",
@@ -1626,10 +1650,10 @@
       "rock en español"
     ],
     "homepage": "https://fmlima.com/radio-la-ene/",
-    "favicon": "https://fmlima.com/radio-la-ene/images/apple-touch-icon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:33:08Z"
+    "updatedAt": "2026-12-28T10:29:27Z"
   },
   {
     "id": "awb_0bb65a5446fc492e45f0",
@@ -4594,7 +4618,7 @@
     "id": "awb_2af6a3eacf25189d7a7f",
     "name": "Radio fiesta Mix",
     "country": "PE",
-    "subdivision": "Huanta - Ayacucho",
+    "subdivision": "Ayacucho",
     "languages": [],
     "categories": [],
     "tags": [
@@ -6988,6 +7012,27 @@
     "updatedAt": "2026-12-25T11:48:21Z"
   },
   {
+    "id": "awb_9de01f7fa80c08515af9",
+    "name": "Radio Respuesta",
+    "country": "PE",
+    "subdivision": "Lima",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "entretenimiento",
+      "noticias"
+    ],
+    "homepage": "https://www.facebook.com/radiorespuestatvnetdigital/",
+    "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijq18u31besyEoKLDW1GPFHZNFnRWkQpTvZ3cdmB2F2OiT1JIhUy_143Q_jNhizW7u6saZ8MFsel9cHgoMBMlwpobvsEUixRgoMxZU0647OPgj4paq5vGCO0nKNsts1Fd10AVBihPmLevHYYZaKMVsSgUBKICzq_7XOnJ5Kvutd3WsMdlHCHnJ5WenJeXd/s512/1000047909.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T10:03:06Z"
+  },
+  {
     "id": "awb_1de8a6f07a407b8e9a35",
     "name": "Radio Retro",
     "country": "PE",
@@ -8183,7 +8228,7 @@
       "musica peruanas",
       "salsa"
     ],
-    "homepage": "https://radiomar.pe/",
+    "homepage": "https://www.radiomar.pe/",
     "favicon": "http://radiomar.pe/assets/images/imagen-Radiomar-enVivo.jpg",
     "type": null,
     "sourceCount": 3,

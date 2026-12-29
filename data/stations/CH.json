@@ -1512,10 +1512,10 @@
       "top 40"
     ],
     "homepage": "https://www.1.fm/station/top40ballads",
-    "favicon": "https://www.radio.fr/images/broadcasts/ea/8f/1380/2/c300.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-28T10:11:59Z"
   },
   {
     "id": "awb_cd007cda943c48ffcf1e",
@@ -2182,7 +2182,7 @@
     "id": "awb_751c6df7a3de1e82c4a3",
     "name": "Barix Radio",
     "country": "CH",
-    "subdivision": "Zug",
+    "subdivision": "Zürich",
     "languages": [
       "de",
       "en"
@@ -2773,7 +2773,7 @@
   },
   {
     "id": "awb_3fce4c8f088aecaba4d8",
-    "name": "Energy Bern (NRJ)",
+    "name": "Energy Bern",
     "country": "CH",
     "subdivision": "Berne",
     "languages": [
@@ -5187,6 +5187,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:04Z"
+  },
+  {
+    "id": "awb_9ae0c0321ab9f8984293",
+    "name": "Ourradio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "categories": [],
+    "tags": [
+      "popular"
+    ],
+    "homepage": "https://ourmedia.ch/",
+    "favicon": "https://ourmedia.ch/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-29T02:12:12Z"
   },
   {
     "id": "awb_42fbbf16cb1fe41cc330",
@@ -8263,13 +8282,13 @@
   },
   {
     "id": "awb_d9f46c8c7e9942cacf99",
-    "name": "Radio Ouistiti",
+    "name": "RADIO OUISTITI",
     "country": "CH",
     "subdivision": null,
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "http://www.radioouistiti.ch/",
+    "homepage": "https://www.radioouistiti.ch/",
     "favicon": "https://www.radioouistiti.ch/wp-content/uploads/2024/11/radioouistiti_logo.png",
     "type": null,
     "sourceCount": 2,
@@ -10236,19 +10255,26 @@
     "id": "awb_17ecdb1901ac9d897882",
     "name": "Radioswiss",
     "country": "CH",
-    "subdivision": null,
-    "languages": [],
+    "subdivision": "Solothurn",
+    "languages": [
+      "de"
+    ],
     "categories": [
+      "electronic",
       "pop"
     ],
     "tags": [
+      "charts",
+      "dance",
+      "edm",
+      "mainstream",
       "pop"
     ],
     "homepage": "https://laut.fm/",
     "favicon": null,
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-28T17:01:15Z"
   },
   {
     "id": "awb_6fbf9e7be23b99de20e7",
@@ -10854,8 +10880,8 @@
       "public radio",
       "srg ssr"
     ],
-    "homepage": "https://www.rsi.ch/rete-uno/",
-    "favicon": "https://www.rsi.ch/icons/apple-touch-icon-70-precomposed.png",
+    "homepage": "http://www.rsi.ch/rete-uno/",
+    "favicon": "http://www.rsi.ch/icons/apple-touch-icon-70-precomposed.png",
     "type": "public",
     "sourceCount": 2,
     "updatedAt": "2026-12-13T19:11:06Z"

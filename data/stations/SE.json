@@ -1480,10 +1480,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.ilikeradio.se/",
-    "favicon": "https://www.ilikeradio.se/wp-content/themes/ilikeradio/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
+    "updatedAt": "2026-12-28T10:11:59Z"
   },
   {
     "id": "awb_c0297cb1393eada7715c",
@@ -2159,7 +2159,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-12T07:23:40Z"
+    "updatedAt": "2026-12-28T10:32:10Z"
   },
   {
     "id": "awb_69b12c62ac25d67644dc",
@@ -2711,24 +2711,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_58e014f559fb57819349",
-    "name": "Radio Edsbyn 99.4",
-    "country": "SE",
-    "subdivision": null,
-    "languages": [
-      "sv"
-    ],
-    "categories": [],
-    "tags": [
-      "local"
-    ],
-    "homepage": "https://radioedsbyn.se/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-22T18:24:42Z"
   },
   {
     "id": "awb_73bf33869271983299f8",
@@ -4791,14 +4773,18 @@
     "languages": [
       "sv"
     ],
-    "categories": [],
+    "categories": [
+      "public"
+    ],
     "tags": [
+      "public radio",
+      "sveriges radio",
       "youth"
     ],
     "homepage": "https://sverigesradio.se/",
     "favicon": "https://sverigesradio.se/dist/images/apple-touch-icon-p3.png",
-    "type": null,
-    "sourceCount": 2,
+    "type": "public",
+    "sourceCount": 3,
     "updatedAt": "2026-12-25T19:04:39Z"
   },
   {
@@ -5516,7 +5502,7 @@
     "id": "awb_08d8f6498a185ea3879f",
     "name": "VIBE Radio",
     "country": "SE",
-    "subdivision": "Stockholms län [SE-01]",
+    "subdivision": "Stockholm",
     "languages": [
       "en"
     ],

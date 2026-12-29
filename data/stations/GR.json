@@ -478,7 +478,7 @@
     "favicon": "https://newageradio.gr/80s_1024x1024.png",
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-23T22:15:32Z"
+    "updatedAt": "2026-12-28T09:56:16Z"
   },
   {
     "id": "awb_cdfed35c462cce7c0fd1",
@@ -3004,7 +3004,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.arionradio.com/",
-    "favicon": "https://cdn.e-radio.gr/logos/gr/big/arionradio.png",
+    "favicon": "https://www.arionradio.com/_img/logos/arionradio.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-11T21:34:20Z"
@@ -3214,7 +3214,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.atticaradios.gr/athens-deejay-952/",
-    "favicon": "https://www.atticaradios.gr/Content/ImagesDatabase/p/crop/both/9d/9d212880d56d43a7bc49cb7e531ecb4c.svg?quality=85&404=default&v=4",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3NVxJAkegta5hGh8IW16JZH-h0fEU01y9dmKUz8nJaw&s",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T19:07:35Z"
@@ -10316,7 +10316,7 @@
       "trance"
     ],
     "homepage": "https://www.home891.gr/",
-    "favicon": "https://www.home891.gr/media/logo-white-small.png",
+    "favicon": "http://resources.live24.gr/resources/images/stations/506cebee-9bb7-4f39-9d98-40d9c3cd2612.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T05:51:55Z"
@@ -10511,7 +10511,7 @@
       "ορθοδοξία",
       "χριστιανισμός"
     ],
-    "homepage": "http://www.imkastorias.gr/",
+    "homepage": "https://www.imkastorias.gr/",
     "favicon": "http://resources.live24.gr/resources/images/stations/0d850655-7a34-4ce1-8a1e-37db1cd537aa.jpg",
     "type": null,
     "sourceCount": 2,
@@ -11301,10 +11301,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.kasetaradio.eu/",
-    "favicon": "https://resources.live24.gr/resources/images/stations/466d9c48-5911-4ab6-861e-752247f0731f.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-28T10:01:42Z"
   },
   {
     "id": "awb_101482288be9af58cbb6",
@@ -15096,24 +15096,8 @@
     "updatedAt": "2026-12-13T14:36:18Z"
   },
   {
-    "id": "awb_3f00281bceb057d2660f",
-    "name": "Music FM - Just Music (128 kbps)",
-    "country": "GR",
-    "subdivision": null,
-    "languages": [
-      "el"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.musicfm.gr/",
-    "favicon": "https://www.musicfm.gr/wp-content/uploads/2020/04/logo-musicfm-retina.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-24T19:50:49Z"
-  },
-  {
     "id": "awb_3202bf46482b1ea9661e",
-    "name": "Music FM – Just Music",
+    "name": "Music FM - Just Music",
     "country": "GR",
     "subdivision": null,
     "languages": [
@@ -15131,6 +15115,22 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T19:49:45Z"
+  },
+  {
+    "id": "awb_3f00281bceb057d2660f",
+    "name": "Music FM - Just Music (128 kbps)",
+    "country": "GR",
+    "subdivision": null,
+    "languages": [
+      "el"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.musicfm.gr/",
+    "favicon": "https://www.musicfm.gr/wp-content/uploads/2020/04/logo-musicfm-retina.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T19:50:49Z"
   },
   {
     "id": "awb_5b463e47b2b325d06031",
@@ -17803,7 +17803,7 @@
   },
   {
     "id": "awb_508fc4dac57140de0b4d",
-    "name": "Point Radio",
+    "name": "Point-Radio",
     "country": "GR",
     "subdivision": "Kentrikí Makedonía",
     "languages": [
@@ -18560,6 +18560,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T11:03:13Z"
+  },
+  {
+    "id": "awb_a094ae37d0a30d7fef6d",
+    "name": "QUEEN RADIO",
+    "country": "GR",
+    "subdivision": null,
+    "languages": [
+      "el",
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "greek pop",
+      "soul"
+    ],
+    "homepage": "https://queenradio.vercel.app/",
+    "favicon": "https://queenradio.vercel.app/queen.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T17:27:07Z"
   },
   {
     "id": "awb_598f5528a3132ac08451",
@@ -22143,8 +22166,8 @@
       "relax",
       "soft music"
     ],
-    "homepage": "http://www.radioart.com/",
-    "favicon": "https://www.radioart.com//favicon.ico",
+    "homepage": "https://www.radioart.com/",
+    "favicon": "https://cdn-profiles.tunein.com/s138805/images/logoq.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T08:31:59Z"
@@ -23378,7 +23401,7 @@
   },
   {
     "id": "awb_0e121cc035f1b57b5a6c",
-    "name": "RADIO MIRES 97.1",
+    "name": "Radio Mires 97,1",
     "country": "GR",
     "subdivision": null,
     "languages": [
@@ -23391,8 +23414,8 @@
       "greek",
       "pop"
     ],
-    "homepage": "https://www.radiomires.gr/",
-    "favicon": "https://www.radiomires.gr/live/img/logo.png",
+    "homepage": "http://www.radiomires.gr/",
+    "favicon": "http://www.radiomires.gr/_gfx/favicon/apple-icon-120x120.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T01:12:02Z"
@@ -24599,10 +24622,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.realfm.gr/",
-    "favicon": "http://www.realfm.gr/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-28T10:31:09Z"
   },
   {
     "id": "awb_ed8094406a658275c7ab",
@@ -28647,6 +28670,33 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T03:33:39Z"
+  },
+  {
+    "id": "awb_72d6730c79ac521349de",
+    "name": "Travellers Web Radio",
+    "country": "GR",
+    "subdivision": "Kentrikí Makedonía",
+    "languages": [
+      "el",
+      "en"
+    ],
+    "categories": [
+      "blues",
+      "metal",
+      "rock"
+    ],
+    "tags": [
+      "blues",
+      "hard rock",
+      "heavy metal",
+      "progressive",
+      "rock"
+    ],
+    "homepage": "https://www.travellersradio.com/",
+    "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixrd_D5fX9yYlJZpSTMTjDScZ7Fmt7OMB6wfUJSrx43KCHn3uM7UMy98Iqd2mQ2fTFkPyVHaLJ1-2LpXfuXMhZmudBJL6WLZsfOAxz-6lXdPbVaxO1V2ieqC7howpOunCWCFqzW-d9kKObtrLnESaMdFM3RdbI62uo9LZb3_yy1Saq9P2m1fDSXbHI11Dr/s1920/travellers_logo_transparent.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-28T11:15:15Z"
   },
   {
     "id": "awb_dc1d4d358511172dcf25",
@@ -35009,7 +35059,7 @@
       "mainstream"
     ],
     "homepage": "https://www.mousikilampsi.gr/",
-    "favicon": "https://resources.live24.gr/resources/images/stations/79439164-f3d9-4c2b-8310-b82c67c3f5f2.png",
+    "favicon": "http://resources.live24.gr/resources/images/stations/79439164-f3d9-4c2b-8310-b82c67c3f5f2.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T17:12:05Z"
@@ -38212,26 +38262,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T12:27:59Z"
-  },
-  {
-    "id": "awb_55d6fd021cda8c021a72",
-    "name": "Τσιρίγο",
-    "country": "GR",
-    "subdivision": "Attikí",
-    "languages": [],
-    "categories": [
-      "news",
-      "talk"
-    ],
-    "tags": [
-      "news",
-      "talk"
-    ],
-    "homepage": "https://tsirigofm.blogspot.com/",
-    "favicon": "http://resources.live24.gr/resources/images/stations/83e8e8c1-86ec-4dda-a00e-99445000aa9a.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-24T10:26:53Z"
   },
   {
     "id": "awb_c78663bc1c71e1857b65",

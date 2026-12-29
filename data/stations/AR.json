@@ -677,10 +677,10 @@
       "santa fe"
     ],
     "homepage": "https://www.lt8.com.ar/",
-    "favicon": "https://i0.wp.com/www.lt8.com.ar/wp-content/uploads/2020/06/cropped-android-chrome-512x512-1.png?fit=180%2c180&#038;ssl=1",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:36:21Z"
+    "updatedAt": "2026-12-28T09:50:15Z"
   },
   {
     "id": "awb_e9423551176de8eec9cc",
@@ -2556,10 +2556,10 @@
       "urbano"
     ],
     "homepage": "https://dalefm.ar/",
-    "favicon": "https://dale.fm/wp-content/uploads/2023/11/logo-completo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T15:53:15Z"
+    "updatedAt": "2026-12-28T10:32:10Z"
   },
   {
     "id": "awb_896bb3081f948d34f4fd",
@@ -6553,6 +6553,22 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
+    "id": "awb_2a2abad196b6cd69b8d6",
+    "name": "FM Libra 94.5",
+    "country": "AR",
+    "subdivision": "Córdoba",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radioarg.net/fm-libra-945",
+    "favicon": "https://radioarg.net/storage/radios/24697/68161/conversions/7xkF3MORIx774qL3UMslKWis8Ke0qk-metaZm0tbGlicmEtOTQ1LnBuZw==--lg.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T13:39:08Z"
+  },
+  {
     "id": "awb_ed81272127ee9061c1b5",
     "name": "FM Libre 103.9 - Lima",
     "country": "AR",
@@ -7352,7 +7368,7 @@
     "id": "awb_5ec27b067a289db47bfa",
     "name": "Frecuencia Arena 98.3",
     "country": "AR",
-    "subdivision": "Santa Teresita, Pcia. de Buenos Aires",
+    "subdivision": "Buenos Aires",
     "languages": [
       "es"
     ],
@@ -9716,10 +9732,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radioarg.net/nacional-comodoro-rivadavia",
-    "favicon": "https://admin.auto-messenger.ru/storage/city_radio/10627/57061/conversions/TC8c5ZSJDpFzWvM4bsg2rU8UwII7SI-metaYWNpb25hbC1jb21vZG9yby1yaXZhZGF2aWEuanBn--lg.webp",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:44:45Z"
+    "updatedAt": "2026-12-28T10:44:33Z"
   },
   {
     "id": "awb_aec2336e7d5a4cdd242b",
@@ -10432,10 +10448,10 @@
       "sports news"
     ],
     "homepage": "http://www.lt9.com.ar/",
-    "favicon": "https://www.lt9.com.ar/img/favicon/apple-touch-icon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-24T09:59:55Z"
+    "updatedAt": "2026-12-28T10:10:20Z"
   },
   {
     "id": "awb_5c563f42b92b9695bb1b",
@@ -12035,22 +12051,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
-  },
-  {
-    "id": "awb_f043e191aedfce573b45",
-    "name": "Pacifico FM",
-    "country": "AR",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://sc.netradiofm.com/",
-    "favicon": "https://ui-avatars.com/api/?name=Pacifico+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-24T10:35:45Z"
   },
   {
     "id": "awb_c6a80b747e34afd2d725",
@@ -13798,6 +13798,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:04Z"
+  },
+  {
+    "id": "awb_c171c968d3b2bb593d7b",
+    "name": "RADIO CADENA NOA ORAN",
+    "country": "AR",
+    "subdivision": "Salta",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radiocadenanoa.com.ar/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T15:59:28Z"
   },
   {
     "id": "awb_34f346f855d31cf92693",
@@ -18965,10 +18979,10 @@
       "radio cooperativa"
     ],
     "homepage": "https://radiosemilla.com.ar/",
-    "favicon": "https://www.facebook.com/photo/?fbid=4289779311059018&set=a.520457796754041",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:06:40Z"
+    "updatedAt": "2026-12-28T10:51:08Z"
   },
   {
     "id": "awb_8f031cea10f3bcb6884e",
@@ -20749,13 +20763,20 @@
     "country": "AR",
     "subdivision": null,
     "languages": [],
-    "categories": [],
-    "tags": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "grunge",
+      "pop rock",
+      "rock"
+    ],
     "homepage": "https://fmrockandpop.com/",
     "favicon": "https://fmrockandpop.com/pwa/ios_192x192.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-28T18:01:29Z"
   },
   {
     "id": "awb_a3c515dfc16989eb310a",
@@ -21715,7 +21736,7 @@
     "id": "awb_46b56d28787f1f663c61",
     "name": "VIP Radio Clásicos",
     "country": "AR",
-    "subdivision": "Ciudad Autónoma de Buenos Aires",
+    "subdivision": "Ciudad Autonoma de Buenos Aires",
     "languages": [
       "en"
     ],
@@ -21863,10 +21884,10 @@
       "rock"
     ],
     "homepage": "https://xradio.ar/",
-    "favicon": "https://xradio.ar/wp-content/uploads/2021/11/cropped-cropped-logo-radio-bariloche-san-clemente-1-1-150x150-1-32x32.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-28T09:54:51Z"
   },
   {
     "id": "awb_5c715d771e4f786cb666",

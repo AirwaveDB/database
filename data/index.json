@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-28T09:50:41.011Z",
+  "generatedAt": "2026-12-29T09:38:22.248Z",
   "schemaVersion": 1,
-  "stationCount": 68894,
-  "sourceRecordCount": 78100,
+  "stationCount": 68999,
+  "sourceRecordCount": 78213,
   "redirectCount": 77,
   "sources": {
-    "radio-browser": 70396,
+    "radio-browser": 70508,
     "verified-radio-streams": 7707
   },
   "quality": {
-    "withHomepage": 59889,
-    "withFavicon": 44791,
-    "withLanguage": 49529,
-    "withCategory": 28579,
+    "withHomepage": 59994,
+    "withFavicon": 44712,
+    "withLanguage": 49616,
+    "withCategory": 28652,
     "unknownCountry": 1006,
-    "withType": 2889,
-    "normalizedLanguageValues": 723
+    "withType": 2894,
+    "normalizedLanguageValues": 724
   },
   "countries": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "code": "AE",
-      "stationCount": 687
+      "stationCount": 691
     },
     {
       "code": "AF",
@@ -56,7 +56,7 @@
     },
     {
       "code": "AR",
-      "stationCount": 1224
+      "stationCount": 1225
     },
     {
       "code": "AS",
@@ -64,11 +64,11 @@
     },
     {
       "code": "AT",
-      "stationCount": 434
+      "stationCount": 435
     },
     {
       "code": "AU",
-      "stationCount": 1719
+      "stationCount": 1722
     },
     {
       "code": "AW",
@@ -92,7 +92,7 @@
     },
     {
       "code": "BE",
-      "stationCount": 577
+      "stationCount": 578
     },
     {
       "code": "BF",
@@ -132,7 +132,7 @@
     },
     {
       "code": "BR",
-      "stationCount": 2828
+      "stationCount": 2835
     },
     {
       "code": "BS",
@@ -156,7 +156,7 @@
     },
     {
       "code": "CA",
-      "stationCount": 1700
+      "stationCount": 1701
     },
     {
       "code": "CC",
@@ -176,7 +176,7 @@
     },
     {
       "code": "CH",
-      "stationCount": 661
+      "stationCount": 662
     },
     {
       "code": "CI",
@@ -188,7 +188,7 @@
     },
     {
       "code": "CL",
-      "stationCount": 747
+      "stationCount": 746
     },
     {
       "code": "CM",
@@ -196,11 +196,11 @@
     },
     {
       "code": "CN",
-      "stationCount": 2294
+      "stationCount": 2291
     },
     {
       "code": "CO",
-      "stationCount": 1403
+      "stationCount": 1402
     },
     {
       "code": "CR",
@@ -232,7 +232,7 @@
     },
     {
       "code": "DE",
-      "stationCount": 6253
+      "stationCount": 6262
     },
     {
       "code": "DK",
@@ -252,7 +252,7 @@
     },
     {
       "code": "EC",
-      "stationCount": 322
+      "stationCount": 324
     },
     {
       "code": "EE",
@@ -268,7 +268,7 @@
     },
     {
       "code": "ES",
-      "stationCount": 1756
+      "stationCount": 1760
     },
     {
       "code": "ET",
@@ -296,7 +296,7 @@
     },
     {
       "code": "FR",
-      "stationCount": 2953
+      "stationCount": 2955
     },
     {
       "code": "GA",
@@ -304,11 +304,11 @@
     },
     {
       "code": "GB",
-      "stationCount": 2545
+      "stationCount": 2542
     },
     {
       "code": "GD",
-      "stationCount": 13
+      "stationCount": 14
     },
     {
       "code": "GE",
@@ -344,7 +344,7 @@
     },
     {
       "code": "GP",
-      "stationCount": 29
+      "stationCount": 30
     },
     {
       "code": "GQ",
@@ -352,7 +352,7 @@
     },
     {
       "code": "GR",
-      "stationCount": 2025
+      "stationCount": 2026
     },
     {
       "code": "GT",
@@ -376,7 +376,7 @@
     },
     {
       "code": "HN",
-      "stationCount": 132
+      "stationCount": 133
     },
     {
       "code": "HR",
@@ -392,7 +392,7 @@
     },
     {
       "code": "ID",
-      "stationCount": 644
+      "stationCount": 643
     },
     {
       "code": "IE",
@@ -400,7 +400,7 @@
     },
     {
       "code": "IL",
-      "stationCount": 179
+      "stationCount": 180
     },
     {
       "code": "IM",
@@ -420,7 +420,7 @@
     },
     {
       "code": "IR",
-      "stationCount": 34
+      "stationCount": 36
     },
     {
       "code": "IS",
@@ -428,7 +428,7 @@
     },
     {
       "code": "IT",
-      "stationCount": 1717
+      "stationCount": 1720
     },
     {
       "code": "JE",
@@ -508,7 +508,7 @@
     },
     {
       "code": "LK",
-      "stationCount": 85
+      "stationCount": 86
     },
     {
       "code": "LR",
@@ -544,7 +544,7 @@
     },
     {
       "code": "MD",
-      "stationCount": 103
+      "stationCount": 104
     },
     {
       "code": "ME",
@@ -608,7 +608,7 @@
     },
     {
       "code": "MX",
-      "stationCount": 1896
+      "stationCount": 1918
     },
     {
       "code": "MY",
@@ -640,11 +640,11 @@
     },
     {
       "code": "NL",
-      "stationCount": 1260
+      "stationCount": 1262
     },
     {
       "code": "NO",
-      "stationCount": 197
+      "stationCount": 198
     },
     {
       "code": "NP",
@@ -668,7 +668,7 @@
     },
     {
       "code": "PE",
-      "stationCount": 529
+      "stationCount": 531
     },
     {
       "code": "PF",
@@ -688,7 +688,7 @@
     },
     {
       "code": "PL",
-      "stationCount": 976
+      "stationCount": 977
     },
     {
       "code": "PM",
@@ -696,7 +696,7 @@
     },
     {
       "code": "PR",
-      "stationCount": 55
+      "stationCount": 56
     },
     {
       "code": "PS",
@@ -704,7 +704,7 @@
     },
     {
       "code": "PT",
-      "stationCount": 549
+      "stationCount": 553
     },
     {
       "code": "PW",
@@ -724,7 +724,7 @@
     },
     {
       "code": "RO",
-      "stationCount": 922
+      "stationCount": 926
     },
     {
       "code": "RS",
@@ -732,7 +732,7 @@
     },
     {
       "code": "RU",
-      "stationCount": 2405
+      "stationCount": 2403
     },
     {
       "code": "RW",
@@ -752,7 +752,7 @@
     },
     {
       "code": "SE",
-      "stationCount": 303
+      "stationCount": 302
     },
     {
       "code": "SG",
@@ -768,7 +768,7 @@
     },
     {
       "code": "SK",
-      "stationCount": 151
+      "stationCount": 150
     },
     {
       "code": "SL",
@@ -796,7 +796,7 @@
     },
     {
       "code": "SV",
-      "stationCount": 99
+      "stationCount": 98
     },
     {
       "code": "SX",
@@ -852,7 +852,7 @@
     },
     {
       "code": "TW",
-      "stationCount": 167
+      "stationCount": 168
     },
     {
       "code": "TZ",
@@ -860,7 +860,7 @@
     },
     {
       "code": "UA",
-      "stationCount": 353
+      "stationCount": 354
     },
     {
       "code": "UG",
@@ -876,11 +876,11 @@
     },
     {
       "code": "US",
-      "stationCount": 12257
+      "stationCount": 12294
     },
     {
       "code": "UY",
-      "stationCount": 343
+      "stationCount": 337
     },
     {
       "code": "UZ",
@@ -896,7 +896,7 @@
     },
     {
       "code": "VE",
-      "stationCount": 484
+      "stationCount": 485
     },
     {
       "code": "VG",
@@ -936,7 +936,7 @@
     },
     {
       "code": "ZA",
-      "stationCount": 223
+      "stationCount": 222
     },
     {
       "code": "ZM",
@@ -944,7 +944,7 @@
     },
     {
       "code": "ZW",
-      "stationCount": 26
+      "stationCount": 27
     },
     {
       "code": "ZZ",
