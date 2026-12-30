@@ -238,10 +238,10 @@
       "alternative"
     ],
     "homepage": "https://www.ilikeradio.se/banditalternative/",
-    "favicon": "https://www.ilikeradio.se/wp-content/themes/ilikeradio/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:06Z"
+    "updatedAt": "2026-12-28T02:17:38Z"
   },
   {
     "id": "awb_719c67abd944cfd39780",
@@ -298,10 +298,10 @@
       "rock"
     ],
     "homepage": "https://www.ilikeradio.se/banditrock/",
-    "favicon": "https://www.ilikeradio.se/banditrock/wp-content/themes/ilikeradio/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-27T00:01:16Z"
   },
   {
     "id": "awb_00c757fe8920cb37224a",
@@ -958,10 +958,10 @@
       "country"
     ],
     "homepage": "https://www.ilikeradio.se/gocountry/",
-    "favicon": "https://www.ilikeradio.se/wp-content/themes/ilikeradio/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-27T04:37:24Z"
   },
   {
     "id": "awb_44e18ecffa7846adaa35",
@@ -1081,7 +1081,7 @@
     "id": "awb_2fa776d53aeabbad20dc",
     "name": "Guldkanalen 60-tal",
     "country": "SE",
-    "subdivision": "Skåne",
+    "subdivision": "Skåne län [SE-12]",
     "languages": [
       "sv"
     ],
@@ -1293,7 +1293,7 @@
       "techno",
       "trance"
     ],
-    "homepage": "https://hitcity.se/live",
+    "homepage": "https://hitcity.se/",
     "favicon": "https://hitcity.se/HITCITY_logga.png",
     "type": null,
     "sourceCount": 3,
@@ -2056,12 +2056,17 @@
     "languages": [
       "sv"
     ],
-    "categories": [],
-    "tags": [],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news talk music"
+    ],
     "homepage": "https://sverigesradio.se/kalmar",
-    "favicon": null,
+    "favicon": "https://sverigesradio.se/dist/images/apple-touch-icon-default.png",
     "type": null,
-    "sourceCount": 1,
+    "sourceCount": 2,
     "updatedAt": "2026-08-24"
   },
   {
@@ -2397,10 +2402,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.ilikeradio.se/powerhitradio/",
-    "favicon": "https://www.ilikeradio.se/powerhitradio/wp-content/themes/ilikeradio/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-27T04:50:39Z"
   },
   {
     "id": "awb_f4735b8b1c8f42a095fb",
@@ -2751,10 +2756,10 @@
       "indie"
     ],
     "homepage": "https://radio.fablesh.com/",
-    "favicon": "https://radio.fablesh.com/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-26T00:34:50Z"
+    "updatedAt": "2026-12-28T20:30:05Z"
   },
   {
     "id": "awb_5d64efaef1ed65430be4",
@@ -3344,10 +3349,10 @@
       "house"
     ],
     "homepage": "https://www.ilikeradio.se/radiorainbow/",
-    "favicon": "https://www.ilikeradio.se/wp-content/themes/ilikeradio/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-27T23:06:39Z"
   },
   {
     "id": "awb_404d672c7117b22ebb71",
@@ -4032,7 +4037,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-11-12T03:36:05Z"
+    "updatedAt": "2026-12-27T23:27:09Z"
   },
   {
     "id": "awb_a5a1d147b7da869cac27",
@@ -4239,10 +4244,10 @@
       "classic soul"
     ],
     "homepage": "https://www.ilikeradio.se/soulclassics/",
-    "favicon": "https://www.ilikeradio.se/wp-content/themes/ilikeradio/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-27T03:55:14Z"
   },
   {
     "id": "awb_39cc57f0c2de5f08a758",
@@ -4382,10 +4387,10 @@
       "rock"
     ],
     "homepage": "https://www.ilikeradio.se/star70s/",
-    "favicon": "https://www.ilikeradio.se/wp-content/themes/ilikeradio/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-23T20:42:26Z"
+    "updatedAt": "2026-12-27T23:04:26Z"
   },
   {
     "id": "awb_717d99a08926ee1f8517",
@@ -4405,10 +4410,10 @@
       "rock"
     ],
     "homepage": "https://www.ilikeradio.se/star80s/",
-    "favicon": "https://www.ilikeradio.se/starfm/wp-content/themes/ilikeradio/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-24T03:00:01Z"
+    "updatedAt": "2026-12-27T19:20:07Z"
   },
   {
     "id": "awb_eb1c41113ae2e0cd0fc5",
@@ -4444,10 +4449,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.ilikeradio.se/starfm/",
-    "favicon": "https://www.ilikeradio.se/starfm/wp-content/themes/ilikeradio/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:26:33Z"
+    "updatedAt": "2026-12-27T20:46:43Z"
   },
   {
     "id": "awb_3aeb5256e48f53367093",
@@ -4896,10 +4901,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.sverigesradio.se/vast",
-    "favicon": "https://www.sverigesradio.se/default.aspx?programid=125",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-28T01:19:16Z"
   },
   {
     "id": "awb_8a7a0069739324c51fd2",

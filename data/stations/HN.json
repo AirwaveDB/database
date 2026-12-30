@@ -166,22 +166,6 @@
     "updatedAt": "2026-11-25T22:00:59Z"
   },
   {
-    "id": "awb_3449ae131ccec655b24a",
-    "name": "Bendicion FM",
-    "country": "HN",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://ssl.hostingtico.com/",
-    "favicon": "https://ui-avatars.com/api/?name=Bendicion+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T16:58:39Z"
-  },
-  {
     "id": "awb_707fe0fb634b30a838cd",
     "name": "Bendicion Radio HN",
     "country": "HN",
@@ -273,7 +257,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-23"
+    "updatedAt": "2026-12-27T19:51:42Z"
   },
   {
     "id": "awb_3ce67300e6e6528a40ce",
@@ -776,16 +760,18 @@
     "languages": [
       "es"
     ],
-    "categories": [],
+    "categories": [
+      "latin"
+    ],
     "tags": [
-      "entretenimiento",
-      "music"
+      "music",
+      "reggaeton"
     ],
     "homepage": "https://www.latop.hn/",
     "favicon": "https://d32139y4w3ahij.cloudfront.net/wp-content/uploads/2021/02/LA-TOP-102.9.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-28T19:00:56Z"
+    "updatedAt": "2026-12-29T14:01:12Z"
   },
   {
     "id": "awb_8cd0d497f8800980748f",
@@ -975,7 +961,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-23"
+    "updatedAt": "2026-12-28T00:12:14Z"
   },
   {
     "id": "awb_0e059f29d5e4728d4bfe",
@@ -1257,6 +1243,22 @@
     "updatedAt": "2026-12-25T15:33:59Z"
   },
   {
+    "id": "awb_142db99d12b6dcc519ef",
+    "name": "Radio Estereo Centro",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://tampa.audio-stream.com/",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+Estereo+Centro&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T09:50:34Z"
+  },
+  {
     "id": "awb_d14bd386a2ada29b6cc2",
     "name": "Radio Estereo Vida",
     "country": "HN",
@@ -1363,10 +1365,10 @@
       "talk radio"
     ],
     "homepage": "https://www.radioglobohonduras.com/",
-    "favicon": "https://www.allradio.net/500/HXUoDCq0UJdep-qrzKD09.webp",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T13:24:25Z"
+    "updatedAt": "2026-12-27T09:27:29Z"
   },
   {
     "id": "awb_2d9a5af451ecf71888f2",
@@ -1913,7 +1915,7 @@
   },
   {
     "id": "awb_89164260c7867f9302d4",
-    "name": "RadioActiva 99.7 Honduras",
+    "name": "Radioactiva 99.7 Honduras",
     "country": "HN",
     "subdivision": null,
     "languages": [
@@ -1930,7 +1932,7 @@
       "reggaeton"
     ],
     "homepage": "http://radioactiva997.com/",
-    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240327_153705097.jpg?alt=media&token=7276246b-8600-4b88-8f00-62a7c4094f9d",
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240323_191715082.jpg?alt=media&token=ebf9a061-b555-488d-aaff-f03f6613e580",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T13:03:43Z"

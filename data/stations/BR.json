@@ -228,22 +228,18 @@
     "subdivision": "Sao Paulo",
     "languages": [],
     "categories": [
-      "news",
       "pop",
       "rock"
     ],
     "tags": [
-      "local news",
-      "news",
-      "noticias",
       "pop",
       "rock"
     ],
     "homepage": "https://www.107fm.net/",
-    "favicon": "https://static.wixstatic.com/media/37804f_ed9032a0826e40efa33fefcbf9fb882b~mv2.png/v1/fill/w_141,h_237,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/logo.png",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T13:52:00Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-08-24"
   },
   {
     "id": "awb_902b7649c6fbbaa784c3",
@@ -554,10 +550,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://92radio.clicrbs.com.br/",
-    "favicon": "https://92radio.clicrbs.com.br/wp-content/uploads/2019/09/92_2-150x150.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:09:53Z"
+    "updatedAt": "2026-12-27T20:17:16Z"
   },
   {
     "id": "awb_8fa5aff7cfacccb70e3e",
@@ -750,10 +746,10 @@
       "popular"
     ],
     "homepage": "https://96noticias.com.br/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-96-maceio-fm/18335",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:11:27Z"
+    "updatedAt": "2026-12-28T21:34:51Z"
   },
   {
     "id": "awb_982728f9bc7ca7101161",
@@ -1010,10 +1006,10 @@
       "gospel music"
     ],
     "homepage": "https://adorefm.com/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-adore-893-fm/198032",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:31:08Z"
+    "updatedAt": "2026-12-28T21:53:33Z"
   },
   {
     "id": "awb_c684e59e74983d0c4be0",
@@ -1110,10 +1106,10 @@
       "jornalismo(all news)"
     ],
     "homepage": "https://fmalagoas.com.br/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-alagoas-1025-fm/285922",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:41:10Z"
+    "updatedAt": "2026-12-28T01:06:32Z"
   },
   {
     "id": "awb_98e7abab216794c84bb3",
@@ -1313,10 +1309,33 @@
       "mpb"
     ],
     "homepage": "https://www.alphafm.com.br/",
-    "favicon": "https://react.alphafm.com.br/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-12T00:09:37Z"
+    "updatedAt": "2026-12-27T23:58:07Z"
+  },
+  {
+    "id": "awb_c51bc60f20d94f48070d",
+    "name": "Alta Sintonia",
+    "country": "BR",
+    "subdivision": "Minas Gerais",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "gospel",
+      "instrumental",
+      "new age",
+      "spiritual"
+    ],
+    "homepage": "https://www.altasintonia.com.br/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-29T20:33:24Z"
   },
   {
     "id": "awb_76a17ea3aeaaed6f7161",
@@ -1364,10 +1383,10 @@
       "eclética"
     ],
     "homepage": "https://alternativafmquixada.redederadio.com.br/",
-    "favicon": "https://alternativafmquixada.redederadio.com.br/public/12899-2025-11-04.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:02:58Z"
+    "updatedAt": "2026-12-27T22:56:36Z"
   },
   {
     "id": "awb_72e7d77ed32377c66d86",
@@ -2113,10 +2132,10 @@
       "gospel"
     ],
     "homepage": "https://atosfm.com.br/",
-    "favicon": "http://atosfm.com.br/wp-content/uploads/daftplug-progressify/pwa-icons/icon-maskable-180x180.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 3,
-    "updatedAt": "2026-12-25T13:24:03Z"
+    "updatedAt": "2026-12-27T08:19:52Z"
   },
   {
     "id": "awb_0729a6a8fa9d703c130e",
@@ -2448,10 +2467,10 @@
       "talk"
     ],
     "homepage": "https://www.band.uol.com.br/bandnews-fm",
-    "favicon": "https://commons.wikimedia.org/wiki/File:BandNews_FM_logo_2019.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:21:24Z"
+    "updatedAt": "2026-12-27T11:07:18Z"
   },
   {
     "id": "awb_0e0c6a62873d1bfc750c",
@@ -3157,6 +3176,20 @@
     "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
+    "id": "awb_6554ed87effb4de8fc90",
+    "name": "Bezerros FM",
+    "country": "BR",
+    "subdivision": "Pernambuco",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://104fmbezerros.com.br/site/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T17:26:57Z"
+  },
+  {
     "id": "awb_fb4b22624e0166c07f26",
     "name": "BH FM 102,1 MHz ZYC690 (Belo Horizonte - MG)",
     "country": "BR",
@@ -3792,10 +3825,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.canalum.fm.br/",
-    "favicon": "https://www.canalum.fm.br/sistema/arquivos/imagens/LogoCanalUmFm-Icone-[09-03-21][17-05-37].png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:06Z"
+    "updatedAt": "2026-12-27T04:13:31Z"
   },
   {
     "id": "awb_6fb46e93012f1d41829b",
@@ -3975,10 +4008,10 @@
       "viola"
     ],
     "homepage": "https://casadoscaipiras.com.br/",
-    "favicon": "https://www.facebook.com/photo/?fbid=609917337351676&set=a.609917284018348&__tn__=%3C",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:37:49Z"
+    "updatedAt": "2026-12-27T09:06:05Z"
   },
   {
     "id": "awb_c2491a7405b647403d18",
@@ -4048,10 +4081,10 @@
       "popular"
     ],
     "homepage": "http://www.sistemacorreioderadio.com.br/",
-    "favicon": "http://play.radios.com.br/22234",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:34:21Z"
+    "updatedAt": "2026-12-27T00:29:38Z"
   },
   {
     "id": "awb_e08c4ce256f0e1c2599a",
@@ -4096,10 +4129,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://cbntotal.com.br/",
-    "favicon": "https://pt.wikipedia.org/wiki/CBN_Floripa#/media/Ficheiro:CBN_Floripa.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:28:33Z"
+    "updatedAt": "2026-12-28T23:04:07Z"
   },
   {
     "id": "awb_0654014881d2b8529695",
@@ -4148,10 +4181,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.cbnrecife.com/",
-    "favicon": "https://www.gncnews.com.br/assets/uploads/4ffcd75cedbe73df48a62f892b804392.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:24:46Z"
+    "updatedAt": "2026-12-27T22:52:47Z"
   },
   {
     "id": "awb_17da8c6ab164c402ed35",
@@ -4378,6 +4411,20 @@
     "updatedAt": "2026-12-25T19:15:04Z"
   },
   {
+    "id": "awb_1e03cfcbe78b5eec9657",
+    "name": "Charme Soul",
+    "country": "BR",
+    "subdivision": "Rio de Janeiro",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://charmesoul.top/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-29T14:42:06Z"
+  },
+  {
     "id": "awb_2b4c381a08473ba68b9b",
     "name": "Cia FM",
     "country": "BR",
@@ -4519,10 +4566,10 @@
       "pop"
     ],
     "homepage": "https://www.cidadrfmnet.com.br/",
-    "favicon": "https://drive.google.com/file/d/1OzJ516f0pWQWeWlNl6OE-_rIhSz0LwRy/view?usp=drivesdk",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-27T05:41:51Z"
   },
   {
     "id": "awb_8d77146e2071648a4e86",
@@ -4684,10 +4731,10 @@
       "música clássica"
     ],
     "homepage": "https://jovempan.com.br/afiliada/bh-classic-pan/",
-    "favicon": "https://jovempan.com.br/afiliada/bh-classic-pan/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T13:58:08Z"
+    "updatedAt": "2026-12-27T06:00:49Z"
   },
   {
     "id": "awb_1e28505d0950dd9405c7",
@@ -4698,10 +4745,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://clipfm.com.br/",
-    "favicon": "https://clipfm.com.br/wp-content/uploads/2023/02/LOGO-CLIP-3D.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-07-12T13:33:24Z"
+    "updatedAt": "2026-12-27T08:44:23Z"
   },
   {
     "id": "awb_4e288612a1307f95c449",
@@ -4728,10 +4775,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://socialradio.com.br/radio/clube92fm/player.html#top",
-    "favicon": "https://socialradio.com.br/radio/clube92fm/assets/images/logomarca-512x512.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:06Z"
+    "updatedAt": "2026-12-27T08:29:52Z"
   },
   {
     "id": "awb_520ff124e0338fcacd49",
@@ -5053,16 +5100,16 @@
       "pop"
     ],
     "homepage": "https://fmconecta.com.br/",
-    "favicon": "https://static.tudoradio.com/ins/w:120/plain/https://tudoradio.com/img/uploads/radios/652af48300568.pn",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T16:35:39Z"
+    "updatedAt": "2026-12-27T07:39:20Z"
   },
   {
     "id": "awb_d73a54bc2c6c8c5775c8",
     "name": "Conecta FM - Marília",
     "country": "BR",
-    "subdivision": "Sao Paulo (Brazil)",
+    "subdivision": "São Paulo",
     "languages": [],
     "categories": [
       "ambient",
@@ -5749,10 +5796,10 @@
       "popular"
     ],
     "homepage": "http://www.izp.al.gov.br/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-difusora-933-fm/13036",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:13:29Z"
+    "updatedAt": "2026-12-27T08:57:23Z"
   },
   {
     "id": "awb_336c0fb149c0a8cc48a9",
@@ -6076,10 +6123,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.dumontfm.com.br/",
-    "favicon": "https://dumontfm.com.br/assets/custom_apps/dumont/logo_dumont-0daf415cf097ea30b1daaac086dd486736942190cf75a4f92450b7da95ad477c.svg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:16:58Z"
+    "updatedAt": "2026-12-27T06:43:39Z"
   },
   {
     "id": "awb_e3e2019ef0a859959b13",
@@ -6137,10 +6184,10 @@
       "radio pública"
     ],
     "homepage": "http://www.izp.al.gov.br/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-educativa-1077-fm/13035",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T19:07:07Z"
+    "updatedAt": "2026-12-28T00:57:02Z"
   },
   {
     "id": "awb_a4b41dfe193830fcf004",
@@ -6536,24 +6583,6 @@
     "updatedAt": "2026-12-11T19:57:36Z"
   },
   {
-    "id": "awb_f5981e329ed1b51d3e71",
-    "name": "ESPAÇO ÊXTASE",
-    "country": "BR",
-    "subdivision": "Ceará",
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "popular"
-    ],
-    "homepage": "https://cp-1.owh.radio.br/public/owh_s35409",
-    "favicon": "https://cp-1.owh.radio.br/static/uploads/owh_s35409/background.1793748658.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-09T01:43:47Z"
-  },
-  {
     "id": "awb_b496ed9d5bb4e1c7e848",
     "name": "Espiritismo BH",
     "country": "BR",
@@ -6569,10 +6598,10 @@
       "rádio espírita"
     ],
     "homepage": "http://www.espiritismobh.net/",
-    "favicon": "https://espiritismobh.audiobras.net/imagens/logo.pnghttps://img.radios.com.br/radio/lg/radio26019_1439401628.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:49:41Z"
+    "updatedAt": "2026-12-28T02:43:18Z"
   },
   {
     "id": "awb_eed781b6cae242916e6d",
@@ -6589,6 +6618,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T21:43:10Z"
+  },
+  {
+    "id": "awb_b51bad7b405d8530bd4a",
+    "name": "Estação Flashback",
+    "country": "BR",
+    "subdivision": "Rio de Janeiro",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://estacaoflashback.top/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-29T14:46:45Z"
   },
   {
     "id": "awb_e6980978e1baceb8efe8",
@@ -7298,15 +7341,18 @@
     "country": "BR",
     "subdivision": "São Paulo",
     "languages": [],
-    "categories": [],
+    "categories": [
+      "pop"
+    ],
     "tags": [
+      "pop",
       "sertanejo"
     ],
     "homepage": "https://www.fmvaleverde.com.br/",
-    "favicon": null,
+    "favicon": "https://static.wixstatic.com/media/37804f_16136aea1d04418185851832f5b1b2c8%7emv2.png/v1/fit/w_2500,h_1330,al_c/37804f_16136aea1d04418185851832f5b1b2c8%7emv2.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-24T04:37:16Z"
   },
   {
     "id": "awb_488fbd88404e85b26261",
@@ -7480,10 +7526,10 @@
       "popular"
     ],
     "homepage": "https://www.radios.com.br/aovivo/radio-frances-1063-fm/27626",
-    "favicon": "https://www.radios.com.br/aovivo/radio-frances-1063-fm/27626",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:06:37Z"
+    "updatedAt": "2026-12-28T21:02:54Z"
   },
   {
     "id": "awb_d0264daead294e415ca5",
@@ -7497,10 +7543,10 @@
       "popular"
     ],
     "homepage": "https://francesfm.com/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-frances-1061-fm/214571",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:31:13Z"
+    "updatedAt": "2026-12-28T02:09:53Z"
   },
   {
     "id": "awb_6ae69402b5cb4b8bcf6a",
@@ -7731,6 +7777,25 @@
     "updatedAt": "2026-12-13T12:28:01Z"
   },
   {
+    "id": "awb_f89866ae8964406f79d1",
+    "name": "Gauchinha FM",
+    "country": "BR",
+    "subdivision": "Rio Grande do Sul",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "bailão",
+      "música gaúcha",
+      "sertanejo",
+      "variedades"
+    ],
+    "homepage": "https://gauchinhafm.minharadio.fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-29T12:28:34Z"
+  },
+  {
     "id": "awb_f9cd36f565bfb92a1a06",
     "name": "Gay FM Brasil",
     "country": "BR",
@@ -7797,10 +7862,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://gazetafm.com.br/",
-    "favicon": "https://gazetafm.com.br/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:43:40Z"
+    "updatedAt": "2026-12-27T08:35:31Z"
   },
   {
     "id": "awb_9685abfe1c9208d64ec7",
@@ -7831,10 +7896,10 @@
       "samba"
     ],
     "homepage": "https://geracaoradios.com.br/stream/samba-e-pagode",
-    "favicon": "https://geracaoradios.com.br/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:46:09Z"
+    "updatedAt": "2026-12-27T23:42:24Z"
   },
   {
     "id": "awb_80ec0194ac7d7db4d6bd",
@@ -7848,10 +7913,10 @@
       "sertanejo"
     ],
     "homepage": "https://geracaoradios.com.br/stream/sertanejo-universitario",
-    "favicon": "https://geracaoradios.com.br/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:44:41Z"
+    "updatedAt": "2026-12-27T01:53:27Z"
   },
   {
     "id": "awb_927b21949c8f07f580f2",
@@ -7944,10 +8009,10 @@
       "músicas atuais"
     ],
     "homepage": "https://radioglobo.globo.com/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-globo-981-fm/8817",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:08:15Z"
+    "updatedAt": "2026-12-28T22:07:25Z"
   },
   {
     "id": "awb_fdf6e26e1084c2103f47",
@@ -8111,6 +8176,20 @@
     "updatedAt": "2026-12-11T21:02:14Z"
   },
   {
+    "id": "awb_1165f32945ff092e31ac",
+    "name": "Gospel Max",
+    "country": "BR",
+    "subdivision": "Rio de Janeiro",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://gospelmax.top/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-29T14:45:31Z"
+  },
+  {
     "id": "awb_65a333f8f8a97ffa5092",
     "name": "GOSPEL TEN",
     "country": "BR",
@@ -8152,10 +8231,10 @@
       "musical"
     ],
     "homepage": "https://radiogranderiofm.websitenoar.net/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-grande-rio-fm-991/26140",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T11:07:11Z"
+    "updatedAt": "2026-12-28T03:03:59Z"
   },
   {
     "id": "awb_1e72a79c491f319ba1b1",
@@ -8324,6 +8403,20 @@
     "updatedAt": "2026-12-25T17:39:05Z"
   },
   {
+    "id": "awb_97b4a9ee8ba279638c8e",
+    "name": "Hosana",
+    "country": "BR",
+    "subdivision": "Rio de Janeiro",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://hosana.top/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-29T14:43:22Z"
+  },
+  {
     "id": "awb_0c88198c4495dae7b3f8",
     "name": "Hot Mix 94.9 FM",
     "country": "BR",
@@ -8373,10 +8466,10 @@
       "sertanejo"
     ],
     "homepage": "https://hunter.fm/",
-    "favicon": "https://hunter.fm/_nuxt/icons/icon_64x64.5c2fd0.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-12T00:52:04Z"
+    "updatedAt": "2026-12-27T01:10:30Z"
   },
   {
     "id": "awb_75c61e54f575ba05baa2",
@@ -8394,10 +8487,10 @@
       "easy-listening"
     ],
     "homepage": "https://hunter.fm/",
-    "favicon": "https://hunter.fm/",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-10-08T13:27:39Z"
+    "updatedAt": "2026-12-28T00:41:44Z"
   },
   {
     "id": "awb_b9b10578ccded6e5a621",
@@ -8410,10 +8503,10 @@
       "pagode"
     ],
     "homepage": "https://hunter.fm/",
-    "favicon": "https://hunter.fm/_nuxt/icons/icon_64x64.5c2fd0.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T12:53:53Z"
+    "updatedAt": "2026-12-28T02:47:03Z"
   },
   {
     "id": "awb_e65ae6c0687de0c68081",
@@ -8617,10 +8710,10 @@
       "católica"
     ],
     "homepage": "https://www.miliciadaimaculada.org.br/link-ao-vivo?id=6",
-    "favicon": "https://www.radios.com.br/aovivo/radio-imaculada-923-fm/15070",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:56:22Z"
+    "updatedAt": "2026-12-27T10:27:59Z"
   },
   {
     "id": "awb_a02df9a9fd70b0f9bb2b",
@@ -8807,10 +8900,10 @@
       "eclectic"
     ],
     "homepage": "https://imperatrizweb.com/",
-    "favicon": "https://imperatrizweb.com/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-23T17:54:25Z"
+    "updatedAt": "2026-12-28T01:30:23Z"
   },
   {
     "id": "awb_d024e710000dee2acc91",
@@ -8821,10 +8914,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://imperial.fm.br/#to-top",
-    "favicon": "http://imperial.fm.br/img/android-icon-192x192.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-27T07:00:22Z"
   },
   {
     "id": "awb_508b050414e61d5e09b7",
@@ -8867,10 +8960,10 @@
       "alternative / indie"
     ],
     "homepage": "http://indie98.mine.nu/",
-    "favicon": "http://indie98.mine.nu/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:00:55Z"
+    "updatedAt": "2026-12-27T22:56:36Z"
   },
   {
     "id": "awb_03cf4e6332991114ca0e",
@@ -8907,7 +9000,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-28T02:24:23Z"
   },
   {
     "id": "awb_0469d9a4162c25fbcfaf",
@@ -9129,10 +9222,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://kodishteam.space/",
-    "favicon": "http://kodishteam.space/images/favicons/apple-touch-icon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:32:59Z"
+    "updatedAt": "2026-12-27T17:48:46Z"
   },
   {
     "id": "awb_33b5e82a57246c8785d9",
@@ -9294,10 +9387,10 @@
       "eclética"
     ],
     "homepage": "http://jornaldepenedoal.com/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-web-jornal-de-penedo/29336",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:39:40Z"
+    "updatedAt": "2026-12-27T20:44:47Z"
   },
   {
     "id": "awb_dbfb6c58bbea406e730d",
@@ -9370,10 +9463,10 @@
       "top 40"
     ],
     "homepage": "https://jovempan.com.br/afiliada/maceio-fm",
-    "favicon": "https://www.radios.com.br/aovivo/radio-jovem-pan-1007-fm/18359",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:18:43Z"
+    "updatedAt": "2026-12-27T21:31:22Z"
   },
   {
     "id": "awb_2856e8a05363e6c6e64c",
@@ -9390,10 +9483,10 @@
       "pop rock"
     ],
     "homepage": "https://jovempan.com.br/afiliada/feiradesantana-fm",
-    "favicon": "https://www.radios.com.br/aovivo/radio-jovem-pan-1009-fm/13358",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:38:55Z"
+    "updatedAt": "2026-12-28T20:39:39Z"
   },
   {
     "id": "awb_6b11db628527f8321b1e",
@@ -9410,10 +9503,10 @@
       "pop rock"
     ],
     "homepage": "https://jovempan.com.br/afiliada/maringa-fm",
-    "favicon": "https://www.radios.com.br/aovivo/radio-jovem-pan-1013-fm/8801",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:24:52Z"
+    "updatedAt": "2026-12-28T00:05:52Z"
   },
   {
     "id": "awb_46dbd9b2b424a4560fb6",
@@ -9430,10 +9523,10 @@
       "pop rock"
     ],
     "homepage": "https://jovempan.com.br/afiliada/caruaru-fm",
-    "favicon": "https://www.radios.com.br/aovivo/radio-jovem-pan-1013-fm/24305",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:50:19Z"
+    "updatedAt": "2026-12-28T01:06:33Z"
   },
   {
     "id": "awb_14c5eb834aa8bc8f563a",
@@ -9450,10 +9543,10 @@
       "pop rock"
     ],
     "homepage": "http://manaus.jovempanfm.com.br/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-jovem-pan-1041-fm/13348",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:26:01Z"
+    "updatedAt": "2026-12-27T23:56:27Z"
   },
   {
     "id": "awb_a14e36b9f3bacd9f01ed",
@@ -9471,10 +9564,10 @@
       "top 40"
     ],
     "homepage": "https://jovempan.com.br/afiliada/belem-fm#",
-    "favicon": "https://www.radios.com.br/aovivo/radio-jovem-pan-1075-fm/266119",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T11:13:06Z"
+    "updatedAt": "2026-12-28T20:33:18Z"
   },
   {
     "id": "awb_655e139c34e636f50c87",
@@ -9491,10 +9584,10 @@
       "pop rock"
     ],
     "homepage": "https://jovempan.com.br/afiliada/salvador-fm",
-    "favicon": "https://www.radios.com.br/aovivo/radio-jovem-pan-913-fm/11272",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:39:37Z"
+    "updatedAt": "2026-12-27T21:55:54Z"
   },
   {
     "id": "awb_a21216fd9e9d6f2e9273",
@@ -9511,10 +9604,10 @@
       "pop rock"
     ],
     "homepage": "https://jovempan.com.br/afiliada/recife-fm",
-    "favicon": "https://www.radios.com.br/aovivo/radio-jovem-pan-959-fm/24574",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:44:38Z"
+    "updatedAt": "2026-12-27T08:18:30Z"
   },
   {
     "id": "awb_302ac8cef53289673a45",
@@ -9553,6 +9646,26 @@
     "updatedAt": "2026-12-13T15:48:08Z"
   },
   {
+    "id": "awb_937c2a6ef25137828ea6",
+    "name": "Jovem Pan Barra Bonita FM",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "sertanejo"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T21:24:52Z"
+  },
+  {
     "id": "awb_ec06e7fd6ea1dfff1ac3",
     "name": "Jovem Pan BH",
     "country": "BR",
@@ -9584,10 +9697,10 @@
       "rádio 1900 - ponte preta"
     ],
     "homepage": "https://jovempannewscampinas.com.br/",
-    "favicon": "https://jovempannewscampinas.com.br/wp-content/uploads/2020/10/JP-CAMPINAS-Logo-site-4.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:04Z"
+    "updatedAt": "2026-12-27T03:54:34Z"
   },
   {
     "id": "awb_511faf47bf6ec71d0072",
@@ -9714,10 +9827,10 @@
       "top-40"
     ],
     "homepage": "https://jovempan.com.br/afiliada/floripa-fm",
-    "favicon": "https://jpimg.com.br/uploads/2024/02/avatar-florianopolis-rgb-500x500.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T16:28:13Z"
+    "updatedAt": "2026-12-27T11:10:23Z"
   },
   {
     "id": "awb_775d3794439b7ad5e818",
@@ -9863,10 +9976,10 @@
       "pop rock"
     ],
     "homepage": "https://jovempan.com.br/afiliada/curitiba-fm",
-    "favicon": "https://www.radios.com.br/aovivo/radio-jovem-pan-1039-fm/13401",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:14:33Z"
+    "updatedAt": "2026-12-27T05:18:24Z"
   },
   {
     "id": "awb_f55fbee172929fd87b14",
@@ -9963,10 +10076,10 @@
       "jornalismo(all news)"
     ],
     "homepage": "https://jovempan.com.br/afiliada/maceio-news",
-    "favicon": "https://www.radios.com.br/aovivo/radio-jovem-pan-news-1027-fm/270381",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:32:50Z"
+    "updatedAt": "2026-12-27T22:04:58Z"
   },
   {
     "id": "awb_a7c6b60e20549fcfffbc",
@@ -10045,20 +10158,6 @@
     "updatedAt": "2026-12-23T21:08:29Z"
   },
   {
-    "id": "awb_57030ec28e7e9a168cff",
-    "name": "Kacopi Web Rádio",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://kacopi.com.br/public/kwr",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
-  },
-  {
     "id": "awb_ffda63abc391eb002eb5",
     "name": "Karachi FM",
     "country": "BR",
@@ -10104,10 +10203,10 @@
       "rock"
     ],
     "homepage": "https://www.kerorock.com.br/",
-    "favicon": "https://www.kerorock.com.br/public/60326-2023-05-11.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:31:58Z"
+    "updatedAt": "2026-12-27T16:56:50Z"
   },
   {
     "id": "awb_dd2cf7ed8ca013e09d92",
@@ -10192,20 +10291,6 @@
     "updatedAt": "2026-12-26T06:44:27Z"
   },
   {
-    "id": "awb_b628187f377667f36fde",
-    "name": "KWR - Kacopi Web Radiio",
-    "country": "BR",
-    "subdivision": "Goiás",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://kacopi.com.br/",
-    "favicon": "https://kacopi.com.br/favicon.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:19:15Z"
-  },
-  {
     "id": "awb_cf5480c5f6f56f4232c1",
     "name": "La Sorella FM",
     "country": "BR",
@@ -10258,10 +10343,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://player.liberalfm.com.br/radio.shtml",
-    "favicon": "https://liberalfm.com.br/wp-content/uploads/elementor/thumbs/liberal512b-qamer3x5x5zid4zcx79iiyj897bo7osmrza4v4hpok.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:06Z"
+    "updatedAt": "2026-12-27T02:45:35Z"
   },
   {
     "id": "awb_b827ffec266f3abf3cb7",
@@ -10583,10 +10668,10 @@
       "gospel music"
     ],
     "homepage": "https://www.radiolobo.com.br/",
-    "favicon": "http://play.radios.com.br/228029",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T11:50:40Z"
+    "updatedAt": "2026-12-28T20:27:13Z"
   },
   {
     "id": "awb_f435b054826d50358f26",
@@ -10991,10 +11076,10 @@
       "eclética"
     ],
     "homepage": "http://www.radiomarazulfmmaceio.com/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-mar-azul-1049-fm/59465",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:19:31Z"
+    "updatedAt": "2026-12-26T23:24:50Z"
   },
   {
     "id": "awb_b9d1778c758b7a24a1ea",
@@ -11475,10 +11560,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://melphis.fm/#",
-    "favicon": "https://i0.wp.com/melphis.fm/wp-content/uploads/2022/12/cropped-ico-1.png?fit=180%2c180&#038;ssl=1",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:12:30Z"
+    "updatedAt": "2026-12-27T04:07:09Z"
   },
   {
     "id": "awb_d8ae969001edd8311e9b",
@@ -11624,10 +11709,10 @@
       "sertaneja"
     ],
     "homepage": "https://maceiofm97-7.mobirisesite.com/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-metropolitana-977-fm/260824",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:07:44Z"
+    "updatedAt": "2026-12-27T21:37:57Z"
   },
   {
     "id": "awb_f60f061d51107f03ff97",
@@ -11640,10 +11725,10 @@
       "mpb"
     ],
     "homepage": "https://metropolitanafm.com.br/o-melhor-da-mpb/",
-    "favicon": "https://metropolitanafm.com.br/assets/imgs/mpb-nova.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-26T08:05:14Z"
+    "updatedAt": "2026-12-27T07:47:15Z"
   },
   {
     "id": "awb_ad254ad6ad631d503f5a",
@@ -11654,10 +11739,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://metropolitanafm.com.br/o-melhor-do-sertanejo/",
-    "favicon": "https://metropolitanafm.com.br/assets/imgs/sertanejo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:10Z"
+    "updatedAt": "2026-12-27T00:38:19Z"
   },
   {
     "id": "awb_e6cbb726d613f7946528",
@@ -11737,10 +11822,10 @@
       "mgt"
     ],
     "homepage": "https://www.mgtradio.net/",
-    "favicon": "https://www.mgtradio.net/images/ouvir-radio-online.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T12:19:20Z"
+    "updatedAt": "2026-12-28T01:28:45Z"
   },
   {
     "id": "awb_c9339ce82a2b6a25882f",
@@ -11830,10 +11915,10 @@
       "mgt"
     ],
     "homepage": "https://www.mgtradio.net/",
-    "favicon": "https://www.mgtradio.net/images/ouvir-radio-online.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-12T01:58:43Z"
+    "updatedAt": "2026-12-27T07:51:39Z"
   },
   {
     "id": "awb_a37f49d50861a1f9d0a2",
@@ -11865,10 +11950,10 @@
       "rock"
     ],
     "homepage": "https://www.mgtradio.net/",
-    "favicon": "https://www.mgtradio.net/images/ouvir-radio-online.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:39:49Z"
+    "updatedAt": "2026-12-27T02:00:34Z"
   },
   {
     "id": "awb_6067ba8696a1473b1981",
@@ -11968,10 +12053,10 @@
       "pop rock"
     ],
     "homepage": "http://98fmmaceio.com.br/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-mix-983-fm/13177",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:05:12Z"
+    "updatedAt": "2026-12-27T22:23:45Z"
   },
   {
     "id": "awb_09fe16a3734ab9201266",
@@ -12292,10 +12377,10 @@
       "rock"
     ],
     "homepage": "https://www.morenafm.com.br/",
-    "favicon": "https://www.morenafm.com.br/imagens/logo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:35:21Z"
+    "updatedAt": "2026-12-27T23:19:18Z"
   },
   {
     "id": "awb_e26dc489d034f04caf3d",
@@ -12490,10 +12575,10 @@
       "alternative rock"
     ],
     "homepage": "https://mundolivrefm.com.br/",
-    "favicon": "https://mundolivrefm.com.br/wp-content/uploads/2021/10/27122403/cropped-mundo-livre-logo-180x180.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:18:22Z"
+    "updatedAt": "2026-12-27T22:58:26Z"
   },
   {
     "id": "awb_992d9564d364fb5fc3c3",
@@ -12531,10 +12616,10 @@
       "rock"
     ],
     "homepage": "https://mundolivrefm.com.br/",
-    "favicon": "https://mundolivrefm.com.br/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:48:08Z"
+    "updatedAt": "2026-12-27T06:27:42Z"
   },
   {
     "id": "awb_91f701b1e1ee13adf82d",
@@ -12935,10 +13020,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://bbqmanhattan.com/",
-    "favicon": "https://bbqmanhattan.com/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:30:28Z"
+    "updatedAt": "2026-12-27T23:30:10Z"
   },
   {
     "id": "awb_465eac116d735cdec79b",
@@ -13153,40 +13238,6 @@
     "updatedAt": "2026-12-25T16:13:27Z"
   },
   {
-    "id": "awb_efba3540f419af89c096",
-    "name": "Nova Brasil 106,5 FM Maceió",
-    "country": "BR",
-    "subdivision": "Alagoas",
-    "languages": [],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "adult contemporary",
-      "contemporary hits",
-      "mpb"
-    ],
-    "homepage": "https://novabrasilfm.com.br/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-nova-brasil-1065-fm/124924",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:46:31Z"
-  },
-  {
-    "id": "awb_1b4e30ad35218aa784e4",
-    "name": "Nova Brasil FM - Maceió",
-    "country": "BR",
-    "subdivision": "Alagoas",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://novabrasilfm.com.br/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:55:34Z"
-  },
-  {
     "id": "awb_ca49643883b589a2c67f",
     "name": "Nova Brasil FM 93.5 Aracaju",
     "country": "BR",
@@ -13397,10 +13448,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://fmnova.radio12345.com/",
-    "favicon": "https://fmnova.radio12345.com/banner_images/3324693/274/091/09982442182filebaner.gif",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:20:27Z"
+    "updatedAt": "2026-12-28T20:42:08Z"
   },
   {
     "id": "awb_572abb6c4974e390dc4e",
@@ -13726,10 +13777,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://stream.zeno.fm/zg3ps1ckoeiuv",
-    "favicon": "https://stream.zeno.fm/zg3ps1ckoeiuv",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:02:20Z"
+    "updatedAt": "2026-12-27T07:02:16Z"
   },
   {
     "id": "awb_49bc9140319e59e89935",
@@ -14002,10 +14053,10 @@
       "esportes"
     ],
     "homepage": "https://www.oparanews.com.br/",
-    "favicon": "https://www.radios.com.br/aovivo/opara-news/27871",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:24:08Z"
+    "updatedAt": "2026-12-28T02:20:57Z"
   },
   {
     "id": "awb_5dcfa0771648790242a0",
@@ -14192,33 +14243,6 @@
     "updatedAt": "2026-11-30T22:51:59Z"
   },
   {
-    "id": "awb_39b51f64b82633399db8",
-    "name": "P8 The Anthemz Rio Branco",
-    "country": "BR",
-    "subdivision": "Acre",
-    "languages": [
-      "pt"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "2000s",
-      "2010s",
-      "dance",
-      "hits",
-      "hits brasileiros",
-      "pop",
-      "throwbacks",
-      "top 40"
-    ],
-    "homepage": "https://radios.rmaisbr.com/radio/p8-the-anthemz-rio-branco/",
-    "favicon": "https://radios.rmaisbr.com/assets/logos/p8-riobranco/p8-the-anthemz-rio-branco-600.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-23T20:41:52Z"
-  },
-  {
     "id": "awb_0498224be56a51a4d669",
     "name": "Pagode pra Valer",
     "country": "BR",
@@ -14267,10 +14291,10 @@
       "popular"
     ],
     "homepage": "https://www.tnh1.com.br/103/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-pajucara-1037-fm/14126",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:55:45Z"
+    "updatedAt": "2026-12-27T22:23:45Z"
   },
   {
     "id": "awb_77b708511581766ecc62",
@@ -14363,10 +14387,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://paratifmaraquari.minharadioonline.net/",
-    "favicon": "https://minharadioonline.net/contents/335/cover/logo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-05-08T06:56:09Z"
+    "updatedAt": "2026-12-27T10:38:57Z"
   },
   {
     "id": "awb_1a465aee8ca4ae19c04c",
@@ -14454,10 +14478,10 @@
       "popular"
     ],
     "homepage": "http://www.penedofm.com.br/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-penedo-973-fm/14134",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:03:46Z"
+    "updatedAt": "2026-12-27T21:55:29Z"
   },
   {
     "id": "awb_ee07b18d5e04e46112b0",
@@ -14715,10 +14739,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://planetareggae.com.br/",
-    "favicon": "https://imgur.com/a/7UVUTUB",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:14:11Z"
+    "updatedAt": "2026-12-27T06:19:56Z"
   },
   {
     "id": "awb_187ba39941455adb5078",
@@ -14732,7 +14756,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T22:44:22Z"
+    "updatedAt": "2026-12-27T19:23:55Z"
   },
   {
     "id": "awb_c61e57b8ec24cd3dee32",
@@ -15030,6 +15054,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T22:31:39Z"
+  },
+  {
+    "id": "awb_06133c2084b8b2fa3fbc",
+    "name": "Portaria",
+    "country": "BR",
+    "subdivision": "Rio de Janeiro",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radioportaria.top/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-29T14:44:25Z"
   },
   {
     "id": "awb_63b8a577398bbbecf128",
@@ -15655,10 +15693,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radio104.fm.br/",
-    "favicon": "https://www.radio104.fm.br/public/52104-2025-01-30.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-02-03T13:18:35Z"
+    "updatedAt": "2026-12-27T22:32:29Z"
   },
   {
     "id": "awb_7f7f4a840275a501d14d",
@@ -15697,10 +15735,10 @@
       "sertanejo"
     ],
     "homepage": "https://click105.com.br/",
-    "favicon": "https://click105.com.br/wp-content/uploads/2025/03/anuncie-aqui.webp",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-24T03:06:00Z"
+    "updatedAt": "2026-12-27T10:15:52Z"
   },
   {
     "id": "awb_0595d04417abde8b186a",
@@ -16138,10 +16176,10 @@
       "ecletica"
     ],
     "homepage": "http://95fmoficial.com.br/site/",
-    "favicon": "https://www.95fmoficial.com.br/uploads/images/2025/02/icon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:38:57Z"
+    "updatedAt": "2026-12-27T17:14:32Z"
   },
   {
     "id": "awb_54f6faa22ae6005a5315",
@@ -16340,10 +16378,10 @@
       "radio cristal"
     ],
     "homepage": "https://radioavozdasalvacaodivina.zdx.com.br/",
-    "favicon": "https://radioavozdasalvacaodivina.zdx.com.br/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:20:31Z"
+    "updatedAt": "2026-12-27T18:55:04Z"
   },
   {
     "id": "awb_e65f526509d540589701",
@@ -16425,10 +16463,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://adperuscapivari.mradios.com.br/",
-    "favicon": "https://adperuscapivari.mradios.com.br/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:18:43Z"
+    "updatedAt": "2026-12-27T04:23:43Z"
   },
   {
     "id": "awb_a8a71aee3827a303ef42",
@@ -16498,26 +16536,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T11:10:36Z"
-  },
-  {
-    "id": "awb_dc934f29a1b5fc678eef",
-    "name": "Rádio Adora+",
-    "country": "BR",
-    "subdivision": "Pará",
-    "languages": [
-      "pt"
-    ],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "gospel"
-    ],
-    "homepage": "https://radioadora.mradios.com.br/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-17T01:46:46Z"
   },
   {
     "id": "awb_279dca4a74f86bb57da1",
@@ -17048,7 +17066,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-27T00:03:42Z"
   },
   {
     "id": "awb_17e359e669978bcd7add",
@@ -17268,6 +17286,34 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T14:40:48Z"
+  },
+  {
+    "id": "awb_9a29690c6aeac01b0eef",
+    "name": "Rádio AM News",
+    "country": "BR",
+    "subdivision": "Amazonas",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "amazonas",
+      "information",
+      "journalism",
+      "manaus",
+      "news",
+      "portuguese",
+      "talk",
+      "variety"
+    ],
+    "homepage": "http://radioamnews.blogspot.com/",
+    "favicon": "https://www.google.com/s2/favicons?domain=amnews.com.br&sz=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T16:44:07Z"
   },
   {
     "id": "awb_b1674aef8a8a37d0e025",
@@ -17819,10 +17865,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://a12.com/radio",
-    "favicon": "https://www.a12.com/source/icon/3/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T13:32:06Z"
+    "updatedAt": "2026-12-28T22:32:07Z"
   },
   {
     "id": "awb_eafad183e737b7e5f969",
@@ -18690,10 +18736,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://radio.beachpark.com.br/",
-    "favicon": "http://radio.beachpark.com.br/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:44:56Z"
+    "updatedAt": "2026-12-28T00:58:53Z"
   },
   {
     "id": "awb_db4a4b9ea4f3f0ad4d5e",
@@ -19521,7 +19567,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-27T22:26:42Z"
   },
   {
     "id": "awb_97e22a2aaa0bd0ddc310",
@@ -19774,6 +19820,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-07-14T13:35:06Z"
+  },
+  {
+    "id": "awb_2b7b7954faeaf86005a4",
+    "name": "Rádio Cambirela - Virtual,mas real.",
+    "country": "BR",
+    "subdivision": "Santa Catarina",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radiocambirela.com.br/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T17:27:00Z"
   },
   {
     "id": "awb_c2d595a861ef415d6be2",
@@ -20143,22 +20203,6 @@
     "updatedAt": "2026-12-12T11:45:40Z"
   },
   {
-    "id": "awb_5b3a784c7b0b95676d5c",
-    "name": "Rádio Carioca Futebol",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://stm23.srvaudio.com.br/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Carioca+Futebol&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T22:44:17Z"
-  },
-  {
     "id": "awb_f91965f236dd7a1688a9",
     "name": "Rádio Carismas Teresina",
     "country": "BR",
@@ -20325,10 +20369,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radiocaturite.com.br/",
-    "favicon": "https://www.radiocaturite.com.br/img/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T23:31:03Z"
+    "updatedAt": "2026-12-27T21:20:21Z"
   },
   {
     "id": "awb_938cccf74f1418a654a1",
@@ -20580,10 +20624,10 @@
       "local news"
     ],
     "homepage": "https://www.cafm.com.br/easy-rondonopolis/",
-    "favicon": "https://www.cafm.com.br/imagens/logo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T09:59:02Z"
+    "updatedAt": "2026-12-28T22:04:53Z"
   },
   {
     "id": "awb_0198a22dac83abd3140b",
@@ -20827,10 +20871,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radiocidadejf.com.br/",
-    "favicon": "https://www.radiocidadejf.com.br/wp-content/uploads/2017/07/cropped-logo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-27T20:34:16Z"
   },
   {
     "id": "awb_c883cbd72a031d734efb",
@@ -20935,10 +20979,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radiocidadefm.mixhd.com.br/app",
-    "favicon": "https://radiocidadefm.mixhd.com.br/app",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T12:13:42Z"
+    "updatedAt": "2026-12-28T20:59:40Z"
   },
   {
     "id": "awb_316934caa33af0303710",
@@ -21129,10 +21173,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radiocidadeac.com.br/",
-    "favicon": "https://www.radiocidadeac.com.br/uploads/images/2024/09/icon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-27T20:17:54Z"
   },
   {
     "id": "awb_62ad53af1b593a60f24b",
@@ -21249,6 +21293,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T17:09:06Z"
+  },
+  {
+    "id": "awb_ef637627016db4bdba01",
+    "name": "Rádio Clécio FM",
+    "country": "BR",
+    "subdivision": "Ceará",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "christmas",
+      "religious"
+    ],
+    "tags": [
+      "christmas",
+      "gospel"
+    ],
+    "homepage": "https://zeno.fm/radio/radio-clecio-fm/",
+    "favicon": "https://muse.ai/files/916374851559836/1490650819803589/vgdif1s7g75x42fp8hngrb2v/logo-600x600.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T03:28:29Z"
   },
   {
     "id": "awb_c0eb50dcab5b493ef461",
@@ -22024,7 +22090,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-26T23:14:24Z"
   },
   {
     "id": "awb_748b5b4221b4e5480f62",
@@ -22927,10 +22993,10 @@
       "sports"
     ],
     "homepage": "https://www.difusorabatatais.com.br/",
-    "favicon": "http://www.batatais.sp.gov.br/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T15:36:58Z"
+    "updatedAt": "2026-12-28T21:14:19Z"
   },
   {
     "id": "awb_d8a668037c1695d21e48",
@@ -22983,10 +23049,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://difusoramossoro.com.br/",
-    "favicon": "https://difusoramossoro.com.br/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:57:36Z"
+    "updatedAt": "2026-12-27T04:42:40Z"
   },
   {
     "id": "awb_a0251680f0d9a5a82b20",
@@ -23172,10 +23238,10 @@
       "sertanejo"
     ],
     "homepage": "http://www.disney.com.br/radio/",
-    "favicon": "https://images.app.goo.gl/fNFY7gv7C3w9dwtWA",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-13T15:48:04Z"
+    "updatedAt": "2026-12-28T01:57:16Z"
   },
   {
     "id": "awb_9744718cae50757cfb72",
@@ -23342,7 +23408,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T20:58:36Z"
+    "updatedAt": "2026-12-27T23:31:50Z"
   },
   {
     "id": "awb_ecc1ffcb1438ee055871",
@@ -23410,10 +23476,10 @@
       "religious",
       "worship"
     ],
-    "homepage": "https://tunein.com/radio/Radio-Drops-s224934/",
+    "homepage": "https://tunein.com/radio/R%C3%A1dio-Drops-s224934/",
     "favicon": "https://cdn-profiles.tunein.com/s224934/images/logog.png",
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-12-26T01:14:20Z"
   },
   {
@@ -23479,6 +23545,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T16:52:35Z"
+  },
+  {
+    "id": "awb_f92d1fcbbfcac39a75e4",
+    "name": "Rádio Ecológica FM 98,7 Mhz (São João Del Rei - MG)",
+    "country": "BR",
+    "subdivision": "Minas Gerais",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "misc"
+    ],
+    "homepage": "http://www.ecologicafm.com.br/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T20:56:51Z"
   },
   {
     "id": "awb_21bbcfc708b506c9a12c",
@@ -23792,10 +23874,10 @@
       "religious"
     ],
     "homepage": "https://igrejapentecostaldedeuscirurgiadivina.vercel.app/",
-    "favicon": "https://igrejapentecostaldedeuscirurgiadivina.vercel.app/assets/icon-512.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-10-21T22:24:31Z"
+    "updatedAt": "2026-12-27T21:57:01Z"
   },
   {
     "id": "awb_4308b37397d89a1d8fc0",
@@ -24004,10 +24086,10 @@
       "religious"
     ],
     "homepage": "https://www.esperancaradio.com.br/",
-    "favicon": "https://drive.google.com/file/d/1wLItN6713aEcU0oBswIQSKej6qEYpX70/view?usp=drivesdk",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:49:16Z"
+    "updatedAt": "2026-12-27T19:26:42Z"
   },
   {
     "id": "awb_85b6f4b83c5d2993e242",
@@ -24207,22 +24289,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:54:46Z"
-  },
-  {
-    "id": "awb_4924875d3bd8c40b6b59",
-    "name": "Rádio Estação Reggae",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://13.stmip.in/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Esta%C3%A7%C3%A3o+Reggae&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T15:30:21Z"
   },
   {
     "id": "awb_a9e6c546c8b0d43f0694",
@@ -24858,6 +24924,22 @@
     "updatedAt": "2026-12-25T23:12:08Z"
   },
   {
+    "id": "awb_5b22c1d25ec7b2b8e999",
+    "name": "Rádio FM 95",
+    "country": "BR",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://fabricahost.com.br/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ffabricahost.com.br&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T20:32:09Z"
+  },
+  {
     "id": "awb_0aac58db6b959468f1f9",
     "name": "Rádio FM 97",
     "country": "BR",
@@ -24982,7 +25064,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-27T21:36:00Z"
   },
   {
     "id": "awb_839e86d6f46b27dbe2eb",
@@ -25878,10 +25960,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radioglobo.globo.com/",
-    "favicon": "https://radioglobo.globo.com/estaticos/img/favicons/apple-touch-icon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:15:25Z"
+    "updatedAt": "2026-12-28T02:03:48Z"
   },
   {
     "id": "awb_92800f755bb53e88d2c2",
@@ -26381,10 +26463,10 @@
       "sertanejo"
     ],
     "homepage": "https://grandepicos.com.br/",
-    "favicon": "https://grandepicos.com.br/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T20:49:08Z"
+    "updatedAt": "2026-12-27T11:13:26Z"
   },
   {
     "id": "awb_c87fd1a48b38879ff3a6",
@@ -27223,10 +27305,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.oimpactopub.com.br/",
-    "favicon": "https://pa-str.srvsite.com/arquivos/7382/cabecalho-7382-20230609125629.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-27T05:48:09Z"
   },
   {
     "id": "awb_c09d7526d894ddedf839",
@@ -27707,10 +27789,10 @@
       "santo antonio da patrulha"
     ],
     "homepage": "https://radioitapui.com.br/",
-    "favicon": "https://radioitapui.com.br/wp-content/uploads/2024/05/RadioItapui.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:07:11Z"
+    "updatedAt": "2026-12-27T22:44:24Z"
   },
   {
     "id": "awb_77029ef8bb7a1a8c6a53",
@@ -27913,6 +27995,24 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T00:24:22Z"
+  },
+  {
+    "id": "awb_1038bb50272f19cc6312",
+    "name": "Rádio Jangadeiro 88.9 FM",
+    "country": "BR",
+    "subdivision": "Ceará",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "eclética",
+      "mix",
+      "popular"
+    ],
+    "homepage": "https://jangadeirofm.com.br/",
+    "favicon": "https://img.radios.com.br/radio/lg/radio13520_1692020159.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-28T23:01:20Z"
   },
   {
     "id": "awb_c7744d17655aca59c878",
@@ -28245,7 +28345,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-03-19T20:17:32Z"
+    "updatedAt": "2026-12-27T21:49:34Z"
   },
   {
     "id": "awb_904f56635448ee5cc7b3",
@@ -28269,6 +28369,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T23:56:39Z"
+  },
+  {
+    "id": "awb_27bf8531875caf50d8d5",
+    "name": "Rádio Jornal de Recife 90.3 FM",
+    "country": "BR",
+    "subdivision": "Pernambuco",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "jornalismo(all news)"
+    ],
+    "homepage": "https://radiojornal.com.br/",
+    "favicon": "https://img.radios.com.br/radio/lg/radio13488_1558098324.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T14:46:16Z"
   },
   {
     "id": "awb_e2f1d66ce3a34271edf5",
@@ -28403,10 +28523,10 @@
       "top 40"
     ],
     "homepage": "https://jovempan.com.br/afiliada/varginha-fm/",
-    "favicon": "https://tunein.com/radio/Jovem-Pan-FM-1073-s158405/?hl=pt-BR",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:38:30Z"
+    "updatedAt": "2026-12-28T02:47:04Z"
   },
   {
     "id": "awb_14bafa9868f930f9cf50",
@@ -28448,10 +28568,10 @@
       "rock"
     ],
     "homepage": "https://jovempan.com.br/afiliada/bh-fm",
-    "favicon": "https://s.jpimg.com.br/wp-content/themes/jovempan/assets/build/images/favicons/favicon-32x32.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-23T18:10:17Z"
+    "updatedAt": "2026-12-28T03:04:48Z"
   },
   {
     "id": "awb_3348cb7ebf8ef29f914e",
@@ -28522,6 +28642,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T21:55:14Z"
+  },
+  {
+    "id": "awb_aae0634b49076e140e7c",
+    "name": "Rádio Justiça 104.7 FM",
+    "country": "BR",
+    "subdivision": "Distrito Federal",
+    "languages": [],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "jornalismo",
+      "news",
+      "news talk",
+      "noticias"
+    ],
+    "homepage": "https://www.radiojustica.jus.br/",
+    "favicon": "https://img.radios.com.br/radio/lg/radio13550_1698435410.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T19:13:37Z"
   },
   {
     "id": "awb_67381e7d52a20bb43255",
@@ -28620,10 +28762,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://grupokbum.com.br/",
-    "favicon": "https://grupokbum.com.br/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:43:15Z"
+    "updatedAt": "2026-12-27T11:01:30Z"
   },
   {
     "id": "awb_29e01d4b5e5999ec9143",
@@ -28698,10 +28840,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radiolagoanovafm.blogspot.com/",
-    "favicon": "https://radiolagoanovafm.blogspot.com/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:28:38Z"
+    "updatedAt": "2026-12-28T00:01:42Z"
   },
   {
     "id": "awb_cfec3dce3dc74a69c5f1",
@@ -28738,10 +28880,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radiolanceoficial.com.br/",
-    "favicon": "https://imgur.com/a/IysBwp5",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-09T17:27:02Z"
+    "updatedAt": "2026-12-27T17:54:05Z"
   },
   {
     "id": "awb_d223374ad53c0a3c5ff0",
@@ -28752,10 +28894,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.redelance.com.br/",
-    "favicon": "https://imgur.com/a/qnBM0Ft",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:02:52Z"
+    "updatedAt": "2026-12-27T23:08:52Z"
   },
   {
     "id": "awb_7abcf1e5e9505c2bdc93",
@@ -28857,7 +28999,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-24T00:16:47Z"
+    "updatedAt": "2026-12-27T02:05:40Z"
   },
   {
     "id": "awb_ccd9e3f1172fc6c37aef",
@@ -29036,6 +29178,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T18:52:30Z"
+  },
+  {
+    "id": "awb_f5b99baad0d3bbdfa39f",
+    "name": "Rádio Líder 87,9 FM",
+    "country": "BR",
+    "subdivision": "Mato Grosso do Sul",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ecletica",
+      "pop",
+      "radio comunitaria",
+      "sertanejo"
+    ],
+    "homepage": "https://www.liderfmonline.com.br/",
+    "favicon": "https://static.mytuner.mobi/media/tvos_radios/899/lider-fm-maracaju.9907fb7f.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T20:47:05Z"
   },
   {
     "id": "awb_9b031afa37bc565b4397",
@@ -29353,10 +29516,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radiolivre95.com/",
-    "favicon": "https://radiolivre95.com/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:59:10Z"
+    "updatedAt": "2026-12-27T18:20:16Z"
   },
   {
     "id": "awb_8c7182db1898b9fc9ad6",
@@ -29383,10 +29546,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radiolocalsivb.listen2myshow.com/",
-    "favicon": "https://photos.google.com/photo/AF1QipP2sppegbHtDlDPg_3_CfiSDWQRSNWJrsZ4hHN0",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:44:17Z"
+    "updatedAt": "2026-12-27T23:28:32Z"
   },
   {
     "id": "awb_a2bbaa206a59bd0c5838",
@@ -29898,6 +30061,27 @@
     "updatedAt": "2026-12-25T04:27:13Z"
   },
   {
+    "id": "awb_236c0088e55a37b0d92d",
+    "name": "Rádio Mais Poconé",
+    "country": "BR",
+    "subdivision": "Mato Grosso",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://rmaisbr.com/af/pocone/",
+    "favicon": "https://radios.rmaisbr.com/assets/brand-pack/radio-mais-pocone/radio-mais-pocone-diretorios-600x600.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-11-30T22:56:09Z"
+  },
+  {
     "id": "awb_5ea135e96012c27cee5c",
     "name": "Rádio Mais Recife",
     "country": "BR",
@@ -29976,26 +30160,10 @@
       "rock"
     ],
     "homepage": "https://manawa.com.br/",
-    "favicon": "https://manawa.com.br/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:54:30Z"
-  },
-  {
-    "id": "awb_1092295555c0abcbd1f6",
-    "name": "Rádio Mandacaru FM",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Mandacaru+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-26T00:20:40Z"
+    "updatedAt": "2026-12-27T01:59:59Z"
   },
   {
     "id": "awb_da388d4d9a26ffcaa29f",
@@ -30295,10 +30463,10 @@
       "surf music"
     ],
     "homepage": "https://maresiaradio.com.br/",
-    "favicon": "https://maresiaradio.com.br/public/02502-6b0ccfc1abdb5.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-09T21:04:03Z"
+    "updatedAt": "2026-12-27T21:19:39Z"
   },
   {
     "id": "awb_1096feeba2b6b03752c7",
@@ -30388,10 +30556,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radiomaristela.com.br/",
-    "favicon": "https://radiomaristela.com.br/wp-content/uploads/2023/04/logo-radiomaristela.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T09:57:55Z"
+    "updatedAt": "2026-12-28T01:53:37Z"
   },
   {
     "id": "awb_e6eca7ed2a25a2520836",
@@ -30802,10 +30970,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radiomeloncarismatico.com.br/",
-    "favicon": "https://www.radiomeloncarismatico.com.br/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:18:17Z"
+    "updatedAt": "2026-12-28T01:33:36Z"
   },
   {
     "id": "awb_24a4bd747cdd9ec8475b",
@@ -30921,10 +31089,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://metropolitanafm.com.br/",
-    "favicon": "https://metropolitanafm.com.br/wp-content/themes/metro/assets/imgs/favicon/favicon-96x96-2.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:04:08Z"
+    "updatedAt": "2026-12-26T23:27:52Z"
   },
   {
     "id": "awb_ddc79c74cf201fa993f8",
@@ -30935,10 +31103,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://metropolitanafm.com.br/",
-    "favicon": "https://metropolitanafm.com.br/wp-content/themes/metro/assets/imgs/favicon/favicon-96x96-2.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:02:52Z"
+    "updatedAt": "2026-12-27T01:40:26Z"
   },
   {
     "id": "awb_a4ed0a327921d868f754",
@@ -30949,10 +31117,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://metropolitanafm.com.br/",
-    "favicon": "https://metropolitanafm.com.br/wp-content/themes/metro/assets/imgs/favicon/favicon-96x96-2.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:58:51Z"
+    "updatedAt": "2026-12-27T09:56:58Z"
   },
   {
     "id": "awb_a2cec60be9b095cb3ae1",
@@ -31374,12 +31542,14 @@
     "subdivision": "Minas Gerais",
     "languages": [],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "misc"
+    ],
     "homepage": "https://tribunademinas.com.br/mixjf-ao-vivo.html",
     "favicon": null,
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T14:56:29Z"
   },
   {
     "id": "awb_a1d15598a6e6a1b3b0a9",
@@ -31553,6 +31723,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T21:09:20Z"
+  },
+  {
+    "id": "awb_210d92b1753b2af21156",
+    "name": "Rádio Monte Alegre FM",
+    "country": "BR",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://srvsh.com.br/",
+    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Monte+Alegre+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T19:03:57Z"
   },
   {
     "id": "awb_4bd7229c939de8a5bab7",
@@ -32679,6 +32865,20 @@
     "updatedAt": "2026-12-25T19:52:34Z"
   },
   {
+    "id": "awb_a4f4540fc271d2e748d9",
+    "name": "Rádio Notícias Tatuí - 98,3 FM",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.radionoticias.com.br/",
+    "favicon": "https://static.wixstatic.com/media/37804f_6d90eaf023604a44b1d86bacb3e2b75a%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/37804f_6d90eaf023604a44b1d86bacb3e2b75a%7emv2.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T00:32:00Z"
+  },
+  {
     "id": "awb_d71d300e5d4fef67b7b0",
     "name": "Radio Nova Bq",
     "country": "BR",
@@ -33213,10 +33413,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radionovomilenio.com.br/",
-    "favicon": "https://radionovomilenio.com.br/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:36:20Z"
+    "updatedAt": "2026-12-27T01:36:40Z"
   },
   {
     "id": "awb_977bfdc462b3be251851",
@@ -33468,6 +33668,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T06:10:52Z"
+  },
+  {
+    "id": "awb_564c96867456a72721ba",
+    "name": "Rádio Opa 91.3 FM",
+    "country": "BR",
+    "subdivision": "Rio Grande do Sul",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ecletica",
+      "hits"
+    ],
+    "homepage": "https://www.opafm.com.br/",
+    "favicon": "https://opafm.siteplayer.net/sua_logo2.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T17:35:11Z"
   },
   {
     "id": "awb_df5edd2be366bce729aa",
@@ -33830,6 +34049,22 @@
     "updatedAt": "2026-12-24T14:42:27Z"
   },
   {
+    "id": "awb_28500d7d617dfa7e2725",
+    "name": "Rádio Paraíso FM",
+    "country": "BR",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://sonicpanel.oficialserver.com/",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.oficialserver.com&size=128",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T19:45:24Z"
+  },
+  {
     "id": "awb_7909297b759ecd89db3b",
     "name": "Rádio Paraitinga 105.9 FM",
     "country": "BR",
@@ -33929,10 +34164,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radioparanapanema.com.br/",
-    "favicon": "https://ps-str.srvsite.com/arquivos/6144/cabecalho-6144-20200109144336.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:30:29Z"
+    "updatedAt": "2026-12-27T03:51:51Z"
   },
   {
     "id": "awb_4a31cc95989487b8e40b",
@@ -34364,22 +34599,6 @@
     "updatedAt": "2026-12-24T14:42:26Z"
   },
   {
-    "id": "awb_f6463412ece736ded013",
-    "name": "Rádio Pirapetinga AM",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://srvsh.com.br/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Pirapetinga+AM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T16:59:32Z"
-  },
-  {
     "id": "awb_c8e67254622837e1c7bc",
     "name": "Rádio Pitanga",
     "country": "BR",
@@ -34420,10 +34639,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://rdplanalto.com/",
-    "favicon": "http://rdplanalto.com.br/wp-content/uploads/2023/12/bgp2.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:17:27Z"
+    "updatedAt": "2026-12-27T23:32:40Z"
   },
   {
     "id": "awb_aa4df6e79f344d3e6528",
@@ -34893,10 +35112,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radiopositivafm90.siteweb.net.br/",
-    "favicon": "https://www.radiopositivafm90.siteweb.net.br/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:21:39Z"
+    "updatedAt": "2026-12-27T21:45:11Z"
   },
   {
     "id": "awb_40ba6ff7509d02802722",
@@ -35244,6 +35463,22 @@
     "updatedAt": "2026-12-13T12:46:52Z"
   },
   {
+    "id": "awb_3da99d0b6ff2cc1c10fd",
+    "name": "Rádio Q FM 97.9 MHz 9 (Viçosa - MG)",
+    "country": "BR",
+    "subdivision": "Minas Gerais",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "misc"
+    ],
+    "homepage": "https://www.radioq.com.br/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T00:34:12Z"
+  },
+  {
     "id": "awb_07066f739ffc9331c59d",
     "name": "RÁDIO QUARTA ROCK / SIAPOPMUSIC",
     "country": "BR",
@@ -35274,10 +35509,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://querenciaonline.com/",
-    "favicon": "https://querenciaonline.com/assets/images/logoquerencia2.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:06Z"
+    "updatedAt": "2026-12-27T02:17:37Z"
   },
   {
     "id": "awb_d0584ef5609d7a73df96",
@@ -35515,20 +35750,6 @@
     "updatedAt": "2026-12-11T22:11:13Z"
   },
   {
-    "id": "awb_421b2fcbbda17db13c50",
-    "name": "Rádio Real FM 93.9",
-    "country": "BR",
-    "subdivision": "Rio de Janeiro",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://realfm.com.br/",
-    "favicon": "https://cadena-high-volume.b-cdn.net/uploads/station/vertical_logo/122852290/play_store_512.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:48:05Z"
-  },
-  {
     "id": "awb_dbb56e75857fb5c75481",
     "name": "Rádio Realerock",
     "country": "BR",
@@ -35605,10 +35826,10 @@
       "sertaneja"
     ],
     "homepage": "https://radiorecord.com.br/",
-    "favicon": "https://commons.wikimedia.org/wiki/File:Radio_Record_Logo_2024.svg?hl=pt-BR",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:03:28Z"
+    "updatedAt": "2026-12-27T21:29:43Z"
   },
   {
     "id": "awb_283901958eb86c6d6441",
@@ -35622,10 +35843,10 @@
       "sertaneja"
     ],
     "homepage": "https://radiorecordsp.com.br/",
-    "favicon": "https://upload.wikimedia.org/wikipedia/pt/9/9f/R%C3%A1dio_Record_2025.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:04:16Z"
+    "updatedAt": "2026-12-27T23:54:08Z"
   },
   {
     "id": "awb_64c2e24b2c804bf7e741",
@@ -35680,10 +35901,10 @@
       "varieties"
     ],
     "homepage": "https://rede316.com.br/",
-    "favicon": "https://www.cxradio.com.br/img/Radio/Logo/70513e19e133ed1f3c2195559f7b8807.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:06:22Z"
+    "updatedAt": "2026-12-27T00:03:32Z"
   },
   {
     "id": "awb_b5e510eefe43713adc90",
@@ -35714,10 +35935,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://linktr.ee/rededakota",
-    "favicon": "https://www.google.com/imgres?q=radio%20rede%20dakota&imgurl=https%3A%2F%2Fimg.radios.com.br%2Fradio%2Fxl%2Fradio60857_1666200393.jpg&imgrefurl=https%3A%2F%2Fwww.radios.com.br%2Faovivo%2Fradio-rede-dakota%2F60857&docid=I7jWhqCCkLPEDM&tbnid=WXjMJcpDCgVUGM&vet=12ahUKEwi08--u5KyUAxVHqJUCHbm8OVcQnPAOegQIGRAB..i&w=200&h=200&hcb=2&ved=2ahUKEwi08--u5KyUAxVHqJUCHbm8OVcQnPAOegQIGRAB",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:26:34Z"
+    "updatedAt": "2026-12-27T17:04:21Z"
   },
   {
     "id": "awb_422e9f7c2059c74d30ed",
@@ -35834,22 +36055,6 @@
     "updatedAt": "2026-12-26T06:57:57Z"
   },
   {
-    "id": "awb_cec24930b96a6f4c6e3f",
-    "name": "Rádio Reggae Rasta",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://painel.onlineradios.com.br/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Reggae+Rasta&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T16:52:18Z"
-  },
-  {
     "id": "awb_e90f71477b6356884e1d",
     "name": "Rádio Reggae10",
     "country": "BR",
@@ -35946,10 +36151,10 @@
       "jovem"
     ],
     "homepage": "https://sites.google.com/view/radioreprisegospel/p%c3%a1gina-inicial",
-    "favicon": "https://sites.google.com/view/radioreprisegospel/p%c3%a1gina-inicial",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:03:04Z"
+    "updatedAt": "2026-12-28T02:20:57Z"
   },
   {
     "id": "awb_cbdb4ff1f670c9af6136",
@@ -36230,10 +36435,10 @@
       "rock"
     ],
     "homepage": "https://www.radiorock.com.br/",
-    "favicon": "https://www.radiorock.com.br/wp-content/themes/89FM/static/img/logo89.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:49:32Z"
+    "updatedAt": "2026-12-28T02:03:48Z"
   },
   {
     "id": "awb_a42d72c8e07698259501",
@@ -36321,6 +36526,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T02:45:40Z"
+  },
+  {
+    "id": "awb_b24e9b9f2d9b0dc0b9ec",
+    "name": "Radio RockGalo",
+    "country": "BR",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://srvsh.com.br/",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+RockGalo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T11:35:57Z"
   },
   {
     "id": "awb_1fed81fe6408d2d92724",
@@ -36483,10 +36704,10 @@
       "pop"
     ],
     "homepage": "https://www.radios.com.br/aovivo/radio-rural-de-natal-919-fm/78700",
-    "favicon": "https://www.radios.com.br/aovivo/radio-rural-de-natal-919-fm/78700",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-24T03:33:32Z"
+    "updatedAt": "2026-12-27T21:04:48Z"
   },
   {
     "id": "awb_539ab1b1ea06af9b3244",
@@ -36572,6 +36793,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T01:15:09Z"
+  },
+  {
+    "id": "awb_dd668193fc6ec8784248",
+    "name": "Rádio Sagrado Corações FM",
+    "country": "BR",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://voxhd.com.br/",
+    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Sagrado+Cora%C3%A7%C3%B5es+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T20:46:42Z"
   },
   {
     "id": "awb_ba6fdf3a21bb88583b03",
@@ -36806,6 +37043,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-04-16T12:32:00Z"
+  },
+  {
+    "id": "awb_ba3c74ce007486d13e1f",
+    "name": "Rádio Sarcófago Web",
+    "country": "BR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "flashback"
+    ],
+    "homepage": "http://radiosarcofagoweb.blogspot.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-09-16T20:08:17Z"
   },
   {
     "id": "awb_08a36dd8380c5b00cf00",
@@ -37139,10 +37392,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.fmsergipe.com.br/site/",
-    "favicon": "http://www.fmsergipe.com.br/wp-content/themes/fm-sergipe/imgs/marca-topo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:00:13Z"
+    "updatedAt": "2026-12-27T21:50:21Z"
   },
   {
     "id": "awb_343f6a941194b6216914",
@@ -37277,10 +37530,10 @@
       "sertanejo raiz"
     ],
     "homepage": "http://www.radiosertanejaraiz.com.br/",
-    "favicon": "https://ibb.co/TrzLdmy",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:14:24Z"
+    "updatedAt": "2026-12-27T04:00:33Z"
   },
   {
     "id": "awb_147384ea7bf716f762b6",
@@ -37338,26 +37591,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-19T12:28:12Z"
-  },
-  {
-    "id": "awb_0fdd1c413d93ef4c3d83",
-    "name": "Rádio Sertanejo Play",
-    "country": "BR",
-    "subdivision": "Paraná",
-    "languages": [],
-    "categories": [
-      "country"
-    ],
-    "tags": [
-      "clássico",
-      "country",
-      "sertanejo"
-    ],
-    "homepage": "https://www.sertanejoplay.com/",
-    "favicon": "https://fafxozdwpahyeoojgoqp.supabase.co/storage/v1/object/public/cms/stations/1780601581346-jv794o.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:58:19Z"
   },
   {
     "id": "awb_81263c7d4836569862c9",
@@ -37565,10 +37798,10 @@
       "gospel"
     ],
     "homepage": "https://radiosinta.com.br/",
-    "favicon": "https://radiosinta.com.br/#inicio",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:28:11Z"
+    "updatedAt": "2026-12-27T10:12:23Z"
   },
   {
     "id": "awb_27e1a2e8feec68093634",
@@ -38848,10 +39081,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radiotabira.blogspot.com/",
-    "favicon": "https://ibb.co/ZzgfDDQd",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T19:35:40Z"
+    "updatedAt": "2026-12-28T03:06:32Z"
   },
   {
     "id": "awb_32a6358a3f104dc60bbb",
@@ -39127,10 +39360,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://asuaradio.com.br/",
-    "favicon": "https://asuaradio.com.br/wp-content/uploads/2021/08/logo-terra.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:06Z"
+    "updatedAt": "2026-12-27T07:17:59Z"
   },
   {
     "id": "awb_46c250ffbdb40a9d81e0",
@@ -39739,10 +39972,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://radiotropicalfm.az.net.br/",
-    "favicon": "https://radiotropicalfm.az.net.br/public/08692-2026-04-21.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:13:57Z"
+    "updatedAt": "2026-12-28T00:15:50Z"
   },
   {
     "id": "awb_6a07428bd87d584daa81",
@@ -39753,10 +39986,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://radiotropicalfm.az.net.br/",
-    "favicon": "https://radiotropicalfm.az.net.br/public/08692-2026-04-21.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:59:00Z"
+    "updatedAt": "2026-12-28T00:36:00Z"
   },
   {
     "id": "awb_392a0205032effc0fea0",
@@ -40009,22 +40242,6 @@
     "updatedAt": "2026-12-26T02:29:08Z"
   },
   {
-    "id": "awb_15026e35fbe01a1e6a0b",
-    "name": "Rádio UNAERP",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://rrdns-unaerp.webnow.com.br/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+UNAERP&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T17:47:45Z"
-  },
-  {
     "id": "awb_4c2d6a4cc6ee71fd0249",
     "name": "Rádio Unesp FM 105,7",
     "country": "BR",
@@ -40178,22 +40395,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T03:56:49Z"
-  },
-  {
-    "id": "awb_42ca5b158b1c0503dcac",
-    "name": "Rádio Universidade (1.160 KHz - Pelotas)",
-    "country": "BR",
-    "subdivision": "Rio Grande do Sul",
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://ru.ucpel.edu.br/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:28:13Z"
   },
   {
     "id": "awb_63061ade3a36a2e9722b",
@@ -40725,10 +40926,10 @@
       "música popular brasileira"
     ],
     "homepage": "https://www.eb.mil.br/web/central-de-conteudos/radio-verde-oliva",
-    "favicon": "https://www.eb.mil.br/documents/20121/36350/favicon_logo/166a47a3-8e7a-869a-2b36-13682380ac8d",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:49:38Z"
+    "updatedAt": "2026-12-27T20:35:58Z"
   },
   {
     "id": "awb_26456ddee5fafa91966c",
@@ -40750,10 +40951,10 @@
       "soft adult contemporary"
     ],
     "homepage": "https://www.eb.mil.br/web/central-de-conteudos/radio-verde-oliva",
-    "favicon": "https://www.eb.mil.br/documents/20121/36350/favicon_logo/166a47a3-8e7a-869a-2b36-13682380ac8d",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:41:30Z"
+    "updatedAt": "2026-12-27T20:45:39Z"
   },
   {
     "id": "awb_fd77264d33c46d0a56b9",
@@ -41447,7 +41648,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:08Z"
+    "updatedAt": "2026-12-27T04:23:36Z"
   },
   {
     "id": "awb_a3b62c2df996bb8bd810",
@@ -41492,10 +41693,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radiowebcoopnews.com.br/",
-    "favicon": "https://radiowebcoopnews.com.br/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:39:47Z"
+    "updatedAt": "2026-12-27T17:45:08Z"
   },
   {
     "id": "awb_fc957b7a72c109441745",
@@ -41789,10 +41990,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.wording.com.br/",
-    "favicon": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.radios.com.br%2Faovivo%2Fradio-wording%2F279837&psig=AOvVaw3eo8KG-bTGwSEd0RPGv0Ou&ust=1769005823855000&source=images&cd=vfe&opi=89978449&ved=0CBoQ3YkBahcKEwi42PmsqpqSAxUAAAAAHQAAAAAQBA",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:06:46Z"
+    "updatedAt": "2026-12-27T21:03:52Z"
   },
   {
     "id": "awb_00a136ec609f225a5715",
@@ -41803,10 +42004,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://terrapreta.org.br/radioxibe/",
-    "favicon": "https://terrapreta.org.br/radioxibe/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:48:11Z"
+    "updatedAt": "2026-12-27T04:00:47Z"
   },
   {
     "id": "awb_49ee755ae9d726ab8068",
@@ -41865,10 +42066,10 @@
       "rock"
     ],
     "homepage": "https://yardsounds.com.br/",
-    "favicon": "https://yardsounds.com.br/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:44:14Z"
+    "updatedAt": "2026-12-27T07:10:46Z"
   },
   {
     "id": "awb_075342d7b1654c4e490c",
@@ -41883,10 +42084,10 @@
       "\"today's best country\""
     ],
     "homepage": "https://www.radioyeshuafm.com.br/",
-    "favicon": "https://www.radioyeshuafm.com.br/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T09:51:48Z"
+    "updatedAt": "2026-12-27T03:37:58Z"
   },
   {
     "id": "awb_ed86aa08603fe3a1eacc",
@@ -42398,10 +42599,10 @@
       "gospel"
     ],
     "homepage": "https://rede316.com.br/",
-    "favicon": "https://rede316.com.br/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-11T20:41:00Z"
+    "updatedAt": "2026-12-27T01:51:02Z"
   },
   {
     "id": "awb_d4d1913395a4e4aea683",
@@ -42439,10 +42640,10 @@
       "gospel music"
     ],
     "homepage": "https://redealeluia.com.br/",
-    "favicon": "https://www.radios.com.br/aovivo/radio-rede-aleluia-1003-fm/57411",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:15:52Z"
+    "updatedAt": "2026-12-27T10:40:10Z"
   },
   {
     "id": "awb_8abe95f7f13825cb95ef",
@@ -43693,6 +43894,24 @@
     "updatedAt": "2026-12-12T03:27:51Z"
   },
   {
+    "id": "awb_6a236d0408e6156a876d",
+    "name": "Shivas Rádio Online",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "alternativa"
+    ],
+    "homepage": "https://shivasart.com.br/",
+    "favicon": "https://cdn.owh.radio.br/media/1da092eaa5f8270f3d04b3ae022cc52b542a770cc7638682d580d7dac11188bc.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-10-12T14:07:39Z"
+  },
+  {
     "id": "awb_28d6837aad83514c70e5",
     "name": "Shock box",
     "country": "BR",
@@ -43746,10 +43965,10 @@
       "futebol"
     ],
     "homepage": "https://radiosintoniaesportiva.com.br/",
-    "favicon": "https://radiosintoniaesportiva.com.br/wp-content/uploads/2021/01/cropped-logo-sintonia-esportiva-1-180x180.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-28T20:50:50Z"
   },
   {
     "id": "awb_f3dbb15882f370f82550",
@@ -43915,10 +44134,10 @@
       "pop"
     ],
     "homepage": "https://sites.google.com/view/somusicaboa/in%C3%ADcio",
-    "favicon": "https://imgur.com/a/iHyG7hm",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T16:13:29Z"
+    "updatedAt": "2026-12-27T02:27:44Z"
   },
   {
     "id": "awb_ef811675503a1889d1e3",
@@ -43937,10 +44156,10 @@
       "house"
     ],
     "homepage": "https://stream.zeno.fm/dypkmcyizhktv",
-    "favicon": "https://stream.zeno.fm/dypkmcyizhktv",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:31:30Z"
+    "updatedAt": "2026-12-27T07:58:55Z"
   },
   {
     "id": "awb_e312da6f7a7b6cff693d",
@@ -44306,10 +44525,10 @@
       "sertanejo"
     ],
     "homepage": "https://www.studiofm.com.br/",
-    "favicon": "https://www.studiofm.com.br/images/xfavicon.png.pagespeed.ic.86jcpCDNzh.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-12T03:08:18Z"
+    "updatedAt": "2026-12-27T03:51:37Z"
   },
   {
     "id": "awb_093dadda408b33fb201b",
@@ -44383,6 +44602,20 @@
     "updatedAt": "2026-12-23T21:27:03Z"
   },
   {
+    "id": "awb_02e5c1433139dadef85a",
+    "name": "sucesso fm 101,5",
+    "country": "BR",
+    "subdivision": "Goiás",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radiosucessofm.com.br/",
+    "favicon": "https://img.radios.com.br/radio/lg/radio18220_1690219533.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T00:54:41Z"
+  },
+  {
     "id": "awb_e66c0987cfca15bb3c52",
     "name": "Sucesso FM 88,3",
     "country": "BR",
@@ -44430,10 +44663,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.sucessofm919.com.br/",
-    "favicon": "https://fb.painelsite.com.br/arquivos/8441/cabecalho-8441-20240322091936.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T11:00:36Z"
+    "updatedAt": "2026-12-28T01:04:08Z"
   },
   {
     "id": "awb_62783be70587fb9d04c2",
@@ -44444,10 +44677,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.radiosucessogoias.adcast.com.br/",
-    "favicon": "https://stm28.xcast.com.br:6746/index.",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T13:32:06Z"
+    "updatedAt": "2026-12-27T21:02:21Z"
   },
   {
     "id": "awb_c6b9b3a55dea95912196",
@@ -44463,7 +44696,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-26T23:07:21Z"
   },
   {
     "id": "awb_1c231577bb3d981bf67a",
@@ -44638,10 +44871,10 @@
       "variedades"
     ],
     "homepage": "https://radiopatos.com/",
-    "favicon": "https://radiopatos.com/css/images/logosuperradiopatos.jpg?78689",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:43:19Z"
+    "updatedAt": "2026-12-28T02:35:35Z"
   },
   {
     "id": "awb_0f79956cea5db876d456",
@@ -45195,6 +45428,20 @@
     "updatedAt": "2026-12-24T00:52:39Z"
   },
   {
+    "id": "awb_cefcd8ff461added6ff9",
+    "name": "Top Max",
+    "country": "BR",
+    "subdivision": "Rio de Janeiro",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radiotopmax.com.br/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-29T14:40:50Z"
+  },
+  {
     "id": "awb_9635eb57670d41227c56",
     "name": "TOP POP WEB RÁDIO - A Estação Das Melhores Músicas",
     "country": "BR",
@@ -45543,10 +45790,10 @@
       "tucano fm"
     ],
     "homepage": "http://www.tucanofm.com.br/",
-    "favicon": "http://www.tucanofm.com.br/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T12:53:50Z"
+    "updatedAt": "2026-12-27T21:23:54Z"
   },
   {
     "id": "awb_b269e6d043fb8dcbbd7d",
@@ -45730,10 +45977,10 @@
       "university radio"
     ],
     "homepage": "https://labaudio.unb.br/",
-    "favicon": "https://labaudio.unb.br/templates/unb-unidades/favicon.ico",
+    "favicon": null,
     "type": "college",
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:35:28Z"
+    "updatedAt": "2026-12-27T07:26:47Z"
   },
   {
     "id": "awb_ea660a3e9a113bf3c6a3",
@@ -45744,10 +45991,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://underplay.com.br/",
-    "favicon": "https://www.underplay.com.br/assets/logo-DrJVT2tV.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:54:46Z"
+    "updatedAt": "2026-12-26T23:24:34Z"
   },
   {
     "id": "awb_ee28465305a788cc606d",
@@ -45894,10 +46141,10 @@
       "who"
     ],
     "homepage": "https://universalhealthradio.org/",
-    "favicon": "https://universalhealthradio.org/favicon.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-08-12T00:53:07Z"
+    "updatedAt": "2026-12-27T23:40:13Z"
   },
   {
     "id": "awb_1b2cb392a21e42a9541d",
@@ -45912,6 +46159,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:38:52Z"
+  },
+  {
+    "id": "awb_9b65bc41aa53bc68e34e",
+    "name": "Universidade FM 106,9",
+    "country": "BR",
+    "subdivision": "Maranhão",
+    "languages": [],
+    "categories": [
+      "college"
+    ],
+    "tags": [
+      "local music",
+      "local radio",
+      "radio universitaria",
+      "university radio"
+    ],
+    "homepage": "http://www.universidadefm.ufma.br/",
+    "favicon": null,
+    "type": "college",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T00:31:52Z"
   },
   {
     "id": "awb_875d4d36bea24eb5710f",
@@ -49257,10 +49525,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://voxpulsefm.audiohd.com.br/",
-    "favicon": "https://voxpulsefm.audiohd.com.br/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:40:03Z"
+    "updatedAt": "2026-12-28T01:40:42Z"
   },
   {
     "id": "awb_c55d0be3e86722172a9b",
@@ -49340,10 +49608,10 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.rwijui.com.br/",
-    "favicon": "https://pa-str.srvsite.com/arquivos/3696/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:45:22Z"
+    "updatedAt": "2026-12-27T08:12:04Z"
   },
   {
     "id": "awb_dc3f311121f8be2c1bba",
@@ -49570,10 +49838,10 @@
       "sertanejo"
     ],
     "homepage": "https://aureliolimanews.com.br/",
-    "favicon": "https://www.facebook.com/share/1D5odWYdaG/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:00:25Z"
+    "updatedAt": "2026-12-27T09:06:44Z"
   },
   {
     "id": "awb_b8187eedfb319f686b48",
@@ -50005,10 +50273,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.webradiosulamericana.com.br/",
-    "favicon": "https://www.webradiosulamericana.com.br/public/18423-2025-06-14.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:31:30Z"
+    "updatedAt": "2026-12-27T10:03:25Z"
   },
   {
     "id": "awb_2bf0388233f6b221a3b8",
@@ -50086,6 +50354,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T19:12:33Z"
+  },
+  {
+    "id": "awb_68ae9cc0efcdcedd5dc9",
+    "name": "WEBRADIO ONDA JOVEM",
+    "country": "BR",
+    "subdivision": "Minas Gerais",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "popular"
+    ],
+    "homepage": "https://webradiondajovem.com.br/",
+    "favicon": "https://webradiondajovem.com.br/logogpt%20300%20x%20300%20s%20fundo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T20:13:38Z"
   },
   {
     "id": "awb_58a0e856bf8ec7d64545",
@@ -50324,7 +50610,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:10Z"
+    "updatedAt": "2026-12-27T17:48:53Z"
   },
   {
     "id": "awb_3e738081dbf2771785ac",

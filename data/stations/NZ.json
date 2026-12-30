@@ -1551,10 +1551,10 @@
       "retro"
     ],
     "homepage": "https://www.keeplaughingforever.com/",
-    "favicon": "https://klc-radio.web.app/radio/img/logo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-24T09:11:56Z"
+    "updatedAt": "2026-12-27T08:23:40Z"
   },
   {
     "id": "awb_de5f1c8b61be83123677",
@@ -1695,10 +1695,10 @@
       "oldies"
     ],
     "homepage": "https://www.magic.co.nz/home/music.html",
-    "favicon": "https://www.magic.co.nz/experience-fragments/mws-sites-nextgen/magic/en/site/header/master/_jcr_content/root/container/container_545837448/image.coreimg.svg/1662540657531/logo-01.svg",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:21:06Z"
+    "updatedAt": "2026-12-27T02:38:47Z"
   },
   {
     "id": "awb_52c05ba0e8f4ffacd2b5",
@@ -1735,10 +1735,10 @@
       "rnb"
     ],
     "homepage": "https://www.maifm.co.nz/home.html",
-    "favicon": "https://www.rova.nz/home/radio/mai-fm/_jcr_content/par/grid/par1/image.dynimg.1200.q75.jpg/v1592272923496/LOGO_MAI.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-24T04:09:07Z"
+    "updatedAt": "2026-12-28T01:35:55Z"
   },
   {
     "id": "awb_a3d7cfbff0e221668363",
@@ -1967,10 +1967,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://mouthfull.live/",
-    "favicon": "https://mouthfull.live/wp-content/themes/mouthfull/assets/img/newradio.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-27T11:09:40Z"
   },
   {
     "id": "awb_9471b439471c90cb3ce0",
@@ -1999,18 +1999,14 @@
     "name": "Mushroom Escape",
     "country": "NZ",
     "subdivision": null,
-    "languages": [
-      "en"
-    ],
+    "languages": [],
     "categories": [],
-    "tags": [
-      "old time radio"
-    ],
+    "tags": [],
     "homepage": "https://mushroomfm.com/escape",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-15T04:24:51Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
     "id": "awb_e09e119f23f5085fc424",
@@ -2654,7 +2650,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-25T19:33:17Z"
+    "updatedAt": "2026-12-28T01:01:49Z"
   },
   {
     "id": "awb_f1f16d012b95c7f5a3e4",
@@ -3195,10 +3191,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://rdu.org.nz/",
-    "favicon": "https://rdu.org.nz/favicon.ico",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:11Z"
+    "updatedAt": "2026-12-28T00:41:06Z"
   },
   {
     "id": "awb_4e4aab017f72176acccb",
@@ -3242,10 +3238,10 @@
       "rock"
     ],
     "homepage": "http://retrohitradio.co.nz/",
-    "favicon": "http://retrohitradio.co.nz/rhr/images/logo/web.png",
+    "favicon": "http://retrohitradio.co.nz/favicon.ico",
     "type": null,
     "sourceCount": 4,
-    "updatedAt": "2026-12-24T05:52:41Z"
+    "updatedAt": "2026-12-27T10:24:20Z"
   },
   {
     "id": "awb_bcaa1f1dde2de2dead0b",
@@ -3965,6 +3961,44 @@
     "updatedAt": "2026-12-13T17:22:53Z"
   },
   {
+    "id": "awb_0368b4e65450370b6a48",
+    "name": "The Most Fm",
+    "country": "NZ",
+    "subdivision": "Taranaki",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://www.mostfm.co.nz/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T22:38:20Z"
+  },
+  {
+    "id": "awb_d968da09c53d4fbfaf66",
+    "name": "The Most FM 104.4",
+    "country": "NZ",
+    "subdivision": "Taranaki",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "alternative",
+      "taranaki",
+      "top 40 pop"
+    ],
+    "homepage": "http://mostfm.co.nz/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-13T11:04:47Z"
+  },
+  {
     "id": "awb_d152a744324e56062556",
     "name": "The Platform Kiwi",
     "country": "NZ",
@@ -4435,9 +4469,9 @@
       "music"
     ],
     "homepage": "https://fm906.co.nz/",
-    "favicon": "https://fm906.co.nz/images/nzc-logo.jpg",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-25T17:00:32Z"
+    "updatedAt": "2026-12-28T01:27:35Z"
   }
 ]
