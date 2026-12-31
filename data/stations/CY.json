@@ -1,5 +1,29 @@
 [
   {
+    "id": "awb_2a72706ac9c06800b060",
+    "name": "90beat",
+    "country": "CY",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "1990s",
+      "dance",
+      "electronic",
+      "house",
+      "trance"
+    ],
+    "homepage": "https://90beat.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:14Z"
+  },
+  {
     "id": "awb_96d135a54b7ef12d4da4",
     "name": "Abdulbasit Abdulsamad",
     "country": "CY",
@@ -107,9 +131,10 @@
     "id": "awb_c99e4f09197b78b0a15f",
     "name": "BFBS Cyprus",
     "country": "CY",
-    "subdivision": null,
+    "subdivision": "Lemesos",
     "languages": [
       "el",
+      "en",
       "tr"
     ],
     "categories": [],
@@ -117,8 +142,8 @@
     "homepage": null,
     "favicon": "https://ui-avatars.com/api/?name=BFBS+Cyprus&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-26T06:14:59Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T04:37:39Z"
   },
   {
     "id": "awb_43ff223a848619975c22",
@@ -203,6 +228,56 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T16:13:22Z"
+  },
+  {
+    "id": "awb_7e220b62338410a9847b",
+    "name": "Chill FM",
+    "country": "CY",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "electronic"
+    ],
+    "tags": [
+      "ambient",
+      "chillout",
+      "downtempo",
+      "electronic",
+      "lounge"
+    ],
+    "homepage": "https://fancymg.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:15Z"
+  },
+  {
+    "id": "awb_689a2a52775628153a4e",
+    "name": "Club FM",
+    "country": "CY",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "electronic",
+      "house",
+      "progressive house",
+      "progressive trance",
+      "techno"
+    ],
+    "homepage": "https://fancymg.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:17Z"
   },
   {
     "id": "awb_174e670dc3b0a5794041",
@@ -314,6 +389,79 @@
     "updatedAt": "2026-12-27T03:32:52Z"
   },
   {
+    "id": "awb_6bd4333c2ce51eb6c0ff",
+    "name": "Fancy Euro",
+    "country": "CY",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "1990s",
+      "dance",
+      "electronic",
+      "trance"
+    ],
+    "homepage": "https://fancymg.com/",
+    "favicon": "https://fancymg.com/wp-content/themes/fmg-underground-v3/assets/pwa/icon-180.png?v=150",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:18Z"
+  },
+  {
+    "id": "awb_ae71d6db80d97a0928f1",
+    "name": "Fancy Lounge",
+    "country": "CY",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "jazz"
+    ],
+    "tags": [
+      "jazz",
+      "lounge",
+      "relax"
+    ],
+    "homepage": "https://fancymg.com/",
+    "favicon": "https://fancymg.com/wp-content/themes/fmg-underground-v3/assets/pwa/icon-180.png?v=150",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:19Z"
+  },
+  {
+    "id": "awb_52449c6c1113c6ef7e67",
+    "name": "Fancy Radio",
+    "country": "CY",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "club",
+      "dance",
+      "deep house",
+      "electronic",
+      "house",
+      "progressive house",
+      "techno",
+      "trance"
+    ],
+    "homepage": "https://fancymg.com/",
+    "favicon": "https://fancymg.com/wp-content/themes/fmg-underground-v3/assets/pwa/icon-180.png?v=150",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:21Z"
+  },
+  {
     "id": "awb_b48a8bda4902ed1871e8",
     "name": "FEELGOOD.FM",
     "country": "CY",
@@ -386,6 +534,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T02:36:37Z"
+  },
+  {
+    "id": "awb_30c557a562e0ee356df5",
+    "name": "Habits Radio",
+    "country": "CY",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://habitsradio.com/",
+    "favicon": "https://habitsradio.b-cdn.net/wp-content/uploads/2024/06/cropped-HABITS-RADIO-1-180x180.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:23Z"
   },
   {
     "id": "awb_177710b60631eb22dd14",
@@ -605,6 +773,27 @@
     "updatedAt": "2026-01-15T00:07:55Z"
   },
   {
+    "id": "awb_cd14bf6127b75563b3ab",
+    "name": "Kıbrıs FM",
+    "country": "CY",
+    "subdivision": "Lefkosia",
+    "languages": [
+      "tr"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "education",
+      "news"
+    ],
+    "homepage": "https://www.kibrisfm.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:24Z"
+  },
+  {
     "id": "awb_e50922ff9d5d6c4cf2f7",
     "name": "Kıbrıs Sim Radyo",
     "country": "CY",
@@ -781,6 +970,22 @@
     "updatedAt": "2026-12-25T18:06:18Z"
   },
   {
+    "id": "awb_8be8adbb4d0957b23ab9",
+    "name": "OLA 97.0 FM",
+    "country": "CY",
+    "subdivision": "Larnaka",
+    "languages": [
+      "el"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:26Z"
+  },
+  {
     "id": "awb_705c2e39f0e68d346684",
     "name": "Old Town Radio",
     "country": "CY",
@@ -796,6 +1001,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T19:21:33Z"
+  },
+  {
+    "id": "awb_c085c51121a9a0c378c7",
+    "name": "PãpaRadio",
+    "country": "CY",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "eclectic"
+    ],
+    "homepage": "https://paparadio.live/",
+    "favicon": "https://static.wixstatic.com/media/405413_8e36726f4d8b4ef0a29ce2997e36db5a%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/405413_8e36726f4d8b4ef0a29ce2997e36db5a%7Emv2.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:27Z"
   },
   {
     "id": "awb_a03d75e871575494afb4",
@@ -860,6 +1083,62 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T08:14:13Z"
+  },
+  {
+    "id": "awb_6f519f67d185d8d5b644",
+    "name": "Radio Cosmos FM 95.2",
+    "country": "CY",
+    "subdivision": "Baf",
+    "languages": [
+      "el"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:28Z"
+  },
+  {
+    "id": "awb_ac79df94c4a482c7e7c6",
+    "name": "Radio Monte Carlo Cyprus",
+    "country": "CY",
+    "subdivision": "Lemesos",
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "adult contemporary",
+      "hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://montecarlo.cy/",
+    "favicon": "https://montecarlo.b-cdn.net/wp-content/uploads/2026/09/cropped-favicon-180x180.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:30Z"
+  },
+  {
+    "id": "awb_fcdb6bb529b10c998a37",
+    "name": "Radio Pafos",
+    "country": "CY",
+    "subdivision": "Baf",
+    "languages": [
+      "el"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://www.radiopafos.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:31Z"
   },
   {
     "id": "awb_5d6a7a0e3f9a4ee942a9",
@@ -1001,6 +1280,27 @@
     "updatedAt": "2026-12-25T17:27:47Z"
   },
   {
+    "id": "awb_67db9e74c696fa4d8bad",
+    "name": "Radyo Juke",
+    "country": "CY",
+    "subdivision": null,
+    "languages": [
+      "tr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://radyojuke.com/",
+    "favicon": "https://radyojuke.com/wp-content/uploads/2020/06/cropped-radyojuke-ico2-180x180.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:33Z"
+  },
+  {
     "id": "awb_425b2a6b1a49d8986df4",
     "name": "Radyo Sim",
     "country": "CY",
@@ -1017,6 +1317,41 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T19:56:23Z"
+  },
+  {
+    "id": "awb_fa95e23becc9e57f0e7a",
+    "name": "Radyo Vatan Nihavent 100.4",
+    "country": "CY",
+    "subdivision": "Lefkosia",
+    "languages": [
+      "tr"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:34Z"
+  },
+  {
+    "id": "awb_da2cd8e4043c94d12883",
+    "name": "RIK 2 Deftero 91.1",
+    "country": "CY",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "news",
+      "variety"
+    ],
+    "homepage": "https://radio.rik.cy/live-radio/rik-2/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:26:23Z"
   },
   {
     "id": "awb_8adc6af6782290d7c750",
@@ -1053,6 +1388,30 @@
     "updatedAt": "2026-01-15T05:40:19Z"
   },
   {
+    "id": "awb_7c390eac6b1b5109cacf",
+    "name": "Star FM",
+    "country": "CY",
+    "subdivision": "Larnaka",
+    "languages": [
+      "el"
+    ],
+    "categories": [
+      "folk",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "folk",
+      "hits",
+      "news"
+    ],
+    "homepage": "https://starfm937.com/",
+    "favicon": "https://starfm937.com/wp-content/uploads/2026/03/star937-1-1-300x300.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:36Z"
+  },
+  {
     "id": "awb_e637ac888a8eb4102b55",
     "name": "Studio64 Ραδιόφωνο",
     "country": "CY",
@@ -1068,6 +1427,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T21:13:33Z"
+  },
+  {
+    "id": "awb_c4d127a7a39bbc90a32c",
+    "name": "Sunnys Radio",
+    "country": "CY",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1980s",
+      "classic rock",
+      "deutsch-rock-pop",
+      "hard rock",
+      "oldies"
+    ],
+    "homepage": "https://laut.fm/sunnys-radio",
+    "favicon": "https://assets.laut.fm/c987cfaf74bd9a2a8763eb12835f338a?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T21:30:43Z"
   },
   {
     "id": "awb_af66b0f07c4ebfbf0cfe",
@@ -1225,6 +1610,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
+    "id": "awb_aec2cfdd985daeada2dc",
+    "name": "ΔΡΟΜΟΣ 100.5",
+    "country": "CY",
+    "subdivision": null,
+    "languages": [
+      "el"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://dromoscy.fm/",
+    "favicon": "https://images.squarespace-cdn.com/content/v1/63be71b7646b585dbb47261e/a26096b9-eb23-4150-97cd-2a7b1c48c4be/dromos+logo.png?format=1500w",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:37Z"
   },
   {
     "id": "awb_ba6c08c0d53b7770a788",

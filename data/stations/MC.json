@@ -68,6 +68,31 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_7138717cd8073ee8ecb0",
+    "name": "Christmas from Monaco",
+    "country": "MC",
+    "subdivision": null,
+    "languages": [
+      "da",
+      "en",
+      "es",
+      "fr",
+      "it"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "christmas",
+      "christmas music"
+    ],
+    "homepage": "https://www.thesoundofmonaco.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/christmas-from-monaco.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:02:13Z"
+  },
+  {
     "id": "awb_8c35e14d2775264a14af",
     "name": "Extra Fun FM",
     "country": "MC",
@@ -158,6 +183,77 @@
     "updatedAt": "2026-12-25T22:10:16Z"
   },
   {
+    "id": "awb_4559e70fd69c0c3b7caa",
+    "name": "Premium Radio (Monaco)",
+    "country": "MC",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "electronic",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "business",
+      "electronic",
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://premiumradio.net/",
+    "favicon": "https://premiumradio.net/marque/logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:02:08Z"
+  },
+  {
+    "id": "awb_0c64e774646c6f0a3bbd",
+    "name": "Radio Ethic",
+    "country": "MC",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "chanson",
+      "ecology",
+      "environment",
+      "talk"
+    ],
+    "homepage": "https://www.radioethic.com/",
+    "favicon": "https://www.radioethic.com/assets/img/logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:02:09Z"
+  },
+  {
+    "id": "awb_8e8d0cf58d6aa3e21213",
+    "name": "Radio Ethic (MP3 320)",
+    "country": "MC",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "chanson",
+      "ecology",
+      "environment",
+      "talk"
+    ],
+    "homepage": "https://www.radioethic.com/",
+    "favicon": "https://www.radioethic.com/assets/img/logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:02:10Z"
+  },
+  {
     "id": "awb_7f60736cf4310b0f398f",
     "name": "Radio Monaco",
     "country": "MC",
@@ -174,6 +270,55 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T11:03:31Z"
+  },
+  {
+    "id": "awb_7e0f8a0e28e75a7710a5",
+    "name": "Radio Monaco (AAC)",
+    "country": "MC",
+    "subdivision": "Fontvieille",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "electronic",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "electronic",
+      "house",
+      "news",
+      "pop"
+    ],
+    "homepage": "https://radio-monaco.com/radiochannel/monte-carlo/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-monaco-monte-carlo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:02:04Z"
+  },
+  {
+    "id": "awb_5d26fd1b6bbb275ffcdc",
+    "name": "Radio Monaco 100% Mix DJ",
+    "country": "MC",
+    "subdivision": "Fontvieille",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "deep house",
+      "dj mixes",
+      "electronic",
+      "house",
+      "nu disco"
+    ],
+    "homepage": "https://radio-monaco.com/radiochannel/100-mix-dj/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-monaco-100-mix-dj.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:02:06Z"
   },
   {
     "id": "awb_c388ad078548ace5e494",
@@ -222,6 +367,31 @@
     "updatedAt": "2026-11-20T19:36:24Z"
   },
   {
+    "id": "awb_ca49f3bdcd3549633096",
+    "name": "Radio Monaco Paris (AAC 320)",
+    "country": "MC",
+    "subdivision": "Fontvieille",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "electronic",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "electronic",
+      "house",
+      "news",
+      "pop"
+    ],
+    "homepage": "https://radio-monaco.com/radiochannel/paris/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-monaco-paris.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:02:03Z"
+  },
+  {
     "id": "awb_2df1db1c981df0708b26",
     "name": "Radio Monte Carlo Italia",
     "country": "MC",
@@ -261,7 +431,7 @@
       "pop"
     ],
     "homepage": "https://www.rivieraradio.mc/",
-    "favicon": "https://www.globalplayer.com/assets/track-placeholders/rivieraradio.png",
+    "favicon": "https://www.rivieraradio.mc/favicon-96x96.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-16T23:05:15Z"
@@ -303,6 +473,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T11:46:17Z"
+  },
+  {
+    "id": "awb_ae00d41676b50e479659",
+    "name": "The Sound of Monaco",
+    "country": "MC",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "ambient",
+      "pop"
+    ],
+    "tags": [
+      "chillout",
+      "easy listening",
+      "lounge",
+      "pop"
+    ],
+    "homepage": "https://www.thesoundofmonaco.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/the-sound-of-monaco.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:02:12Z"
   },
   {
     "id": "awb_7107825fc4bc8714d946",

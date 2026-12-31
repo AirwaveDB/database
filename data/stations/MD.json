@@ -16,6 +16,55 @@
     "updatedAt": "2026-12-11T19:59:10Z"
   },
   {
+    "id": "awb_7a97e43a3692c49291a6",
+    "name": "Aquarelle FM 90.7",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "1990s",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://www.aquarellefm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/aquarelle-fm.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:25Z"
+  },
+  {
+    "id": "awb_39afe3491ce0368a9521",
+    "name": "Beat FM 96.2 (Rîbnița)",
+    "country": "MD",
+    "subdivision": "Stînga Nistrului, unitatea teritorială din",
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "electronic",
+      "hip-hop",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "electronic",
+      "hip hop",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://beat-fm.ru/",
+    "favicon": "https://beat-fm.ru/img/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:04Z"
+  },
+  {
     "id": "awb_872128cddf4d46b5cf46",
     "name": "CITY FM",
     "country": "MD",
@@ -96,6 +145,61 @@
     "updatedAt": "2026-12-27T10:00:39Z"
   },
   {
+    "id": "awb_b391cf93339bf1ff77ca",
+    "name": "Dance FM Moldova (256 kbps)",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro",
+      "ru"
+    ],
+    "categories": [
+      "electronic",
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "electronic",
+      "house",
+      "pop"
+    ],
+    "homepage": "https://dancefm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/dance-fm-moldova.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:17Z"
+  },
+  {
+    "id": "awb_16a1a3e9101c475ee062",
+    "name": "DANCE FOR LIFE RADIO",
+    "country": "MD",
+    "subdivision": "Bălți",
+    "languages": [
+      "en",
+      "ro",
+      "ru"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "afro house",
+      "dance",
+      "deep house",
+      "electronic",
+      "eurodance",
+      "melodic house",
+      "progressive house",
+      "techno",
+      "trance"
+    ],
+    "homepage": "https://dflradio.com/",
+    "favicon": "https://dflradio.com/ios/icon-192.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T11:34:23Z"
+  },
+  {
     "id": "awb_33ec6f162d8938edc1dd",
     "name": "DeepNova Radio",
     "country": "MD",
@@ -108,6 +212,25 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_6e0ad2538aa0a73d13f9",
+    "name": "DeepNova Radio - AfroNova",
+    "country": "MD",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "afro house",
+      "house"
+    ],
+    "homepage": "https://deepnovaradio.com/blog/radiochannel/afronova/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/afronova.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:12Z"
   },
   {
     "id": "awb_9530767ad09e451e94bb",
@@ -131,6 +254,46 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_e5a3a4f5655939fcb795",
+    "name": "DeepNova Radio - DanceNova (320 kbps)",
+    "country": "MD",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic",
+      "pop"
+    ],
+    "tags": [
+      "club hits",
+      "dance house",
+      "edm"
+    ],
+    "homepage": "https://deepnovaradio.com/blog/radiochannel/best-dance-house/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/dancenova.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:15Z"
+  },
+  {
+    "id": "awb_cab9387e83ddfc9a74d8",
+    "name": "DeepNova Radio (320 kbps)",
+    "country": "MD",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "deep house",
+      "house"
+    ],
+    "homepage": "https://deepnovaradio.com/blog/radiochannel/deepnova-320/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/deepnova-radio.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:14Z"
+  },
+  {
     "id": "awb_19711967390d3abd9b1f",
     "name": "Eco FM",
     "country": "MD",
@@ -145,23 +308,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T03:08:18Z"
-  },
-  {
-    "id": "awb_b0cf8f6a7d556c277ee4",
-    "name": "Europa Plus Moldova",
-    "country": "MD",
-    "subdivision": null,
-    "languages": [
-      "ro",
-      "ru"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=Europa+Plus+Moldova&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T19:56:37Z"
   },
   {
     "id": "awb_daf32d637241248a94d3",
@@ -187,7 +333,7 @@
     "id": "awb_16f901f737d1dedb417d",
     "name": "Glowwave-FM",
     "country": "MD",
-    "subdivision": "Chişinǎu",
+    "subdivision": "Chișinău",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -196,6 +342,29 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T19:50:26Z"
+  },
+  {
+    "id": "awb_b5b75aa870fe4c52ec55",
+    "name": "GRT FM (Gagauz Radiosu)",
+    "country": "MD",
+    "subdivision": "Găgăuzia, Unitatea teritorială autonomă (UTAG)",
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ],
+    "tags": [
+      "gagauz",
+      "news",
+      "public radio"
+    ],
+    "homepage": "https://grt.md/",
+    "favicon": "https://grt.md/icon-192.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:58Z"
   },
   {
     "id": "awb_797328ca080b8474f5b3",
@@ -241,6 +410,103 @@
     "updatedAt": "2026-12-25T14:13:04Z"
   },
   {
+    "id": "awb_0789b5ef80b37163ccb9",
+    "name": "HIT FM 2010's Hits",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "2010s",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-2010s-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:23:37Z"
+  },
+  {
+    "id": "awb_46f2df44aae491636032",
+    "name": "HIT FM 70-80's Hits",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "1970s",
+      "1980s",
+      "oldies"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-70-80s-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:23:22Z"
+  },
+  {
+    "id": "awb_d8ac05e5297e81843770",
+    "name": "HIT FM 90's Hits",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1990s",
+      "hits"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-90s-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:23:29Z"
+  },
+  {
+    "id": "awb_3dd2452eedd208d28f4b",
+    "name": "HIT FM Acoustic Hits",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "acoustic",
+      "pop"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-acoustic-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:23:15Z"
+  },
+  {
+    "id": "awb_6b56dbf5fac833ff26dc",
+    "name": "HIT FM Afro House Hits",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "afro house",
+      "house"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-afro-house-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:23:45Z"
+  },
+  {
     "id": "awb_322668851dc7fa534409",
     "name": "Hit FM Best Hits",
     "country": "MD",
@@ -253,6 +519,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_075364ac52e4dd47cc81",
+    "name": "HIT FM Carla's Dreams",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-carlas-dreams.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:21Z"
   },
   {
     "id": "awb_00c6188b506e8da5d0b8",
@@ -277,6 +563,26 @@
     "updatedAt": "2026-09-06T09:38:05Z"
   },
   {
+    "id": "awb_4385b3d6d32464b0d1e3",
+    "name": "HIT FM Christmas Hits",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "christmas",
+      "pop"
+    ],
+    "tags": [
+      "christmas",
+      "pop"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-christmas-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:22:45Z"
+  },
+  {
     "id": "awb_0125d3fd177537a8a84f",
     "name": "Hit FM Dance",
     "country": "MD",
@@ -291,6 +597,47 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_eec5407e205bb3907186",
+    "name": "HIT FM David Guetta",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "electronic",
+      "house"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-david-guetta.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:20Z"
+  },
+  {
+    "id": "awb_8bf86f73802f33c11745",
+    "name": "HIT FM Dopamine",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-dopamine.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:22:52Z"
+  },
+  {
     "id": "awb_02b6b7ca7b76981ca785",
     "name": "Hit Fm Drive Mode",
     "country": "MD",
@@ -303,6 +650,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_58e9974fe5b16f4c0f86",
+    "name": "HIT FM EDM Hits",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "edm",
+      "electronic"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-edm-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:23:54Z"
   },
   {
     "id": "awb_99ca3d130f4faf7cc6c7",
@@ -334,6 +701,48 @@
     "updatedAt": "2026-12-27T07:02:50Z"
   },
   {
+    "id": "awb_1cf6631474a7f172bc6d",
+    "name": "HIT FM Gym Hits",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "electronic",
+      "workout"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-gym-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:03Z"
+  },
+  {
+    "id": "awb_5155a13ca120391228a6",
+    "name": "HIT FM HammAli & Navai",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "hip hop",
+      "pop"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-hammali-navai.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:27Z"
+  },
+  {
     "id": "awb_26070282213159d256ca",
     "name": "Hit FM Hot Hits",
     "country": "MD",
@@ -346,6 +755,68 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_cf9d62f9a658b7cbfb72",
+    "name": "HIT FM Inna",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "en",
+      "ro"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "pop"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-inna.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:24Z"
+  },
+  {
+    "id": "awb_db472313f6cd9111647d",
+    "name": "HIT FM Irina Rimes",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-irina-rimes.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:25Z"
+  },
+  {
+    "id": "awb_99397880bfbb66f3e9bc",
+    "name": "HIT FM Jony",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-jony.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:18Z"
   },
   {
     "id": "awb_644f08268593ea5d9cd5",
@@ -392,6 +863,41 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_28b310b069d34da0fce5",
+    "name": "HIT FM Lo-Fi Mode",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chill",
+      "lo-fi"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-lo-fi-mode.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:11Z"
+  },
+  {
+    "id": "awb_e3946b4dc40792b5c68e",
+    "name": "HIT FM Movie Hits",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "soundtracks"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-movie-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:16Z"
+  },
+  {
     "id": "awb_b2b14ae45dee5a423c3d",
     "name": "HIT FM Orchestral Classics",
     "country": "MD",
@@ -408,6 +914,62 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_7354c7169bec33c9ce16",
+    "name": "HIT FM Rap Hits",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hip hop",
+      "rap"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-rap-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:13Z"
+  },
+  {
+    "id": "awb_7f3c9f9708a477841bd9",
+    "name": "HIT FM Rock Hits",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-rock-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:15Z"
+  },
+  {
+    "id": "awb_c120006fdf093e3930b7",
+    "name": "HIT FM Romantic Hits",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "love songs",
+      "pop"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-romantic-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:23:18Z"
   },
   {
     "id": "awb_d4980c5bcc67dfa8d8b5",
@@ -462,6 +1024,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_34ceab69fe03c80a6211",
+    "name": "HIT FM Zivert",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "pop"
+    ],
+    "homepage": "https://hitfm.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-fm-moldova-zivert.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:22Z"
   },
   {
     "id": "awb_670bd0b12c1862817976",
@@ -643,6 +1226,78 @@
     "updatedAt": "2026-01-15T04:29:57Z"
   },
   {
+    "id": "awb_dc841a833841a8bb90f4",
+    "name": "Loznik FM",
+    "country": "MD",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "dance"
+    ],
+    "homepage": "https://loznik.club/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/loznik-fm.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:05Z"
+  },
+  {
+    "id": "awb_2afe8ccff9fb7c30d0a3",
+    "name": "Loznik Mix",
+    "country": "MD",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "dance",
+      "dj mixes",
+      "remixes"
+    ],
+    "homepage": "https://loznik.club/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/loznik-mix.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:07Z"
+  },
+  {
+    "id": "awb_513f44089cd731dfc3bd",
+    "name": "Loznik Muzică Populară",
+    "country": "MD",
+    "subdivision": null,
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "folk"
+    ],
+    "tags": [
+      "folk"
+    ],
+    "homepage": "https://loznik.club/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/loznik-muzica-populara.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:08Z"
+  },
+  {
+    "id": "awb_9d9a5f8293931f70da17",
+    "name": "Loznik Shanson",
+    "country": "MD",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [],
+    "tags": [
+      "chanson"
+    ],
+    "homepage": "https://loznik.club/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/loznik-shanson.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:10Z"
+  },
+  {
     "id": "awb_f8f147aa9d8f655cd8b1",
     "name": "Master Class FM",
     "country": "MD",
@@ -749,6 +1404,72 @@
     "updatedAt": "2026-07-09T15:21:42Z"
   },
   {
+    "id": "awb_2be87341e7b92a6abd0f",
+    "name": "PRO DJ Radio (Moldova)",
+    "country": "MD",
+    "subdivision": null,
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "electronic",
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "house",
+      "pop"
+    ],
+    "homepage": "https://www.prodjradio.net/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/pro-dj-radio-moldova.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:22Z"
+  },
+  {
+    "id": "awb_82915402c5387b791cc0",
+    "name": "PRO DJ Radio (Moldova) FLAC",
+    "country": "MD",
+    "subdivision": null,
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "electronic",
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "house",
+      "pop"
+    ],
+    "homepage": "https://www.prodjradio.net/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/pro-dj-radio-moldova.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:26Z"
+  },
+  {
+    "id": "awb_a9f86654ae3e285b21cb",
+    "name": "Radio 7 Moldova",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://radio7.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-7-moldova.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:21Z"
+  },
+  {
     "id": "awb_4c56128c6bd60231486f",
     "name": "Radio Ai Noștri",
     "country": "MD",
@@ -771,18 +1492,43 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_c1f01ca38e53498140d0",
+    "name": "Radio Bomba (Moldova)",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro",
+      "ru"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://radio.bomba.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-bomba-moldova.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:56Z"
+  },
+  {
     "id": "awb_b12c98612161a2ae3385",
     "name": "Radio Cafe Moldova",
     "country": "MD",
-    "subdivision": null,
+    "subdivision": "Chișinău",
     "languages": [],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "chr"
+    ],
     "homepage": "https://radiocafe.md/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-cafe-moldova.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-23"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T02:24:54Z"
   },
   {
     "id": "awb_e52917abab2f81c1e036",
@@ -867,6 +1613,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T14:12:08Z"
+  },
+  {
+    "id": "awb_6aebdf875fb0fb2cb3e8",
+    "name": "Radio Micul Samaritean",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "religious"
+    ],
+    "homepage": "https://www.miculsamaritean.com/",
+    "favicon": "https://cdn.prod.website-files.com/644ace91c2af7875460d59a2/644ae6a6c50f7e2f54840ca6_63cbcf528de9f28541328879_5d015be32bca93ba0977cf8a_Webp.net-resizeimage__2_-removebg-preview.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:01Z"
   },
   {
     "id": "awb_674a99d2e0a40871bd6d",
@@ -965,6 +1732,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-02-01T11:58:35Z"
+  },
+  {
+    "id": "awb_6bfadc2d780ba4e234f6",
+    "name": "Radio Moldova Tineret (320 kbps)",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "news",
+      "pop"
+    ],
+    "homepage": "https://radiomoldova.md/tineret",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-moldova-tineret.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:19Z"
   },
   {
     "id": "awb_1f57e26c21a0ed12c660",
@@ -1077,6 +1866,31 @@
     "updatedAt": "2026-12-11T22:01:24Z"
   },
   {
+    "id": "awb_ab800fb4b386bb216558",
+    "name": "Radio Record Moldova (192 kbps)",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro",
+      "ru"
+    ],
+    "categories": [
+      "electronic",
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "electronic",
+      "house",
+      "top 40"
+    ],
+    "homepage": "https://radiorecord.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-record-moldova.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:18Z"
+  },
+  {
     "id": "awb_78641f7e8e56c3d6bd94",
     "name": "Radio Relax - à la Paris",
     "country": "MD",
@@ -1091,6 +1905,61 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-28T11:34:13Z"
+  },
+  {
+    "id": "awb_9ff33bc444e7525d2c57",
+    "name": "Radio Relax - Balade de Dragoste",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "ballads",
+      "love songs"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-balade-de-dragoste.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:40Z"
+  },
+  {
+    "id": "awb_195587265ff090e879fb",
+    "name": "Radio Relax - Best 2000",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "2000s",
+      "pop"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-best-2000.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:31Z"
+  },
+  {
+    "id": "awb_50d4edbf28fce3367691",
+    "name": "Radio Relax - Chill & Lounge",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chillout",
+      "lounge"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-chill-lounge.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:37Z"
   },
   {
     "id": "awb_119b8b77051aea3193a9",
@@ -1111,6 +1980,43 @@
     "updatedAt": "2026-12-20T14:57:32Z"
   },
   {
+    "id": "awb_0a513df2dc2277c274fc",
+    "name": "Radio Relax - Classica",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "classical"
+    ],
+    "tags": [
+      "classical"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-classica.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:28Z"
+  },
+  {
+    "id": "awb_2045a179c60154e15115",
+    "name": "Radio Relax - Contemporan",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "pop"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-contemporan.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:46Z"
+  },
+  {
     "id": "awb_a8c2745621fecc9994f8",
     "name": "Radio Relax - Funk & Soul",
     "country": "MD",
@@ -1126,6 +2032,61 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_c3fbd0b6b6b9f47151b7",
+    "name": "Radio Relax - Golden 90's",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1990s",
+      "pop"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-golden-90s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:44Z"
+  },
+  {
+    "id": "awb_e70239aa929909c0232b",
+    "name": "Radio Relax - Instrumental",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "easy listening",
+      "instrumental"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-instrumental.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:47Z"
+  },
+  {
+    "id": "awb_55ef4a84deba4049d868",
+    "name": "Radio Relax - Invitro Diagnostics",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "easy listening",
+      "pop"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-invitro.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:34Z"
   },
   {
     "id": "awb_c8191675f361f916a1da",
@@ -1148,6 +2109,25 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_e40d28e9e88f7eaa164f",
+    "name": "Radio Relax - Librarius",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "easy listening",
+      "pop"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-librarius.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:32Z"
+  },
+  {
     "id": "awb_ed8a5375127bbd238717",
     "name": "Radio Relax - lo-fi",
     "country": "MD",
@@ -1167,6 +2147,26 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_981ef28cca75a8c0b952",
+    "name": "Radio Relax - Miami 80's",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "pop",
+      "soul"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-miami-80s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:29Z"
+  },
+  {
     "id": "awb_0d2f9d87eb8706ead3ec",
     "name": "Radio Relax - Nature",
     "country": "MD",
@@ -1184,6 +2184,42 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-05-24T13:45:36Z"
+  },
+  {
+    "id": "awb_678a9972f72dc6651627",
+    "name": "Radio Relax - Office & Work",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "easy listening",
+      "pop"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-office-work.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:38Z"
+  },
+  {
+    "id": "awb_37632dd9797db952baf3",
+    "name": "Radio Relax - R&B",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "rnb",
+      "soul"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-rnb.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:43Z"
   },
   {
     "id": "awb_70893dd708a047e34887",
@@ -1276,6 +2312,25 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_6a07feca78855ba4af35",
+    "name": "Radio Relax - Vinyl Collection",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "oldies",
+      "retro"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-vinyl-collection.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:41Z"
+  },
+  {
     "id": "awb_43b4cd04ee345ceec717",
     "name": "Radio Relax - Weekend fără griji",
     "country": "MD",
@@ -1293,6 +2348,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-24T13:09:34Z"
+  },
+  {
+    "id": "awb_56d14ced75c12d494679",
+    "name": "Radio Relax - Wine Park",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "easy listening",
+      "pop"
+    ],
+    "homepage": "https://radiorelax.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-relax-moldova-wine-park.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:35Z"
   },
   {
     "id": "awb_a090d9db0cf259579856",
@@ -1366,6 +2440,44 @@
     "updatedAt": "2026-11-07T13:18:13Z"
   },
   {
+    "id": "awb_567de9196723a782512f",
+    "name": "Radio ROKS (Moldova) - After Hours",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://radioroks.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-roks-moldova-after-hours.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:53Z"
+  },
+  {
+    "id": "awb_e6e8f7e28648d981c0c2",
+    "name": "Radio ROKS (Moldova) - Blues Rock",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "blues",
+      "rock"
+    ],
+    "tags": [
+      "blues",
+      "blues rock"
+    ],
+    "homepage": "https://radioroks.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-roks-moldova-blues-rock.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:51Z"
+  },
+  {
     "id": "awb_de7fb82977dc53c3ffb2",
     "name": "Radio ROKS (Moldova) - Classic Rock",
     "country": "MD",
@@ -1383,6 +2495,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_809b5a544573aa6094be",
+    "name": "Radio ROKS (Moldova) - Glintwine Rock (Christmas)",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "christmas",
+      "rock"
+    ],
+    "tags": [
+      "christmas",
+      "rock"
+    ],
+    "homepage": "https://radioroks.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-roks-moldova-glintwine-rock.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:49Z"
   },
   {
     "id": "awb_df2db31a4dc74b02adf2",
@@ -1483,6 +2615,25 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_23257165b65a78744fcb",
+    "name": "Radio ROKS (Moldova) - Rock Concert",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "live music",
+      "rock"
+    ],
+    "homepage": "https://radioroks.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-roks-moldova-rock-concert.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:50Z"
+  },
+  {
     "id": "awb_653f504df1a83d4ab611",
     "name": "Radio ROKS (Moldova) - Rock Tricolor",
     "country": "MD",
@@ -1562,6 +2713,28 @@
     "updatedAt": "2026-01-14T22:54:09Z"
   },
   {
+    "id": "awb_9241fa43d1bc377ded9f",
+    "name": "Radio Studentus 99.0 FM",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://radio.studentus.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-studentus.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:23Z"
+  },
+  {
     "id": "awb_2cad8287b17bf66047de",
     "name": "Radio Vintage",
     "country": "MD",
@@ -1580,6 +2753,50 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T03:37:04Z"
+  },
+  {
+    "id": "awb_91fc5116de8c107802fc",
+    "name": "Radio Vocea Speranței (Moldova)",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "adventist",
+      "christian",
+      "religious"
+    ],
+    "homepage": "https://rvs.md/",
+    "favicon": "https://rvs.md/wp-content/uploads/2023/05/vocea_s_icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:00Z"
+  },
+  {
+    "id": "awb_98534d875e35f9e5ae2c",
+    "name": "Radio Vocea Speranței (Moldova) (320 kbps)",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "adventist",
+      "christian",
+      "religious"
+    ],
+    "homepage": "https://rvs.md/",
+    "favicon": "https://rvs.md/wp-content/uploads/2023/05/vocea_s_icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:28Z"
   },
   {
     "id": "awb_89d13d64ec6924dddbb2",
@@ -1705,6 +2922,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T23:08:18Z"
+  },
+  {
+    "id": "awb_8ea63e4db3a28a4a16f2",
+    "name": "RECORD 00'S",
+    "country": "MD",
+    "subdivision": "Chișinău",
+    "languages": [
+      "ro",
+      "ru"
+    ],
+    "categories": [],
+    "tags": [
+      "2000s",
+      "dance"
+    ],
+    "homepage": "https://radiorecord.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-record-moldova.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:25:11Z"
   },
   {
     "id": "awb_f3e55b7553638a453e10",
@@ -1947,6 +3184,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T18:12:53Z"
+  },
+  {
+    "id": "awb_7f3c026fa8617b26c18a",
+    "name": "Любимое Радио (RuRadio)",
+    "country": "MD",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "russian music"
+    ],
+    "homepage": "https://ruradio.md/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/liubimoe-radio-moldova.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:24:57Z"
   },
   {
     "id": "awb_2797b417b88566462e98",

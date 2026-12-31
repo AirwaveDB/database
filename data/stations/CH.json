@@ -45,6 +45,34 @@
     "updatedAt": "2026-12-11T16:23:10Z"
   },
   {
+    "id": "awb_0592e21234230f592925",
+    "name": "0 Zero 0",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "blues",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "blues rock",
+      "britpop",
+      "ebm",
+      "hard rock",
+      "pop",
+      "rock",
+      "rockabilly",
+      "soul",
+      "stoner rock"
+    ],
+    "homepage": "https://laut.fm/0zero0",
+    "favicon": "https://assets.laut.fm/91a961cc8d7b0e601c9108135d800ba9?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T21:56:46Z"
+  },
+  {
     "id": "awb_ab3ca56da6d8c8d7ce7b",
     "name": "1.FM - A List 80s",
     "country": "CH",
@@ -1627,6 +1655,31 @@
     "updatedAt": "2026-12-24T08:54:57Z"
   },
   {
+    "id": "awb_d865bf2bff1bdb63502f",
+    "name": "24 FM 3",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic",
+      "pop"
+    ],
+    "tags": [
+      "charts",
+      "dance",
+      "dj",
+      "electronic",
+      "tech house"
+    ],
+    "homepage": "https://laut.fm/24-fm3",
+    "favicon": "https://assets.laut.fm/223ae3f727ea829a04a4225b04108277?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:22:12Z"
+  },
+  {
     "id": "awb_caf8bac16e517b6a9ccd",
     "name": "80ies dot radio",
     "country": "CH",
@@ -1913,6 +1966,71 @@
     "updatedAt": "2026-11-20T13:58:00Z"
   },
   {
+    "id": "awb_4d2f7829db1a3cbd1677",
+    "name": "Aktiv Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock",
+      "talk"
+    ],
+    "tags": [
+      "classic rock",
+      "hits",
+      "oldies",
+      "pop",
+      "talk"
+    ],
+    "homepage": "http://www.aktivradio.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T14:48:03Z"
+  },
+  {
+    "id": "awb_913a234e43ae5ac812e7",
+    "name": "Albradio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "sq"
+    ],
+    "categories": [],
+    "tags": [
+      "variety"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T20:17:10Z"
+  },
+  {
+    "id": "awb_2b567027acb53fbbe2bb",
+    "name": "AlbRadio Folk",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "sq"
+    ],
+    "categories": [
+      "folk"
+    ],
+    "tags": [
+      "folk"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:56:08Z"
+  },
+  {
     "id": "awb_87c59eed00264d8bd8d1",
     "name": "All time Urban Gospel",
     "country": "CH",
@@ -1937,6 +2055,58 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T16:57:22Z"
+  },
+  {
+    "id": "awb_fb0e7f488e56421ceed7",
+    "name": "Aloha",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop",
+      "latin",
+      "pop",
+      "reggae",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "rap",
+      "reggae",
+      "reggaeton",
+      "relax",
+      "rock",
+      "rockabilly"
+    ],
+    "homepage": "https://laut.fm/aloha",
+    "favicon": "https://assets.laut.fm/fc0663dcbd6e5c32ebb94a32ec1bb90d?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T21:26:29Z"
+  },
+  {
+    "id": "awb_769d85529412c562055e",
+    "name": "Alperose",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "charts",
+      "pop",
+      "rock",
+      "schlager"
+    ],
+    "homepage": "https://laut.fm/alperose",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:18:53Z"
   },
   {
     "id": "awb_81eff9f68494a60fe6c7",
@@ -2016,6 +2186,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_87d788d7ed47f0c5c40a",
+    "name": "Anime Radio Switzerland",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "anime"
+    ],
+    "tags": [
+      "alternative",
+      "anime"
+    ],
+    "homepage": "https://laut.fm/anime-radio-switzerland",
+    "favicon": "https://assets.laut.fm/bf13d550cfc220a4cb2b8fe4342cd30a?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:00:17Z"
   },
   {
     "id": "awb_041928bf8e21783a308d",
@@ -2179,6 +2370,52 @@
     "updatedAt": "2026-12-13T09:52:56Z"
   },
   {
+    "id": "awb_bd45da261d6f7743f7a3",
+    "name": "Backstage Pass",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "blues",
+      "jazz",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "blues",
+      "funk",
+      "jazz",
+      "pop",
+      "rock",
+      "soul"
+    ],
+    "homepage": "https://laut.fm/backstagepass",
+    "favicon": "https://assets.laut.fm/0a7319d69db0dca4ed1d90d08c35999e?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T21:56:28Z"
+  },
+  {
+    "id": "awb_5ef6cc6ceb4929a45488",
+    "name": "BambusGaming",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://laut.fm/bambusgaming",
+    "favicon": "https://assets.laut.fm/2dd7cd09dfb1f4081ec1b97bafeea8a0?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:22:40Z"
+  },
+  {
     "id": "awb_751c6df7a3de1e82c4a3",
     "name": "Barix Radio",
     "country": "CH",
@@ -2207,6 +2444,32 @@
     "updatedAt": "2026-12-13T17:26:56Z"
   },
   {
+    "id": "awb_d34598f3badc07c9bcb1",
+    "name": "BaselBasedBass",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "bass",
+      "drum and bass",
+      "drumstep",
+      "electro",
+      "house",
+      "jungle",
+      "synthwave",
+      "techno",
+      "tropical house"
+    ],
+    "homepage": "https://laut.fm/baselbasedbass",
+    "favicon": "https://assets.laut.fm/36b79b93803bd50bb725088243715fb0?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:29:58Z"
+  },
+  {
     "id": "awb_c98b290d9ebe789acffd",
     "name": "Basspistol Radio",
     "country": "CH",
@@ -2230,6 +2493,31 @@
     "updatedAt": "2026-12-24T09:28:12Z"
   },
   {
+    "id": "awb_11df5b6a9bb7843441fa",
+    "name": "Bayern-Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "bayrisch",
+      "pop",
+      "rock",
+      "schlager",
+      "volksmusik"
+    ],
+    "homepage": "https://laut.fm/bayern-radio",
+    "favicon": "https://assets.laut.fm/27f5d57ff3049399fd64ea500dee540a?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:52:49Z"
+  },
+  {
     "id": "awb_f77356d4857e0699bf04",
     "name": "Bear Metal Radio",
     "country": "CH",
@@ -2242,6 +2530,45 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_af1b16fb7bd4e628bbca",
+    "name": "beni.fm",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic",
+      "folk",
+      "jazz",
+      "pop"
+    ],
+    "tags": [
+      "city pop",
+      "folk",
+      "gypsy jazz",
+      "house",
+      "jazz"
+    ],
+    "homepage": "https://beni.fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T17:53:23Z"
+  },
+  {
+    "id": "awb_3b60149738b8cfc45496",
+    "name": "Bestmusicstation",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/bestmusicstation",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:23:35Z"
   },
   {
     "id": "awb_37cdfad207a066016492",
@@ -2260,6 +2587,70 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T20:26:14Z"
+  },
+  {
+    "id": "awb_2ae17ffdd9bb6a718bb3",
+    "name": "Bibelradio AT-NT deutsch",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "bible",
+      "christian"
+    ],
+    "homepage": "https://bibelradio.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:46:27Z"
+  },
+  {
+    "id": "awb_1b42e25702f0d30742c9",
+    "name": "biboo Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1990s",
+      "hits"
+    ],
+    "homepage": "https://biboo.ch/biboo-radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T14:43:38Z"
+  },
+  {
+    "id": "awb_96a1e56226029f01440b",
+    "name": "Block FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic",
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "house",
+      "pop",
+      "rap"
+    ],
+    "homepage": "https://laut.fm/blockfm",
+    "favicon": "https://assets.laut.fm/394161a6c283a3183218610b6abbd3af?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:28:03Z"
   },
   {
     "id": "awb_53f372e866b068f3659d",
@@ -2336,6 +2727,20 @@
     "updatedAt": "2026-12-27T23:52:21Z"
   },
   {
+    "id": "awb_5944bd29dda557df620d",
+    "name": "Bts",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/bts",
+    "favicon": "https://assets.laut.fm/6670bd4f04e2973e622d8abb2d85ff08?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:30:59Z"
+  },
+  {
     "id": "awb_c2992c04745ffe32d3a3",
     "name": "BurningStation.com",
     "country": "CH",
@@ -2356,6 +2761,44 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T03:14:10Z"
+  },
+  {
+    "id": "awb_8229e8a99c07e1293e6b",
+    "name": "Buxxi Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "mix"
+    ],
+    "homepage": "https://laut.fm/buxxiradio",
+    "favicon": "https://assets.laut.fm/8c7a804277d1b59771bb1b3303de3467?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:29:55Z"
+  },
+  {
+    "id": "awb_1277d159aa8881a09a34",
+    "name": "Camov Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "deutsch-rap",
+      "rap",
+      "swiss"
+    ],
+    "homepage": "https://laut.fm/camovradio",
+    "favicon": "https://assets.laut.fm/1da69877cc5b8df884b770899c125cc8?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:19:30Z"
   },
   {
     "id": "awb_c81476b1a6020a3704ab",
@@ -2401,6 +2844,46 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T23:32:58Z"
+  },
+  {
+    "id": "awb_e12e12d0b0fd88e5cc32",
+    "name": "Château Music Club Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "ambient",
+      "club",
+      "lounge"
+    ],
+    "homepage": "https://brasserieduchateau.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T20:08:20Z"
+  },
+  {
+    "id": "awb_3a418c5cef40280ff8ed",
+    "name": "ChjleX",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic",
+      "hip-hop"
+    ],
+    "tags": [
+      "deep house",
+      "hip hop"
+    ],
+    "homepage": "https://laut.fm/chjlex",
+    "favicon": "https://assets.laut.fm/00d18aa2241fdcc92bf0cc43cbcd48fe?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:48:43Z"
   },
   {
     "id": "awb_5536a16f2081ee8f9b2a",
@@ -2561,6 +3044,43 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
+    "id": "awb_96ad503afa78a07bc960",
+    "name": "Crazycranch 1",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/crazycranch1",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:54:19Z"
+  },
+  {
+    "id": "awb_8692096e8a6575ec6313",
+    "name": "Crewfire FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "anime",
+      "pop"
+    ],
+    "tags": [
+      "anime",
+      "charts",
+      "ndw"
+    ],
+    "homepage": "https://laut.fm/crewfirefm",
+    "favicon": "https://assets.laut.fm/b80338c95c4cde8d69029e782a39893d?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:28:21Z"
+  },
+  {
     "id": "awb_40cf83d615e31b08ec14",
     "name": "Dance Music",
     "country": "CH",
@@ -2611,6 +3131,28 @@
     "updatedAt": "2026-12-25T11:36:04Z"
   },
   {
+    "id": "awb_8fe79f91d0e773506c72",
+    "name": "DHRK SONIK",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "drum and bass",
+      "dubstep",
+      "electronic",
+      "psytrance",
+      "techno"
+    ],
+    "homepage": "https://dhrk-sonik.net/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T17:48:45Z"
+  },
+  {
     "id": "awb_a09ac55598f92d4744bd",
     "name": "diis Radio",
     "country": "CH",
@@ -2647,6 +3189,72 @@
     "updatedAt": "2026-12-26T04:13:47Z"
   },
   {
+    "id": "awb_121575668ce95e1badcb",
+    "name": "DixMix",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/dixmix",
+    "favicon": "https://assets.laut.fm/378256f1409aa9234410d8a41645a127?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:07:33Z"
+  },
+  {
+    "id": "awb_3fa97963a99a01685967",
+    "name": "DJlion",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "ambient",
+      "electronic",
+      "pop"
+    ],
+    "tags": [
+      "chill",
+      "chillout",
+      "dj",
+      "electronic",
+      "retro synth pop",
+      "synth-pop",
+      "trap"
+    ],
+    "homepage": "https://laut.fm/djlion",
+    "favicon": "https://assets.laut.fm/cf30d929c74a6632e80202b99c125878?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:29:25Z"
+  },
+  {
+    "id": "awb_80ee5be26015726d33ca",
+    "name": "Draven's Tales",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "metal",
+      "punk",
+      "rock"
+    ],
+    "tags": [
+      "heavy metal",
+      "metal",
+      "punk",
+      "rock",
+      "thrash metal"
+    ],
+    "homepage": "https://laut.fm/dravenstales",
+    "favicon": "https://assets.laut.fm/ca0e5fa8d619fef4e865f65927118921?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:08:29Z"
+  },
+  {
     "id": "awb_e35f214034a07526d00f",
     "name": "Dream Sequence",
     "country": "CH",
@@ -2659,6 +3267,56 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_43f521edf5ad31163007",
+    "name": "Duchennetastic FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/duchennetastic-fm",
+    "favicon": "https://assets.laut.fm/c51031b760c9957956de1209a7e0f7ef?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:15:26Z"
+  },
+  {
+    "id": "awb_9572b00f94c27e7db26c",
+    "name": "Ebedex FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/ebedex-fm",
+    "favicon": "https://assets.laut.fm/f339e18a0d21140adf6a3496984b391a?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:54:01Z"
+  },
+  {
+    "id": "awb_33dc35ffe47e1842f1c1",
+    "name": "Edm Mb",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic",
+      "pop"
+    ],
+    "tags": [
+      "edm",
+      "pop"
+    ],
+    "homepage": "https://laut.fm/edm_mb",
+    "favicon": "https://assets.laut.fm/8206ed2f9b73faa112be4190cc3b8d55?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:12:47Z"
   },
   {
     "id": "awb_bf6fbf8bc948a7171c68",
@@ -2675,6 +3333,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:26:25Z"
+  },
+  {
+    "id": "awb_ec470e2d2b26c4d95917",
+    "name": "Electronic",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/electronic",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:25:05Z"
   },
   {
     "id": "awb_f5fb2ee8652b19dd6d5e",
@@ -2746,6 +3420,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-02T07:39:05Z"
+  },
+  {
+    "id": "awb_4b5d20b67eb13695ba87",
+    "name": "Ender Rexist",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/ender-rexist",
+    "favicon": "https://assets.laut.fm/e860991ab57db50b34f4b2eab852d5e1?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:46:56Z"
   },
   {
     "id": "awb_805bf7bb645c15902af4",
@@ -2871,6 +3559,20 @@
     "updatedAt": "2026-12-25T19:00:56Z"
   },
   {
+    "id": "awb_aeea7af6ccbe004cce0b",
+    "name": "F 42 M",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/f42m",
+    "favicon": "https://assets.laut.fm/53b8d9148048aede16ca3ee136c3d8eb?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T08:35:41Z"
+  },
+  {
     "id": "awb_ffdfbf0c9dc3de420e60",
     "name": "Fännis FM",
     "country": "CH",
@@ -2887,6 +3589,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T04:13:49Z"
+  },
+  {
+    "id": "awb_63398eb694ceb5db5474",
+    "name": "Fcaselfrauenrotblauradiofanclubsupporter",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/fcaselfrauenrotblauradiofanclubsupporter",
+    "favicon": "https://assets.laut.fm/3775d5b5f91863aa8f37604a48797153?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:02:36Z"
   },
   {
     "id": "awb_854902e2c2b3037edd88",
@@ -2915,6 +3631,60 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-23T21:28:14Z"
+  },
+  {
+    "id": "awb_77d739d17424e803a54f",
+    "name": "Fehler FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "charts"
+    ],
+    "homepage": "https://laut.fm/fehlerfm",
+    "favicon": "https://assets.laut.fm/0df83176b29e24dce3fdf77b4ab913dd?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T21:58:50Z"
+  },
+  {
+    "id": "awb_cfbbf4122bf4e07beb5e",
+    "name": "Fehlerfm Pop",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://laut.fm/fehlerfm-pop",
+    "favicon": "https://assets.laut.fm/0df83176b29e24dce3fdf77b4ab913dd?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:56:59Z"
+  },
+  {
+    "id": "awb_6024e7cc0304222de076",
+    "name": "Filippo 101",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/filippo101",
+    "favicon": "https://assets.laut.fm/722763b563fcef52232ec34c3f985429?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:12:34Z"
   },
   {
     "id": "awb_5fe43b8736b2ed86cb1f",
@@ -2954,6 +3724,60 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T02:32:27Z"
+  },
+  {
+    "id": "awb_e61babe603a7e158e0fc",
+    "name": "Flashback Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "glam rock",
+      "ndw",
+      "oldies",
+      "pop",
+      "pop rock"
+    ],
+    "homepage": "https://laut.fm/flashback-radio",
+    "favicon": "https://assets.laut.fm/cbe7b280cbe26357563d1cf938b4c2dd?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:49:50Z"
+  },
+  {
+    "id": "awb_273791c842a653eabea5",
+    "name": "Flowcast",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/flowcast",
+    "favicon": "https://assets.laut.fm/3e43a1ce12230f3f658da239b9cc8d80?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:28:51Z"
+  },
+  {
+    "id": "awb_57df2fae0bcd0e962a93",
+    "name": "Flowradio FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/flowradiofm",
+    "favicon": "https://assets.laut.fm/3e43a1ce12230f3f658da239b9cc8d80?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:53:33Z"
   },
   {
     "id": "awb_a2f7e720123501e458e4",
@@ -3036,6 +3860,30 @@
     "updatedAt": "2026-12-25T19:05:16Z"
   },
   {
+    "id": "awb_5aa629ee010619206998",
+    "name": "Freakpants",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "dance",
+      "eurodance",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/freakpants",
+    "favicon": "https://assets.laut.fm/18bbb72e39e151774891f9d1cf9a0ccc?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:35:07Z"
+  },
+  {
     "id": "awb_9de454783a80f5548f12",
     "name": "Fréquence Banane",
     "country": "CH",
@@ -3056,6 +3904,30 @@
     "updatedAt": "2026-12-02T07:39:02Z"
   },
   {
+    "id": "awb_8e2b7e78bc4934b53943",
+    "name": "Fréquence Broadway",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "blues",
+      "jazz"
+    ],
+    "tags": [
+      "blues",
+      "jazz",
+      "soul",
+      "swing"
+    ],
+    "homepage": "https://www.frequence-broadway.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:57:42Z"
+  },
+  {
     "id": "awb_0f9df4af9500eed8de47",
     "name": "From Babylon To Zion",
     "country": "CH",
@@ -3072,6 +3944,55 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T19:43:49Z"
+  },
+  {
+    "id": "awb_55edf34d3c3d4cffa1b0",
+    "name": "Gaming Radio Swiss",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chill",
+      "gaming"
+    ],
+    "homepage": "https://laut.fm/gaming-radio-swiss",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:07:29Z"
+  },
+  {
+    "id": "awb_e5067afc865200b731b3",
+    "name": "Gay Summer",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "1990s",
+      "charts",
+      "dance",
+      "gay",
+      "hip hop",
+      "pop",
+      "rainbow",
+      "sommerhits"
+    ],
+    "homepage": "https://laut.fm/gaysummer",
+    "favicon": "https://assets.laut.fm/2d75326db389a40cfb550c61b93df5ff?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:20:07Z"
   },
   {
     "id": "awb_70b4397fda131e8d4df2",
@@ -3341,6 +4262,24 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_32fba27e33f8cd32d6bf",
+    "name": "Grand FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "charts"
+    ],
+    "homepage": "https://laut.fm/grandfm",
+    "favicon": "https://assets.laut.fm/7b37aa81c60b715d0c98131d2d1d6479?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:13:14Z"
+  },
+  {
     "id": "awb_f6f81e7e42a06591d746",
     "name": "GRRIF",
     "country": "CH",
@@ -3367,6 +4306,22 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_c3574b626b2178512a95",
+    "name": "Gruempileague",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/gruempileague",
+    "favicon": "https://assets.laut.fm/3d57b8b3112eee9618f705aa0b0ca693?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T21:28:38Z"
+  },
+  {
     "id": "awb_23ea6b7df7bac46e6c7a",
     "name": "GVFM 100% Chorales",
     "country": "CH",
@@ -3391,6 +4346,28 @@
     "updatedAt": "2026-12-19T21:58:50Z"
   },
   {
+    "id": "awb_dbfdf3e3186aa1e26e36",
+    "name": "GVFM Romandie",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://gvfm.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T17:51:13Z"
+  },
+  {
     "id": "awb_d128f125dec887ac60b3",
     "name": "Happy Radio",
     "country": "CH",
@@ -3405,6 +4382,36 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_201418121f33862e88bd",
+    "name": "Heartbeat 80s 975",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/heartbeat80s975",
+    "favicon": "https://assets.laut.fm/73b051baeb90e35afd41bed17084c1e3?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:59:40Z"
+  },
+  {
+    "id": "awb_c12ade719f17fa6b650d",
+    "name": "Heavy Horses Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/heavy-horses-radio",
+    "favicon": "https://assets.laut.fm/4bfad7e996e85212bd3c557cfb28bcb8?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T07:02:51Z"
   },
   {
     "id": "awb_a9bc410e8560320c2cc6",
@@ -3432,6 +4439,26 @@
     "updatedAt": "2026-12-13T16:19:26Z"
   },
   {
+    "id": "awb_b4312076e49adb05bc2a",
+    "name": "Hitradio Switzerland",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "charts",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://laut.fm/hitradioswitzerland",
+    "favicon": "https://assets.laut.fm/30098945d3ee8de531534df42d8455bb?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:02:51Z"
+  },
+  {
     "id": "awb_488c8a271c302501f5b3",
     "name": "Hitradio Z",
     "country": "CH",
@@ -3448,6 +4475,44 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T22:14:46Z"
+  },
+  {
+    "id": "awb_f4fca833c398b4545a7c",
+    "name": "Holiday Warmup 2020",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/holiday-warmup2020",
+    "favicon": "https://assets.laut.fm/c6ad9d841f4b86a5496fdba7f2573a29?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:08:52Z"
+  },
+  {
+    "id": "awb_0e004b53ed464a25bd4b",
+    "name": "Holy Cow! Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic rock",
+      "indie",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.holycow.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T20:56:46Z"
   },
   {
     "id": "awb_98f46664c7170f317316",
@@ -3487,6 +4552,35 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T19:39:05Z"
+  },
+  {
+    "id": "awb_07a6d6d7f7138f4ceefe",
+    "name": "Husi",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "blues",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "blues rock",
+      "charts",
+      "hits",
+      "hörspiel",
+      "pop",
+      "pop-gesang",
+      "rock n roll",
+      "schülerradio"
+    ],
+    "homepage": "https://laut.fm/husi",
+    "favicon": "https://assets.laut.fm/3c9fc1bddc66d5018c1c6e0ed48d5f5d?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T08:28:43Z"
   },
   {
     "id": "awb_6c59335ead27c11d0ad8",
@@ -3740,6 +4834,20 @@
     "updatedAt": "2026-12-25T21:35:10Z"
   },
   {
+    "id": "awb_42c546d32472c60f9549",
+    "name": "Jugendtreff FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/jugendtrefffm",
+    "favicon": "https://assets.laut.fm/e6db92d96426eb8c13c09a775c9ffecd?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:21:40Z"
+  },
+  {
     "id": "awb_2097134ef54d2b62752f",
     "name": "Jukebox - Nonstop Music",
     "country": "CH",
@@ -3798,6 +4906,22 @@
     "updatedAt": "2026-12-13T17:21:34Z"
   },
   {
+    "id": "awb_0d5f7530b8e4482c97c0",
+    "name": "Kapfradio 19",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "aktuell"
+    ],
+    "homepage": "https://laut.fm/kapfradio19",
+    "favicon": "https://assets.laut.fm/e154921a13f7c0e7268f0da206c5b9c3?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T08:54:03Z"
+  },
+  {
     "id": "awb_c2d6e9f03d0722ccd3e4",
     "name": "KFM Radio",
     "country": "CH",
@@ -3814,6 +4938,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T10:01:17Z"
+  },
+  {
+    "id": "awb_6ddb7aa7df731cc8ab97",
+    "name": "King Vibes",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop",
+      "rock"
+    ],
+    "tags": [
+      "hip hop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/king_vibes",
+    "favicon": "https://assets.laut.fm/11df0a62af3de4cb11eeaa1509564397?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:04:25Z"
   },
   {
     "id": "awb_bcf4f161b12a3e52d300",
@@ -3986,6 +5130,51 @@
     "updatedAt": "2026-12-26T01:22:11Z"
   },
   {
+    "id": "awb_02b57c6e73f9c3df9ab1",
+    "name": "La VostokE",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "indie",
+      "rock"
+    ],
+    "homepage": "https://radiovostok.ch/la-vostoke/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:04:08Z"
+  },
+  {
+    "id": "awb_36db7025a63b375c7b3c",
+    "name": "Latin Star Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "bachata",
+      "latin",
+      "reggaeton",
+      "salsa",
+      "tropical"
+    ],
+    "homepage": "https://www.latinstar.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:52:36Z"
+  },
+  {
     "id": "awb_4beb36fe4b7cbecee211",
     "name": "LeMixx Radio",
     "country": "CH",
@@ -4011,6 +5200,51 @@
     "updatedAt": "2026-06-05T00:02:53Z"
   },
   {
+    "id": "awb_7649f88fe5eb138d889e",
+    "name": "Leon",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "anime",
+      "electronic",
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "hip hop",
+      "k-pop",
+      "pop",
+      "rap",
+      "rnb",
+      "sleep music",
+      "tropical house"
+    ],
+    "homepage": "https://laut.fm/leon",
+    "favicon": "https://assets.laut.fm/005b73bd0fff871ffedaf89922eb4099?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:55:52Z"
+  },
+  {
+    "id": "awb_a1921bb1cfe93d4093a4",
+    "name": "Lernen unterwegs",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/lernenunterwegs",
+    "favicon": "https://assets.laut.fm/eeebc28ba7ed4d16b11ba629d83592b6?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:11:38Z"
+  },
+  {
     "id": "awb_d70ee600ce03a7a016b3",
     "name": "LFM",
     "country": "CH",
@@ -4025,6 +5259,64 @@
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-26T03:16:18Z"
+  },
+  {
+    "id": "awb_07e30ef8b67d7d8dcafd",
+    "name": "Lo Fire FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "lo-fi"
+    ],
+    "homepage": "https://laut.fm/lo-firefm",
+    "favicon": "https://assets.laut.fm/be38449e521655dc4587288aeff8d216?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T21:21:36Z"
+  },
+  {
+    "id": "awb_bbfc30fc26daa7132611",
+    "name": "Longhair",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://laut.fm/longhair",
+    "favicon": "https://assets.laut.fm/89172a843ffb509339ab31963de72599?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:45:04Z"
+  },
+  {
+    "id": "awb_0c592b1e01628a4169ef",
+    "name": "Loose Antenna",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "community",
+      "electronic"
+    ],
+    "tags": [
+      "community radio",
+      "electronic"
+    ],
+    "homepage": "https://looseantenna.fm/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T20:29:15Z"
   },
   {
     "id": "awb_2de194543920970baf2e",
@@ -4134,6 +5426,22 @@
     "updatedAt": "2026-12-25T12:37:10Z"
   },
   {
+    "id": "awb_71734b8f43736d881a36",
+    "name": "Luna Academy",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/luna-academy",
+    "favicon": "https://assets.laut.fm/2635dbae484acc1bfdbb897ce95e77a3?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T08:06:23Z"
+  },
+  {
     "id": "awb_0b779958579a80e4b39c",
     "name": "M24 FM - FM 94.6",
     "country": "CH",
@@ -4192,6 +5500,20 @@
     "updatedAt": "2026-12-25T20:35:03Z"
   },
   {
+    "id": "awb_c7f881174af15595016f",
+    "name": "mannalive",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/mannalive",
+    "favicon": "https://assets.laut.fm/18e4bf0e2df44ba073e987b7be85c236?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:15:12Z"
+  },
+  {
     "id": "awb_f52d385ee29a27e65bec",
     "name": "MaXXima",
     "country": "CH",
@@ -4238,6 +5560,20 @@
     "updatedAt": "2026-12-26T00:49:37Z"
   },
   {
+    "id": "awb_52c49d549b416d57b68d",
+    "name": "Mg-Talk-Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/mg-talk-radio",
+    "favicon": "https://assets.laut.fm/48a155ffb34471b2a4924c127f41ed00?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:11:39Z"
+  },
+  {
     "id": "awb_661b47d09fac3d1744a8",
     "name": "Monstraudio Radio",
     "country": "CH",
@@ -4254,6 +5590,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T13:24:12Z"
+  },
+  {
+    "id": "awb_82737201608884c195ed",
+    "name": "Multi Kult Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic",
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "charts",
+      "hardstyle",
+      "hip hop",
+      "pop",
+      "techno"
+    ],
+    "homepage": "https://laut.fm/multi-kult-radio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:50:22Z"
   },
   {
     "id": "awb_ea8722fc3e8339efd3c4",
@@ -4444,6 +5806,69 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-27T10:21:44Z"
+  },
+  {
+    "id": "awb_74abe12450d0b37521c3",
+    "name": "Musical Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "1950s",
+      "1960s",
+      "1970s",
+      "1980s",
+      "filmmusik",
+      "musicals",
+      "oldies",
+      "ost"
+    ],
+    "homepage": "https://laut.fm/musicalradio",
+    "favicon": "https://assets.laut.fm/8e9f4ac80a91eeca8e220df18d7d628d?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:57:58Z"
+  },
+  {
+    "id": "awb_7d340f6df125c43ae273",
+    "name": "Musicone",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/musicone",
+    "favicon": "https://assets.laut.fm/720da10dce318c014424ebf5c6b38585?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:02:18Z"
+  },
+  {
+    "id": "awb_a48db427c6a40b3e51e3",
+    "name": "Musik Zum Zocken",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://laut.fm/musik-zum-zocken",
+    "favicon": "https://assets.laut.fm/e0cc31aafaed4f75c5deadd4562d0dfd?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:15:52Z"
   },
   {
     "id": "awb_d83458698fe86a1910cb",
@@ -4834,6 +6259,26 @@
     "updatedAt": "2026-12-25T13:27:51Z"
   },
   {
+    "id": "awb_8e4ec884ebf8e5308924",
+    "name": "my105 Summer Vibes",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "rock"
+    ],
+    "homepage": "http://www.my105.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T17:57:56Z"
+  },
+  {
     "id": "awb_616555349010f4136702",
     "name": "my105 X-MAS",
     "country": "CH",
@@ -4895,6 +6340,42 @@
     "updatedAt": "2026-11-22T15:45:15Z"
   },
   {
+    "id": "awb_a31cee92e8e27f7ccc1b",
+    "name": "NanbanFM Swiss",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "ta"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits"
+    ],
+    "homepage": "https://nanbanfm.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:09:17Z"
+  },
+  {
+    "id": "awb_0d1ae5103d3bcb16372d",
+    "name": "Neno Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "tanz"
+    ],
+    "homepage": "https://laut.fm/neno-radio",
+    "favicon": "https://assets.laut.fm/b6494aa6ba261399a20a892ccb0b89a8?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T07:27:56Z"
+  },
+  {
     "id": "awb_28cd45fa1c336405ccbc",
     "name": "Neo1",
     "country": "CH",
@@ -4918,6 +6399,20 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T10:06:30Z"
+  },
+  {
+    "id": "awb_f5f57dca8378ea3f6a52",
+    "name": "Neue Schlager",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/neue-schlager",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T09:23:23Z"
   },
   {
     "id": "awb_c4d032d3ab858c9360f4",
@@ -5002,6 +6497,24 @@
     "updatedAt": "2026-12-12T00:02:57Z"
   },
   {
+    "id": "awb_b25ea00b58646ed789ac",
+    "name": "One FM 100% Scène française",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "chanson"
+    ],
+    "homepage": "https://www.onefm.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:14:41Z"
+  },
+  {
     "id": "awb_f78ce3b6575f431de196",
     "name": "One FM 2000s",
     "country": "CH",
@@ -5018,6 +6531,25 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-23T18:33:29Z"
+  },
+  {
+    "id": "awb_91a4247e7b4c8f31453a",
+    "name": "One FM 80s",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "hits"
+    ],
+    "homepage": "https://www.onefm.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:28:29Z"
   },
   {
     "id": "awb_7ef99170b292b614e433",
@@ -5189,6 +6721,29 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_c21f23399ddcc00961b5",
+    "name": "Ostschweiz",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "country",
+      "discofox",
+      "schlager",
+      "volksmusik"
+    ],
+    "homepage": "https://laut.fm/ostschweiz",
+    "favicon": "https://assets.laut.fm/84e3b829f8233b8d7b13e82c388daa17?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:24:05Z"
+  },
+  {
     "id": "awb_9ae0c0321ab9f8984293",
     "name": "Ourradio",
     "country": "CH",
@@ -5206,6 +6761,67 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-29T02:12:12Z"
+  },
+  {
+    "id": "awb_320a24fd51ddb51db03d",
+    "name": "Ozburun FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "classical"
+    ],
+    "tags": [
+      "klassik"
+    ],
+    "homepage": "https://laut.fm/ozburunfm",
+    "favicon": "https://assets.laut.fm/efd7b9c99413a691b87cf1ba3c6e3932?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T07:57:40Z"
+  },
+  {
+    "id": "awb_37c39dd6f45343aa9890",
+    "name": "Perlexflash",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hip hop",
+      "rap"
+    ],
+    "homepage": "https://laut.fm/perlexflash",
+    "favicon": "https://assets.laut.fm/6195beef41d6bd822e5d4561a1fd4d2f?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T09:08:45Z"
+  },
+  {
+    "id": "awb_5df445711a096b5203d8",
+    "name": "Phoenix Superhits",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "1990s",
+      "charts",
+      "hit",
+      "hits"
+    ],
+    "homepage": "https://laut.fm/phoenix-superhits",
+    "favicon": "https://assets.laut.fm/cff8e892b01883af1d2ee0c2f9c0a9ea?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T07:36:48Z"
   },
   {
     "id": "awb_42fbbf16cb1fe41cc330",
@@ -5523,15 +7139,16 @@
       "pop"
     ],
     "tags": [
-      "ai music",
-      "hits",
-      "pop"
+      "adult contemporary",
+      "masterpieces",
+      "pop",
+      "soul"
     ],
     "homepage": "https://photeo.fm/radio/photeo-select",
     "favicon": "https://photeo.fm/icons/icon-512.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-23T07:56:47Z"
+    "updatedAt": "2026-12-31T07:58:17Z"
   },
   {
     "id": "awb_0d129362af5874b6c905",
@@ -5936,6 +7553,22 @@
     "updatedAt": "2026-12-25T19:11:27Z"
   },
   {
+    "id": "awb_0053e4b8aab0414c0bfa",
+    "name": "Power Of Dream",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/power-of-dream",
+    "favicon": "https://assets.laut.fm/4bfad7e996e85212bd3c557cfb28bcb8?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:56:30Z"
+  },
+  {
     "id": "awb_6c301580778f3be8274a",
     "name": "Power Up Radio",
     "country": "CH",
@@ -6166,6 +7799,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:04Z"
+  },
+  {
+    "id": "awb_99ee6df57b4978ccb776",
+    "name": "Radio 1 FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1980s",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/radio1fm",
+    "favicon": "https://assets.laut.fm/b6a86191dcd03cff5b4263a39444e9b2?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T21:45:01Z"
   },
   {
     "id": "awb_fca7021606cff323d86f",
@@ -6762,6 +8418,56 @@
     "updatedAt": "2026-12-26T06:45:19Z"
   },
   {
+    "id": "awb_b8eed1534288d695096c",
+    "name": "Radio 49",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "charts",
+      "dance & electronic",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/radio49",
+    "favicon": "https://assets.laut.fm/a0ed1d8e5c323e17334d05d36bdf19c6?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:44:41Z"
+  },
+  {
+    "id": "awb_66ba7242e5e686489a91",
+    "name": "Radio 4950",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "aktuell",
+      "pop",
+      "rap",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/radio-4950",
+    "favicon": "https://assets.laut.fm/951e4471ba6a0e20eeebdf951b252011?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:40:38Z"
+  },
+  {
     "id": "awb_eb818d097f2840197152",
     "name": "Radio A1 Aargau",
     "country": "CH",
@@ -6782,6 +8488,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-02T07:39:01Z"
+  },
+  {
+    "id": "awb_91a78d6b15c99e27ede3",
+    "name": "Radio Alperose",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "country",
+      "folk",
+      "pop"
+    ],
+    "tags": [
+      "country",
+      "folk",
+      "pop",
+      "schlager"
+    ],
+    "homepage": "http://www.radio-alperose.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:18:01Z"
   },
   {
     "id": "awb_babde237087830166d13",
@@ -6863,6 +8594,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T03:12:46Z"
+  },
+  {
+    "id": "awb_2ebf4948d61981908639",
+    "name": "Radio Arremesso",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.arremesso.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:16:13Z"
   },
   {
     "id": "awb_fa6090022c04b9f45c0b",
@@ -7478,6 +9225,28 @@
     "updatedAt": "2026-12-25T21:55:13Z"
   },
   {
+    "id": "awb_c0df4c37f125d8243e9a",
+    "name": "Radio Chablais Flashback",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "oldies"
+    ],
+    "homepage": "https://www.radiochablais.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T14:59:21Z"
+  },
+  {
     "id": "awb_26d65a54990f395cea0a",
     "name": "Radio Chablais Rock´N Blues",
     "country": "CH",
@@ -7946,6 +9715,25 @@
     "updatedAt": "2026-12-25T14:00:58Z"
   },
   {
+    "id": "awb_1824a810c3ca14646b1c",
+    "name": "Radio Infinity",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "disco",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/radio-infinity",
+    "favicon": "https://assets.laut.fm/d609b5893e0178276ef7d1977aab00e2?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:43:29Z"
+  },
+  {
     "id": "awb_7862ef4ba934b5eff9b2",
     "name": "Radio Javdan | رادیو جاودان",
     "country": "CH",
@@ -8102,7 +9890,7 @@
   },
   {
     "id": "awb_b2fff1ca93278930d424",
-    "name": "RADIO MARIA SWITZERLAND",
+    "name": "Radio Maria Switzerland",
     "country": "CH",
     "subdivision": "Zürich",
     "languages": [
@@ -8289,6 +10077,31 @@
     "updatedAt": "2026-12-25T23:51:22Z"
   },
   {
+    "id": "awb_edc84f58a495117ed0bd",
+    "name": "Radio OneFive",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "it"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1980s",
+      "1990s",
+      "dance",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.radioonefive.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:37:53Z"
+  },
+  {
     "id": "awb_86ab8807a8358f6dba1f",
     "name": "Radio Onyx",
     "country": "CH",
@@ -8323,6 +10136,27 @@
     "updatedAt": "2026-09-20T16:54:49Z"
   },
   {
+    "id": "awb_3a55928e4016a5c48927",
+    "name": "Radio Ostschweiz",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "country",
+      "disco"
+    ],
+    "homepage": "https://radio-ostschweiz.info/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:32:25Z"
+  },
+  {
     "id": "awb_d9f46c8c7e9942cacf99",
     "name": "RADIO OUISTITI",
     "country": "CH",
@@ -8335,6 +10169,25 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-27T21:28:04Z"
+  },
+  {
+    "id": "awb_363a9602a45beec51c8d",
+    "name": "Radio passt Scho'",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "variety",
+      "world music"
+    ],
+    "homepage": "https://passt-scho.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:26:03Z"
   },
   {
     "id": "awb_5533bd67943aaf9a97aa",
@@ -8367,6 +10220,41 @@
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_11e75e8aa1698c7b83ec",
+    "name": "Radio Popmusic Zurich",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/radio-popmusic-zurich",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:09:09Z"
+  },
+  {
+    "id": "awb_d9c1a5ab8ca693ff4029",
+    "name": "Rádio Positive Suíça",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "variety"
+    ],
+    "homepage": "https://radiopositive.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:05:11Z"
   },
   {
     "id": "awb_578d30f207e5dc28650a",
@@ -9349,6 +11237,30 @@
     "updatedAt": "2026-12-25T16:29:02Z"
   },
   {
+    "id": "awb_88436c5bd0e6d96bb130",
+    "name": "Radio Steinen",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "live mix",
+      "mix",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/radiosteinen",
+    "favicon": "https://assets.laut.fm/358f2da5ef71a3e7456e904ee71e895e?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:46:28Z"
+  },
+  {
     "id": "awb_37d459db3be5afd0ce50",
     "name": "Radio Südostschweiz",
     "country": "CH",
@@ -9886,6 +11798,39 @@
     "updatedAt": "2026-12-27T23:35:54Z"
   },
   {
+    "id": "awb_35b47a8d231cafc5d49e",
+    "name": "Radio Urbanique",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "country",
+      "electronic",
+      "hip-hop",
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "charts",
+      "country",
+      "hip hop",
+      "hits",
+      "oldies",
+      "pop",
+      "rock",
+      "schlager",
+      "techno"
+    ],
+    "homepage": "https://laut.fm/radio-urbanique",
+    "favicon": "https://assets.laut.fm/2de6d5baf5a5790e133e04bc102f0130?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:39:44Z"
+  },
+  {
     "id": "awb_d61994bb89893866c3a0",
     "name": "Radio Vaanam",
     "country": "CH",
@@ -10181,6 +12126,31 @@
     "updatedAt": "2026-12-12T01:38:24Z"
   },
   {
+    "id": "awb_2ca898840e27cfab94bb",
+    "name": "Radioah",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "classical",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "electro",
+      "klassik",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/radioah",
+    "favicon": "https://assets.laut.fm/4b31e84b2f609ff3c763475292655bef?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:42:35Z"
+  },
+  {
     "id": "awb_eb84085ad2fa1948742e",
     "name": "RadioBesa - Doberdoll Gostivar Zurich",
     "country": "CH",
@@ -10203,6 +12173,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-30T20:46:58Z"
+  },
+  {
+    "id": "awb_02cfccf7f9670e1110e1",
+    "name": "Radiocool",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/radiocool",
+    "favicon": "https://assets.laut.fm/d47f0beca673dbf8f106f261724123bc?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:00:58Z"
   },
   {
     "id": "awb_8f6be871331c44e48b30",
@@ -10257,6 +12241,40 @@
     "updatedAt": "2026-12-12T03:20:52Z"
   },
   {
+    "id": "awb_3d2c565edcf7e27198c9",
+    "name": "Radiojoyfuljoyful",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "it"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/radiojoyfuljoyful",
+    "favicon": "https://assets.laut.fm/c337ed9f24eca8d6844e05e95e68edb8?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:57:11Z"
+  },
+  {
+    "id": "awb_5141e7cd2782af566572",
+    "name": "Radiokiosk6017",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "eclectic"
+    ],
+    "homepage": "https://radiokiosk6017.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:16:29Z"
+  },
+  {
     "id": "awb_f33eb4466db34beab877",
     "name": "Radionet+",
     "country": "CH",
@@ -10278,6 +12296,38 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-23T18:19:29Z"
+  },
+  {
+    "id": "awb_4d8d61ef3d28f6cb8f1b",
+    "name": "Radiosabaibern",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/radiosabaibern",
+    "favicon": "https://assets.laut.fm/b51193bb7e62c63d987c46769b488f88?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:51:41Z"
+  },
+  {
+    "id": "awb_5591db19d656ab6a164f",
+    "name": "Radiosick",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/radiosick",
+    "favicon": "https://assets.laut.fm/8e88a64dcec835abe52daeed183746cf?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:26:40Z"
   },
   {
     "id": "awb_85247f99de8d255bf834",
@@ -10319,6 +12369,27 @@
     "updatedAt": "2026-12-28T17:01:15Z"
   },
   {
+    "id": "awb_d78cd26948f57ba51b0d",
+    "name": "Radiotimebase",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance & electronic",
+      "lo-fi"
+    ],
+    "homepage": "https://laut.fm/radiotimebase",
+    "favicon": "https://assets.laut.fm/e10511379f077cf5a1af2424dfbb2148?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:17:00Z"
+  },
+  {
     "id": "awb_6fbf9e7be23b99de20e7",
     "name": "radiox.ch",
     "country": "CH",
@@ -10331,6 +12402,38 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_5d3af3cef0ed31fad11d",
+    "name": "Radyoviva",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/radyoviva",
+    "favicon": "https://assets.laut.fm/b7298c77f5ebe70d9dee38505dc5dd94?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:40:14Z"
+  },
+  {
+    "id": "awb_16b8dd458e5832b41a41",
+    "name": "Ramons Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "it"
+    ],
+    "categories": [],
+    "tags": [
+      "world music"
+    ],
+    "homepage": "https://laut.fm/ramons-radio",
+    "favicon": "https://assets.laut.fm/c1a878f395e55527e6a6259b2d666306?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T09:12:49Z"
   },
   {
     "id": "awb_203511d3424b8c93ee4e",
@@ -10351,6 +12454,32 @@
     "updatedAt": "2026-12-26T05:52:08Z"
   },
   {
+    "id": "awb_62fbb75df5c23af28194",
+    "name": "Rbsw 2",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "country",
+      "oldies",
+      "rock"
+    ],
+    "tags": [
+      "country",
+      "oldies",
+      "rock",
+      "schlager",
+      "volksmusik"
+    ],
+    "homepage": "https://laut.fm/rbsw2",
+    "favicon": "https://assets.laut.fm/a8e9d71e813d2c57cb284c7f01116b7f?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T07:03:39Z"
+  },
+  {
     "id": "awb_ab9e4ba9d0400ae00b2a",
     "name": "RBSW 4 Surprise Radio",
     "country": "CH",
@@ -10367,6 +12496,34 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T18:43:49Z"
+  },
+  {
+    "id": "awb_3429adc10c17c41c440f",
+    "name": "Rbsw 5 Dein Sender",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "country",
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "country",
+      "oldies",
+      "pop",
+      "rock",
+      "schlager",
+      "volksmusik"
+    ],
+    "homepage": "https://laut.fm/rbsw5-dein-sender",
+    "favicon": "https://assets.laut.fm/8e60a5dbc7f84fae53047092f807a714?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:15:05Z"
   },
   {
     "id": "awb_c82a996c0301aebd1c2a",
@@ -10417,6 +12574,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-03-19T10:56:19Z"
+  },
+  {
+    "id": "awb_213e1290908c3e35d79a",
+    "name": "Redneck Paradise",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "blues",
+      "country",
+      "folk",
+      "rock"
+    ],
+    "tags": [
+      "blues",
+      "country",
+      "folk",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/redneckparadise",
+    "favicon": "https://assets.laut.fm/189981a68ae23e89534b0c84c210538b?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T09:03:04Z"
   },
   {
     "id": "awb_06468b7bca4f36af441b",
@@ -10513,6 +12694,22 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_de63d2385ae37966ea35",
+    "name": "Retro Mix Schweiz",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/retro-mix-schweiz",
+    "favicon": "https://assets.laut.fm/532d8fb61ac6524e3ddfbb299cb4ce25?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:26:47Z"
+  },
+  {
     "id": "awb_12ab95aa09cec593b298",
     "name": "RFB Radio Fréquence Bleue",
     "country": "CH",
@@ -10603,6 +12800,48 @@
     "updatedAt": "2026-12-25T18:14:18Z"
   },
   {
+    "id": "awb_397df5e31ffae2400157",
+    "name": "Rhyrock Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://laut.fm/rhyrock-radio",
+    "favicon": "https://assets.laut.fm/c681f65741babaf8762d3027632f2821?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:50:19Z"
+  },
+  {
+    "id": "awb_50cc395baf8ad520f618",
+    "name": "Rhywaelle",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "rap"
+    ],
+    "homepage": "https://laut.fm/rhywaelle",
+    "favicon": "https://assets.laut.fm/665918f466d01166182a774589e29d7a?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:42:40Z"
+  },
+  {
     "id": "awb_9cc08c8750b708726436",
     "name": "RJB",
     "country": "CH",
@@ -10653,6 +12892,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T10:05:18Z"
+  },
+  {
+    "id": "awb_f7ea2a6d4c360d182b7d",
+    "name": "Rock N Rave",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic",
+      "rock"
+    ],
+    "tags": [
+      "rock",
+      "techno"
+    ],
+    "homepage": "https://laut.fm/rock-n-rave",
+    "favicon": "https://assets.laut.fm/d79684e450ca540708ca4e5964bc59b0?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:52:09Z"
   },
   {
     "id": "awb_d8bc0a12664c1874cc36",
@@ -10746,6 +13007,33 @@
     "updatedAt": "2026-01-15T02:01:25Z"
   },
   {
+    "id": "awb_db946a2a0f982918470a",
+    "name": "Rotation Hits",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic",
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "2010s",
+      "charts",
+      "dance",
+      "hip hop",
+      "house",
+      "pop"
+    ],
+    "homepage": "https://laut.fm/rotation-hits",
+    "favicon": "https://assets.laut.fm/a0a3942945ce1dde4e97fe492adc7661?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T08:20:06Z"
+  },
+  {
     "id": "awb_bbaa905cfd7ed9cfe221",
     "name": "Rouge",
     "country": "CH",
@@ -10766,6 +13054,23 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T07:52:04Z"
+  },
+  {
+    "id": "awb_1af2096840d661bf2ac2",
+    "name": "Rouge Disco Funk",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "disco",
+      "funk"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T20:28:22Z"
   },
   {
     "id": "awb_16fa28b4178247c1aa88",
@@ -10842,6 +13147,105 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T12:22:28Z"
+  },
+  {
+    "id": "awb_ac3e9f7869295bd66cd9",
+    "name": "Rouge France",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "french",
+      "pop"
+    ],
+    "homepage": "https://rouge.ch/webradios/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T14:46:27Z"
+  },
+  {
+    "id": "awb_a3372c5df6727c4a1f41",
+    "name": "Rouge Platine",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "hits"
+    ],
+    "homepage": "https://rouge.ch/webradios/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T14:46:38Z"
+  },
+  {
+    "id": "awb_c6cb58ac4fe417bcbcbf",
+    "name": "Rouge Reggae",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "reggae"
+    ],
+    "tags": [
+      "reggae"
+    ],
+    "homepage": "https://rouge.ch/webradios/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T20:09:18Z"
+  },
+  {
+    "id": "awb_4d72ae772368db11521d",
+    "name": "Rouge Rock",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop rock",
+      "rock"
+    ],
+    "homepage": "https://rouge.ch/webradios/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:20:07Z"
+  },
+  {
+    "id": "awb_998a2c9945bb1dadbba0",
+    "name": "Rouge US Urban",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "rnb",
+      "urban"
+    ],
+    "homepage": "https://rouge.ch/webradios/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:36:30Z"
   },
   {
     "id": "awb_693d42dbb44cd900133c",
@@ -11183,6 +13587,107 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_1f3df2886df270e79673",
+    "name": "Salsa Fiesta Latina",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "latino",
+      "merengue"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:16:26Z"
+  },
+  {
+    "id": "awb_c63fb1100288363feed2",
+    "name": "Salsa Hits Con Clase",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "latin",
+      "salsa"
+    ],
+    "homepage": "https://lakariradio.wixsite.com/salsafm",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:56:47Z"
+  },
+  {
+    "id": "awb_ac2258fe885920e0ce40",
+    "name": "Salsafm Cristiana",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin",
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "latino"
+    ],
+    "homepage": "https://radiocielomusica.wixsite.com/cristianacieloeuropa",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:16:03Z"
+  },
+  {
+    "id": "awb_ab2d6e905ff3d26bc76a",
+    "name": "Schweizer Chat",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/schweizer-chat",
+    "favicon": "https://assets.laut.fm/529954ed3da14e8a2aa4f89b4656988b?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T07:33:37Z"
+  },
+  {
+    "id": "awb_0018bf7b9b65ac1c5e81",
+    "name": "Secret Rooftop Sessions",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic",
+      "jazz"
+    ],
+    "tags": [
+      "disco",
+      "funk",
+      "house",
+      "jazz",
+      "soul"
+    ],
+    "homepage": "https://www.secret-rooftop-sessions.ch/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:08:31Z"
+  },
+  {
     "id": "awb_d7bedf98c3faeda420da",
     "name": "Seventeen Seconds",
     "country": "CH",
@@ -11199,6 +13704,41 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T21:38:44Z"
+  },
+  {
+    "id": "awb_56b9d43b532722b4c8de",
+    "name": "Shogun Rocks",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/shogun_rocks",
+    "favicon": "https://assets.laut.fm/faff0beacd9638ddd673fb6117886f36?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:15:07Z"
+  },
+  {
+    "id": "awb_37a0277e7652b2bae29b",
+    "name": "Skuizz Hits 70s-90s",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "1970s",
+      "1980s",
+      "1990s",
+      "oldies"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:32:33Z"
   },
   {
     "id": "awb_14a9edd12131cadcc055",
@@ -11265,6 +13805,44 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-20T02:45:58Z"
+  },
+  {
+    "id": "awb_4ca160f76949729409b5",
+    "name": "Soundfabrik 90 To 2 K",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic",
+      "hip-hop"
+    ],
+    "tags": [
+      "electro",
+      "minimal",
+      "oldschool hip hop",
+      "trance"
+    ],
+    "homepage": "https://laut.fm/soundfabrik_90to2k",
+    "favicon": "https://assets.laut.fm/f23fc87ec78da394f45b1bf0edab4aa8?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:14:47Z"
+  },
+  {
+    "id": "awb_7d8c30a5a72f0d1b8d16",
+    "name": "Sounds Of Sauer",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/sounds_of_sauer",
+    "favicon": "https://assets.laut.fm/4668ede08cb5cab49dcc7f473c5f1efd?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T08:27:26Z"
   },
   {
     "id": "awb_d003f991c68e48b1c673",
@@ -11720,6 +14298,55 @@
     "updatedAt": "2026-10-11T08:50:40Z"
   },
   {
+    "id": "awb_0b3c84163c8ac17fd59a",
+    "name": "St Antoni",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/st-antoni",
+    "favicon": "https://assets.laut.fm/2a28a8d81e6d53aea8e11acf45e15961?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:57:00Z"
+  },
+  {
+    "id": "awb_cb9eff59857cfc55b082",
+    "name": "Stormrizer Stream Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock",
+      "rock'n'roll"
+    ],
+    "homepage": "https://laut.fm/stormrizer-streamradio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:49:21Z"
+  },
+  {
+    "id": "awb_8846ddede73aa3523c9a",
+    "name": "Suisse Music Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/suisse-music-radio",
+    "favicon": "https://assets.laut.fm/9ca87d783f4e3eab9b9378234f08fbdd?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:31:21Z"
+  },
+  {
     "id": "awb_8a627f126ab94643904e",
     "name": "Suisse Podcast",
     "country": "CH",
@@ -11740,6 +14367,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-02T07:39:05Z"
+  },
+  {
+    "id": "awb_b2a665e2d79f9b8396b9",
+    "name": "Summer Dance 23",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "electronic",
+      "pop"
+    ],
+    "tags": [
+      "party hits",
+      "pop-schlager",
+      "psy trance",
+      "techno"
+    ],
+    "homepage": "https://laut.fm/summer-dance23",
+    "favicon": "https://assets.laut.fm/5b37abc3925d827e0c65f29eb6787f33?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:39:33Z"
   },
   {
     "id": "awb_929e8422109394eb0681",
@@ -11798,6 +14449,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-27T22:56:36Z"
+  },
+  {
+    "id": "awb_808712e547a15476a336",
+    "name": "Swiss Art Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de",
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "avantgarde"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:06:59Z"
   },
   {
     "id": "awb_6ce3a85ca35794f6db68",
@@ -12027,6 +14697,42 @@
     "updatedAt": "2026-12-11T20:03:34Z"
   },
   {
+    "id": "awb_8d8ddc23ed42cdb68ec1",
+    "name": "Teenschannelwerdenberg",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/teenschannelwerdenberg",
+    "favicon": "https://assets.laut.fm/4657fa6faa5ec1577ad693aa292dff67?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:45:15Z"
+  },
+  {
+    "id": "awb_29ba15609ee3431bf768",
+    "name": "The Impact Gospel Radio Show",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop",
+      "religious"
+    ],
+    "tags": [
+      "gospel",
+      "hip hop"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T16:53:16Z"
+  },
+  {
     "id": "awb_fbcd6d813d1d8c993245",
     "name": "The Stage",
     "country": "CH",
@@ -12103,6 +14809,26 @@
     "updatedAt": "2026-12-25T10:16:41Z"
   },
   {
+    "id": "awb_0e34be76e4f18681c8ac",
+    "name": "Tinu-Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "oldies"
+    ],
+    "homepage": "https://laut.fm/tinuradio",
+    "favicon": "https://assets.laut.fm/262ea2094d7286148153e645af8a3071?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:49:21Z"
+  },
+  {
     "id": "awb_ab3d49987ea1fe7b851b",
     "name": "Today's Best Music",
     "country": "CH",
@@ -12159,6 +14885,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T15:28:04Z"
+  },
+  {
+    "id": "awb_fe1feb6aef76d4ae5b02",
+    "name": "Toxic Trap",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "big room",
+      "deep house",
+      "electro house",
+      "future house",
+      "hardstyle",
+      "trap"
+    ],
+    "homepage": "https://laut.fm/toxictrap",
+    "favicon": "https://assets.laut.fm/53e158d2ba29daf572277727ceb441f0?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T07:11:37Z"
   },
   {
     "id": "awb_bc6393368d4e94593642",
@@ -12758,6 +15507,67 @@
     "updatedAt": "2026-01-15T04:41:12Z"
   },
   {
+    "id": "awb_627def34ce3ce4f6a67b",
+    "name": "U Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://laut.fm/uradio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:35:58Z"
+  },
+  {
+    "id": "awb_80fe2617d3bded75c65b",
+    "name": "UGD",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/ugd",
+    "favicon": "https://assets.laut.fm/7632940df1a5461d5e6481ed84d2c3e9?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T09:21:24Z"
+  },
+  {
+    "id": "awb_dc03ae0071ada1ee86be",
+    "name": "Urban Legacy",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "afrobeats",
+      "funky",
+      "g-funk",
+      "hip hop",
+      "oldschool",
+      "rnb",
+      "soul",
+      "urban"
+    ],
+    "homepage": "https://laut.fm/urbanlegacy",
+    "favicon": "https://assets.laut.fm/59e3de48f0acd51b67ee313d5b0cc1aa?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:02:57Z"
+  },
+  {
     "id": "awb_4a111d029785a5c48dec",
     "name": "URBN Radio",
     "country": "CH",
@@ -12811,6 +15621,43 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-27T23:37:59Z"
+  },
+  {
+    "id": "awb_eb3fcb19f3a5dd42f59a",
+    "name": "Vanilla FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "hip hop",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://laut.fm/vanillafm",
+    "favicon": "https://assets.laut.fm/86b5500a9b827d4b01d8bb7838eade49?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T08:51:53Z"
+  },
+  {
+    "id": "awb_9a211f5115c4ca1018de",
+    "name": "Vaorra",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/vaorra",
+    "favicon": "https://assets.laut.fm/c98538ca7634d76c7251a66d7c0c768f?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:24:47Z"
   },
   {
     "id": "awb_10d3fbd56d1becef112c",
@@ -12994,6 +15841,42 @@
     "updatedAt": "2026-12-25T16:08:49Z"
   },
   {
+    "id": "awb_f75e30ca1cbb5829f24c",
+    "name": "Weierenecho",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://laut.fm/weierenecho",
+    "favicon": "https://assets.laut.fm/bb3c32dbe56300f2fc51377f26dc935c?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:38:20Z"
+  },
+  {
+    "id": "awb_b5b94a42de51736b8c5e",
+    "name": "Wiesionair",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/wiesionair",
+    "favicon": "https://assets.laut.fm/b29dbeda9730f899fdbd709f855560eb?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:25:17Z"
+  },
+  {
     "id": "awb_535657c055ef1bf9fccd",
     "name": "Wildmountain Radio",
     "country": "CH",
@@ -13008,6 +15891,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_bbd05552c36a7f7d7333",
+    "name": "Winterlord FM",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "metal"
+    ],
+    "tags": [
+      "metal"
+    ],
+    "homepage": "https://laut.fm/winterlord-fm",
+    "favicon": "https://assets.laut.fm/975a3cf12e507f53e937b987d897370b?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:23:50Z"
   },
   {
     "id": "awb_83097edef4d850c9749e",
@@ -13057,6 +15960,83 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_047594a33e9c19cc36df",
+    "name": "Wunschbox Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "country",
+      "oldies",
+      "rock"
+    ],
+    "tags": [
+      "country",
+      "oldies",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/wunschbox-radio",
+    "favicon": "https://assets.laut.fm/48a789f401455b31c3dd01d7f3df17dd?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:04:07Z"
+  },
+  {
+    "id": "awb_5367a41701e66ee98af6",
+    "name": "Wynavalley Rock",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "blues",
+      "metal",
+      "oldies",
+      "rock"
+    ],
+    "tags": [
+      "blues",
+      "metal",
+      "oldies",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/wynavalley-rock",
+    "favicon": "https://assets.laut.fm/18429862e19c3912ba33a4089a8b9881?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T09:23:35Z"
+  },
+  {
+    "id": "awb_1c7240193ef5c283e9cd",
+    "name": "Yburg Linedance Sound",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "country",
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "country",
+      "oldies",
+      "pop",
+      "rock",
+      "schlager"
+    ],
+    "homepage": "https://laut.fm/yburg-linedance-sound",
+    "favicon": "https://assets.laut.fm/e9a0b494923365ac56fd5fdd0e103de2?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:55:52Z"
   },
   {
     "id": "awb_b1edc1d783605bd5b563",
@@ -13154,6 +16134,22 @@
     "updatedAt": "2026-12-25T13:33:02Z"
   },
   {
+    "id": "awb_a247bf5ae173eefd27e3",
+    "name": "Zoa Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "eclectic"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:16:32Z"
+  },
+  {
     "id": "awb_c8665c5f1fa0f4913b79",
     "name": "Zone",
     "country": "CH",
@@ -13170,6 +16166,38 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T19:46:54Z"
+  },
+  {
+    "id": "awb_9a0a0fb652a2b1f6ffce",
+    "name": "Zoo Radio",
+    "country": "CH",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "blues",
+      "electronic",
+      "metal",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "alternative",
+      "alternative rock",
+      "black metal",
+      "blues",
+      "britpop",
+      "classic rock",
+      "dance & electronic",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/zoo-radio",
+    "favicon": "https://assets.laut.fm/ae3a2a97251a046a119b0ad9d67fd11b?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:31:54Z"
   },
   {
     "id": "awb_32fb29d47e8b8fafd204",

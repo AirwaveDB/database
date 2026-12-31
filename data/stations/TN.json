@@ -214,6 +214,24 @@
     "updatedAt": "2026-12-25T15:35:04Z"
   },
   {
+    "id": "awb_674663ace6748b72ed17",
+    "name": "Cap FM (Tunisie)",
+    "country": "TN",
+    "subdivision": "Nabeul",
+    "languages": [
+      "ar"
+    ],
+    "categories": [],
+    "tags": [
+      "regional"
+    ],
+    "homepage": "https://www.cap-radio.net/",
+    "favicon": "https://www.cap-radio.net/logo-dark.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:06:05Z"
+  },
+  {
     "id": "awb_29913f1e260b8eacf4e8",
     "name": "Diwan FM",
     "country": "TN",
@@ -240,6 +258,48 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_8a8a802071af1ad8313b",
+    "name": "Dream FM (Tunisie)",
+    "country": "TN",
+    "subdivision": "Kairouan",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "regional"
+    ],
+    "homepage": "https://www.radiodreamfm.net/",
+    "favicon": "https://www.radiodreamfm.net/wp-content/uploads/2023/09/cropped-favicon-radio-dream-fm-192x192.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:31Z"
+  },
+  {
+    "id": "awb_cb3401e63eae6d1aa9d8",
+    "name": "Essaida FM 89.2",
+    "country": "TN",
+    "subdivision": "Tunis",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "human rights"
+    ],
+    "homepage": "https://essaida.com/",
+    "favicon": "https://essaida.com/wp-content/uploads/2024/03/276202271_525375282614882_39498155167333806_n.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:30Z"
   },
   {
     "id": "awb_61468735388bda7ba3f5",
@@ -288,8 +348,26 @@
     "updatedAt": "2026-12-13T11:37:56Z"
   },
   {
-    "id": "awb_d29d466b176b9c24ac79",
-    "name": "KnOOz FM",
+    "id": "awb_45b0c78b7dffd3194e68",
+    "name": "Karama FM",
+    "country": "TN",
+    "subdivision": "Sidi Bouzid",
+    "languages": [
+      "ar"
+    ],
+    "categories": [],
+    "tags": [
+      "regional"
+    ],
+    "homepage": "https://karamafm.com/",
+    "favicon": "https://www.tunisie-radio.com/sites/default/files/radio/karama-fm.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:27Z"
+  },
+  {
+    "id": "awb_b391230af997c7a1cb90",
+    "name": "Kelma FM (Tunisie)",
     "country": "TN",
     "subdivision": null,
     "languages": [
@@ -297,11 +375,32 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://knoozfm.net/",
-    "favicon": null,
+    "homepage": "https://zeno.fm/radio/Kelmafm/",
+    "favicon": "https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgIDwqoqF_AoMCxIOU3RhdGlvblByb2ZpbGUYgIDwmoTDxgkMogEEemVubw/image/",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:28:20Z"
+    "updatedAt": "2026-12-31T04:05:32Z"
+  },
+  {
+    "id": "awb_d29d466b176b9c24ac79",
+    "name": "KnOOz FM",
+    "country": "TN",
+    "subdivision": "Sousse",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "regional"
+    ],
+    "homepage": "http://knoozfm.net/",
+    "favicon": "https://knoozfm.net/wp-content/uploads/2026/10/cropped-LOGO-1.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T04:05:24Z"
   },
   {
     "id": "awb_f5584864e60ebae35637",
@@ -461,6 +560,90 @@
     "updatedAt": "2026-01-15T08:20:38Z"
   },
   {
+    "id": "awb_1b7f80f7d492e43112da",
+    "name": "Oxygène FM (Bizerte)",
+    "country": "TN",
+    "subdivision": "Bizerte",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "regional",
+      "talk"
+    ],
+    "homepage": "https://www.radiooxygene.tn/",
+    "favicon": "https://www.radiooxygene.tn/wp-content/uploads/2023/02/cropped-favicon-oxy2023.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:23Z"
+  },
+  {
+    "id": "awb_39a4a97ab08c2b2b2ff2",
+    "name": "Radio Ben Arous",
+    "country": "TN",
+    "subdivision": "Ben Arous",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "islam",
+      "quran",
+      "religious"
+    ],
+    "homepage": "https://zeno.fm/radio/radio-benarous/",
+    "favicon": "https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgIDIkufG-QsMCxIOU3RhdGlvblByb2ZpbGUYgIDI8ua4hAgMogEEemVubw/image/",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:38Z"
+  },
+  {
+    "id": "awb_fdaf2c1e27c70e499954",
+    "name": "Radio Capsa FM",
+    "country": "TN",
+    "subdivision": "Gafsa",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "regional"
+    ],
+    "homepage": "https://capsa.tn/",
+    "favicon": "https://capsa.tn/wp-content/uploads/2025/04/cropped-logo-capsa-fm-png.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:06:09Z"
+  },
+  {
+    "id": "awb_2b5889a680ba8d3332aa",
+    "name": "Radio Chakchouka",
+    "country": "TN",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "food"
+    ],
+    "homepage": "https://zeno.fm/radio/radio-chakchouka/",
+    "favicon": "https://proxy.zeno.fm/content/stations/973dd719-106f-46ac-9961-31604f1605c9/image/",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:40Z"
+  },
+  {
     "id": "awb_aef39956a1134f0a90e8",
     "name": "radio coran",
     "country": "TN",
@@ -477,6 +660,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
+    "id": "awb_ce819515742e5641d639",
+    "name": "Radio Culturelle (Tunisie)",
+    "country": "TN",
+    "subdivision": "Tunis",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "culture",
+      "public radio"
+    ],
+    "homepage": "https://www.radioculturelle.tn/",
+    "favicon": "https://www.radioculturelle.tn/culturel/android-chrome-512x512.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:12Z"
   },
   {
     "id": "awb_56418c3ac7c44422aaf6",
@@ -532,6 +736,27 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_cabc2e75484acbca4de9",
+    "name": "Radio Gafsa",
+    "country": "TN",
+    "subdivision": "Gafsa",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio",
+      "regional"
+    ],
+    "homepage": "https://www.radiogafsa.tn/",
+    "favicon": "https://www.radiogafsa.tn/gafsa/android-chrome-512x512.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:18Z"
+  },
+  {
     "id": "awb_cb83f9bb805d5e9f660a",
     "name": "radio gafsa",
     "country": "TN",
@@ -546,18 +771,91 @@
     "updatedAt": "2026-01-14T22:54:12Z"
   },
   {
-    "id": "awb_0ad944f45f20057280c5",
-    "name": "Radio Kef",
+    "id": "awb_17503aa319db77b57d8d",
+    "name": "Radio IFM",
     "country": "TN",
     "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://www.radiokef.tn/",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "comedy",
+      "news",
+      "variety"
+    ],
+    "homepage": "https://www.ifm.tn/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:12Z"
+    "updatedAt": "2026-12-30T14:49:06Z"
+  },
+  {
+    "id": "awb_98513c551c48d21a262f",
+    "name": "Radio Jeunes (Tunisie)",
+    "country": "TN",
+    "subdivision": "Tunis",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio",
+      "youth"
+    ],
+    "homepage": "https://www.radiojeunes.tn/",
+    "favicon": "https://www.radiojeunes.tn/chabeb/android-chrome-512x512.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:11Z"
+  },
+  {
+    "id": "awb_0ad944f45f20057280c5",
+    "name": "Radio Kef",
+    "country": "TN",
+    "subdivision": "Le Kef",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio",
+      "regional"
+    ],
+    "homepage": "http://www.radiokef.tn/",
+    "favicon": "https://www.radiokef.tn/kef/android-chrome-512x512.png",
+    "type": "public",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T04:05:19Z"
+  },
+  {
+    "id": "awb_01edaf908604a62c7ade",
+    "name": "Radio Med (Tunisie)",
+    "country": "TN",
+    "subdivision": "Nabeul",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "regional",
+      "talk"
+    ],
+    "homepage": "https://radiomedtunisie.com/",
+    "favicon": "https://radiomedtunisie.com/wp-content/uploads/2024/03/bleu-logo-radiomed1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:25Z"
   },
   {
     "id": "awb_a34826fa85c1dd4fcfd0",
@@ -610,6 +908,91 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_8ae7dd7e09dfbabb4297",
+    "name": "Radio Nationale (Tunisie)",
+    "country": "TN",
+    "subdivision": "Tunis",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://www.radionationale.tn/",
+    "favicon": "https://www.radionationale.tn/watania/android-chrome-512x512.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:09Z"
+  },
+  {
+    "id": "awb_686581c727acabffeb35",
+    "name": "Radio NM FM",
+    "country": "TN",
+    "subdivision": "Tunis",
+    "languages": [
+      "ar"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radionmfm.netlify.app/",
+    "favicon": "https://proxy.zeno.fm/content/stations/9a9a7c51-83f2-4dd5-9f32-6524284ddbc8/image/",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:37Z"
+  },
+  {
+    "id": "awb_9dcc83ca056cf3e18255",
+    "name": "Radio Sfax",
+    "country": "TN",
+    "subdivision": "Sfax",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "public radio",
+      "regional",
+      "talk",
+      "variety"
+    ],
+    "homepage": "http://www.radiosfax.tn/",
+    "favicon": "https://www.radiosfax.tn/sfax/android-chrome-512x512.png",
+    "type": "public",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T04:05:17Z"
+  },
+  {
+    "id": "awb_797c6290920f7e32978c",
+    "name": "Radio Tataouine",
+    "country": "TN",
+    "subdivision": "Tataouine",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio",
+      "regional"
+    ],
+    "homepage": "https://www.radiotataouine.tn/",
+    "favicon": "https://www.radiotataouine.tn/tataouin/android-chrome-512x512.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:22Z"
   },
   {
     "id": "awb_2d27977717dada4177c0",
@@ -732,6 +1115,48 @@
     "updatedAt": "2026-12-12T00:30:16Z"
   },
   {
+    "id": "awb_02060757ca4a4e17d299",
+    "name": "Radio Web Thiziri Al Gobeaa",
+    "country": "TN",
+    "subdivision": "La Manouba",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "youth"
+    ],
+    "homepage": "https://zeno.fm/radio/radio-web-thiziri-al-gobeaa/",
+    "favicon": "https://proxy.zeno.fm/content/stations/6cc8a0f5-5e7d-4942-9d32-6a344178fd77/image/",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:06:11Z"
+  },
+  {
+    "id": "awb_d9ade90e1f1fb84f0ed4",
+    "name": "RM FM 99.8",
+    "country": "TN",
+    "subdivision": null,
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "talk",
+      "variety"
+    ],
+    "homepage": "http://www.rm-fm.net/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T14:44:16Z"
+  },
+  {
     "id": "awb_ec49f8f9c7a273761e8b",
     "name": "RTCI",
     "country": "TN",
@@ -755,6 +1180,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T23:36:01Z"
+  },
+  {
+    "id": "awb_dab23109de5bcb05d9ba",
+    "name": "RTCI - Radio Tunis Chaîne Internationale",
+    "country": "TN",
+    "subdivision": "Tunis",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "international",
+      "multilingual",
+      "public radio"
+    ],
+    "homepage": "https://www.rtci.tn/",
+    "favicon": "https://www.rtci.tn/rtci/android-chrome-512x512.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:14Z"
   },
   {
     "id": "awb_15eb46b4699f168f88dc",
@@ -804,6 +1255,79 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-27T00:33:51Z"
+  },
+  {
+    "id": "awb_98a299c7f6544ab5352b",
+    "name": "Son FM 100.0",
+    "country": "TN",
+    "subdivision": "Tunis",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "youth"
+    ],
+    "homepage": "https://sonfm.tn/",
+    "favicon": "https://sonfm.tn/apple-touch-icon.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:29Z"
+  },
+  {
+    "id": "awb_acfebf9e703787d1c2a8",
+    "name": "Star Tunis FM",
+    "country": "TN",
+    "subdivision": "Tunis",
+    "languages": [
+      "ar",
+      "fr"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://zeno.fm/radio/star-tunis-fm/",
+    "favicon": "https://proxy.zeno.fm/content/stations/7bf6ed49-7b36-4446-bffd-1e47fabebdd2/image/",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:35Z"
+  },
+  {
+    "id": "awb_ce713575e68d41082a75",
+    "name": "Ulysse FM",
+    "country": "TN",
+    "subdivision": "Médenine",
+    "languages": [
+      "ar"
+    ],
+    "categories": [],
+    "tags": [
+      "regional"
+    ],
+    "homepage": "https://ulysse-fm.net/",
+    "favicon": "https://ulysse-fm.net/wp-content/uploads/2017/03/ulysse-fm-logo-squarish.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:28Z"
+  },
+  {
+    "id": "awb_34b58c4f087738162b5d",
+    "name": "Zen FM (Tunisie)",
+    "country": "TN",
+    "subdivision": null,
+    "languages": [
+      "ar",
+      "fr"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://zeno.fm/radio/ZENFMOFFICIEL/",
+    "favicon": "https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICI4fy6ggsMCxIOU3RhdGlvblByb2ZpbGUYgICIoeqFowgMogEEemVubw/image/",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:41Z"
   },
   {
     "id": "awb_c76699b5c505e267e2db",

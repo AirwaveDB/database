@@ -343,6 +343,20 @@
     "updatedAt": "2026-12-13T18:59:11Z"
   },
   {
+    "id": "awb_d8c0cd9d068bbe7b09f7",
+    "name": "Electronic Global Music",
+    "country": "PY",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/electronic-global-music",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:34:15Z"
+  },
+  {
     "id": "awb_5263615f42edfcc0f690",
     "name": "Emisoras Paraguay 106.1",
     "country": "PY",
@@ -618,6 +632,37 @@
     "updatedAt": "2026-11-30T00:47:12Z"
   },
   {
+    "id": "awb_4d6fd32ab6d6659a7598",
+    "name": "Kambuchi",
+    "country": "PY",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "blues",
+      "latin",
+      "metal",
+      "reggae",
+      "rock"
+    ],
+    "tags": [
+      "blues",
+      "celtic",
+      "latin",
+      "metal",
+      "neofolk",
+      "reggae",
+      "rock",
+      "world music"
+    ],
+    "homepage": "https://laut.fm/kambuchi",
+    "favicon": "https://assets.laut.fm/2ac11c9b312334c7fbf8c425476cb2fe?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:51:00Z"
+  },
+  {
     "id": "awb_e08040bfdcb5fd92ec83",
     "name": "La Calentona Radio",
     "country": "PY",
@@ -867,23 +912,6 @@
     "updatedAt": "2026-12-24T03:26:36Z"
   },
   {
-    "id": "awb_973923331a018edc5373",
-    "name": "Oasis FM",
-    "country": "PY",
-    "subdivision": null,
-    "languages": [
-      "es",
-      "gn"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://hostipar.com/",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhostipar.com&size=128",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T17:04:25Z"
-  },
-  {
     "id": "awb_4d09bcccb87bbc01736d",
     "name": "OH Radio - OrlandoHugo",
     "country": "PY",
@@ -1108,7 +1136,7 @@
     "id": "awb_e92c87f6ae016701d78f",
     "name": "Radio Arasuncion",
     "country": "PY",
-    "subdivision": "Asuncion",
+    "subdivision": "Asunción",
     "languages": [
       "es"
     ],
@@ -2519,7 +2547,7 @@
       "urbano"
     ],
     "homepage": "https://www.tropicalia.com.py/",
-    "favicon": "https://www.tropicalia.com.py/dist/images/apple-touch-icon.png",
+    "favicon": "https://cdn.radio-addict.com/media/stream/542ed9ce-f3f1-4653-b1f0-f6cd7461bb75_FECA242560FDDD66C4AEE3495E039B2B_apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-08T18:11:47Z"

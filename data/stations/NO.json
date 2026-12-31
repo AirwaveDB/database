@@ -131,6 +131,30 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_748cb6bddd37731765f8",
+    "name": "Arctic Outpost Radio AM1270",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "blues",
+      "jazz",
+      "oldies"
+    ],
+    "tags": [
+      "big band",
+      "blues",
+      "jazz",
+      "oldies",
+      "swing"
+    ],
+    "homepage": "https://www.aor.am/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T08:43:56Z"
+  },
+  {
     "id": "awb_ee4a8107799f095b031d",
     "name": "Bygderadio Vest",
     "country": "NO",
@@ -362,6 +386,24 @@
     "updatedAt": "2026-08-09T20:25:20Z"
   },
   {
+    "id": "awb_7834dc28e5eee14dcfba",
+    "name": "Dansbandradioen",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [],
+    "tags": [
+      "dansband"
+    ],
+    "homepage": "https://dinlyd.no/dansbandradioen/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/dansbandradioen.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:18Z"
+  },
+  {
     "id": "awb_8cdd62f3cd41cf8ccd42",
     "name": "Danseband 2",
     "country": "NO",
@@ -577,8 +619,26 @@
     "homepage": "https://historyradio.org/",
     "favicon": null,
     "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:42:24Z"
+  },
+  {
+    "id": "awb_d23c0c9298e36754f6bf",
+    "name": "Hjalarhornet Radio",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [],
+    "tags": [
+      "local radio"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-28T21:14:19Z"
+    "updatedAt": "2026-12-31T01:42:15Z"
   },
   {
     "id": "awb_904fd53933671b938ff2",
@@ -680,13 +740,20 @@
     "languages": [
       "en"
     ],
-    "categories": [],
-    "tags": [],
+    "categories": [
+      "metal",
+      "rock"
+    ],
+    "tags": [
+      "hard rock",
+      "heavy metal",
+      "metal"
+    ],
     "homepage": "https://www.metalexpressradio.com/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/metal-express-radio.png",
     "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-12-12T02:14:15Z"
+    "sourceCount": 4,
+    "updatedAt": "2026-12-31T01:42:24Z"
   },
   {
     "id": "awb_536b3510b9e0a730db89",
@@ -719,20 +786,46 @@
     "updatedAt": "2026-08-24"
   },
   {
-    "id": "awb_286cb72e07aca3d76760",
-    "name": "Nea Radio",
+    "id": "awb_8d537cd0d0b3045fb215",
+    "name": "Nærkanalen (Radio Meløy)",
     "country": "NO",
-    "subdivision": null,
+    "subdivision": "Nordland",
     "languages": [
       "no"
     ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://nearadio.no/",
-    "favicon": null,
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "local news",
+      "local radio"
+    ],
+    "homepage": "https://narkanalen.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/naerkanalen.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:22:41Z"
+    "updatedAt": "2026-12-31T01:42:17Z"
+  },
+  {
+    "id": "awb_286cb72e07aca3d76760",
+    "name": "Nea Radio",
+    "country": "NO",
+    "subdivision": "Trööndelage",
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "local news",
+      "local radio"
+    ],
+    "homepage": "https://nearadio.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nea-radio.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:42:21Z"
   },
   {
     "id": "awb_00dcb02c2da841b8c0b9",
@@ -800,6 +893,52 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-03T19:29:19Z"
+  },
+  {
+    "id": "awb_1d8bc97085c09cfbdaad",
+    "name": "no name",
+    "country": "NO",
+    "subdivision": "Vestland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic hits",
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.stellamaris.no/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:45Z"
+  },
+  {
+    "id": "awb_36a000ec4ebc9930eb8b",
+    "name": "Nordfjord Nærradio",
+    "country": "NO",
+    "subdivision": "Vestland",
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "local news",
+      "local radio"
+    ],
+    "homepage": "https://nnr1987.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nordfjord-naerradio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:12Z"
   },
   {
     "id": "awb_486174a92805da37fca9",
@@ -883,6 +1022,68 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T22:13:59Z"
+  },
+  {
+    "id": "awb_0266601cc833fe2d47d2",
+    "name": "NRJ Extravadance (Norway)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [],
+    "tags": [
+      "dance"
+    ],
+    "homepage": "https://www.rayo.no/nrjextravadance",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nrj-norway-extravadance.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:35Z"
+  },
+  {
+    "id": "awb_a15eef2bc4121fb675f0",
+    "name": "NRJ Fresh (Norway)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "new music",
+      "pop"
+    ],
+    "homepage": "https://www.rayo.no/nrjfresh",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nrj-norway-fresh.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:34Z"
+  },
+  {
+    "id": "awb_3302cd1c81e6ac5d8543",
+    "name": "NRJ Hitstory (Norway)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://www.rayo.no/nrjhitstory",
+    "favicon": "https://www.celsoazevedo.com/files/2026/nrj-norway-hitstory.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:35Z"
   },
   {
     "id": "awb_06ecf97707842189c34c",
@@ -1706,6 +1907,28 @@
     "updatedAt": "2026-12-11T17:19:48Z"
   },
   {
+    "id": "awb_b4a541c53b07a2316bdb",
+    "name": "P12 Hitmix (AAC)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.lydenavradio.no/p12",
+    "favicon": "https://ddjh0q34m0xak.cloudfront.net/mmo/ncl/95c6448b-5cb4-4403-baca-686c22ba0c60.jpg?w=600&ar=1x1",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:26Z"
+  },
+  {
     "id": "awb_6519a625b0fd2fdc999f",
     "name": "P12 Hitmix (MP3 128k)",
     "country": "NO",
@@ -1728,6 +1951,49 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T18:02:38Z"
+  },
+  {
+    "id": "awb_5e8a7d7658b960159779",
+    "name": "P12 Hitmix (MP3)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.lydenavradio.no/p12",
+    "favicon": "https://ddjh0q34m0xak.cloudfront.net/mmo/ncl/95c6448b-5cb4-4403-baca-686c22ba0c60.jpg?w=600&ar=1x1",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:24Z"
+  },
+  {
+    "id": "awb_72c4941e81839bd11b31",
+    "name": "P24-7 Hot Country",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "2000s",
+      "country"
+    ],
+    "homepage": "https://www.rayo.no/p24-7hot",
+    "favicon": "https://www.celsoazevedo.com/files/2026/p24-7-hot-country.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:25Z"
   },
   {
     "id": "awb_30f70d9d1d510ed8a372",
@@ -1847,6 +2113,29 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T22:41:06Z"
+  },
+  {
+    "id": "awb_0f1ec32c73bab44a8895",
+    "name": "P5 Fosen",
+    "country": "NO",
+    "subdivision": "Trööndelage",
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "local news",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.p5fosen.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/p5-fosen.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:11Z"
   },
   {
     "id": "awb_80b91e642ff6ad7b5f3d",
@@ -2276,6 +2565,24 @@
     "updatedAt": "2026-12-13T11:50:38Z"
   },
   {
+    "id": "awb_c5bcdd1a5125ac92cc61",
+    "name": "Radio Alta",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [],
+    "tags": [
+      "local radio"
+    ],
+    "homepage": "https://www.radioalta.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-alta.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:16Z"
+  },
+  {
     "id": "awb_3f5767440a7cb78c9081",
     "name": "Radio Askøy",
     "country": "NO",
@@ -2378,6 +2685,47 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:54:37Z"
+  },
+  {
+    "id": "awb_30adc489fd78a85b5e12",
+    "name": "Radio Folgefonn",
+    "country": "NO",
+    "subdivision": "Vestland",
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "community",
+      "news"
+    ],
+    "tags": [
+      "community radio",
+      "local news",
+      "local radio"
+    ],
+    "homepage": "https://folgefonn.media/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-folgefonn.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:11Z"
+  },
+  {
+    "id": "awb_809136f47a1b7d794ec8",
+    "name": "Radio Fredrikstad",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [],
+    "tags": [
+      "local radio"
+    ],
+    "homepage": "https://radiofredrikstad.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-fredrikstad.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:13Z"
   },
   {
     "id": "awb_29bac255313c9e161061",
@@ -2536,6 +2884,27 @@
     "updatedAt": "2026-11-15T10:39:25Z"
   },
   {
+    "id": "awb_993492d9c54a105785fd",
+    "name": "Radio Larvik",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "local news",
+      "local radio"
+    ],
+    "homepage": "https://www.radiolaagendalen.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-larvik.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:11Z"
+  },
+  {
     "id": "awb_020ff39eb1ed9665c333",
     "name": "Radio Latin-Amerika",
     "country": "NO",
@@ -2560,6 +2929,27 @@
     "updatedAt": "2026-12-27T00:32:11Z"
   },
   {
+    "id": "awb_6b42001e4f0003befe76",
+    "name": "Radio Loland",
+    "country": "NO",
+    "subdivision": "Agder",
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "local news",
+      "local radio"
+    ],
+    "homepage": "https://www.radiololand.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-loland.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:17Z"
+  },
+  {
     "id": "awb_f5536ff85ea17b78d55d",
     "name": "Radio Lovsang",
     "country": "NO",
@@ -2579,28 +2969,95 @@
     "updatedAt": "2026-11-29T18:20:05Z"
   },
   {
+    "id": "awb_3344eeacebe555ed8b04",
+    "name": "Radio Luster",
+    "country": "NO",
+    "subdivision": "Vestland",
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local radio"
+    ],
+    "homepage": "https://radioluster.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-luster.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:12Z"
+  },
+  {
     "id": "awb_44391b3474e0f086d78f",
     "name": "Radio Lyngdal",
     "country": "NO",
-    "subdivision": null,
+    "subdivision": "Agder",
     "languages": [
-      "en"
+      "en",
+      "no"
     ],
     "categories": [
+      "news",
       "oldies",
       "pop"
     ],
     "tags": [
       "classic hits",
       "hits",
+      "local news",
+      "local radio",
       "oldies",
       "pop"
     ],
     "homepage": "http://radiolyngdal.no/",
     "favicon": "http://radiolyngdal.no/img/icon_32x32.png",
     "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:42:22Z"
+  },
+  {
+    "id": "awb_f781365c71e5e509713d",
+    "name": "Radio Mehamn",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local radio"
+    ],
+    "homepage": "https://www.mehamn.net/",
+    "favicon": null,
+    "type": "community",
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:48:31Z"
+    "updatedAt": "2026-12-31T01:44:17Z"
+  },
+  {
+    "id": "awb_fb0b995859c91a14e884",
+    "name": "Radio Metro (Norway)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://dinlyd.no/radiometro/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-metro.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:19Z"
   },
   {
     "id": "awb_9d02a0ce4e6b397be067",
@@ -2626,13 +3083,20 @@
     "languages": [
       "no"
     ],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://www.radionordkapp.no/",
-    "favicon": null,
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "local news",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.radionordkapp.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-nordkapp.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:11:44Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:44:19Z"
   },
   {
     "id": "awb_20cb16c0720f99e3dacd",
@@ -2697,6 +3161,135 @@
     "updatedAt": "2026-01-23T09:31:28Z"
   },
   {
+    "id": "awb_1c844f9571fc03ce7698",
+    "name": "Radio Norge 2000s",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "2000s",
+      "pop"
+    ],
+    "homepage": "https://www.rayo.no/radio-norge-00s",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-norge-2000s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:26Z"
+  },
+  {
+    "id": "awb_21e3e6837a397e4d53d9",
+    "name": "Radio Norge 80s",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "pop"
+    ],
+    "homepage": "https://www.rayo.no/radio-norge-80s",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-norge-80s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:28Z"
+  },
+  {
+    "id": "awb_04dabdeb428773c2320c",
+    "name": "Radio Norge 90s",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1990s",
+      "pop"
+    ],
+    "homepage": "https://www.rayo.no/radio-norge-90s",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-norge-90s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:27Z"
+  },
+  {
+    "id": "awb_0d230ed47c209badeba1",
+    "name": "Radio Norge Feelgood Classics",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "feelgood",
+      "pop"
+    ],
+    "homepage": "https://www.rayo.no/feelgood-classics",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-norge-feelgood-classics.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:27Z"
+  },
+  {
+    "id": "awb_1b09cace4823b57bb8ac",
+    "name": "Radio Norge Topp 1000",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "pop"
+    ],
+    "homepage": "https://www.rayo.no/radio-norge-topp1000",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-norge-topp-1000.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:29Z"
+  },
+  {
+    "id": "awb_ff16d2f41d65727e2908",
+    "name": "Radio Notodden",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "local news",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://radionotodden.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-notodden.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:14Z"
+  },
+  {
     "id": "awb_234400b719637413eb35",
     "name": "Radio Nova",
     "country": "NO",
@@ -2711,6 +3304,46 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T23:33:47Z"
+  },
+  {
+    "id": "awb_ec8c93e1fe1225935ea2",
+    "name": "Radio Nova (Norway)",
+    "country": "NO",
+    "subdivision": "Oslo",
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "college"
+    ],
+    "tags": [
+      "alternative",
+      "college radio",
+      "student radio"
+    ],
+    "homepage": "https://radionova.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-nova-norway.png",
+    "type": "college",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:23Z"
+  },
+  {
+    "id": "awb_26c180845a2047c06cdb",
+    "name": "Radio Øksnes",
+    "country": "NO",
+    "subdivision": "Nordland",
+    "languages": [
+      "no"
+    ],
+    "categories": [],
+    "tags": [
+      "local radio"
+    ],
+    "homepage": "https://radiooksnes.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-oksnes.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:18Z"
   },
   {
     "id": "awb_2e5affc1c1a4802c1d67",
@@ -2764,15 +3397,24 @@
     "id": "awb_ca948ef5e74719de032b",
     "name": "Radio Randsfjord",
     "country": "NO",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Innlandet",
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "local news",
+      "local radio",
+      "pop"
+    ],
     "homepage": "http://radiorandsfjord.no/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-randsfjord.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:10Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:42:23Z"
   },
   {
     "id": "awb_5247c6b774f8b5b42af7",
@@ -2856,6 +3498,112 @@
     "updatedAt": "2026-12-11T19:39:12Z"
   },
   {
+    "id": "awb_eca186e021323acc4199",
+    "name": "Radio Rock 2000s (Norway)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "2000s",
+      "rock"
+    ],
+    "homepage": "https://www.rayo.no/radio-rock-2000s",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-rock-norway-2000s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:28Z"
+  },
+  {
+    "id": "awb_5153fc0a3ecd802bcacc",
+    "name": "Radio Rock 80s (Norway)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "1980s",
+      "classic rock",
+      "rock"
+    ],
+    "homepage": "https://www.rayo.no/radio-rock-80s",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-rock-norway-80s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:29Z"
+  },
+  {
+    "id": "awb_b702508a22b528d3e2ef",
+    "name": "Radio Rock 90s (Norway)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "1990s",
+      "rock"
+    ],
+    "homepage": "https://www.rayo.no/radio-rock-90s",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-rock-norway-90s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:31Z"
+  },
+  {
+    "id": "awb_a6d7e44f1cac6550abd0",
+    "name": "Radio Rock Legends (Norway)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "classic rock",
+      "rock"
+    ],
+    "homepage": "https://www.rayo.no/radio-rock-legends",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-rock-norway-legends.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:30Z"
+  },
+  {
+    "id": "awb_e4ff7d511842274fceb1",
+    "name": "Radio Rock Norsk (Norway)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "norwegian",
+      "rock"
+    ],
+    "homepage": "https://www.rayo.no/radio-rock-norsk",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-rock-norway-norsk.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:30Z"
+  },
+  {
     "id": "awb_5f2923c16a746cef6145",
     "name": "Radio Rock Norway AAC",
     "country": "NO",
@@ -2879,6 +3627,47 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_d30e071028fa0d429cad",
+    "name": "Radio Rock Nüevo (Norway)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "new rock",
+      "rock"
+    ],
+    "homepage": "https://www.rayo.no/radio-rock-nuevo",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-rock-norway-nuevo.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:32Z"
+  },
+  {
+    "id": "awb_37e60a9f677c8c96f0a7",
+    "name": "Radio Rock Topp 666 (Norway)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://www.rayo.no/radio-rock-topp666",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-rock-norway-topp-666.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:31Z"
+  },
+  {
     "id": "awb_bad446beebd8b8c1da33",
     "name": "Radio Rox",
     "country": "NO",
@@ -2893,6 +3682,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_73abb40c3459be2f8e94",
+    "name": "Radio Sandnes",
+    "country": "NO",
+    "subdivision": "Rogaland",
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "local news",
+      "local radio"
+    ],
+    "homepage": "https://radiosandnes.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-sandnes.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:14Z"
   },
   {
     "id": "awb_38952266e55833d9c0ed",
@@ -3058,6 +3868,28 @@
     "updatedAt": "2026-12-25T12:06:52Z"
   },
   {
+    "id": "awb_d5e5c73e2cecfcafa535",
+    "name": "Radio Vest-Telemark",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "easy listening",
+      "local news",
+      "local radio"
+    ],
+    "homepage": "https://www.radiovt.no/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-vest-telemark.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:12Z"
+  },
+  {
     "id": "awb_dd18db1c84748ac0e7ae",
     "name": "Radio Vinyl",
     "country": "NO",
@@ -3072,6 +3904,118 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T02:33:28Z"
+  },
+  {
+    "id": "awb_bfcac665ca3ca555c004",
+    "name": "Radio Vinyl 50s",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "blues",
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1950s",
+      "blues",
+      "oldies",
+      "pop",
+      "rock",
+      "soul"
+    ],
+    "homepage": "https://www.rayo.no/vinyl-50s",
+    "favicon": "https://www.celsoazevedo.com/files/2026/vinyl-norway-50s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:32Z"
+  },
+  {
+    "id": "awb_ccc914b15b3f6f0eac2f",
+    "name": "Radio Vinyl 60s",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "blues",
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1960s",
+      "blues",
+      "oldies",
+      "pop",
+      "rock",
+      "soul"
+    ],
+    "homepage": "https://www.rayo.no/vinyl-60s",
+    "favicon": "https://www.celsoazevedo.com/files/2026/vinyl-norway-60s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:34Z"
+  },
+  {
+    "id": "awb_c61c4cb60c4e0477298d",
+    "name": "Radio Vinyl 70s",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "blues",
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1970s",
+      "blues",
+      "disco",
+      "oldies",
+      "pop",
+      "rock",
+      "soul"
+    ],
+    "homepage": "https://www.rayo.no/vinyl-70s",
+    "favicon": "https://www.celsoazevedo.com/files/2026/vinyl-norway-70s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:33Z"
+  },
+  {
+    "id": "awb_ad8f3047ff69f8d3d5f0",
+    "name": "Radio Vinyl 80s",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "blues",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1980s",
+      "blues",
+      "disco",
+      "pop",
+      "rock",
+      "soul"
+    ],
+    "homepage": "https://www.rayo.no/vinyl-80s",
+    "favicon": "https://www.celsoazevedo.com/files/2026/vinyl-norway-80s.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:33Z"
   },
   {
     "id": "awb_db53776c0e0ebfe7a89b",
@@ -3173,6 +4117,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_13db199124375a61cbd0",
+    "name": "radiOrakel 99.3",
+    "country": "NO",
+    "subdivision": "Oslo",
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "feminist"
+    ],
+    "homepage": "https://radiorakel.no/",
+    "favicon": "https://radiorakel.no/wp-content/uploads/2024/10/logo-radiorakel-fm-99.3.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:22Z"
   },
   {
     "id": "awb_7d889a7a85277b22710a",
@@ -3323,6 +4288,25 @@
     "updatedAt": "2026-12-25T18:51:55Z"
   },
   {
+    "id": "awb_c50a7d736c7b9cc946f3",
+    "name": "SolørRadioen+",
+    "country": "NO",
+    "subdivision": "Innlandet",
+    "languages": [
+      "no"
+    ],
+    "categories": [],
+    "tags": [
+      "dansband",
+      "local radio"
+    ],
+    "homepage": "https://radioene.no/solorradioenplus/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/solorradioen-pluss.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:15Z"
+  },
+  {
     "id": "awb_0eb5f6aab74efca37695",
     "name": "Sørlandsradioen",
     "country": "NO",
@@ -3369,6 +4353,61 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_6175c85fd593e96bc439",
+    "name": "The Ferry",
+    "country": "NO",
+    "subdivision": "Vestland",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:45Z"
+  },
+  {
+    "id": "awb_9356048a9015ee1f15bd",
+    "name": "The Quran Radio",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "islam",
+      "quran",
+      "religious"
+    ],
+    "homepage": "https://www.thequranradio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:26:25Z"
+  },
+  {
+    "id": "awb_0a2378b7254aadedcbe0",
+    "name": "The Sea",
+    "country": "NO",
+    "subdivision": "Vestland",
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:44Z"
+  },
+  {
     "id": "awb_3dc7df9e6e85a98e1fd4",
     "name": "Thuthi FM",
     "country": "NO",
@@ -3397,6 +4436,88 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
+    "id": "awb_0ecc072205fc74641944",
+    "name": "Topp 40 (Norway)",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.rayo.no/topp-40",
+    "favicon": "https://www.celsoazevedo.com/files/2026/topp-40-norway.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:36Z"
+  },
+  {
+    "id": "awb_e1a064bacc809a4433df",
+    "name": "Topp 40 Norsk",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "norwegian",
+      "pop"
+    ],
+    "homepage": "https://www.rayo.no/topp-40-norsk",
+    "favicon": "https://www.celsoazevedo.com/files/2026/topp-40-norsk.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:37Z"
+  },
+  {
+    "id": "awb_2fff3792e0852e06d035",
+    "name": "Topp 40 Unplugged Hits",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "acoustic",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://www.rayo.no/topp40-akustiske-hits",
+    "favicon": "https://www.celsoazevedo.com/files/2026/topp-40-unplugged-hits.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:42:36Z"
+  },
+  {
+    "id": "awb_4d73c1e55b166cdb090d",
+    "name": "Truckersnorge",
+    "country": "NO",
+    "subdivision": null,
+    "languages": [
+      "no"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/truckersnorge",
+    "favicon": "https://assets.laut.fm/5f330998813434fa030eb4c27424a4f5?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:46:26Z"
   },
   {
     "id": "awb_145530c67374d4919ac8",

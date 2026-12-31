@@ -86,6 +86,24 @@
     "updatedAt": "2026-12-26T07:44:16Z"
   },
   {
+    "id": "awb_0b9d505b0c247f090960",
+    "name": "Chante Zouk Guadeloupe",
+    "country": "GP",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "zouk"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:19:32Z"
+  },
+  {
     "id": "awb_7f0bd584704364738b45",
     "name": "Chérie FM Guadeloupe",
     "country": "GP",
@@ -381,6 +399,26 @@
     "updatedAt": "2026-12-25T13:24:17Z"
   },
   {
+    "id": "awb_dc28775f144f300fc91d",
+    "name": "Radio pacifik nou 971",
+    "country": "GP",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "http://radio-pacifik-nou-971.radioweb.co/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:17:27Z"
+  },
+  {
     "id": "awb_f00bfc3cc631361e15a8",
     "name": "Radio Souffle de vie",
     "country": "GP",
@@ -453,23 +491,37 @@
   },
   {
     "id": "awb_a72f8dc4a7bc52d26705",
-    "name": "ReussitessFM",
+    "name": "REUSSITESS FM",
     "country": "GP",
     "subdivision": "Guadeloupe",
     "languages": [
-      "fr"
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "pt",
+      "zh"
     ],
-    "categories": [],
+    "categories": [
+      "reggae"
+    ],
     "tags": [
+      "afrobeat",
+      "calypso",
       "caribbean",
+      "dancehall",
       "kompa",
+      "reggae",
+      "soca",
       "zouk"
     ],
-    "homepage": "https://radio.reussitess.com/radio.html",
-    "favicon": null,
+    "homepage": "https://reussitess.fr/radio-fm",
+    "favicon": "https://reussitess.fr/icon-512x512.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-29T03:31:36Z"
+    "updatedAt": "2026-12-31T03:33:50Z"
   },
   {
     "id": "awb_7e922120041a4cfd2c36",

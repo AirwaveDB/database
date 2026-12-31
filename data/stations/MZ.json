@@ -69,6 +69,26 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_71974c31c6cdd5f2b8bb",
+    "name": "Maputo Corridor Radio 105.9 FM",
+    "country": "MZ",
+    "subdivision": "Maputo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio"
+    ],
+    "homepage": "https://www.rm.co.mz/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-mocambique.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:04Z"
+  },
+  {
     "id": "awb_4422a2792ef85de16be8",
     "name": "Rádio 99Fm Moz",
     "country": "MZ",
@@ -91,6 +111,67 @@
     "updatedAt": "2026-10-16T09:45:55Z"
   },
   {
+    "id": "awb_75373eb5ca24d46869c0",
+    "name": "Rádio Académica 88.0 FM",
+    "country": "MZ",
+    "subdivision": "Sofala",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "college"
+    ],
+    "tags": [
+      "university radio"
+    ],
+    "homepage": "https://www.rtvam.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-academica-mz.png",
+    "type": "college",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:19Z"
+  },
+  {
+    "id": "awb_721597741866fbfdee9f",
+    "name": "Rádio Cabeça do Velho 94.0 FM Chimoio",
+    "country": "MZ",
+    "subdivision": "Manica",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:27Z"
+  },
+  {
+    "id": "awb_83cc5ddfe8b35dadedab",
+    "name": "Rádio Capital 90.7 FM Maputo",
+    "country": "MZ",
+    "subdivision": "Maputo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "religious"
+    ],
+    "homepage": "https://radiocapital.my.canva.site/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:26Z"
+  },
+  {
     "id": "awb_a7788e5d8ea08ff42464",
     "name": "Rádio Cidade - Beira 105.2 FM",
     "country": "MZ",
@@ -105,6 +186,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:53:10Z"
+  },
+  {
+    "id": "awb_808dca59c52ba41b424f",
+    "name": "Rádio Cidade Maputo 97.9 FM",
+    "country": "MZ",
+    "subdivision": "Maputo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio"
+    ],
+    "homepage": "https://www.cidadefm.co.mz/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-mocambique.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:02Z"
   },
   {
     "id": "awb_085ed69b04d79a3741b4",
@@ -153,6 +254,46 @@
     "updatedAt": "2026-12-12T02:19:43Z"
   },
   {
+    "id": "awb_6c6803344e8e99766dc4",
+    "name": "Rádio Girimba 97.4 FM Montepuez",
+    "country": "MZ",
+    "subdivision": "Cabo Delgado",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio"
+    ],
+    "homepage": "https://zeno.fm/radio/ics-radio-girimba-montepuez/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-girimba.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:20Z"
+  },
+  {
+    "id": "awb_7aec2312599d19266eaa",
+    "name": "Rádio IMACS 99.2 FM Chókwè",
+    "country": "MZ",
+    "subdivision": "Gaza",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio"
+    ],
+    "homepage": "https://radio-imacs-chokwe.mdn.live/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-imacs.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:21Z"
+  },
+  {
     "id": "awb_c0a64ca15a9714da1633",
     "name": "Radio Maria Moçambique",
     "country": "MZ",
@@ -175,6 +316,66 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-16T09:45:55Z"
+  },
+  {
+    "id": "awb_b16395caa6b01de1f9c0",
+    "name": "Radio Maria Quelimane",
+    "country": "MZ",
+    "subdivision": "Zambézia",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "catholic",
+      "christian",
+      "religious"
+    ],
+    "homepage": "https://www.radiomaria.org.mz/station/rm-quelimane/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-maria-mocambique.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:23Z"
+  },
+  {
+    "id": "awb_58b3a5f928f0d17ed342",
+    "name": "Radio Maria Tete",
+    "country": "MZ",
+    "subdivision": "Tete",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "catholic",
+      "christian",
+      "religious"
+    ],
+    "homepage": "https://www.radiomaria.org.mz/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-maria-mocambique.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:24Z"
+  },
+  {
+    "id": "awb_2c3e4274e7c3964ae0f8",
+    "name": "Rádio Mega FM 104.7 Beira",
+    "country": "MZ",
+    "subdivision": "Sofala",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.megafm.co.mz/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/mega-fm-beira.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:16Z"
   },
   {
     "id": "awb_b3d11c5c026fe1a0c9e5",
@@ -221,6 +422,111 @@
     "updatedAt": "2026-01-15T07:20:36Z"
   },
   {
+    "id": "awb_30c4ddc89213f335b953",
+    "name": "Rádio Moçambique Emissor Provincial da Zambézia",
+    "country": "MZ",
+    "subdivision": "Zambézia",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio",
+      "regional"
+    ],
+    "homepage": "https://www.rm.co.mz/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-mocambique.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:11Z"
+  },
+  {
+    "id": "awb_761eb75d88d053f8f3bc",
+    "name": "Rádio Moçambique Emissor Provincial de Cabo Delgado",
+    "country": "MZ",
+    "subdivision": "Cabo Delgado",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio",
+      "regional"
+    ],
+    "homepage": "https://www.rm.co.mz/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-mocambique.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:14Z"
+  },
+  {
+    "id": "awb_e7f57b84fda8f3a8dadf",
+    "name": "Rádio Moçambique Emissor Provincial de Gaza",
+    "country": "MZ",
+    "subdivision": "Gaza",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio",
+      "regional"
+    ],
+    "homepage": "https://www.rm.co.mz/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-mocambique.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:07Z"
+  },
+  {
+    "id": "awb_a30f671859e27e054707",
+    "name": "Rádio Moçambique Emissor Provincial de Manica",
+    "country": "MZ",
+    "subdivision": "Manica",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio",
+      "regional"
+    ],
+    "homepage": "https://www.rm.co.mz/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-mocambique.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:08Z"
+  },
+  {
+    "id": "awb_d89ad0423ca47dcb9aac",
+    "name": "Rádio Moçambique Emissor Provincial de Maputo",
+    "country": "MZ",
+    "subdivision": "Maputo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio",
+      "regional"
+    ],
+    "homepage": "https://www.rm.co.mz/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-mocambique.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:05Z"
+  },
+  {
     "id": "awb_72169ff5b8d1a0c3e8b4",
     "name": "Rádio Moçambique Emissor Provincial de Nampula",
     "country": "MZ",
@@ -245,6 +551,48 @@
     "updatedAt": "2026-12-13T18:23:41Z"
   },
   {
+    "id": "awb_93846d53fd09d0e8889c",
+    "name": "Rádio Moçambique Emissor Provincial de Sofala",
+    "country": "MZ",
+    "subdivision": "Sofala",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio",
+      "regional"
+    ],
+    "homepage": "https://www.rm.co.mz/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-mocambique.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:10Z"
+  },
+  {
+    "id": "awb_71c49178d5c029a7f131",
+    "name": "Rádio Moçambique Emissor Provincial do Niassa",
+    "country": "MZ",
+    "subdivision": "Niassa",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "public radio",
+      "regional"
+    ],
+    "homepage": "https://www.rm.co.mz/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-mocambique.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:13Z"
+  },
+  {
     "id": "awb_c13125b10f295c3b48d7",
     "name": "Rádio Moçambique Provincial Inhambane",
     "country": "MZ",
@@ -267,6 +615,27 @@
     "updatedAt": "2026-12-25T13:44:33Z"
   },
   {
+    "id": "awb_c5bf844449558d85989a",
+    "name": "Rádio Pax 103.0 FM Beira",
+    "country": "MZ",
+    "subdivision": "Sofala",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "catholic",
+      "religious"
+    ],
+    "homepage": "https://radiopax.org/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-pax-beira.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:17Z"
+  },
+  {
     "id": "awb_97fd9b9f2b0b1d8c4ed9",
     "name": "Rádio Terra",
     "country": "MZ",
@@ -287,6 +656,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-16T09:46:23Z"
+  },
+  {
+    "id": "awb_d166e448e29a4990758a",
+    "name": "RM Desporto 93.1 FM",
+    "country": "MZ",
+    "subdivision": "Maputo",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "public",
+      "sports"
+    ],
+    "tags": [
+      "public radio",
+      "sports"
+    ],
+    "homepage": "https://www.rm.co.mz/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-mocambique.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:37:01Z"
   },
   {
     "id": "awb_0cce6e6a27ff54ec4d27",

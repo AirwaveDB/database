@@ -705,6 +705,20 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_b6a0b8d866cbef4e8c91",
+    "name": "animez",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/animez",
+    "favicon": "https://assets.laut.fm/b2d3c12f353bdaf5c3c360f0489eb79b?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T21:50:47Z"
+  },
+  {
     "id": "awb_cd93ffaa3e0eb9f4d792",
     "name": "Antero",
     "country": "ID",
@@ -2634,6 +2648,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_6aba9dfa4e74304aefc4",
+    "name": "Grace Alone Radio",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [
+      "id"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "religious"
+    ],
+    "homepage": "https://gracealone.id/radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:42:58Z"
   },
   {
     "id": "awb_839a0efcbec9ca8f93ef",
@@ -5573,7 +5608,7 @@
     "id": "awb_456c25a63665fa28a2f8",
     "name": "Onix Radio",
     "country": "ID",
-    "subdivision": "Kalimantan Timur",
+    "subdivision": "Balikpapan",
     "languages": [
       "en",
       "id"
@@ -7641,8 +7676,29 @@
     "updatedAt": "2026-12-25T14:31:14Z"
   },
   {
+    "id": "awb_bc78f356e6822385b22a",
+    "name": "Radio Sahabat Kehidupan",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [
+      "id"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "religious"
+    ],
+    "homepage": "https://sahabatkehidupan.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:30:39Z"
+  },
+  {
     "id": "awb_68d4d4c74869261136d1",
-    "name": "RADIO SALVATOR",
+    "name": "Radio Salvator",
     "country": "ID",
     "subdivision": "Jakarta Raya",
     "languages": [
@@ -7650,20 +7706,16 @@
       "id"
     ],
     "categories": [
-      "oldies",
-      "pop",
-      "religious"
+      "pop"
     ],
     "tags": [
-      "oldies",
-      "pop",
-      "religious"
+      "pop"
     ],
-    "homepage": "https://www.radiosalvator.com/",
+    "homepage": "https://radiosalvator.com/",
     "favicon": "https://radiosalvator.com/wp-content/uploads/2024/06/logo-salvator.png",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-25T21:41:42Z"
+    "updatedAt": "2026-12-31T07:23:21Z"
   },
   {
     "id": "awb_b09e8ca0a023ce0aefc8",
@@ -8461,6 +8513,48 @@
     "updatedAt": "2026-12-13T19:26:02Z"
   },
   {
+    "id": "awb_10c40a79c63e7279072a",
+    "name": "RRI Pro 1 Ambon",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [
+      "id"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "news"
+    ],
+    "homepage": "https://rri.co.id/ambon",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T14:15:05Z"
+  },
+  {
+    "id": "awb_72c59fe61adf15a08c0e",
+    "name": "RRI Pro 1 Banda Aceh 97.7 FM",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [
+      "id"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "culture",
+      "education",
+      "news"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:22:22Z"
+  },
+  {
     "id": "awb_38cda568a4bba100c522",
     "name": "RRI Pro 1 Bandung",
     "country": "ID",
@@ -8584,6 +8678,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:11Z"
+  },
+  {
+    "id": "awb_89cf8137caab57b19cd8",
+    "name": "RRI Pro 1 Ranai 105.9",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [
+      "id"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "culture",
+      "education",
+      "news"
+    ],
+    "homepage": "https://rri.co.id/ranai",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:52:51Z"
   },
   {
     "id": "awb_9c7f30fd03cb45505b36",
@@ -10610,18 +10726,15 @@
       "en",
       "id"
     ],
-    "categories": [
-      "pop"
-    ],
+    "categories": [],
     "tags": [
-      "dangdut",
-      "pop"
+      "dangdut"
     ],
     "homepage": "https://www.tjandrafm.com/",
     "favicon": "https://i.imgur.com/NwN4rnC.jpeg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-30T02:47:13Z"
+    "updatedAt": "2026-12-31T07:04:54Z"
   },
   {
     "id": "awb_e30b54925828758d32cf",
@@ -10815,6 +10928,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-03T13:14:27Z"
+  },
+  {
+    "id": "awb_3bc90fdfe047fe29b0a4",
+    "name": "UTY FM Medari 90.7",
+    "country": "ID",
+    "subdivision": null,
+    "languages": [
+      "id"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://radiouty.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:50:53Z"
   },
   {
     "id": "awb_53998fbbf54314cc2bd8",
@@ -11212,6 +11346,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-21T09:15:43Z"
+  },
+  {
+    "id": "awb_8cbded059ea0103e148c",
+    "name": "X channel ID",
+    "country": "ID",
+    "subdivision": "Jakarta Raya",
+    "languages": [
+      "id"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://www.xchannel.id/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-21T09:09:36Z"
   },
   {
     "id": "awb_063c326a27bde93ac233",

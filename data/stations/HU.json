@@ -3965,6 +3965,27 @@
     "updatedAt": "2026-12-26T03:33:01Z"
   },
   {
+    "id": "awb_050d0a274decf9447e7c",
+    "name": "Music Mind Journey",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "ambient",
+      "electronic"
+    ],
+    "tags": [
+      "ambient-electronic",
+      "cinematic-electronic",
+      "synthwave"
+    ],
+    "homepage": "https://aweradio.app/@musicmindjourne",
+    "favicon": "https://hls.aweradio.app/stations/musicmindjourne/avatar-256.png?v=1798623286590",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T15:24:01Z"
+  },
+  {
     "id": "awb_7455a9fced09ffaf1fb5",
     "name": "Mustár Rádió",
     "country": "HU",
@@ -4274,6 +4295,25 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_72d78cf363ad2c0f257a",
+    "name": "Oxygen Fitness",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [],
+    "tags": [
+      "fitness",
+      "gym"
+    ],
+    "homepage": "https://oxygenmusic.hu/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:31:30Z"
   },
   {
     "id": "awb_d0efffa596364a6bba3b",
@@ -5411,35 +5451,6 @@
     "updatedAt": "2026-12-11T22:21:22Z"
   },
   {
-    "id": "awb_a7b2ff719b2f2ad4e52b",
-    "name": "Radio Glitchdom",
-    "country": "HU",
-    "subdivision": "Pest",
-    "languages": [
-      "de",
-      "en"
-    ],
-    "categories": [
-      "talk"
-    ],
-    "tags": [
-      "arts and culture",
-      "comedy",
-      "daily 21:00-21:40 budapest time",
-      "experimental radio",
-      "fiction",
-      "radio drama",
-      "satire",
-      "scheduled broadcast",
-      "spoken word"
-    ],
-    "homepage": "https://glitchdom.blog/radio/",
-    "favicon": "https://glitchdom.blog/wp-content/uploads/2026/12/radio-glitchdom-station-logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-26T21:03:00Z"
-  },
-  {
     "id": "awb_bdec5c6e2ed74f87025f",
     "name": "RADIO GROOVE",
     "country": "HU",
@@ -5672,6 +5683,34 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T16:35:45Z"
+  },
+  {
+    "id": "awb_ecd0af03e2ead7b594de",
+    "name": "Radio Trabigo",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "indie",
+      "music industry",
+      "news",
+      "pop",
+      "positive news",
+      "rock",
+      "technology"
+    ],
+    "homepage": "https://trabigo.cloud/radiostream.html",
+    "favicon": "https://trabigo.cloud/assets/img/trabigo-radio-icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T12:39:29Z"
   },
   {
     "id": "awb_9ba68f10c5896e17579f",
@@ -6929,6 +6968,51 @@
     "updatedAt": "2026-01-15T00:29:53Z"
   },
   {
+    "id": "awb_910f78dd863454ef4081",
+    "name": "Tilos Rádió Mesék",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "community",
+      "kids"
+    ],
+    "tags": [
+      "children",
+      "community radio",
+      "fairy tales"
+    ],
+    "homepage": "https://tilos.hu/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:41:47Z"
+  },
+  {
+    "id": "awb_d1dcba1720de039d05ab",
+    "name": "Tilos Rádió Okosodj!",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "community",
+      "talk"
+    ],
+    "tags": [
+      "community radio",
+      "talk"
+    ],
+    "homepage": "https://tilos.hu/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:21:23Z"
+  },
+  {
     "id": "awb_f617194cc1e5a02c79d0",
     "name": "TOP FM max",
     "country": "HU",
@@ -6979,6 +7063,57 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T14:23:40Z"
+  },
+  {
+    "id": "awb_6e9f14dcfc80ce9e7966",
+    "name": "Tordas Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "rock"
+    ],
+    "homepage": "http://tordasradio.wixsite.com/tordasradio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:03:24Z"
+  },
+  {
+    "id": "awb_6ef06f5422d1a0d372ae",
+    "name": "Trabigo Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "hungarian",
+      "indie",
+      "music industry",
+      "news",
+      "pop",
+      "positive news",
+      "rock",
+      "technology"
+    ],
+    "homepage": "https://trabigo.cloud/hu/radiostream.html",
+    "favicon": "https://trabigo.cloud/assets/img/trabigo-radio-icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T17:13:02Z"
   },
   {
     "id": "awb_0a8945cfe93ff5fea914",

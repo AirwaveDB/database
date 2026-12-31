@@ -48,6 +48,28 @@
     "updatedAt": "2026-01-30T21:49:01Z"
   },
   {
+    "id": "awb_3bb388949c0dd0bc0922",
+    "name": "AutoPostas Radijas",
+    "country": "LT",
+    "subdivision": null,
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "lithuanian music",
+      "pop"
+    ],
+    "homepage": "https://autopostas.lt/radijas2/",
+    "favicon": "https://autopostas.lt/wp-content/uploads/2026/11/autopostas-logotipas-kvadratas-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:58Z"
+  },
+  {
     "id": "awb_c0c6558b6b3a3f71ba17",
     "name": "AUTOPOSTAS RADIO",
     "country": "LT",
@@ -92,6 +114,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T19:28:36Z"
+  },
+  {
+    "id": "awb_e2927f511948904f0382",
+    "name": "broken teeth radio",
+    "country": "LT",
+    "subdivision": "Kauno miestas",
+    "languages": [
+      "en",
+      "lt"
+    ],
+    "categories": [],
+    "tags": [
+      "experimental"
+    ],
+    "homepage": "http://brokenteeth.space/",
+    "favicon": "https://voxfutura.space/noize/noize.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:58Z"
   },
   {
     "id": "awb_24d292dc00864b1d6bee",
@@ -319,6 +360,26 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_367002e184912a6a34e0",
+    "name": "Grand Boudoir Radio",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "classical"
+    ],
+    "tags": [
+      "classical"
+    ],
+    "homepage": "https://grandboudoir.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/grand-boudoir-radio.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:49Z"
+  },
+  {
     "id": "awb_cf872ae3f29be2745d96",
     "name": "Haze Pub Radio",
     "country": "LT",
@@ -456,6 +517,27 @@
     "updatedAt": "2026-12-27T21:39:12Z"
   },
   {
+    "id": "awb_6af3610090fca31edcdc",
+    "name": "Laluna Lounge",
+    "country": "LT",
+    "subdivision": "Klaipėdos miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chillout",
+      "lounge"
+    ],
+    "homepage": "https://m1play.15min.lt/laluna-lounge",
+    "favicon": "https://www.celsoazevedo.com/files/2026/laluna-lounge.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:40Z"
+  },
+  {
     "id": "awb_fa9df568f3ace18fbcf4",
     "name": "Leproradio",
     "country": "LT",
@@ -468,6 +550,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_61dc27283afb11cb07e1",
+    "name": "Lietus LAB",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "lithuanian music",
+      "pop"
+    ],
+    "homepage": "https://m1play.15min.lt/lietus-lab",
+    "favicon": "https://www.celsoazevedo.com/files/2026/lietus-lab.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:39Z"
   },
   {
     "id": "awb_3b9df165b3445861d93d",
@@ -516,46 +619,95 @@
     "updatedAt": "2026-12-01T22:46:54Z"
   },
   {
+    "id": "awb_41253756db207a61281f",
+    "name": "LRT 100",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "public"
+    ],
+    "tags": [
+      "lithuanian music",
+      "public radio"
+    ],
+    "homepage": "https://www.lrt.lt/mediateka/tiesiogiai/lrt-100",
+    "favicon": "https://www.celsoazevedo.com/files/2026/lrt-100.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:58:55Z"
+  },
+  {
     "id": "awb_d4a6447c29660ee5ed94",
     "name": "LRT Klasika",
     "country": "LT",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "classical",
+      "public"
+    ],
+    "tags": [
+      "classical",
+      "culture",
+      "public radio"
+    ],
     "homepage": "https://www.lrt.lt/mediateka/tiesiogiai/lrt-klasika",
     "favicon": "https://www.lrt.lt/favicon.ico",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-03-02T10:10:52Z"
+    "type": "public",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:58:52Z"
   },
   {
     "id": "awb_efca46ad37c9d4b22ed0",
     "name": "LRT Opus",
     "country": "LT",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "electronic",
+      "public"
+    ],
+    "tags": [
+      "alternative",
+      "electronic",
+      "public radio"
+    ],
     "homepage": "https://www.lrt.lt/mediateka/tiesiogiai/lrt-opus",
     "favicon": "https://www.lrt.lt/favicon.ico",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-08T11:34:16Z"
+    "type": "public",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:58:54Z"
   },
   {
     "id": "awb_0bc41bb8c33fee6ce463",
     "name": "LRT Radijas",
     "country": "LT",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
     "homepage": "https://www.lrt.lt/mediateka/tiesiogiai/lrt-radijas",
     "favicon": "https://www.lrt.lt/favicon.ico",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-03-02T10:19:41Z"
+    "type": "public",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:58:51Z"
   },
   {
     "id": "awb_903e8a0d6c521b0d2948",
@@ -616,6 +768,92 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-28T22:54:23Z"
+  },
+  {
+    "id": "awb_cad41bcb16d1cf3bc8c5",
+    "name": "M1 Dance Workout",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "electronic",
+      "workout"
+    ],
+    "homepage": "https://m1play.15min.lt/m1-dance-workout",
+    "favicon": "https://www.celsoazevedo.com/files/2026/m1-dance-workout.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:37Z"
+  },
+  {
+    "id": "awb_4c5d85581f22b536b8d5",
+    "name": "M1 Hitai #1",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://m1play.15min.lt/m1-hitai2",
+    "favicon": "https://www.celsoazevedo.com/files/2026/m1-hitai.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:36Z"
+  },
+  {
+    "id": "awb_c3e2119f9eae7691d194",
+    "name": "M1 Plius Drive",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://m1play.15min.lt/m1-plius-drive",
+    "favicon": "https://www.celsoazevedo.com/files/2026/m1-plius-drive.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:33Z"
+  },
+  {
+    "id": "awb_6cf07c8500c5a5893fcb",
+    "name": "M1 Plius Love",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "love songs",
+      "pop"
+    ],
+    "homepage": "https://m1play.15min.lt/m1-plius-love",
+    "favicon": "https://www.celsoazevedo.com/files/2026/m1-plius-love.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:34Z"
   },
   {
     "id": "awb_f15e74cb2b0a712a6b80",
@@ -696,13 +934,14 @@
     ],
     "tags": [
       "catholic",
-      "christian"
+      "christian",
+      "religious"
     ],
     "homepage": "http://www.marijosradijas.lt/",
-    "favicon": null,
+    "favicon": "https://www.marijosradijas.lt/apple-touch-icon.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:58:35Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:56:52Z"
   },
   {
     "id": "awb_c2d024a660715a50cb12",
@@ -1494,6 +1733,28 @@
     "updatedAt": "2026-12-13T15:29:31Z"
   },
   {
+    "id": "awb_065444fec5fbf3cb2e5d",
+    "name": "Radio ZW FUN",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "polish",
+      "pop",
+      "youth"
+    ],
+    "homepage": "https://zw.lt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-zw-fun.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:42Z"
+  },
+  {
     "id": "awb_76fdc963b7fbfc170d28",
     "name": "radio.audiomastering.lt",
     "country": "LT",
@@ -1549,6 +1810,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:24:47Z"
+  },
+  {
+    "id": "awb_899204204ae844997da0",
+    "name": "RadioUA.LT",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "education",
+      "talk",
+      "ukrainian music"
+    ],
+    "homepage": "https://radioua.lt/",
+    "favicon": "https://radioua.lt/upload/design/69b872cdbfeb56.44689014.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:44Z"
   },
   {
     "id": "awb_3f912881f09ee18fcbe8",
@@ -1655,6 +1938,28 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_a8cd5de302a8e80e18d7",
+    "name": "Rock FM (Lithuania)",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "alternative rock",
+      "classic rock",
+      "rock"
+    ],
+    "homepage": "https://rockfm.lt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rock-fm-lithuania.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:26Z"
+  },
+  {
     "id": "awb_74b1e1c44c209b9f5ce0",
     "name": "Rock Radio",
     "country": "LT",
@@ -1673,6 +1978,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:45Z"
+  },
+  {
+    "id": "awb_346340ac256f0130f710",
+    "name": "RS2 97.8 (Šiauliai)",
+    "country": "LT",
+    "subdivision": "Šiaulių miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://rs2.lt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rs2-lithuania.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:28Z"
   },
   {
     "id": "awb_8766fb53e3e604bc1cee",
@@ -1709,6 +2037,29 @@
     "updatedAt": "2026-01-15T00:51:12Z"
   },
   {
+    "id": "awb_0e37e1580619b89e4af5",
+    "name": "Suano FM",
+    "country": "LT",
+    "subdivision": "Šiaulių miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "ai music",
+      "instrumental",
+      "piano",
+      "pop"
+    ],
+    "homepage": "https://suano-server.onrender.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/suano-fm.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:48Z"
+  },
+  {
     "id": "awb_f8f91a9bb4a1b80ab310",
     "name": "Super FM",
     "country": "LT",
@@ -1725,6 +2076,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T10:38:46Z"
+  },
+  {
+    "id": "awb_4887de1f3fd0a323fbbf",
+    "name": "Super FM (Lithuania)",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://europeanhitradio.lt/super-fm",
+    "favicon": "https://www.celsoazevedo.com/files/2026/super-fm-lithuania.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:57Z"
   },
   {
     "id": "awb_04082abdc1ffae05583d",
@@ -1797,6 +2170,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T04:06:37Z"
+  },
+  {
+    "id": "awb_918c3ba7a09cfe211ca7",
+    "name": "Tauragės radijas 98.2",
+    "country": "LT",
+    "subdivision": "Tauragė",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "local radio",
+      "news",
+      "pop"
+    ],
+    "homepage": "https://www.tauragesradijas.lt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/taurages-radijas.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:56:30Z"
   },
   {
     "id": "awb_62cd6e71ede8d3312e26",
@@ -1898,19 +2294,24 @@
     "id": "awb_a4695698b21ba968fd5c",
     "name": "Vaikų radijas",
     "country": "LT",
-    "subdivision": null,
+    "subdivision": "Vilniaus miestas",
     "languages": [
       "lt"
     ],
-    "categories": [],
+    "categories": [
+      "kids"
+    ],
     "tags": [
+      "children",
+      "fairy tales",
+      "kids",
       "uab proarsa"
     ],
     "homepage": "http://www.vaikuradijas.lt/",
     "favicon": "http://www.vaikuradijas.lt/favicon.ico",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T05:17:04Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:56:55Z"
   },
   {
     "id": "awb_2bc3ad4216e92905fd85",
@@ -1954,6 +2355,7 @@
     "tags": [
       "christian",
       "klaipėda",
+      "religious",
       "uab aukštaitijos radijas",
       "uab centro medija",
       "uab labas"
@@ -1961,8 +2363,30 @@
     "homepage": "http://xfm.lt/",
     "favicon": "http://xfm.lt/favicon.ico",
     "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:56:53Z"
+  },
+  {
+    "id": "awb_374e72a45bac2ea7a677",
+    "name": "XXL FM (Lithuania)",
+    "country": "LT",
+    "subdivision": null,
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://www.facebook.com/xxlfm/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/xxl-fm-lithuania.jpg",
+    "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:09:18Z"
+    "updatedAt": "2026-12-31T01:56:31Z"
   },
   {
     "id": "awb_472090b58e31ca994576",
@@ -1973,11 +2397,15 @@
       "lt"
     ],
     "categories": [
-      "news"
+      "news",
+      "talk"
     ],
     "tags": [
+      "business",
       "lietuvos zinios",
       "lithuanian news radio",
+      "news",
+      "talk",
       "zinios",
       "zinios is lietuvos",
       "ziniu radijas",
@@ -1987,8 +2415,8 @@
     "homepage": "http://www.ziniuradijas.lt/",
     "favicon": "http://www.ziniuradijas.lt/favicon/mstile-70x70.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:13:40Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:56:51Z"
   },
   {
     "id": "awb_6962638f370f3c2698f8",
@@ -2147,12 +2575,18 @@
     "languages": [
       "ru"
     ],
-    "categories": [],
-    "tags": [],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
     "homepage": "https://radiosignal.news/",
-    "favicon": null,
+    "favicon": "https://radiosignal.news/wp-content/uploads/2025/02/cropped-signal_favicon-192x192.jpg",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-23"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T01:56:43Z"
   }
 ]

@@ -208,6 +208,20 @@
     "updatedAt": "2026-12-27T22:16:50Z"
   },
   {
+    "id": "awb_9c54c6e481cbc9812760",
+    "name": "20ft Radio",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://20ftradio.net/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:19:23Z"
+  },
+  {
     "id": "awb_b3cb0fb3587a67f20f1c",
     "name": "7 Rays Radio",
     "country": "UA",
@@ -496,6 +510,25 @@
     "updatedAt": "2026-12-11T19:43:43Z"
   },
   {
+    "id": "awb_1bc23e1bf2e5e1f08016",
+    "name": "Dance FM",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "house"
+    ],
+    "homepage": "https://lux.fm/radio/dance-fm",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/02870515-5a39-41cb-9dcb-bb558dda673e.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:12Z"
+  },
+  {
     "id": "awb_1644b32fde06cf42575e",
     "name": "DJFM",
     "country": "UA",
@@ -525,13 +558,15 @@
     "tags": [
       "dance",
       "music",
-      "pop"
+      "other",
+      "pop",
+      "varied"
     ],
     "homepage": "https://djfm.ua/",
-    "favicon": null,
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241110_104536688.jpg?alt=media&token=283f1a5c-c8df-4193-9771-9c85a3e09078",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-25T13:13:15Z"
   },
   {
     "id": "awb_a1de8551a9b8aec590e1",
@@ -685,6 +720,25 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_322ceaa5335d706b68a9",
+    "name": "Europa Plus Kyiv 107.0",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://europaplus.kiev.ua/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:53:00Z"
+  },
+  {
     "id": "awb_44f587fa3ae792da61a1",
     "name": "EuropaRussia",
     "country": "UA",
@@ -699,6 +753,85 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T06:04:00Z"
+  },
+  {
+    "id": "awb_636750ded57312c6b856",
+    "name": "Fiesta FM",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin",
+      "pop"
+    ],
+    "tags": [
+      "latin",
+      "pop"
+    ],
+    "homepage": "https://lux.fm/radio/fiesta-fm",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/4b5f7e9e-ae7e-41fd-8a42-fcb34d9f07b7.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:09Z"
+  },
+  {
+    "id": "awb_01d9fda424288292c44b",
+    "name": "First FM",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "electronic"
+    ],
+    "homepage": "https://lux.fm/radio/first-fm",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/699413e8-39ed-4804-92c4-14a3af79608b.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:12Z"
+  },
+  {
+    "id": "awb_d0956c67589d03e606e3",
+    "name": "Fitness FM",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "workout"
+    ],
+    "homepage": "https://lux.fm/radio/fitness-fm",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/4184ef50-b28e-4c1f-878a-7e1876aa258e.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:14Z"
+  },
+  {
+    "id": "awb_7bc98832466806d5c7d8",
+    "name": "Flash Radio",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "pop"
+    ],
+    "homepage": "https://play.tavr.media/flashradio/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/flash_radio_220x220.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:57Z"
   },
   {
     "id": "awb_188abd67b2ea2edddd81",
@@ -743,6 +876,46 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_21c22bcd7e83c18eaa52",
+    "name": "FM Галичина",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "ukrainian music"
+    ],
+    "homepage": "https://galychyna.fm/",
+    "favicon": "https://galychyna.fm/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:19Z"
+  },
+  {
+    "id": "awb_b87e4994796980e6d48b",
+    "name": "Fresh Rock",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "alternative",
+      "rock"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:29:11Z"
   },
   {
     "id": "awb_4b90cf104bb74d1c916f",
@@ -800,6 +973,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_69bbe5e90be88c6ebacc",
+    "name": "Greatest Songs Radio",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://mjoyradio.com/",
+    "favicon": "https://mjoyradio.com/favicons/apple-touch-icon.png?v=31a4bc0a",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:46Z"
   },
   {
     "id": "awb_ab82cf6afd6249fe807c",
@@ -977,6 +1170,25 @@
     "updatedAt": "2026-12-12T02:58:49Z"
   },
   {
+    "id": "awb_a7816ebfa30c0e0867b7",
+    "name": "Ibiza FM",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "house"
+    ],
+    "homepage": "https://lux.fm/radio/ibiza-fm",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/9043dac6-8ce5-480e-b15f-ae47ab599b79.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:11Z"
+  },
+  {
     "id": "awb_00c23252d42a569bb2a4",
     "name": "Informator FM",
     "country": "UA",
@@ -1053,6 +1265,27 @@
     "updatedAt": "2026-12-12T03:00:17Z"
   },
   {
+    "id": "awb_ff4d1e091d6181e49247",
+    "name": "K-Pop 24 (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "ko"
+    ],
+    "categories": [
+      "anime",
+      "pop"
+    ],
+    "tags": [
+      "k-pop"
+    ],
+    "homepage": "https://lux.fm/radio/k-pop-24",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/1db78cb6-f395-406c-8752-9cc63bc04114.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:04Z"
+  },
+  {
     "id": "awb_44da8f36eba601338eb6",
     "name": "K-Pop Radio",
     "country": "UA",
@@ -1072,6 +1305,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_8c94f47d0db035689714",
+    "name": "K-Pop Radio (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "ko"
+    ],
+    "categories": [
+      "anime",
+      "pop"
+    ],
+    "tags": [
+      "k-pop"
+    ],
+    "homepage": "https://play.tavr.media/kpopradio/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/KPOP_Radio_logo_220x220.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:54Z"
   },
   {
     "id": "awb_da83ff492142a326f47c",
@@ -1317,6 +1571,26 @@
     "updatedAt": "2026-12-28T21:20:37Z"
   },
   {
+    "id": "awb_dc325505dd6c3dfe3423",
+    "name": "Kredens Cafe Radio",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [],
+    "categories": [
+      "ambient",
+      "pop"
+    ],
+    "tags": [
+      "lounge",
+      "pop"
+    ],
+    "homepage": "https://mjoyradio.com/",
+    "favicon": "https://mjoyradio.com/favicons/apple-touch-icon.png?v=31a4bc0a",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:53Z"
+  },
+  {
     "id": "awb_adc60a5257b4c312f7a1",
     "name": "Kyiv 98 FM",
     "country": "UA",
@@ -1489,6 +1763,25 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_58e01a65f5335e446ff0",
+    "name": "Love FM",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "love songs",
+      "pop"
+    ],
+    "homepage": "https://lux.fm/radio/love-fm",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/691374a8-06e4-4457-bef7-5c89aeef6644.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:10Z"
   },
   {
     "id": "awb_c6d507c4df6e1835a856",
@@ -1719,6 +2012,47 @@
     "updatedAt": "2026-12-11T19:48:39Z"
   },
   {
+    "id": "awb_be91ea591abe09f2b436",
+    "name": "Misto FM Beats",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [],
+    "tags": [
+      "indie dance",
+      "nu disco"
+    ],
+    "homepage": "https://mistofm.com/beats",
+    "favicon": "https://mistofm.com/assets/img/seo/beats/1200x1200.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:39Z"
+  },
+  {
+    "id": "awb_a55bc6754a8b73fad70e",
+    "name": "Misto FM Deep",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "ambient",
+      "electronic"
+    ],
+    "tags": [
+      "chillout",
+      "deep house"
+    ],
+    "homepage": "https://mistofm.com/deep",
+    "favicon": "https://mistofm.com/assets/img/seo/deep/1200x1200.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:37Z"
+  },
+  {
     "id": "awb_224fceca3a7f21d58e24",
     "name": "Misto FM Juda",
     "country": "UA",
@@ -1760,6 +2094,41 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_4228331387d7976efe4d",
+    "name": "Momingmy radio",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://momingmy.tk/",
+    "favicon": "https://momingmy.tk/assets/images/elicicon-96x96.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-07-24T15:38:10Z"
+  },
+  {
+    "id": "awb_6abb1a48bd92200079fe",
+    "name": "Mousse Radio",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [],
+    "categories": [
+      "ambient",
+      "jazz"
+    ],
+    "tags": [
+      "chillout",
+      "jazz",
+      "lounge"
+    ],
+    "homepage": "https://mjoyradio.com/",
+    "favicon": "https://mjoyradio.com/favicons/apple-touch-icon.png?v=31a4bc0a",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:41Z"
+  },
+  {
     "id": "awb_89b021ddb3fca9e88983",
     "name": "Music Radio",
     "country": "UA",
@@ -1774,6 +2143,46 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T18:50:59Z"
+  },
+  {
+    "id": "awb_88862cbca5946055dddf",
+    "name": "Music Radio (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://play.tavr.media/musicradio/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/Music_Radio_logo_220x220.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:58Z"
+  },
+  {
+    "id": "awb_9ab5be2803e668ddc217",
+    "name": "NewDay FM (Житомир)",
+    "country": "UA",
+    "subdivision": "Zhytomyrska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "pop"
+    ],
+    "homepage": "https://www.newday.org.ua/",
+    "favicon": "https://www.newday.org.ua/wp-content/uploads/2026/12/cropped-3-180x180.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:32Z"
   },
   {
     "id": "awb_5ce5c9b99ff4fa12fb39",
@@ -1812,6 +2221,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_eb8dcdf0e0f3696bdc9f",
+    "name": "One FM (Чернігів)",
+    "country": "UA",
+    "subdivision": "Chernihivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "house",
+      "nu disco"
+    ],
+    "homepage": "https://1fm.cn.ua/",
+    "favicon": "https://1fm.cn.ua/icon?6550cb8e315c3b8c",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:34Z"
   },
   {
     "id": "awb_eefea28997e0072d50ff",
@@ -1990,6 +2421,26 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
+    "id": "awb_a4263b4fab559070c08b",
+    "name": "Radio Black",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hip hop",
+      "rnb",
+      "urban"
+    ],
+    "homepage": "https://play.tavr.media/radioblack/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/radioBlack_logo_220x220.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:55Z"
+  },
+  {
     "id": "awb_d4bcf8463c7adef6dee5",
     "name": "Radio Dance",
     "country": "UA",
@@ -2004,6 +2455,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T00:20:55Z"
+  },
+  {
+    "id": "awb_38f039b9d9496868e73f",
+    "name": "Radio EgoЇсти",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "punk",
+      "rock"
+    ],
+    "tags": [
+      "alternative",
+      "punk",
+      "rock"
+    ],
+    "homepage": "https://mjoy.ua/radio/ego/",
+    "favicon": "https://mjoyradio.com/favicons/apple-touch-icon.png?v=31a4bc0a",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:43Z"
   },
   {
     "id": "awb_f89c4c7e069fbff7611f",
@@ -2056,6 +2530,26 @@
     "updatedAt": "2026-12-26T08:08:14Z"
   },
   {
+    "id": "awb_c150245d36a2b4675c16",
+    "name": "Radio Gold (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "oldies"
+    ],
+    "homepage": "https://play.tavr.media/radiogold/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/RadioGold_logo_220x220.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:55Z"
+  },
+  {
     "id": "awb_0c6176e84d0789d8c4aa",
     "name": "Radio Gold Ukraine",
     "country": "UA",
@@ -2068,6 +2562,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_1ba7024ab0be16c7f5e0",
+    "name": "Radio Italiana (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "it"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "italian music",
+      "pop"
+    ],
+    "homepage": "https://play.tavr.media/radioitaliana/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/RadioItaliana_220x220.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:57Z"
   },
   {
     "id": "awb_0eec24ecb72f3366a2e0",
@@ -2158,6 +2673,46 @@
     "updatedAt": "2026-12-11T20:02:19Z"
   },
   {
+    "id": "awb_92c29874521faf4a8fc0",
+    "name": "Radio Jazz FromUA",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "jazz",
+      "ukrainian music"
+    ],
+    "homepage": "https://play.tavr.media/radiojazz/ukr/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/RadioJAZZ_FROMUA_228x228.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:52Z"
+  },
+  {
+    "id": "awb_532675e4880bd0800699",
+    "name": "Radio Jazz Gold (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "classic jazz",
+      "jazz"
+    ],
+    "homepage": "https://play.tavr.media/radiojazz/gold/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/RadioJAZZ_GOLD_228x228.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:50Z"
+  },
+  {
     "id": "awb_737c3b2f38ed469918f5",
     "name": "Radio Jazz Gold FM",
     "country": "UA",
@@ -2178,6 +2733,44 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T15:45:52Z"
+  },
+  {
+    "id": "awb_f3dd58965982f9561373",
+    "name": "Radio Jazz Groove",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "groove",
+      "jazz"
+    ],
+    "homepage": "https://play.tavr.media/radiojazz/groove/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/RadioJAZZ_GROOVE_228x228.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:55Z"
+  },
+  {
+    "id": "awb_9c88cf99c37acd978315",
+    "name": "Radio Jazz Light",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "jazz",
+      "smooth jazz"
+    ],
+    "homepage": "https://play.tavr.media/radiojazz/light/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/RadioJAZZ_LIGHT_228x228.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:51Z"
   },
   {
     "id": "awb_0bf209874c6bd4ffc3d1",
@@ -2247,6 +2840,28 @@
     "updatedAt": "2026-01-15T02:01:25Z"
   },
   {
+    "id": "awb_d78a4d9ac28c4c98585d",
+    "name": "Radio M",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "religious",
+      "talk"
+    ],
+    "tags": [
+      "christian",
+      "talk"
+    ],
+    "homepage": "https://radiom.ua/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:50Z"
+  },
+  {
     "id": "awb_1f1ff7eadbf8ec782504",
     "name": "Radio Maria Ukraine",
     "country": "UA",
@@ -2302,6 +2917,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T02:10:50Z"
+  },
+  {
+    "id": "awb_ac5d68494a1d3ad4e78c",
+    "name": "Radio Nezalezhnist 106.7",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "news"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T20:56:17Z"
   },
   {
     "id": "awb_2540e989731a5dd736f5",
@@ -2399,6 +3034,44 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_758c59735c0da09c4c06",
+    "name": "Radio Relax (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [],
+    "tags": [
+      "easy listening",
+      "relax"
+    ],
+    "homepage": "https://play.tavr.media/radiorelax/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/Relax_Efir_220x220.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:48Z"
+  },
+  {
+    "id": "awb_417663e8347f3eb2835f",
+    "name": "Radio Relax Cafe",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "easy listening",
+      "lounge"
+    ],
+    "homepage": "https://play.tavr.media/radiorelax/cafe/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/Relax_Cafe_220x220.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:52Z"
+  },
+  {
     "id": "awb_ec327bb0ef833cd36157",
     "name": "Radio Relax Christmas",
     "country": "UA",
@@ -2413,6 +3086,67 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_75a4116277b5f2ea48f5",
+    "name": "Radio Relax Українською",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [],
+    "tags": [
+      "easy listening",
+      "relax",
+      "ukrainian music"
+    ],
+    "homepage": "https://play.tavr.media/radiorelax/ukr/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/Relax_Ukr_220x220.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:49Z"
+  },
+  {
+    "id": "awb_213d80d5e6f44a377d5a",
+    "name": "Radio Respect",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "pop"
+    ],
+    "homepage": "https://radiorespect.com.ua/",
+    "favicon": "https://radiorespect.com.ua/wp-content/uploads/2026/07/cropped-favicon-180x180.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:35Z"
+  },
+  {
+    "id": "awb_6aa2ce8fd3a6a4195a54",
+    "name": "Radio Ritmo Latino",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "latin"
+    ],
+    "homepage": "https://play.tavr.media/radioritmolatino/",
+    "favicon": "https://play.tavr.media/static/image/logo/Radio_RitmoLatino_220x220.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:58Z"
   },
   {
     "id": "awb_1b994df5861547a69d9a",
@@ -2667,6 +3401,27 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_3126245e21ecacd4f862",
+    "name": "Radio Sprotyv",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "ukrainian music"
+    ],
+    "homepage": "https://www.radiosprotyv.com/",
+    "favicon": "https://static.wixstatic.com/media/9e9a13_45eed5c37e96456782e47ab2ae940244%7Emv2.jpg/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/9e9a13_45eed5c37e96456782e47ab2ae940244%7Emv2.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:39Z"
+  },
+  {
     "id": "awb_a95b15e892aed0e9ee5c",
     "name": "Radio SunFM",
     "country": "UA",
@@ -2719,6 +3474,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_9c2545d27bcd90bb9142",
+    "name": "Radio Ukraine International",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://ukr.radio/channel.html?channelID=4",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:49:38Z"
   },
   {
     "id": "awb_a4e2d69156f6908ad0fe",
@@ -2989,6 +3764,29 @@
     "updatedAt": "2026-12-28T09:39:14Z"
   },
   {
+    "id": "awb_481c276f786973ed897c",
+    "name": "RzK - Radio z Kryjivky (HD)",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "punk",
+      "rock"
+    ],
+    "tags": [
+      "alternative",
+      "punk",
+      "rock"
+    ],
+    "homepage": "https://mjoy.ua/radio/rzk/",
+    "favicon": "https://mjoyradio.com/favicons/apple-touch-icon.png?v=31a4bc0a",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:48Z"
+  },
+  {
     "id": "awb_722d9cb5506c821eedec",
     "name": "S1lhoutte Phonk FM",
     "country": "UA",
@@ -3161,6 +3959,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T22:52:12Z"
+  },
+  {
+    "id": "awb_0b5c100ec5b514380ed3",
+    "name": "Sribne FM",
+    "country": "UA",
+    "subdivision": "Chernihivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "folk",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "folk",
+      "news",
+      "pop"
+    ],
+    "homepage": "https://www.sribne.com/",
+    "favicon": "https://www.sribne.com/assets/images/system/ico/apple-touch-icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:35Z"
   },
   {
     "id": "awb_2b57d140cda13208346b",
@@ -3539,6 +4361,31 @@
     "updatedAt": "2026-12-25T17:59:44Z"
   },
   {
+    "id": "awb_7d76bf13a1fe1507b044",
+    "name": "Uawave",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "metal",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "gaming",
+      "hard rock",
+      "heavy metal",
+      "ost",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/uawave",
+    "favicon": "https://assets.laut.fm/0d552a228108a07bd4f694ea93436532?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T08:18:31Z"
+  },
+  {
     "id": "awb_8ac1d3d3592853b306a7",
     "name": "Ulyublene radio Horodyshche 98 FM",
     "country": "UA",
@@ -3557,6 +4404,25 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_8531b4726176fb6140f4",
+    "name": "Urban Space Radio",
+    "country": "UA",
+    "subdivision": "Ivano-Frankivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [],
+    "tags": [
+      "alternative",
+      "indie"
+    ],
+    "homepage": "https://urbanspaceradio.com/",
+    "favicon": "https://urbanspaceradio.com/wp-content/uploads/2021/09/cropped-favicon-1-180x180.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:29Z"
   },
   {
     "id": "awb_07541f3fb0f4dc8862a6",
@@ -3753,6 +4619,29 @@
     "updatedAt": "2026-12-25T21:48:14Z"
   },
   {
+    "id": "awb_e3bcf10af6123347b6eb",
+    "name": "Армія FM (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "military",
+      "news",
+      "pop"
+    ],
+    "homepage": "https://www.armyfm.com.ua/",
+    "favicon": "https://www.armyfm.com.ua/apple-touch-icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:30Z"
+  },
+  {
     "id": "awb_948644246e1ce59036d6",
     "name": "Атмосфера лаундж",
     "country": "UA",
@@ -3865,6 +4754,26 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_8625d66a537ede46bbcb",
+    "name": "Броди FM",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:22Z"
+  },
+  {
     "id": "awb_cc9a83ca2d740fa773d2",
     "name": "Буковинська Хвиля",
     "country": "UA",
@@ -3887,6 +4796,48 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T18:07:04Z"
+  },
+  {
+    "id": "awb_c234664f5b200e1eba60",
+    "name": "Буське радіо",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "http://www.buskeradio.in.ua/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:26Z"
+  },
+  {
+    "id": "awb_04deced054eee2a286a2",
+    "name": "Вишня FM",
+    "country": "UA",
+    "subdivision": "Poltavska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "news",
+      "pop"
+    ],
+    "homepage": "https://www.vshn.media/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:32Z"
   },
   {
     "id": "awb_20c44fa75bb2c4b2f4c2",
@@ -3976,6 +4927,26 @@
     "updatedAt": "2026-12-26T05:30:46Z"
   },
   {
+    "id": "awb_ca1e42772fdb95df13e8",
+    "name": "Голос Стрия",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://golosstryia.in.ua/",
+    "favicon": "https://golosstryia.in.ua/images/Logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:24Z"
+  },
+  {
     "id": "awb_0d02521ada74425091de",
     "name": "Громадське радіо",
     "country": "UA",
@@ -4034,6 +5005,47 @@
     "updatedAt": "2026-12-25T13:21:40Z"
   },
   {
+    "id": "awb_3fade34ab84d5b74618f",
+    "name": "Гуляй Радіо (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "party",
+      "pop"
+    ],
+    "homepage": "https://play.tavr.media/guliayradio/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/GuliayRadio_logo_220x220.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:53Z"
+  },
+  {
+    "id": "awb_1e03cf0681fd4e97a986",
+    "name": "Джазова Хвиля",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "jazz"
+    ],
+    "homepage": "https://jazzwave.online/",
+    "favicon": "https://jazzwave.online/wp-content/uploads/2026/08/jazzwave-icon-300x300.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:37Z"
+  },
+  {
     "id": "awb_1c7ae5bab5c099a0eefb",
     "name": "Єден радіо",
     "country": "UA",
@@ -4081,6 +5093,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T10:52:14Z"
+  },
+  {
+    "id": "awb_c35cdabd965d3cdf7666",
+    "name": "Жидачів FM (HD)",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://www.facebook.com/radio.zhydachiv/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:20Z"
   },
   {
     "id": "awb_1dea59a88a14c679fef3",
@@ -4247,6 +5279,27 @@
     "updatedAt": "2026-12-26T03:38:40Z"
   },
   {
+    "id": "awb_c99750e55b7568f577a6",
+    "name": "Країна ФМ (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "ukrainian music"
+    ],
+    "homepage": "https://krainafm.com.ua/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:29Z"
+  },
+  {
     "id": "awb_e75fc27c0b1d2c4ce1c5",
     "name": "Львівська хвиля (32 кбіт/с)",
     "country": "UA",
@@ -4261,6 +5314,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T10:02:45Z"
+  },
+  {
+    "id": "awb_8ec6e2794de9a4aa4488",
+    "name": "Львівська хвиля (HD)",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://lviv.fm/",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/aae21019-715c-4c44-ab89-205049111063.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:20Z"
   },
   {
     "id": "awb_1fd75474b2eaba50a303",
@@ -4295,6 +5369,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-28T01:01:48Z"
+  },
+  {
+    "id": "awb_2a9b1e0aedc2dfa037f8",
+    "name": "Люкс FM Львів (HD)",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://lviv.lux.fm/",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/eb6f6a3a-3d26-4e59-beeb-67561c9c2c0d.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:01Z"
   },
   {
     "id": "awb_24b971b7ffeb3b0c4ccb",
@@ -4383,6 +5478,228 @@
     "updatedAt": "2026-12-25T15:28:04Z"
   },
   {
+    "id": "awb_1792a05cd8f81525f576",
+    "name": "Люкс ФМ Chill and Relax (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chillout",
+      "relax"
+    ],
+    "homepage": "https://lux.fm/radio/chill",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/68145234-1c7d-483f-9461-d2d046fa83eb.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:03Z"
+  },
+  {
+    "id": "awb_bc357b2d07ed2fded9ef",
+    "name": "Люкс ФМ Dance",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "house"
+    ],
+    "homepage": "https://lux.fm/radio/lux-fm-dance",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/2149fba4-cd0f-48c5-85de-c5950c543f2e.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:07Z"
+  },
+  {
+    "id": "awb_171e0896c098e7745988",
+    "name": "Люкс ФМ Ibiza",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "house"
+    ],
+    "homepage": "https://lux.fm/radio/ibiza",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/8fe2abff-a7f5-4962-a6b8-f63458ef1e9a.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:06Z"
+  },
+  {
+    "id": "awb_e475b21a385dc06cef6b",
+    "name": "Люкс ФМ K-POP",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "ko"
+    ],
+    "categories": [
+      "anime",
+      "pop"
+    ],
+    "tags": [
+      "k-pop"
+    ],
+    "homepage": "https://lux.fm/radio/lyuks-fm-k-pop",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/4fe2a111-13a8-4575-bdf9-6a300785482d.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:09Z"
+  },
+  {
+    "id": "awb_cb00cdacc3cf8f4e4f96",
+    "name": "Люкс ФМ Latino",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin",
+      "pop"
+    ],
+    "tags": [
+      "latin",
+      "pop"
+    ],
+    "homepage": "https://lux.fm/radio/lux-fm-latino",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/2a67341a-7852-4f09-bbe2-327b390b5c00.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:06Z"
+  },
+  {
+    "id": "awb_4d716d927b108a2bfb47",
+    "name": "Люкс ФМ Sport",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "pop",
+      "workout"
+    ],
+    "homepage": "https://lux.fm/radio/lux-fm-sport",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/801915e5-ac6c-48d3-94bc-bfdd163b1ca6.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:09Z"
+  },
+  {
+    "id": "awb_8816a7045fd5826ce5ba",
+    "name": "Люкс ФМ Анекдот",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "comedy",
+      "humor",
+      "pop"
+    ],
+    "homepage": "https://lux.fm/radio/lyuks-fm-anekdot",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/8809d68d-7474-4409-b16c-e633000b5bdd.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:08Z"
+  },
+  {
+    "id": "awb_807e4133abd57cabf2ba",
+    "name": "Люкс ФМ Золоті хіти (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "oldies"
+    ],
+    "homepage": "https://lux.fm/",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/430cb320-7bcf-43e7-8b1f-6c7a97e47dc8.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:02Z"
+  },
+  {
+    "id": "awb_b7941b60f96f110719dd",
+    "name": "Люкс ФМ Сучасні хіти (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://lux.fm/",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/76772445-16c0-46ca-ba57-5db5265d292d.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:02Z"
+  },
+  {
+    "id": "awb_c1c00c8c371516b2e667",
+    "name": "Люкс ФМ Тільки хіти",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://lux.fm/radio/hits",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/c6f8a697-5228-4300-85f8-4aa6229dbe76.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:04Z"
+  },
+  {
+    "id": "awb_d9026b96738dc152b86c",
+    "name": "Люкс ФМ Українські хіти (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "ukrainian music"
+    ],
+    "homepage": "https://lux.fm/",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/e44c8290-ceff-4660-b8e6-4ab336fd892e.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:05Z"
+  },
+  {
     "id": "awb_cccbbab06442a3f5acce",
     "name": "Мелодія FM",
     "country": "UA",
@@ -4399,6 +5716,28 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_5a1be2981137c41a63a7",
+    "name": "Мелодія FM (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1990s",
+      "2000s",
+      "pop"
+    ],
+    "homepage": "https://play.tavr.media/melodiafm/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/MelodiaFM_Efir_new_228x228.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:48Z"
   },
   {
     "id": "awb_6f9924eeb867e171c6f8",
@@ -4456,6 +5795,45 @@
     "updatedAt": "2026-12-27T07:27:15Z"
   },
   {
+    "id": "awb_cd734117860e9f8d562a",
+    "name": "Мелодія FM Disco (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "disco",
+      "pop"
+    ],
+    "homepage": "https://play.tavr.media/melodiafm/disco/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/MelodiaFM_Disco_220x220.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:46Z"
+  },
+  {
+    "id": "awb_686ca4b7084ab44ed0a1",
+    "name": "Мелодія FM International (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://play.tavr.media/melodiafm/int/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/MelodiaFM_International_220x220.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:46Z"
+  },
+  {
     "id": "awb_68ccb34bed6108b462ce",
     "name": "Мелодія FM Romantic",
     "country": "UA",
@@ -4478,6 +5856,25 @@
     "updatedAt": "2026-01-14T23:59:15Z"
   },
   {
+    "id": "awb_bb6ac32add15d356b64a",
+    "name": "Мелодія FM Romantic (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "love songs",
+      "pop"
+    ],
+    "homepage": "https://play.tavr.media/melodiafm/romantic/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/MelodiaFM_Romantic_220x220.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:49Z"
+  },
+  {
     "id": "awb_4365fc5f1d575e406539",
     "name": "Мелодія Int",
     "country": "UA",
@@ -4496,6 +5893,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:37:33Z"
+  },
+  {
+    "id": "awb_44c9a947b03dc2e92ca4",
+    "name": "Ми з України",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "folk",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "folk",
+      "pop",
+      "rock",
+      "ukrainian music"
+    ],
+    "homepage": "https://myzukrainy.com/",
+    "favicon": "https://myzukrainy.com/icons/icon-512x512.png?v=e681747aa940f1aae032dc85f4c481af",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:47Z"
   },
   {
     "id": "awb_0aaefe76ef492dee87fb",
@@ -4583,6 +6005,28 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_cfb3181b1cdc069f130f",
+    "name": "Наше Радіо УкрТоп100",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "ukrainian music"
+    ],
+    "homepage": "https://play.tavr.media/nasheradio/ukr/",
+    "favicon": "https://play.tavr.media/static/image/nashe/NasheRadio_UkrTOP100_228x228.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:47Z"
+  },
+  {
     "id": "awb_70317e2f71f5906c692c",
     "name": "Одесса радио",
     "country": "UA",
@@ -4663,6 +6107,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_fd511342c070276b5fd8",
+    "name": "Перше Ізмаїльське",
+    "country": "UA",
+    "subdivision": "Odeska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chillout",
+      "lounge",
+      "nu disco"
+    ],
+    "homepage": "https://1izmail.com/",
+    "favicon": "https://1izmail.com/wp-content/uploads/2026/02/cropped-icon_ukr-180x180.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:34Z"
   },
   {
     "id": "awb_e5ecfcfd093ecb60547e",
@@ -4822,6 +6288,27 @@
     "updatedAt": "2026-01-15T03:38:47Z"
   },
   {
+    "id": "awb_2d1e25ff749d756923d8",
+    "name": "Радіо 10",
+    "country": "UA",
+    "subdivision": "Chernivetska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://radio10.ua/",
+    "favicon": "https://radio10.ua/templates/jblank/favicon/apple-icon-180x180.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:25Z"
+  },
+  {
     "id": "awb_fa76fa09fc351775d3fa",
     "name": "Радіо C4",
     "country": "UA",
@@ -4854,6 +6341,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T00:42:04Z"
+  },
+  {
+    "id": "awb_724bcae001092ff53391",
+    "name": "Радіо Nostalgie (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://nostalgi.com.ua/",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/7be1ed14-3efa-4cd4-8ad3-7bb317ed6da2.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:59Z"
   },
   {
     "id": "awb_3e8773638891e362c2f5",
@@ -4935,6 +6444,24 @@
     "updatedAt": "2026-12-26T01:34:59Z"
   },
   {
+    "id": "awb_d711f3b4fc637a96dbf1",
+    "name": "Радіо Rock 24",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://lux.fm/radio/rock-24",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/31bf58ce-b26c-4e8b-b70a-bbbaec2f6950.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:14Z"
+  },
+  {
     "id": "awb_e69dbc09ba94d05e9762",
     "name": "Радіо ROKS 103.6",
     "country": "UA",
@@ -4981,6 +6508,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_9171b45ace3a31fc5fdf",
+    "name": "Радіо X.ON",
+    "country": "UA",
+    "subdivision": "Khersonska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://x-on.com.ua/",
+    "favicon": "https://x-on.com.ua/wp-content/uploads/2021/01/xon_favicon_512x512-300x300.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:39Z"
   },
   {
     "id": "awb_99ca1e3717cc6a7023af",
@@ -5040,6 +6591,72 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T22:36:14Z"
+  },
+  {
+    "id": "awb_263f3f2286797460b6bd",
+    "name": "Радіо БУГ",
+    "country": "UA",
+    "subdivision": "Volynska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://bug.fm/",
+    "favicon": "https://bug.fm/wp-content/uploads/2026/11/bugfm-site-icon-512-300x300.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:29Z"
+  },
+  {
+    "id": "awb_425b65ae40e4cd02e30a",
+    "name": "Радіо Ванда FM Україна",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "ukrainian music"
+    ],
+    "homepage": "https://wandafm.xtvmedia.pp.ua/",
+    "favicon": "https://wandafm.xtvmedia.pp.ua/icon/apple-touch-icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:45Z"
+  },
+  {
+    "id": "awb_8209d55d43624f5ee25c",
+    "name": "Радіо Вежа",
+    "country": "UA",
+    "subdivision": "Ivano-Frankivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop",
+      "rock",
+      "talk"
+    ],
+    "tags": [
+      "pop",
+      "rock",
+      "talk"
+    ],
+    "homepage": "https://www.vezha.org/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:43Z"
   },
   {
     "id": "awb_d2dd2e10f102c683ebb4",
@@ -5106,6 +6723,30 @@
     "updatedAt": "2026-12-24T18:56:07Z"
   },
   {
+    "id": "awb_9c72bea22a0b96fdd90d",
+    "name": "Радіо Гуцульська Столиця",
+    "country": "UA",
+    "subdivision": "Ivano-Frankivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "folk",
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "folk",
+      "news",
+      "pop"
+    ],
+    "homepage": "https://verkhovyna.life/radio/online",
+    "favicon": "https://verkhovyna.life/files/template/logo-red-1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:27Z"
+  },
+  {
     "id": "awb_3161648e20a8937a107e",
     "name": "Радіо Дзвони",
     "country": "UA",
@@ -5125,6 +6766,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T18:27:21Z"
+  },
+  {
+    "id": "awb_e0f5a214d47d1fd2627d",
+    "name": "Радіо Забава",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "folk",
+      "pop"
+    ],
+    "tags": [
+      "folk",
+      "pop",
+      "ukrainian music"
+    ],
+    "homepage": "https://zabava.fm/",
+    "favicon": "https://public.radix.luxnet.io/api/media/stations/logos/88c84878-043e-4b47-ad0e-34535afa6a26.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:59Z"
   },
   {
     "id": "awb_ede088a97f7af407ce35",
@@ -5190,6 +6854,25 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_f63b02ef2d83c2cde44f",
+    "name": "Радіо Інді.UA (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [],
+    "tags": [
+      "indie",
+      "ukrainian music"
+    ],
+    "homepage": "https://play.tavr.media/radioindieua/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:00Z"
   },
   {
     "id": "awb_b6481518d1aea463d5cf",
@@ -5548,6 +7231,72 @@
     "updatedAt": "2026-12-27T05:42:10Z"
   },
   {
+    "id": "awb_e066bef0fe593146030b",
+    "name": "Радіо Мегаполіс (Нікополь)",
+    "country": "UA",
+    "subdivision": "Dnipropetrovska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://megapolis.fm/",
+    "favicon": "https://megapolis.fm/logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:35Z"
+  },
+  {
+    "id": "awb_f895ba329e6138f8d770",
+    "name": "Радіо Мегаполіс (Павлоград)",
+    "country": "UA",
+    "subdivision": "Dnipropetrovska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://megapolis.fm/",
+    "favicon": "https://megapolis.fm/logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:31Z"
+  },
+  {
+    "id": "awb_f784d0b0c219c6913cb5",
+    "name": "Радіо Ми - Україна",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://weukraine.tv/",
+    "favicon": "https://weukraine.tv/user/img/favicon/cropped-android-chrome-512x512-1-180x180.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:42Z"
+  },
+  {
     "id": "awb_789b637fede29460b94f",
     "name": "Радіо Місто над Бугом",
     "country": "UA",
@@ -5707,6 +7456,30 @@
     "updatedAt": "2026-12-25T23:36:19Z"
   },
   {
+    "id": "awb_365abaa31c0c77d7ad85",
+    "name": "Радіо Перше (HD)",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://radio1.com.ua/",
+    "favicon": "https://radio1.com.ua/apple-icon-180x180.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:27Z"
+  },
+  {
     "id": "awb_6b095467cf0695144c4b",
     "name": "Радіо Промінь / Radio Promin",
     "country": "UA",
@@ -5747,6 +7520,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T11:46:09Z"
+  },
+  {
+    "id": "awb_bf11dd5eb6596f409d23",
+    "name": "Радіо Радехів",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "entertainment",
+      "news"
+    ],
+    "homepage": "http://radekhiv.if.ua/radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:23Z"
   },
   {
     "id": "awb_024306246bf3a80649a4",
@@ -5849,6 +7643,49 @@
     "updatedAt": "2026-12-25T11:24:55Z"
   },
   {
+    "id": "awb_bc2cd32071ca467ac3c8",
+    "name": "Радіо Смак (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "pop"
+    ],
+    "homepage": "https://smakfm.com/",
+    "favicon": "https://smakfm.com/wp-content/uploads/2021/10/cropped-Radiosmak-favikon-512x512-192x192.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:31Z"
+  },
+  {
+    "id": "awb_21c96aa675a922c0ba11",
+    "name": "Радіо Сокаль",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "news",
+      "pop"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:25Z"
+  },
+  {
     "id": "awb_339f76e12e4a1582d488",
     "name": "Радіо Сяйво",
     "country": "UA",
@@ -5886,6 +7723,50 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-06-18T04:52:03Z"
+  },
+  {
+    "id": "awb_764455590fd049feb2fe",
+    "name": "Радіо Терра (Лозова)",
+    "country": "UA",
+    "subdivision": "Kharkivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://terraradio.online/",
+    "favicon": "https://terraradio.online/logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:37Z"
+  },
+  {
+    "id": "awb_0563f7e1796f4ed29ac1",
+    "name": "Радіо Тиса / Radio Tysa 103.0 FM",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://ukr.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:19:29Z"
   },
   {
     "id": "awb_b6230eda722a3b86fb39",
@@ -6117,6 +7998,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T02:03:21Z"
+  },
+  {
+    "id": "awb_cd654e67d3a08329e082",
+    "name": "Ритм FM",
+    "country": "UA",
+    "subdivision": "Rivnenska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "news",
+      "pop"
+    ],
+    "homepage": "https://itvmg.com/radio",
+    "favicon": "https://itvmg.com/assets_/img/favicon/apple-touch-icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:27Z"
   },
   {
     "id": "awb_f4a03471e0ffdb5fb468",
@@ -6356,6 +8259,27 @@
     "updatedAt": "2026-12-27T06:13:51Z"
   },
   {
+    "id": "awb_4564c14d1401b75904b7",
+    "name": "Тернопільська хвиля",
+    "country": "UA",
+    "subdivision": "Ternopilska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://ternopil.fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:23Z"
+  },
+  {
     "id": "awb_45977f6e2464493dcc29",
     "name": "ТІМ FM",
     "country": "UA",
@@ -6427,6 +8351,94 @@
     "updatedAt": "2026-08-01T04:54:32Z"
   },
   {
+    "id": "awb_c5dd799a25c67dca55a0",
+    "name": "Українське радіо Дніпро",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://ukr.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:41:52Z"
+  },
+  {
+    "id": "awb_01ddc7dfe552abe5d368",
+    "name": "Українське радіо Луцьк",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://ukr.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:42:10Z"
+  },
+  {
+    "id": "awb_26d1a4718044c6f896ea",
+    "name": "Українське радіо Одеса 91.4",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://suspilne.media/odesa/schedule/radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:51:48Z"
+  },
+  {
+    "id": "awb_e6c5d1d5d6b5d6620367",
+    "name": "Українське радіо Чернівці 91.8",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://ukr.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:03:16Z"
+  },
+  {
     "id": "awb_a1d6e9d94911334792de",
     "name": "Українське Радіо: Казки",
     "country": "UA",
@@ -6458,6 +8470,423 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T23:31:56Z"
+  },
+  {
+    "id": "awb_5fe00c4220589ea70ca5",
+    "name": "Українське радіо. Вінниця",
+    "country": "UA",
+    "subdivision": "Vinnytska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://suspilne.media/vinnytsia/",
+    "favicon": "https://cdn4.suspilne.media/section/vinnytsia/180-fav_icon.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:17Z"
+  },
+  {
+    "id": "awb_f823ebdae8c11c08ac64",
+    "name": "Українське радіо. Голос Донбасу",
+    "country": "UA",
+    "subdivision": "Donetska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://suspilne.media/donbas/",
+    "favicon": "https://cdn4.suspilne.media/section/donbas/180-fav_icon.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:21Z"
+  },
+  {
+    "id": "awb_cba8ca87d135a052ae0a",
+    "name": "Українське радіо. Житомир",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://ukr.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:12:40Z"
+  },
+  {
+    "id": "awb_e1156cdafe083f4ee93e",
+    "name": "Українське радіо. Карпати",
+    "country": "UA",
+    "subdivision": "Ivano-Frankivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://suspilne.media/ivano-frankivsk/",
+    "favicon": "https://cdn4.suspilne.media/section/ivano-frankivsk/180-fav_icon.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:17Z"
+  },
+  {
+    "id": "awb_fb3e0ae9e3279d97e9b0",
+    "name": "Українське радіо. Київ 105.0",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "culture",
+      "news",
+      "talk"
+    ],
+    "homepage": "https://ukr.radio/channel.html?channelID=1&regID=7",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:15:06Z"
+  },
+  {
+    "id": "awb_c0e80a3028a60670770c",
+    "name": "Українське радіо. Класика",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "classical",
+      "public"
+    ],
+    "tags": [
+      "classical",
+      "public radio"
+    ],
+    "homepage": "https://ukr.radio/",
+    "favicon": null,
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:17Z"
+  },
+  {
+    "id": "awb_9ad067cc13c9234466e2",
+    "name": "Українське радіо. Кропивницький",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://ukr.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:23:43Z"
+  },
+  {
+    "id": "awb_a6bb8383a7cd2059088e",
+    "name": "Українське радіо. Лтава 101.8",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://ukr.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:41:39Z"
+  },
+  {
+    "id": "awb_22fdba8ad77f98cc8330",
+    "name": "Українське радіо. Львів",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://ukr.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:11:10Z"
+  },
+  {
+    "id": "awb_97f6886152c8aa3bfd86",
+    "name": "Українське радіо. Миколаїв",
+    "country": "UA",
+    "subdivision": "Mykolaivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://suspilne.media/mykolaiv/",
+    "favicon": "https://cdn4.suspilne.media/section/mykolaiv/180-fav_icon.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:12Z"
+  },
+  {
+    "id": "awb_d9975eec5a38dbfeebd1",
+    "name": "Українське радіо. Поділля-Центр",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://ukr.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:45:51Z"
+  },
+  {
+    "id": "awb_b0ee05965909bd9d4b56",
+    "name": "Українське радіо. Рівне",
+    "country": "UA",
+    "subdivision": "Rivnenska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://suspilne.media/rivne/",
+    "favicon": "https://cdn4.suspilne.media/section/rivne/180-fav_icon.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:19Z"
+  },
+  {
+    "id": "awb_7cde288a1e15d628c036",
+    "name": "Українське радіо. Суми",
+    "country": "UA",
+    "subdivision": "Sumska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://suspilne.media/sumy/",
+    "favicon": "https://cdn4.suspilne.media/section/sumy/180-fav_icon.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:15Z"
+  },
+  {
+    "id": "awb_d202170059673ef288e6",
+    "name": "Українське радіо. Тернопіль",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://ukr.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:07:32Z"
+  },
+  {
+    "id": "awb_7e5097708d77eee6c13e",
+    "name": "Українське радіо. Ужгород",
+    "country": "UA",
+    "subdivision": "Zakarpatska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://suspilne.media/uzhhorod/",
+    "favicon": "https://cdn4.suspilne.media/section/uzhhorod/180-fav_icon.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:14Z"
+  },
+  {
+    "id": "awb_f76fe24f0c4e9b5b414b",
+    "name": "Українське радіо. Харків",
+    "country": "UA",
+    "subdivision": "Kharkivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://suspilne.media/kharkiv/",
+    "favicon": "https://cdn4.suspilne.media/section/kharkiv/180-fav_icon.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:16Z"
+  },
+  {
+    "id": "awb_404ad5364ca09043373e",
+    "name": "Українське радіо. Черкаси",
+    "country": "UA",
+    "subdivision": "Cherkaska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://suspilne.media/cherkasy/",
+    "favicon": "https://cdn4.suspilne.media/section/cherkasy/180-fav_icon.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:16Z"
+  },
+  {
+    "id": "awb_102cc310534b5e19dc2a",
+    "name": "Українське радіо. Чернігів",
+    "country": "UA",
+    "subdivision": "Chernihivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "news",
+      "public",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "homepage": "https://suspilne.media/chernihiv/",
+    "favicon": "https://cdn4.suspilne.media/section/chernihiv/180-fav_icon.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:19Z"
   },
   {
     "id": "awb_ff91e0fdaa4fe0fc3c8c",
@@ -6570,6 +8999,71 @@
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-25T20:27:26Z"
+  },
+  {
+    "id": "awb_5121dae67d902a06c981",
+    "name": "Хіт FM Найбільші хіти (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://play.tavr.media/hitfm/best/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/hit_biggesthits_210x210.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:45Z"
+  },
+  {
+    "id": "awb_d3f83861a555e851030b",
+    "name": "Хіт FM Сучасні хіти (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://play.tavr.media/hitfm/top/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/hit_modernhits_210x210.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:44Z"
+  },
+  {
+    "id": "awb_8b2ddaba780a1c3bff95",
+    "name": "Хіт FM Українські хіти (HD)",
+    "country": "UA",
+    "subdivision": null,
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "ukrainian music"
+    ],
+    "homepage": "https://play.tavr.media/hitfm/ukr/",
+    "favicon": "https://play.tavr.media/static/image/header_menu/hit_uahits_210x210.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:04:44Z"
   },
   {
     "id": "awb_e39fd1546a3983d6522d",
@@ -6687,5 +9181,25 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T16:33:31Z"
+  },
+  {
+    "id": "awb_57bab260b349cf519020",
+    "name": "Янтарне FM (HD)",
+    "country": "UA",
+    "subdivision": "Lvivska oblast",
+    "languages": [
+      "uk"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://yantarne.fm/",
+    "favicon": "https://yantarne.fm/apple-touch-icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:05:24Z"
   }
 ]

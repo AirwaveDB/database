@@ -282,15 +282,19 @@
     "languages": [
       "lv"
     ],
-    "categories": [],
+    "categories": [
+      "electronic"
+    ],
     "tags": [
+      "dance",
+      "electronic",
       "labākie eiropas deju hiti"
     ],
     "homepage": "https://www.ehr.fm/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/ehr-dance.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:30:33Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T02:02:34Z"
   },
   {
     "id": "awb_1ab9338aae25289310ea",
@@ -300,15 +304,39 @@
     "languages": [
       "lv"
     ],
-    "categories": [],
+    "categories": [
+      "pop"
+    ],
     "tags": [
-      "dziesmas produktīvam noskaņojumam"
+      "dziesmas produktīvam noskaņojumam",
+      "pop",
+      "work"
     ],
     "homepage": "https://www.ehr.fm/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/ehr-darbam.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T02:02:37Z"
+  },
+  {
+    "id": "awb_cd114fd124a074120a49",
+    "name": "EHR Fitness",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "lv"
+    ],
+    "categories": [],
+    "tags": [
+      "dance",
+      "fitness",
+      "workout"
+    ],
+    "homepage": "https://www.ehr.fm/online-radio/fitness",
+    "favicon": "https://www.celsoazevedo.com/files/2026/ehr-fitness.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T13:10:50Z"
+    "updatedAt": "2026-12-31T02:01:38Z"
   },
   {
     "id": "awb_94942c0b212c975c5128",
@@ -325,13 +353,15 @@
     "tags": [
       "fresh hits",
       "kas varētu kļūt par hitiem",
+      "new music",
+      "pop",
       "topu jaunumi un dziesmas"
     ],
     "homepage": "https://www.ehr.fm/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/ehr-fresh.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T12:13:32Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-31T02:02:39Z"
   },
   {
     "id": "awb_e4d18b722e7a89595d73",
@@ -437,12 +467,38 @@
       "lv"
     ],
     "categories": [],
-    "tags": [],
+    "tags": [
+      "dance",
+      "party",
+      "remixes"
+    ],
     "homepage": "https://www.ehr.fm/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/ehr-party-service.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T02:02:31Z"
+  },
+  {
+    "id": "awb_466138e1bba6b226fa16",
+    "name": "EHR Pie Stūres",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "lv"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "driving",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://www.ehr.fm/online-radio/pie-stures",
+    "favicon": "https://www.celsoazevedo.com/files/2026/ehr-pie-stures.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T22:28:05Z"
+    "updatedAt": "2026-12-31T02:01:36Z"
   },
   {
     "id": "awb_52ce2f161b7ef057156c",
@@ -503,6 +559,49 @@
     "updatedAt": "2026-12-11T23:36:08Z"
   },
   {
+    "id": "awb_bd1d1d937913b1805130",
+    "name": "EHR SuperHits Dance",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "lv"
+    ],
+    "categories": [],
+    "tags": [
+      "1990s",
+      "2000s",
+      "dance"
+    ],
+    "homepage": "https://www.ehr.fm/online-radio/klubu-klasika",
+    "favicon": "https://www.celsoazevedo.com/files/2026/ehr-superhits-dance.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:02:44Z"
+  },
+  {
+    "id": "awb_52a3e8fa1df4c630c84b",
+    "name": "EHR SuperHits Rock",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "lv"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "alternative",
+      "pop rock",
+      "rock"
+    ],
+    "homepage": "https://www.ehr.fm/online-radio/rock",
+    "favicon": "https://www.celsoazevedo.com/files/2026/ehr-superhits-rock.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:01:40Z"
+  },
+  {
     "id": "awb_3cee4376642a41d2449a",
     "name": "EHR TOP 40",
     "country": "LV",
@@ -515,13 +614,36 @@
       "pop"
     ],
     "tags": [
+      "pop",
       "top 40"
     ],
     "homepage": "https://www.ehr.fm/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/ehr-top-40.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-26T01:04:40Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-31T02:02:42Z"
+  },
+  {
+    "id": "awb_2e440d183b2806293472",
+    "name": "EHR+ 2000-x",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "2000s",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://www.ehr.fm/online-radio/2000-x",
+    "favicon": "https://www.celsoazevedo.com/files/2026/ehr-plus-2000-x.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:01:43Z"
   },
   {
     "id": "awb_bebc889d019a96002352",
@@ -1041,6 +1163,77 @@
     "updatedAt": "2026-12-26T04:32:51Z"
   },
   {
+    "id": "awb_0539984408453db2c9e1",
+    "name": "Fresh FM (Latvia)",
+    "country": "LV",
+    "subdivision": null,
+    "languages": [
+      "lv",
+      "ru"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://www.freshfm.lv/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/fresh-fm-latvia.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:01:45Z"
+  },
+  {
+    "id": "awb_ab50b143106c63fb6d43",
+    "name": "gradio.lv MIX",
+    "country": "LV",
+    "subdivision": "Dienvidkurzemes Novads",
+    "languages": [
+      "en",
+      "lv"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "electronic",
+      "house",
+      "trance"
+    ],
+    "homepage": "https://gradio.lv/mix",
+    "favicon": "https://gradio.lv/logo/only-g-without-gloss-web-200.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:02:01Z"
+  },
+  {
+    "id": "awb_33cbe9febfd94dd1590b",
+    "name": "gradio.lv MIX (320k)",
+    "country": "LV",
+    "subdivision": "Dienvidkurzemes Novads",
+    "languages": [
+      "en",
+      "lv"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "electronic",
+      "house",
+      "trance"
+    ],
+    "homepage": "https://gradio.lv/mix",
+    "favicon": "https://gradio.lv/logo/only-g-without-gloss-web-200.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:02:04Z"
+  },
+  {
     "id": "awb_12047bd8f549dc7839a7",
     "name": "gradio.lv ONE",
     "country": "LV",
@@ -1067,6 +1260,34 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T00:26:35Z"
+  },
+  {
+    "id": "awb_4b6c5e4907f60067f343",
+    "name": "gradio.lv ONE (320k)",
+    "country": "LV",
+    "subdivision": "Dienvidkurzemes Novads",
+    "languages": [
+      "en",
+      "lv"
+    ],
+    "categories": [
+      "electronic",
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "eurodance",
+      "hands up",
+      "hard dance",
+      "house",
+      "pop",
+      "trance"
+    ],
+    "homepage": "https://gradio.lv/one",
+    "favicon": "https://gradio.lv/logo/only-g-without-gloss-web-200.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:02:06Z"
   },
   {
     "id": "awb_3679bfc9a2d531a1fade",
@@ -1161,15 +1382,24 @@
     "id": "awb_9701f9d2cd6c314e9978",
     "name": "Kurzemes Radio",
     "country": "LV",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "subdivision": "Kuldīgas novads",
+    "languages": [
+      "lv"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "local radio",
+      "news",
+      "pop"
+    ],
     "homepage": "http://kurzemesradio.lv/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/kurzemes-radio.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:08Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T02:02:24Z"
   },
   {
     "id": "awb_4c0cfe57c725eac61583",
@@ -1346,6 +1576,30 @@
     "updatedAt": "2026-12-13T16:40:35Z"
   },
   {
+    "id": "awb_040e81ecd057e4c15517",
+    "name": "Latvijas Radio - Vecās Plates",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "lv"
+    ],
+    "categories": [
+      "oldies",
+      "public"
+    ],
+    "tags": [
+      "latvian music",
+      "latvijas radio",
+      "oldies",
+      "public radio"
+    ],
+    "homepage": "https://live.latvijasradio.lv/vecas-plates",
+    "favicon": "https://www.celsoazevedo.com/files/2026/latvijas-radio-vecas-plates.jpg",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:01:33Z"
+  },
+  {
     "id": "awb_04775124b64a2d0cc09d",
     "name": "Latvijas Radio 1",
     "country": "LV",
@@ -1442,6 +1696,29 @@
     "updatedAt": "2026-07-07T20:57:08Z"
   },
   {
+    "id": "awb_0248df303f874c8ffe7f",
+    "name": "Latvijas Radio 3 - Klasika",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "lv"
+    ],
+    "categories": [
+      "classical",
+      "public"
+    ],
+    "tags": [
+      "classical",
+      "latvijas radio",
+      "public radio"
+    ],
+    "homepage": "https://live.latvijasradio.lv/lr3",
+    "favicon": "https://www.celsoazevedo.com/files/2026/latvijas-radio-3-klasika.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:02:13Z"
+  },
+  {
     "id": "awb_e472c52edd88ef5b206d",
     "name": "Latvijas Radio 3 - Klasika",
     "country": "LV",
@@ -1476,7 +1753,7 @@
     "tags": [
       "pop"
     ],
-    "homepage": "https://pieci.lv//lv/lr5/",
+    "homepage": "https://pieci.lv/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -1759,6 +2036,27 @@
     "updatedAt": "2026-12-27T18:29:41Z"
   },
   {
+    "id": "awb_ab332308b3caacde9072",
+    "name": "Norma Radio",
+    "country": "LV",
+    "subdivision": null,
+    "languages": [
+      "lv"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "house",
+      "soul"
+    ],
+    "homepage": "http://normaradio.lv/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/norma-radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:01:52Z"
+  },
+  {
     "id": "awb_d512de6e8c464818a4f7",
     "name": "OMH - Our Music History Since 1980",
     "country": "LV",
@@ -1908,6 +2206,29 @@
     "updatedAt": "2026-12-13T15:57:59Z"
   },
   {
+    "id": "awb_ed74e4371742b13e4679",
+    "name": "Radio 1 (Jēkabpils)",
+    "country": "LV",
+    "subdivision": "Jēkabpils novads",
+    "languages": [
+      "lv"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "local news",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.radio1.lv/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-1-jekabpils.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:00:44Z"
+  },
+  {
     "id": "awb_60b845934f634b96dc88",
     "name": "Radio 7",
     "country": "LV",
@@ -1931,6 +2252,71 @@
     "updatedAt": "2026-12-27T03:00:05Z"
   },
   {
+    "id": "awb_54afedd3809170fe2973",
+    "name": "Radio 9 (Latvia)",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://skontotev.lv/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-9.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:01:31Z"
+  },
+  {
+    "id": "awb_5a6865158ff09b8e1c3b",
+    "name": "Radio Ef-Ei 91.4",
+    "country": "LV",
+    "subdivision": "Rēzekne",
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://www.efei.lv/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-ef-ei.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:00:42Z"
+  },
+  {
+    "id": "awb_abf7f5a5201e6e006509",
+    "name": "Radio Energy - Hit Music",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.radioenergy.lv/",
+    "favicon": "https://www.radioenergy.lv/favicon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:02:27Z"
+  },
+  {
     "id": "awb_523c4d8f06e076032c7b",
     "name": "Radio Energy - Hit Music Radio",
     "country": "LV",
@@ -1951,6 +2337,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T01:19:45Z"
+  },
+  {
+    "id": "awb_b6e817d648a9ba298065",
+    "name": "Radio Energy - Russian",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "russian music"
+    ],
+    "homepage": "https://www.radioenergy.lv/",
+    "favicon": "https://www.radioenergy.lv/favicon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:02:29Z"
   },
   {
     "id": "awb_13c282ba96aaa29e9fb1",
@@ -2146,6 +2553,30 @@
     "updatedAt": "2026-05-12T01:40:05Z"
   },
   {
+    "id": "awb_14c08d882e14aad62495",
+    "name": "Radio Rēzekne 105.1",
+    "country": "LV",
+    "subdivision": "Rēzekne",
+    "languages": [
+      "lv",
+      "ru"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "local news",
+      "local radio",
+      "pop"
+    ],
+    "homepage": "https://radio-rezekne.lv/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-rezekne.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:01:00Z"
+  },
+  {
     "id": "awb_aa8f83436faecc4fb8db",
     "name": "Radio Roks",
     "country": "LV",
@@ -2187,6 +2618,49 @@
     "updatedAt": "2026-12-24T06:26:20Z"
   },
   {
+    "id": "awb_a006e8436e27cf0d5508",
+    "name": "Radio Skonto Chill",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "lv"
+    ],
+    "categories": [
+      "ambient",
+      "pop"
+    ],
+    "tags": [
+      "chill out",
+      "pop"
+    ],
+    "homepage": "https://radioskonto.lv/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/skonto-chill.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:02:11Z"
+  },
+  {
+    "id": "awb_cbb4aa8ad37c8407757e",
+    "name": "Radio Skonto LV",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "lv"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "latvian music",
+      "pop"
+    ],
+    "homepage": "https://radioskonto.lv/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-skonto-lv.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:01:14Z"
+  },
+  {
     "id": "awb_26af904b432d4607b7c5",
     "name": "Radio Skonto Plus",
     "country": "LV",
@@ -2204,26 +2678,28 @@
     "id": "awb_c1dc9b00e115759d11ae",
     "name": "Radio SWH",
     "country": "LV",
-    "subdivision": null,
+    "subdivision": "Rīga",
     "languages": [
       "lv"
     ],
     "categories": [
       "news",
+      "pop",
       "rock",
       "talk"
     ],
     "tags": [
       "classic rock",
       "news",
+      "pop",
       "rock",
       "talk"
     ],
     "homepage": "http://www.radioswh.lv/",
     "favicon": "http://www.radioswh.lv/favicon.ico",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:43:13Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T02:02:16Z"
   },
   {
     "id": "awb_ee12bd82c9d9b3155596",
@@ -2269,6 +2745,29 @@
     "updatedAt": "2026-01-15T08:40:44Z"
   },
   {
+    "id": "awb_649c1a025df014306445",
+    "name": "Radio SWH Gold",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "lv"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "hits",
+      "oldies"
+    ],
+    "homepage": "https://play.radioswh.lv/?page=gold_radio",
+    "favicon": "https://play.radioswh.lv/imgs/radio-logo/logo-4.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:02:19Z"
+  },
+  {
     "id": "awb_d2fc49629acebcc08d03",
     "name": "Radio SWH LV",
     "country": "LV",
@@ -2310,6 +2809,50 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-27T19:51:41Z"
+  },
+  {
+    "id": "awb_95536ec24e0738e84480",
+    "name": "Radio SWH Rock",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "lv"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "classic rock",
+      "modern rock",
+      "rock"
+    ],
+    "homepage": "https://play.radioswh.lv/?page=rock_radio",
+    "favicon": "https://play.radioswh.lv/imgs/radio-logo/logo-3.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:02:21Z"
+  },
+  {
+    "id": "awb_96a6a6d356d48386ecd4",
+    "name": "Radio SWH Rock (256k)",
+    "country": "LV",
+    "subdivision": "Rīga",
+    "languages": [
+      "lv"
+    ],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "classic rock",
+      "modern rock",
+      "rock"
+    ],
+    "homepage": "https://play.radioswh.lv/?page=rock_radio",
+    "favicon": "https://play.radioswh.lv/imgs/radio-logo/logo-3.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T02:02:08Z"
   },
   {
     "id": "awb_b8355a0b683b199fcc90",

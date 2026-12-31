@@ -501,6 +501,29 @@
     "updatedAt": "2026-12-25T22:46:38Z"
   },
   {
+    "id": "awb_ec51aebbf8096c353bb6",
+    "name": "Český rozhlas Zlín",
+    "country": "CZ",
+    "subdivision": null,
+    "languages": [
+      "cs"
+    ],
+    "categories": [
+      "news",
+      "oldies"
+    ],
+    "tags": [
+      "local",
+      "news",
+      "oldies"
+    ],
+    "homepage": "https://zlin.rozhlas.cz/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:03:17Z"
+  },
+  {
     "id": "awb_896bd2f36d8906fe49e6",
     "name": "Chat Rádio",
     "country": "CZ",
@@ -609,7 +632,7 @@
   },
   {
     "id": "awb_a7ac29aa31e7f18e2832",
-    "name": "COLOR Music Radio",
+    "name": "Color Music Radio",
     "country": "CZ",
     "subdivision": null,
     "languages": [
@@ -625,7 +648,7 @@
       "rnb",
       "soul"
     ],
-    "homepage": "http://www.radiocolor.cz/",
+    "homepage": "https://radiocolor.cz/",
     "favicon": "https://radiocolor.cz/image/color_logo500x500.jpg",
     "type": null,
     "sourceCount": 3,
@@ -1698,6 +1721,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
+    "id": "awb_bfdfd2d42184d021d42c",
+    "name": "FRČeska",
+    "country": "CZ",
+    "subdivision": null,
+    "languages": [
+      "cs"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/frceska",
+    "favicon": "https://assets.laut.fm/e7cbedff33a2e8aa1ac08ab599da8bd6?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:15:10Z"
   },
   {
     "id": "awb_b4a1e455d3fd11bac0b3",
@@ -2788,30 +2827,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:57:14Z"
-  },
-  {
-    "id": "awb_6f41f2f123c4b556da7f",
-    "name": "Music Dreamer",
-    "country": "CZ",
-    "subdivision": null,
-    "languages": [
-      "cs"
-    ],
-    "categories": [
-      "jazz",
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "jazz",
-      "pop",
-      "rock"
-    ],
-    "homepage": "https://musicdreamer.cz/",
-    "favicon": "https://musicdreamer.cz/assets/img/apple-touch-icon.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-02T19:49:21Z"
   },
   {
     "id": "awb_bf8b9843d7e50b90f876",
@@ -4776,6 +4791,28 @@
     "updatedAt": "2026-12-25T17:27:05Z"
   },
   {
+    "id": "awb_3285f7397ad504126f42",
+    "name": "Radio Svaboda (Радыё Свабода)",
+    "country": "CZ",
+    "subdivision": null,
+    "languages": [
+      "be"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://www.svaboda.org/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:14:58Z"
+  },
+  {
     "id": "awb_269702811b0055fc4dbc",
     "name": "Radio Svoboda (ru) (official stream)",
     "country": "CZ",
@@ -5004,6 +5041,55 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T02:44:17Z"
+  },
+  {
+    "id": "awb_238b50f0ab8d156352f6",
+    "name": "Radiogrupstudiokrnov",
+    "country": "CZ",
+    "subdivision": null,
+    "languages": [
+      "cs"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "1960s",
+      "1970s",
+      "adult contemporary",
+      "easy listening",
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://laut.fm/radiogrupstudiokrnov",
+    "favicon": "https://assets.laut.fm/6a3fbbecffab06c561e77f9587b004d2?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:43:37Z"
+  },
+  {
+    "id": "awb_bae4906635991212e81d",
+    "name": "Radioi Ozodi (RFE/RL Tajik)",
+    "country": "CZ",
+    "subdivision": null,
+    "languages": [
+      "tg"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "tajik",
+      "talk"
+    ],
+    "homepage": "https://www.ozodi.org/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:43:07Z"
   },
   {
     "id": "awb_bd1fe8d0b8b6b7a550b1",
@@ -5757,6 +5843,23 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_4bb5b71f5d17220f2368",
+    "name": "ZX Music Radio",
+    "country": "CZ",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "chiptune",
+      "demoscene"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:15:02Z"
   },
   {
     "id": "awb_a21646c9577a67849006",

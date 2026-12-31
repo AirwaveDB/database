@@ -2404,6 +2404,20 @@
     "updatedAt": "2026-12-13T12:26:07Z"
   },
   {
+    "id": "awb_bd7d88e275684324d590",
+    "name": "Albion Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/albionradio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:38:55Z"
+  },
+  {
     "id": "awb_822063b91f1b2999d820",
     "name": "Alex Pepper Live",
     "country": "GB",
@@ -3480,6 +3494,34 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-07T07:45:00Z"
+  },
+  {
+    "id": "awb_818cfabbc1c50f320021",
+    "name": "Bamboda Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic",
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "edm",
+      "electro",
+      "house",
+      "mainstage",
+      "pop",
+      "techno",
+      "trance"
+    ],
+    "homepage": "https://bamboda.com/",
+    "favicon": "https://i.ibb.co/JwdTcw7N/Bamboda-Radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:07:18Z"
   },
   {
     "id": "awb_156162f645f3af575ab2",
@@ -7400,6 +7442,22 @@
     "updatedAt": "2026-12-13T15:57:49Z"
   },
   {
+    "id": "awb_f3c69ffdff928eae47be",
+    "name": "Beyond Radio Extra",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.beyond.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:15:36Z"
+  },
+  {
     "id": "awb_77c6f1d2c9c6bfc4c77d",
     "name": "Beyond2050 Sound FM",
     "country": "GB",
@@ -7671,6 +7729,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-23T18:36:22Z"
+  },
+  {
+    "id": "awb_5dc6431f5c6c08e8f4ff",
+    "name": "Big London",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "1960s",
+      "1970s",
+      "1980s",
+      "oldies"
+    ],
+    "homepage": "https://laut.fm/biglondon",
+    "favicon": "https://assets.laut.fm/8ed96748537d8ff930ebfda7193454b3?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T09:04:58Z"
   },
   {
     "id": "awb_03b400fb4fe9a5f89431",
@@ -8774,6 +8853,26 @@
     "updatedAt": "2026-12-11T21:32:16Z"
   },
   {
+    "id": "awb_d62cee969b743627684c",
+    "name": "Bro Radio Christmas",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "christmas"
+    ],
+    "homepage": "https://www.broradio.fm/christmas/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:33:36Z"
+  },
+  {
     "id": "awb_6e2bd209d9c5de18bb55",
     "name": "Broadland Radio",
     "country": "GB",
@@ -8942,6 +9041,26 @@
     "type": "community",
     "sourceCount": 2,
     "updatedAt": "2026-12-11T20:06:43Z"
+  },
+  {
+    "id": "awb_f43610c8814790eae087",
+    "name": "Bucks Radio Christmas",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "christmas"
+    ],
+    "homepage": "https://www.bucks.radio/player/bucks-radio-christmas/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:54:42Z"
   },
   {
     "id": "awb_f8dca1a5e04e7e95a696",
@@ -9271,6 +9390,28 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T10:38:40Z"
+  },
+  {
+    "id": "awb_6b22e476ce61fe389888",
+    "name": "Capital (Nottinghamshire)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "nottinghamshire",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.capitalfm.com/",
+    "favicon": "https://www.capitalfm.com/assets_v4r/capital/img/favicon-196x196.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-16T23:39:33Z"
   },
   {
     "id": "awb_320c76261d500789e676",
@@ -9789,28 +9930,6 @@
     "updatedAt": "2026-08-26T23:07:00Z"
   },
   {
-    "id": "awb_6b22e476ce61fe389888",
-    "name": "Capital Nottinghamshire",
-    "country": "GB",
-    "subdivision": "England",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "nottinghamshire",
-      "pop",
-      "top 40"
-    ],
-    "homepage": "https://www.capitalfm.com/nottinghamshire/",
-    "favicon": "https://www.celsoazevedo.com/files/2026/capital-nottinghamshire.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-16T23:39:33Z"
-  },
-  {
     "id": "awb_5bb80c02a2d35a9625a6",
     "name": "Capital Preston & Blackburn",
     "country": "GB",
@@ -10322,6 +10441,24 @@
     "updatedAt": "2026-12-13T18:52:30Z"
   },
   {
+    "id": "awb_136ab852accab57f76cb",
+    "name": "Celtic Roots Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "celtic"
+    ],
+    "homepage": "http://celticrootsradio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T20:44:54Z"
+  },
+  {
     "id": "awb_2f58a0b7b237547e1b1e",
     "name": "Celtica Radio",
     "country": "GB",
@@ -10797,6 +10934,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:45Z"
+  },
+  {
+    "id": "awb_8003503dbb71ba2ae6e3",
+    "name": "Chopsalternative",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "hip-hop",
+      "metal",
+      "rock"
+    ],
+    "tags": [
+      "alternative metal",
+      "alternative rock",
+      "hip hop",
+      "indie",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/chopsalternative",
+    "favicon": "https://assets.laut.fm/9b5163a205b19bee64453df038ad9087?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:33Z"
   },
   {
     "id": "awb_0de8e1251ca115093b9a",
@@ -11626,6 +11789,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T03:37:55Z"
+  },
+  {
+    "id": "awb_ebad487bc98dc897c307",
+    "name": "Congregation Room 22",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "house",
+      "rnb",
+      "soulful house",
+      "uk garage"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:44:08Z"
   },
   {
     "id": "awb_a7e79a9104a8596d4d1c",
@@ -12545,7 +12731,7 @@
     "tags": [
       "the best dance music mix"
     ],
-    "homepage": "https://danceuk.danceradiouk.com/both-channels/",
+    "homepage": "https://danceuk.danceradiouk.com/",
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240224_044329769.jpg?alt=media&token=87304d76-106f-47e3-beb5-ea733ecba274",
     "type": null,
     "sourceCount": 2,
@@ -12983,6 +13169,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T08:21:49Z"
+  },
+  {
+    "id": "awb_7b198d09b83c58882823",
+    "name": "Desi Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "pa"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "bhangra",
+      "community radio"
+    ],
+    "homepage": "https://desiradio.org.uk/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:18:28Z"
   },
   {
     "id": "awb_129f138a31ec7c8a094c",
@@ -13986,6 +14193,22 @@
     "type": "community",
     "sourceCount": 1,
     "updatedAt": "2026-12-17T06:04:16Z"
+  },
+  {
+    "id": "awb_4b98e28761e850b4b5ec",
+    "name": "Durham OnAir",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.durhamonair.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:56:46Z"
   },
   {
     "id": "awb_a306e924bcd91f434c66",
@@ -15422,6 +15645,25 @@
     "updatedAt": "2026-01-15T05:48:32Z"
   },
   {
+    "id": "awb_2350b1f09348eb098494",
+    "name": "FRED FILM RADIO French",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "cinema",
+      "film"
+    ],
+    "homepage": "https://www.fred.fm/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:25:09Z"
+  },
+  {
     "id": "awb_7ebefe74169af72315e4",
     "name": "FRED FILM RADIO Mandarin",
     "country": "GB",
@@ -15619,10 +15861,10 @@
       "pop"
     ],
     "homepage": "https://www.friskradio.com/",
-    "favicon": "https://management.friskradio.com:7000/stations/logo?id=1",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T03:56:47Z"
+    "updatedAt": "2026-12-31T01:58:18Z"
   },
   {
     "id": "awb_4feda9eea86882ca67ff",
@@ -15684,7 +15926,7 @@
     "id": "awb_68097402bf7837197a08",
     "name": "Frome FM",
     "country": "GB",
-    "subdivision": "England",
+    "subdivision": "Somerset",
     "languages": [
       "en"
     ],
@@ -15696,7 +15938,7 @@
       "local",
       "somerset"
     ],
-    "homepage": "https://www.frome.fm/",
+    "homepage": "https://frome.fm/",
     "favicon": "https://www.celsoazevedo.com/files/2026/frome-fm.png",
     "type": "community",
     "sourceCount": 2,
@@ -16857,6 +17099,26 @@
     "updatedAt": "2026-12-24T03:41:07Z"
   },
   {
+    "id": "awb_5ea847cf2b68d40a7411",
+    "name": "Gorgeous Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits"
+    ],
+    "homepage": "https://www.gorgeous.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:48:24Z"
+  },
+  {
     "id": "awb_772ca37a5746ca9781c8",
     "name": "GRACE UNVEILED RADIO",
     "country": "GB",
@@ -17265,6 +17527,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-21T18:03:13Z"
+  },
+  {
+    "id": "awb_be3e31cd12458f99b6ae",
+    "name": "Greatest Hits Radio (Dorset)",
+    "country": "GB",
+    "subdivision": "England",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "1990s",
+      "classic hits",
+      "local radio"
+    ],
+    "homepage": "https://www.hellorayo.co.uk/greatest-hits/west-dorset",
+    "favicon": "https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/513.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T22:26:36Z"
   },
   {
     "id": "awb_2f6a4f7863be439e1df5",
@@ -25244,7 +25529,7 @@
       "pop"
     ],
     "homepage": "https://www.heart.co.uk/bristol/",
-    "favicon": "https://www.celsoazevedo.com/files/2026/heart-bristol.png",
+    "favicon": "https://www.heart.co.uk/assets_v4r/dist/combined/img/logos/bristol.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T05:13:43Z"
@@ -26194,8 +26479,8 @@
       "pop",
       "south hams"
     ],
-    "homepage": "https://www.heart.co.uk/southhams/",
-    "favicon": "https://www.celsoazevedo.com/files/2026/heart-south-hams.png",
+    "homepage": "http://www.heart.co.uk/southhams/",
+    "favicon": "http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-17T00:25:33Z"
@@ -26686,7 +26971,7 @@
     "id": "awb_f62acb62c0e59d97e05d",
     "name": "HFM 102.3",
     "country": "GB",
-    "subdivision": "England",
+    "subdivision": "Leicester",
     "languages": [
       "en"
     ],
@@ -27994,6 +28279,27 @@
     "updatedAt": "2026-12-13T09:59:08Z"
   },
   {
+    "id": "awb_8b1b97b94440ff5525fd",
+    "name": "Horror Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "drama",
+      "horror",
+      "mystery",
+      "old time radio"
+    ],
+    "homepage": "https://darkentertainments.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:23:46Z"
+  },
+  {
     "id": "awb_0dac6976bbf63b7e3199",
     "name": "Hospital Radio Basingstoke",
     "country": "GB",
@@ -28167,6 +28473,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-27T19:23:56Z"
+  },
+  {
+    "id": "awb_0805f67b0a5a168a75f7",
+    "name": "Hot FM",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "charts",
+      "electro",
+      "oldies"
+    ],
+    "homepage": "https://laut.fm/hotfm",
+    "favicon": "https://assets.laut.fm/a3f14b8c63909c42990002f4fb494479?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:35:27Z"
   },
   {
     "id": "awb_07deb99d2d72aef8befe",
@@ -29397,6 +29724,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-03-23T12:04:55Z"
+  },
+  {
+    "id": "awb_d1011e4cfdcb46cd08e7",
+    "name": "Italoscene",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "1980s",
+      "eurodance",
+      "hi nrg",
+      "high energy",
+      "hinrg",
+      "italo disco",
+      "new generation italo disco"
+    ],
+    "homepage": "https://laut.fm/italoscene",
+    "favicon": "https://assets.laut.fm/dd5a513288ea790251b560df473c50d2?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:44:10Z"
   },
   {
     "id": "awb_dfd0933e9db97f91ce1d",
@@ -35327,6 +35678,28 @@
     "updatedAt": "2026-12-27T21:49:34Z"
   },
   {
+    "id": "awb_926cbe8f0df5e079d94b",
+    "name": "NCB Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community",
+      "pop"
+    ],
+    "tags": [
+      "community radio",
+      "pop"
+    ],
+    "homepage": "http://www.ncbradio.co.uk/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T20:07:54Z"
+  },
+  {
     "id": "awb_7d7c5dfe63fce6097123",
     "name": "Neon Drive FM",
     "country": "GB",
@@ -35486,6 +35859,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-05-09T09:37:35Z"
+  },
+  {
+    "id": "awb_ab0fb9276cd99cd44b06",
+    "name": "Newquay Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "royalty free music"
+    ],
+    "homepage": "https://newquayradio.co.uk/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:42:31Z"
   },
   {
     "id": "awb_d9c878d98c1e8116e0ff",
@@ -36639,6 +37030,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
+  },
+  {
+    "id": "awb_8757184cd9f2dc82c676",
+    "name": "Original 106 Fife",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "adult alternative"
+    ],
+    "homepage": "https://www.original106.co.uk/fife/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:30:15Z"
   },
   {
     "id": "awb_daba839295809c4a101e",
@@ -38224,7 +38633,7 @@
     "tags": [
       "british comedy"
     ],
-    "homepage": "https://www.internet-radio.com/station/britcom2/",
+    "homepage": "https://www.internet-radio.com/station/britcom3/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -38683,6 +39092,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-18T20:20:52Z"
+  },
+  {
+    "id": "awb_0b6cf20b5dbce45f482f",
+    "name": "Radio Biafra",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "ig"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "politics",
+      "talk"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T18:17:10Z"
   },
   {
     "id": "awb_2d22869cf89ef7624f88",
@@ -40909,6 +41342,26 @@
     "updatedAt": "2026-01-14T22:54:10Z"
   },
   {
+    "id": "awb_34b2758b7df4b5a58d5e",
+    "name": "Radio Wyvern",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits"
+    ],
+    "homepage": "https://www.radiowyvern.co.uk/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:06:15Z"
+  },
+  {
     "id": "awb_153c6f67e9743b1ac789",
     "name": "Radio X",
     "country": "GB",
@@ -41539,6 +41992,76 @@
     "updatedAt": "2026-01-15T00:10:47Z"
   },
   {
+    "id": "awb_b30338a1dc39e3738bbd",
+    "name": "Radiotrdfm 00 S",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "2000s",
+      "dance",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/radiotrdfm00s",
+    "favicon": "https://assets.laut.fm/10b0cefd089eb3210edf12ddec4be312?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T05:05:24Z"
+  },
+  {
+    "id": "awb_8549a841f69892903a7a",
+    "name": "Radiotrdfm 70s",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1970s",
+      "dance",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/radiotrdfm70s",
+    "favicon": "https://assets.laut.fm/3739f8e7e7694be5d5a3694c9bb227fc?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:20:01Z"
+  },
+  {
+    "id": "awb_30054a285bc4cac19168",
+    "name": "Radiotrdfm 90s",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1990s",
+      "dance",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/radiotrdfm90s",
+    "favicon": "https://assets.laut.fm/843418e73e22982b16b60945ddd0aa78?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T01:31:51Z"
+  },
+  {
     "id": "awb_da3db6067e4f17533222",
     "name": "RadioWave",
     "country": "GB",
@@ -41991,24 +42514,6 @@
     "updatedAt": "2026-12-24T03:48:10Z"
   },
   {
-    "id": "awb_ab35e4944fccf44169f0",
-    "name": "Reform Radio",
-    "country": "GB",
-    "subdivision": "Manchester",
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "variety"
-    ],
-    "homepage": "https://www.reformradio.co.uk/",
-    "favicon": "https://www.reformradio.co.uk/favicon.ico",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T19:15:27Z"
-  },
-  {
     "id": "awb_89fa503ea86beb35b8f2",
     "name": "Regal Radio",
     "country": "GB",
@@ -42292,6 +42797,26 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T13:34:22Z"
+  },
+  {
+    "id": "awb_8fb1c748877b3b52ab99",
+    "name": "Revolution Radio (Northampton)",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community"
+    ],
+    "homepage": "https://www.revolutionradio.com/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:29:37Z"
   },
   {
     "id": "awb_1bcce6f4ceb09d65789f",
@@ -42582,6 +43107,26 @@
     "updatedAt": "2026-12-27T01:27:04Z"
   },
   {
+    "id": "awb_fa843c1f200d1dda767a",
+    "name": "Roblox FM Xmas",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "christmas"
+    ],
+    "tags": [
+      "christmas"
+    ],
+    "homepage": "https://laut.fm/robloxfmxmas",
+    "favicon": "https://assets.laut.fm/ca07a2dfbe29da20f11845305028364b?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:36:48Z"
+  },
+  {
     "id": "awb_b83c7c17336c557fd8f4",
     "name": "Rock Radio UK",
     "country": "GB",
@@ -42650,7 +43195,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://rockin50s.uk/#",
+    "homepage": "https://rockin50s.uk/",
     "favicon": "https://rockin50s.uk/images/site/site_logo2small.png",
     "type": null,
     "sourceCount": 2,
@@ -43471,6 +44016,27 @@
     "updatedAt": "2026-01-14T22:54:08Z"
   },
   {
+    "id": "awb_2656a1831ab542b20aa1",
+    "name": "SchlagerMood",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "deutsch-pop",
+      "schlager"
+    ],
+    "homepage": "https://laut.fm/schlagermood",
+    "favicon": "https://assets.laut.fm/2bad82126c2ff4714a8c048222615960?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:11:35Z"
+  },
+  {
     "id": "awb_6bbc2706ffbe0ea66b6f",
     "name": "Scream London",
     "country": "GB",
@@ -43949,6 +44515,20 @@
     "updatedAt": "2026-12-12T02:34:38Z"
   },
   {
+    "id": "awb_09cad9287c61054955f8",
+    "name": "Skynet World Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/skynet-world-radio",
+    "favicon": "https://assets.laut.fm/aa5e2f00b92d9d4c30a96bad9f1b3aa7?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T06:37:36Z"
+  },
+  {
     "id": "awb_bbf09ae4422b671490c6",
     "name": "Slack City",
     "country": "GB",
@@ -44079,7 +44659,7 @@
       "soulful house"
     ],
     "homepage": "http://www.slimradio.co.uk/",
-    "favicon": "https://i1.sndcdn.com/avatars-Iu7DFhjWRz7yeMIW-hUCF7g-t240x240.jpg",
+    "favicon": "https://www.slimradio.co.uk/",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T18:01:11Z"
@@ -45688,7 +46268,7 @@
       "local radio",
       "local talk"
     ],
-    "homepage": "http://www.thesourcefm.co.uk/",
+    "homepage": "https://www.thesourcefm.co.uk/",
     "favicon": "https://api.broadcast.radio/api/image/d3661645-0ece-409b-b583-8d74b59c4bee.png?g=center&w=600&h=600&c=true",
     "type": "community",
     "sourceCount": 2,
@@ -46359,6 +46939,29 @@
     "type": "community",
     "sourceCount": 1,
     "updatedAt": "2026-12-12T02:03:45Z"
+  },
+  {
+    "id": "awb_7415543d2c3e4198af71",
+    "name": "Suffolk Sound",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "1970s",
+      "1980s",
+      "1990s",
+      "community radio"
+    ],
+    "homepage": "https://suffolksound.com/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:19:39Z"
   },
   {
     "id": "awb_ed600a3a356454443117",
@@ -47230,6 +47833,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-27T00:38:12Z"
+  },
+  {
+    "id": "awb_c2bbcf25c45d645fb010",
+    "name": "The Beat London 103.6",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "hip hop",
+      "pop",
+      "rnb"
+    ],
+    "homepage": "https://www.thebeat1036.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T20:14:08Z"
   },
   {
     "id": "awb_80b1915672258bcfea71",
@@ -48597,6 +49223,27 @@
     "updatedAt": "2026-12-25T20:41:29Z"
   },
   {
+    "id": "awb_9f942966c3f5397f8b2a",
+    "name": "Trax Radio UK",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "electronic"
+    ],
+    "homepage": "https://trax-radio-uk.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:22:52Z"
+  },
+  {
     "id": "awb_32cfb01ae72e79a226a8",
     "name": "Treehouse Radio",
     "country": "GB",
@@ -49119,6 +49766,27 @@
     "updatedAt": "2026-12-11T22:35:18Z"
   },
   {
+    "id": "awb_c8e5d4d1910963eb9d58",
+    "name": "Ultimate Dance Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "electronic"
+    ],
+    "homepage": "https://ultimatedanceradio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:53:35Z"
+  },
+  {
     "id": "awb_31e20f75ee78f98d1cff",
     "name": "Ultimate Radio",
     "country": "GB",
@@ -49627,6 +50295,27 @@
     "updatedAt": "2026-01-14T22:54:09Z"
   },
   {
+    "id": "awb_0ff33661809958d1658c",
+    "name": "Vintage ROKiT Radio - Crime and Suspense",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [
+      "crime",
+      "drama",
+      "old time radio",
+      "suspense"
+    ],
+    "homepage": "https://rokitradio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:23:52Z"
+  },
+  {
     "id": "awb_8de063d9aae6c9615fa1",
     "name": "Vinyl Night Radio",
     "country": "GB",
@@ -49891,6 +50580,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-07-04T11:58:12Z"
+  },
+  {
+    "id": "awb_845c21751122bee92dc1",
+    "name": "Voice FM Southampton",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "community radio",
+      "local music"
+    ],
+    "homepage": "https://voicefmradio.co.uk/",
+    "favicon": null,
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:27:11Z"
   },
   {
     "id": "awb_66d79e1bb0b851077e91",
@@ -50555,6 +51265,27 @@
     "updatedAt": "2026-12-17T07:38:22Z"
   },
   {
+    "id": "awb_8ef4437a9e3dbd0386c2",
+    "name": "WRN Arabic",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "international",
+      "news"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:07:48Z"
+  },
+  {
     "id": "awb_b0e27915629c7cbfb912",
     "name": "WRN Europe",
     "country": "GB",
@@ -50855,6 +51586,22 @@
     "updatedAt": "2026-01-14T22:54:11Z"
   },
   {
+    "id": "awb_abde8e4bfa10587b59df",
+    "name": "Your Harrogate Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.yourharrogate.co.uk/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:15:24Z"
+  },
+  {
     "id": "awb_40ffe8148c167aeab307",
     "name": "Your Hits Digital",
     "country": "GB",
@@ -50867,6 +51614,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
+  },
+  {
+    "id": "awb_c928465b5c4a38d44031",
+    "name": "Your Ilkley Radio",
+    "country": "GB",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.yourilkley.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:02:53Z"
   },
   {
     "id": "awb_c9a6d08d18791176bedf",

@@ -1116,6 +1116,22 @@
     "updatedAt": "2026-12-25T13:47:07Z"
   },
   {
+    "id": "awb_1e6859eac91f17a23bdf",
+    "name": "Negeri FM",
+    "country": "MY",
+    "subdivision": "Negeri Sembilan",
+    "languages": [
+      "ms"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radio.rtm.gov.my/station/negeri-sembilan-fm",
+    "favicon": "https://rtm-images.glueapi.io/400x300/radio-asset/NEGERI_FM.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T11:15:37Z"
+  },
+  {
     "id": "awb_7c2ef795a3e614a1b98c",
     "name": "PBN Radio Nurani",
     "country": "MY",
@@ -1537,6 +1553,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T23:01:12Z"
+  },
+  {
+    "id": "awb_31d8b6158b17ac13415e",
+    "name": "Sarawak FM",
+    "country": "MY",
+    "subdivision": null,
+    "languages": [
+      "ms"
+    ],
+    "categories": [
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "talk",
+      "top 40"
+    ],
+    "homepage": "https://radio.rtm.gov.my/station/sarawak-fm",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T19:07:30Z"
   },
   {
     "id": "awb_e2718e6d522f50241d9b",

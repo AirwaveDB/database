@@ -109,6 +109,28 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_3ee4d843ba72d753965d",
+    "name": "Arab DAB+",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "arabic music",
+      "arabic pop",
+      "dab"
+    ],
+    "homepage": "https://dabplus.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/arab-dab.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:12Z"
+  },
+  {
     "id": "awb_603c8d4353cec3d29026",
     "name": "Aswat FM",
     "country": "MA",
@@ -276,6 +298,30 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_41a8f0b5bd06cef10c43",
+    "name": "Chada FM",
+    "country": "MA",
+    "subdivision": "Casablanca-Settat",
+    "languages": [
+      "ar",
+      "fr"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "arabic music",
+      "chaabi",
+      "entertainment",
+      "news"
+    ],
+    "homepage": "https://chada.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/chada-fm.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:27Z"
+  },
+  {
     "id": "awb_3e46be35f102c686fd6d",
     "name": "Fayroz",
     "country": "MA",
@@ -347,6 +393,153 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_2c7605dd11ef87f729ff",
+    "name": "Hit Radio 100% Classic",
+    "country": "MA",
+    "subdivision": "Rabat-Salé-Kénitra",
+    "languages": [],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "oldies"
+    ],
+    "homepage": "https://www.hitradio.ma/web-radio",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-radio-100-classic.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:46Z"
+  },
+  {
+    "id": "awb_827f810cd7aa4f28e3f9",
+    "name": "Hit Radio 100% GTA 6",
+    "country": "MA",
+    "subdivision": "Rabat-Salé-Kénitra",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "video game music"
+    ],
+    "homepage": "https://www.hitradio.ma/web-radio",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-radio-100-gta-6.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:51Z"
+  },
+  {
+    "id": "awb_24f3187a35a6e29ea23e",
+    "name": "Hit Radio 100% Marruecos España",
+    "country": "MA",
+    "subdivision": "Rabat-Salé-Kénitra",
+    "languages": [
+      "ar",
+      "es"
+    ],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "latin",
+      "moroccan",
+      "spanish music"
+    ],
+    "homepage": "https://www.hitradio.ma/web-radio",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-radio-100-marruecos-espana.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:49Z"
+  },
+  {
+    "id": "awb_b4225a631d1838d4e699",
+    "name": "Hit Radio 100% Mgharba",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.hitradio.ma/web-radio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T23:11:28Z"
+  },
+  {
+    "id": "awb_e2e7bcb80af18b71a224",
+    "name": "Hit Radio 100% Party",
+    "country": "MA",
+    "subdivision": "Rabat-Salé-Kénitra",
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "electronic",
+      "party"
+    ],
+    "homepage": "https://www.hitradio.ma/web-radio",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-radio-100-party.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:44Z"
+  },
+  {
+    "id": "awb_ea0cf46cc356e2e508d9",
+    "name": "Hit Radio 100% TikTok",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://www.hitradio.ma/web-radio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:03:30Z"
+  },
+  {
+    "id": "awb_cff82255a76868bd377a",
+    "name": "Hit Radio 100% Urban",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "urban"
+    ],
+    "homepage": "https://www.hitradio.ma/web-radio",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T00:47:27Z"
+  },
+  {
+    "id": "awb_c3a541b048920caafc22",
+    "name": "Hit Radio 100% Way Way",
+    "country": "MA",
+    "subdivision": "Rabat-Salé-Kénitra",
+    "languages": [
+      "ar"
+    ],
+    "categories": [],
+    "tags": [
+      "arabic music",
+      "moroccan"
+    ],
+    "homepage": "https://www.hitradio.ma/web-radio",
+    "favicon": "https://www.celsoazevedo.com/files/2026/hit-radio-100-way-way.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:47Z"
   },
   {
     "id": "awb_559ff53c1d1e20cfba9d",
@@ -494,6 +687,120 @@
     "updatedAt": "2026-12-28T22:56:43Z"
   },
   {
+    "id": "awb_0bac4d0cecc7deb9513e",
+    "name": "Medi1 Acoustic",
+    "country": "MA",
+    "subdivision": "Tanger-Tétouan-Al Hoceïma",
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "acoustic"
+    ],
+    "homepage": "https://www.medi1.com/fr/webradio/Acoustic",
+    "favicon": "https://bridge.medi1.com/images/webradios/new/acoustic.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:34Z"
+  },
+  {
+    "id": "awb_bf617faf13d6e12755a3",
+    "name": "Medi1 Afrique",
+    "country": "MA",
+    "subdivision": "Tanger-Tétouan-Al Hoceïma",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "information",
+      "news"
+    ],
+    "homepage": "https://www.medi1.com/fr/live-medi1-afrique",
+    "favicon": "https://www.medi1.com/assets/favicon/apple-touch-icon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:29Z"
+  },
+  {
+    "id": "awb_b60a15d16d0fb7f2c5e4",
+    "name": "Medi1 Andalouse",
+    "country": "MA",
+    "subdivision": "Tanger-Tétouan-Al Hoceïma",
+    "languages": [
+      "ar"
+    ],
+    "categories": [],
+    "tags": [
+      "andalusian",
+      "arabic music",
+      "traditional"
+    ],
+    "homepage": "https://www.medi1.com/fr/webradio/Andalouse",
+    "favicon": "https://bridge.medi1.com/images/webradios/new/andalouse.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:30Z"
+  },
+  {
+    "id": "awb_f2d86763111e9d86ac65",
+    "name": "Medi1 Chanson Française",
+    "country": "MA",
+    "subdivision": "Tanger-Tétouan-Al Hoceïma",
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "chanson",
+      "french music"
+    ],
+    "homepage": "https://www.medi1.com/fr/webradio/Francaise",
+    "favicon": "https://bridge.medi1.com/images/webradios/new/chanson%20fran%C3%A7aise.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:43Z"
+  },
+  {
+    "id": "awb_a3cd3eb96aa486ce6cd8",
+    "name": "Medi1 Classique",
+    "country": "MA",
+    "subdivision": "Tanger-Tétouan-Al Hoceïma",
+    "languages": [],
+    "categories": [
+      "classical"
+    ],
+    "tags": [
+      "classical"
+    ],
+    "homepage": "https://www.medi1.com/fr/webradio/Classique",
+    "favicon": "https://bridge.medi1.com/images/webradios/new/classique.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:38Z"
+  },
+  {
+    "id": "awb_5c4ae77125e4dc4ec66c",
+    "name": "Medi1 DJ",
+    "country": "MA",
+    "subdivision": "Tanger-Tétouan-Al Hoceïma",
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "dance",
+      "dj",
+      "electronic"
+    ],
+    "homepage": "https://www.medi1.com/fr/webradio/Dj",
+    "favicon": "https://bridge.medi1.com/images/webradios/new/dj.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:41Z"
+  },
+  {
     "id": "awb_21005796eebe32b42928",
     "name": "Medi1 Hits",
     "country": "MA",
@@ -508,6 +815,81 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_db73f460400f0d3b2740",
+    "name": "Medi1 Jazz",
+    "country": "MA",
+    "subdivision": "Tanger-Tétouan-Al Hoceïma",
+    "languages": [],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "jazz"
+    ],
+    "homepage": "https://www.medi1.com/fr/webradio/Jazz",
+    "favicon": "https://bridge.medi1.com/images/webradios/new/jazz.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:37Z"
+  },
+  {
+    "id": "awb_dec356f1ec65af79f34e",
+    "name": "Medi1 Latino",
+    "country": "MA",
+    "subdivision": "Tanger-Tétouan-Al Hoceïma",
+    "languages": [],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "latin"
+    ],
+    "homepage": "https://www.medi1.com/fr/webradio/Latino",
+    "favicon": "https://bridge.medi1.com/images/webradios/new/latino.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:40Z"
+  },
+  {
+    "id": "awb_0675164ba2ef2d9be1b8",
+    "name": "Medi1 Lounge",
+    "country": "MA",
+    "subdivision": "Tanger-Tétouan-Al Hoceïma",
+    "languages": [],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chillout",
+      "lounge"
+    ],
+    "homepage": "https://www.medi1.com/fr/webradio/Lounge",
+    "favicon": "https://bridge.medi1.com/images/webradios/new/lounge.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:36Z"
+  },
+  {
+    "id": "awb_5b60e2688d7b13513bb0",
+    "name": "Medi1 Nayda",
+    "country": "MA",
+    "subdivision": "Tanger-Tétouan-Al Hoceïma",
+    "languages": [
+      "ar"
+    ],
+    "categories": [],
+    "tags": [
+      "fusion",
+      "moroccan",
+      "urban"
+    ],
+    "homepage": "https://www.medi1.com/fr/webradio/Nayda",
+    "favicon": "https://bridge.medi1.com/images/webradios/new/nayda.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:33Z"
+  },
+  {
     "id": "awb_6dedeae5addaa529785b",
     "name": "Medi1 Radio",
     "country": "MA",
@@ -520,6 +902,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T03:02:33Z"
+  },
+  {
+    "id": "awb_a34a937cde9c584eed3b",
+    "name": "Medi1 Soufi",
+    "country": "MA",
+    "subdivision": "Tanger-Tétouan-Al Hoceïma",
+    "languages": [
+      "ar"
+    ],
+    "categories": [],
+    "tags": [
+      "arabic music",
+      "spiritual",
+      "sufi"
+    ],
+    "homepage": "https://www.medi1.com/fr/webradio/Soufi",
+    "favicon": "https://bridge.medi1.com/images/webradios/new/soufi.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:31Z"
   },
   {
     "id": "awb_b4a37ba888362f7635a5",
@@ -541,6 +943,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-04T21:47:46Z"
+  },
+  {
+    "id": "awb_3d4ce3f2c1c307d51f19",
+    "name": "Medina Coran - مدينة القرآن",
+    "country": "MA",
+    "subdivision": "Fès-Meknès",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "islamic",
+      "quran",
+      "religious"
+    ],
+    "homepage": "https://medinafm.ma/",
+    "favicon": "https://api.medinafm.ma/uploads/276e1fd5-a8e8-46e8-9251-67f4cd654f9d.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:09Z"
   },
   {
     "id": "awb_c58d7058709976d5c08c",
@@ -673,6 +1097,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-26T06:18:06Z"
+  },
+  {
+    "id": "awb_159ce8628ed5d6a1720d",
+    "name": "Medina Nostalgie",
+    "country": "MA",
+    "subdivision": "Fès-Meknès",
+    "languages": [],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "nostalgia",
+      "oldies"
+    ],
+    "homepage": "https://medinafm.ma/",
+    "favicon": "https://api.medinafm.ma/uploads/335c74c0-5b0a-4136-8945-cb7a6c4b4424.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:07Z"
   },
   {
     "id": "awb_ad4caf398b3658d9d8b0",
@@ -863,6 +1308,28 @@
     "updatedAt": "2026-11-17T19:16:56Z"
   },
   {
+    "id": "awb_b3f2b81327b8639593a2",
+    "name": "Radio 425 FM 2",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "islamic",
+      "quran",
+      "religious"
+    ],
+    "homepage": "https://radio425fm.wordpress.com/radio425fm2/",
+    "favicon": "https://radio425fm.wordpress.com/wp-content/uploads/2026/04/logo1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:17Z"
+  },
+  {
     "id": "awb_54ea3e561b1646a6bd99",
     "name": "Radio Adwaa FM 6",
     "country": "MA",
@@ -882,6 +1349,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T22:40:58Z"
+  },
+  {
+    "id": "awb_2a67c3c2cdeb50054682",
+    "name": "Radio Adwaa Quran - أضواء للقرآن الكريم",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "islamic",
+      "quran",
+      "religious"
+    ],
+    "homepage": "https://adwaafm.com/%d8%a3%d8%b6%d9%88%d8%a7%d8%a1-%d9%84%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85/",
+    "favicon": "https://adwaafm.com/wp-content/uploads/2023/11/Logo-New.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:19Z"
   },
   {
     "id": "awb_6ef1cec5c59cb27d454d",
@@ -978,6 +1467,28 @@
     "updatedAt": "2026-12-25T11:44:14Z"
   },
   {
+    "id": "awb_464b103d29873a796890",
+    "name": "Radio Gnawa",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [
+      "ar"
+    ],
+    "categories": [],
+    "tags": [
+      "amazigh",
+      "fusion",
+      "gnawa",
+      "moroccan",
+      "world music"
+    ],
+    "homepage": "https://radio-gnawa.blogspot.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-gnawa.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:16Z"
+  },
+  {
     "id": "awb_6e1dae2a588dbd86045e",
     "name": "Radio Manarat",
     "country": "MA",
@@ -1023,6 +1534,29 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-27T22:53:18Z"
+  },
+  {
+    "id": "awb_b02272c61cebb73978f0",
+    "name": "Radio MCG24",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "culture",
+      "news",
+      "talk"
+    ],
+    "homepage": "https://www.mcg24.com/",
+    "favicon": "https://www.mcg24.com/wp-content/uploads/2026/08/cropped-mcg-logo-1-270x270.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:20Z"
   },
   {
     "id": "awb_bf20893ddc2788b3066b",
@@ -1152,6 +1686,70 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-26T04:12:19Z"
+  },
+  {
+    "id": "awb_fe7cf326d8533c60a276",
+    "name": "Radio Tanger Med",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "news"
+    ],
+    "homepage": "http://www.radiotangermed.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T20:26:40Z"
+  },
+  {
+    "id": "awb_f3e5f2c538714bfa4d95",
+    "name": "Radio TDM (DAB+ Maroc)",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "dab",
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://dabplus.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-tdm.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:10Z"
+  },
+  {
+    "id": "awb_9e385d947aa4819dad53",
+    "name": "Radio Venus (Maroc)",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "lifestyle",
+      "pop",
+      "women"
+    ],
+    "homepage": "https://radiovenus.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-venus.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:13Z"
   },
   {
     "id": "awb_5f7a7acb52aa04fbc8c5",
@@ -1301,6 +1899,63 @@
     "updatedAt": "2026-08-13T18:36:05Z"
   },
   {
+    "id": "awb_c12e611d96877bbee0e4",
+    "name": "U 80 (U Radio)",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "hits"
+    ],
+    "homepage": "https://uradio.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/u-radio-80.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:53Z"
+  },
+  {
+    "id": "awb_63307ffe3f808f3260f9",
+    "name": "U 90 (U Radio)",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1990s",
+      "hits"
+    ],
+    "homepage": "https://uradio.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/u-radio-90.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:54Z"
+  },
+  {
+    "id": "awb_7f8ee39bb91641b4308b",
+    "name": "U BSB (U Radio)",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "backstreet boys",
+      "pop"
+    ],
+    "homepage": "https://uradio.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/u-radio-bsb.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:02Z"
+  },
+  {
     "id": "awb_82de8d0d484ee97b1247",
     "name": "U Dance",
     "country": "MA",
@@ -1313,6 +1968,60 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-19T13:05:55Z"
+  },
+  {
+    "id": "awb_99e6230923df20c2c409",
+    "name": "U GTA (U Radio)",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "video game music"
+    ],
+    "homepage": "https://uradio.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/u-radio-gta.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:04Z"
+  },
+  {
+    "id": "awb_0586bd9c562a118fba19",
+    "name": "U MJ (U Radio)",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "michael jackson",
+      "pop"
+    ],
+    "homepage": "https://uradio.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/u-radio-mj.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:00Z"
+  },
+  {
+    "id": "awb_7ee23ea32d8f48292097",
+    "name": "U Pop (U Radio)",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://uradio.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/u-radio-pop.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:56Z"
   },
   {
     "id": "awb_ce409252f3ad6407e9fa",
@@ -1344,6 +2053,65 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-26T08:06:21Z"
+  },
+  {
+    "id": "awb_c214df5761eab13a4e35",
+    "name": "U Rban (U Radio)",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hip hop",
+      "rap",
+      "rnb",
+      "urban"
+    ],
+    "homepage": "https://uradio.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/u-radio-rban.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:57Z"
+  },
+  {
+    "id": "awb_0404701c2b94aa4b9c52",
+    "name": "U Rock (U Radio)",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "rock"
+    ],
+    "tags": [
+      "rock"
+    ],
+    "homepage": "https://uradio.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/u-radio-rock.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T03:59:59Z"
+  },
+  {
+    "id": "awb_f3d881041e9df2cd590b",
+    "name": "U Wu-Tang (U Radio)",
+    "country": "MA",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hip hop",
+      "rap",
+      "wu-tang clan"
+    ],
+    "homepage": "https://uradio.ma/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/u-radio-wutang.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:00:05Z"
   },
   {
     "id": "awb_adf99b1f18eb1b89f563",

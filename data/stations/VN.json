@@ -173,7 +173,7 @@
     "id": "awb_6cf70790d5b9d94b64f0",
     "name": "Hà Nội Community Radio",
     "country": "VN",
-    "subdivision": "Hanoi",
+    "subdivision": "Hà Nội",
     "languages": [],
     "categories": [
       "community"
@@ -441,6 +441,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:09Z"
+  },
+  {
+    "id": "awb_7902646b928d81f9e02e",
+    "name": "Son La Radio",
+    "country": "VN",
+    "subdivision": null,
+    "languages": [
+      "vi"
+    ],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "talk",
+      "variety"
+    ],
+    "homepage": "https://sonlatv.vn/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-30T20:17:19Z"
   },
   {
     "id": "awb_c6bd22794d4da3aae88e",

@@ -781,7 +781,7 @@
       "traditional",
       "world music"
     ],
-    "homepage": "https://www.igbf.kr/",
+    "homepage": "https://www.igbf.kr/gugak_web/main/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -885,7 +885,7 @@
   },
   {
     "id": "awb_5a5630757c4f6889de48",
-    "name": "KBS Classic FM",
+    "name": "kbs classic fm",
     "country": "KR",
     "subdivision": null,
     "languages": [],
@@ -1243,6 +1243,22 @@
     "updatedAt": "2026-01-15T04:28:20Z"
   },
   {
+    "id": "awb_5407bdc39712b73827e8",
+    "name": "Seongnam FM 90.7",
+    "country": "KR",
+    "subdivision": "Gyeonggi-do",
+    "languages": [
+      "ko"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:44Z"
+  },
+  {
     "id": "awb_334f57f191e243c02252",
     "name": "Seoul AI Radio",
     "country": "KR",
@@ -1419,6 +1435,70 @@
     "updatedAt": "2026-12-12T22:45:15Z"
   },
   {
+    "id": "awb_b47b9a9a412a7dfebbec",
+    "name": "WBS FM 89.7",
+    "country": "KR",
+    "subdivision": "Seoul-teukbyeolsi",
+    "languages": [
+      "ko"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:46Z"
+  },
+  {
+    "id": "awb_98c15579d045f3a6c1ba",
+    "name": "WBS 광주원음방송 107.9",
+    "country": "KR",
+    "subdivision": "Gwangju-gwangyeoksi",
+    "languages": [
+      "ko"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:47Z"
+  },
+  {
+    "id": "awb_1c83e24f0b24fdc346d2",
+    "name": "WBS 대구원음방송 98.3",
+    "country": "KR",
+    "subdivision": "Daegu-gwangyeoksi",
+    "languages": [
+      "ko"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:49Z"
+  },
+  {
+    "id": "awb_fe26d28b8edf0e7d6725",
+    "name": "WBS 부산원음방송 104.9",
+    "country": "KR",
+    "subdivision": "Busan-gwangyeoksi",
+    "languages": [
+      "ko"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:50Z"
+  },
+  {
     "id": "awb_e1af3fe8816fc9db778e",
     "name": "WOWCCM",
     "country": "KR",
@@ -1438,6 +1518,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T23:42:51Z"
+  },
+  {
+    "id": "awb_85c3d0e9061071f3e1a1",
+    "name": "Yahweh Radio",
+    "country": "KR",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T04:37:52Z"
   },
   {
     "id": "awb_86acdf189014700b9853",
