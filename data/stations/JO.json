@@ -84,6 +84,35 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_2118bc7bc9cce6602ebe",
+    "name": "Awwab Quran Radio Amman - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - عمّان الأردن",
+    "country": "JO",
+    "subdivision": null,
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "adhan",
+      "awwab",
+      "holy quran",
+      "islam",
+      "islamic",
+      "quran",
+      "religious",
+      "أواب",
+      "القرآن الكريم",
+      "اواب"
+    ],
+    "homepage": "https://awwabradio.com/city/amman/",
+    "favicon": "https://awwabradio.com/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:21:27Z"
+  },
+  {
     "id": "awb_fffe3bc754ea1ec19a43",
     "name": "Beat FM",
     "country": "JO",
@@ -136,26 +165,18 @@
     "updatedAt": "2026-12-11T21:02:14Z"
   },
   {
-    "id": "awb_66988d0667076c3b3084",
-    "name": "Fusha FM 102.9 - Jordan Academy of Arabic",
+    "id": "awb_1bb3e444dc2bb42a66a0",
+    "name": "FABULOUSXM",
     "country": "JO",
     "subdivision": "Al ‘A̅şimah",
-    "languages": [
-      "ar"
-    ],
-    "categories": [
-      "talk"
-    ],
-    "tags": [
-      "culture",
-      "education",
-      "talk"
-    ],
-    "homepage": "https://arabic.jo/?page_id=1369",
-    "favicon": "https://graph.facebook.com/arabicjofm/picture?width=1024&height=1024",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://fabulousxm.pwastore.com/",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T19:05:31Z"
+    "updatedAt": "2026-12-11T22:17:28Z"
   },
   {
     "id": "awb_14d3f1d8fd12af08f75d",
@@ -635,5 +656,40 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_2c17bed343bb1bfa7df2",
+    "name": "أوّاب زمان عمّان الأردن - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Amman",
+    "country": "JO",
+    "subdivision": null,
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "adhan",
+      "awwab",
+      "classic",
+      "holy quran",
+      "islam",
+      "islamic",
+      "quran",
+      "religious",
+      "أواب",
+      "ابتهالات",
+      "الحصري",
+      "القرآن الكريم",
+      "المنشاوي",
+      "اواب",
+      "تلاوات نادرة",
+      "عبد الباسط عبد الصمد"
+    ],
+    "homepage": "https://awwabradio.com/?ch=classic",
+    "favicon": "https://awwabradio.com/icon-zaman.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:23:01Z"
   }
 ]

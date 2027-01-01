@@ -380,37 +380,6 @@
     "updatedAt": "2026-12-31T01:56:49Z"
   },
   {
-    "id": "awb_cf872ae3f29be2745d96",
-    "name": "Haze Pub Radio",
-    "country": "LT",
-    "subdivision": "Vilnius",
-    "languages": [
-      "lt"
-    ],
-    "categories": [
-      "electronic",
-      "hip-hop",
-      "metal",
-      "punk",
-      "rock"
-    ],
-    "tags": [
-      "alternative",
-      "drum and bass",
-      "electronic",
-      "hip hop",
-      "metal",
-      "punk",
-      "rap",
-      "rock"
-    ],
-    "homepage": "https://kalaver.in/rocks/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T18:51:02Z"
-  },
-  {
     "id": "awb_2ac0bb7aeedb1471d9d1",
     "name": "Jazz FM",
     "country": "LT",
@@ -1597,6 +1566,29 @@
     "updatedAt": "2026-12-27T00:14:04Z"
   },
   {
+    "id": "awb_030562cb7e7e8d7238d3",
+    "name": "Radio Fiesta (Lithuania)",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "latin",
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "latin",
+      "pop"
+    ],
+    "homepage": "https://www.radijas.lt/radiofiesta",
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-fiesta-lithuania.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:57:22Z"
+  },
+  {
     "id": "awb_7dfb027b327218abc52f",
     "name": "Radio LaLuna",
     "country": "LT",
@@ -1654,23 +1646,26 @@
     "id": "awb_515cb800544130bc8049",
     "name": "Radio R",
     "country": "LT",
-    "subdivision": null,
+    "subdivision": "Vilniaus miestas",
     "languages": [
       "lt",
       "ru"
     ],
     "categories": [
+      "news",
       "pop"
     ],
     "tags": [
+      "hits",
+      "news",
       "pop",
       "pop-music"
     ],
     "homepage": "https://radior.lt/",
-    "favicon": null,
+    "favicon": "https://www.celsoazevedo.com/files/2026/radio-r-lithuania.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-24T07:42:06Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-31T16:57:24Z"
   },
   {
     "id": "awb_dfe5d35dece4f3e9a1f2",
@@ -1832,6 +1827,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T01:56:44Z"
+  },
+  {
+    "id": "awb_db26acd90166d447ac19",
+    "name": "raiono radio",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [],
+    "categories": [
+      "community",
+      "electronic"
+    ],
+    "tags": [
+      "community radio",
+      "electronic"
+    ],
+    "homepage": "https://raionoradio.lt/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/raiono-radio.png",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:57:20Z"
   },
   {
     "id": "awb_3f912881f09ee18fcbe8",
@@ -2127,6 +2142,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T11:34:52Z"
+  },
+  {
+    "id": "awb_df8fe81f15fee4689df8",
+    "name": "Šviežios sultys",
+    "country": "LT",
+    "subdivision": "Vilniaus miestas",
+    "languages": [
+      "lt"
+    ],
+    "categories": [],
+    "tags": [
+      "alternative",
+      "experimental",
+      "lithuanian music"
+    ],
+    "homepage": "https://radiovilnius.live/svieziossultys/",
+    "favicon": "https://radiovilnius.live/wp-content/uploads/2021/05/cropped-cropped-radio-vilnius-logo-large-270x270.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:57:21Z"
   },
   {
     "id": "awb_2e5b533cdc1a84715d4f",

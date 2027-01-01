@@ -110,6 +110,27 @@
     "updatedAt": "2026-12-27T21:28:04Z"
   },
   {
+    "id": "awb_b9629725f4f00c3c8428",
+    "name": "Alpha Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "animals",
+      "talk"
+    ],
+    "homepage": "http://www.alpharadio.hu/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:50Z"
+  },
+  {
     "id": "awb_0e77b8701aa6ae69157e",
     "name": "AnikoFmClub",
     "country": "HU",
@@ -172,6 +193,36 @@
     "updatedAt": "2026-05-29T10:42:38Z"
   },
   {
+    "id": "awb_f69735bed29154b53d7b",
+    "name": "Balatonfüred Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "electronic",
+      "hip-hop",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "disco",
+      "electronic",
+      "funk",
+      "hip hop",
+      "pop",
+      "rnb",
+      "rock",
+      "soul"
+    ],
+    "homepage": "https://balatonfuredradio.hu/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/balatonfured-radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:57Z"
+  },
+  {
     "id": "awb_1007a2b60d0054af91bc",
     "name": "Balatonica",
     "country": "HU",
@@ -205,6 +256,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T07:41:42Z"
+  },
+  {
+    "id": "awb_d456b9a60fbc481a7ca6",
+    "name": "Balatonline Radio",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "house"
+    ],
+    "homepage": "https://www.balatonlineradio.hu/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:50Z"
   },
   {
     "id": "awb_a53c2a73225de4cb928b",
@@ -799,6 +870,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:36:20Z"
+  },
+  {
+    "id": "awb_cebf8f0dd814448e36e0",
+    "name": "Chaos FM",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "drum'n'bass",
+      "house"
+    ],
+    "homepage": "http://chaosfm.hu/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:49Z"
   },
   {
     "id": "awb_10ba719eb49cbd6e1ad4",
@@ -1560,6 +1652,22 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_b2ef20c542ed0cc4cd8a",
+    "name": "Csaba Rádió FM 88.9",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:48Z"
+  },
+  {
     "id": "awb_f6ef505e1f2f2974c936",
     "name": "Csillagpont Rádió",
     "country": "HU",
@@ -1785,6 +1893,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-23T19:27:21Z"
+  },
+  {
+    "id": "awb_2e3fec7f493fc383177e",
+    "name": "DFilms FM 100.0",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:50Z"
   },
   {
     "id": "awb_da478f37df6531a9ad3e",
@@ -2164,14 +2288,45 @@
     "name": "Ez az a nap! rádió",
     "country": "HU",
     "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "religious",
+      "rock"
+    ],
+    "tags": [
+      "christian",
+      "christian rock",
+      "gospel"
+    ],
     "homepage": "https://radio.ezazanap.hu/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/ez-az-a-nap-radio.png",
+    "type": null,
+    "sourceCount": 3,
+    "updatedAt": "2026-12-31T16:14:55Z"
+  },
+  {
+    "id": "awb_0e9fec02903dea0e485d",
+    "name": "Fesztivál FM",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://fesztivalfm.hu/",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:52Z"
   },
   {
     "id": "awb_685ac3bd28e16b0ce122",
@@ -2305,6 +2460,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
+    "id": "awb_f0410ffba94f8537a881",
+    "name": "FRED Film Radio - Hungarian",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "entertainment",
+      "news",
+      "talk"
+    ],
+    "homepage": "https://www.fred.fm/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/fred-film-radio-hungarian.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:56Z"
   },
   {
     "id": "awb_795b008a2c9021119ff9",
@@ -2641,6 +2819,22 @@
     "updatedAt": "2026-12-12T01:40:48Z"
   },
   {
+    "id": "awb_1131b3ad2b3e491f2e86",
+    "name": "HírFM Nyíregyháza 102.6 FM",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:51Z"
+  },
+  {
     "id": "awb_263987bcd616714105d5",
     "name": "Hit Rádió",
     "country": "HU",
@@ -2655,6 +2849,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T20:08:16Z"
+  },
+  {
+    "id": "awb_ff68dcc627339d41ee20",
+    "name": "Hits Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "disco",
+      "retro",
+      "top 40"
+    ],
+    "homepage": "http://www.hitsradio.online/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/hits-radio.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:57Z"
   },
   {
     "id": "awb_23e9138197208507c580",
@@ -2731,6 +2947,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_6e7e56bc2529c10d211a",
+    "name": "iceGold Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "oldies",
+      "retro"
+    ],
+    "homepage": "https://icegold.pro/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:51Z"
   },
   {
     "id": "awb_82db64e1b38d7442f02c",
@@ -2908,6 +3145,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T00:40:38Z"
+  },
+  {
+    "id": "awb_a4be4d6168da5dec90c3",
+    "name": "Jézus Szíve Élő Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "gospel"
+    ],
+    "homepage": "https://jezus-szive-elo-radio.mozellosite.com/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/jezus-szive-elo-radio.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:57Z"
   },
   {
     "id": "awb_c39bb1b4d03d4c808320",
@@ -3093,6 +3351,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-09-08T11:28:30Z"
+  },
+  {
+    "id": "awb_9c352f223117bfa5f26c",
+    "name": "KSzE Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:51Z"
   },
   {
     "id": "awb_c0da7e1af766d7cd2d19",
@@ -3491,6 +3769,28 @@
     "updatedAt": "2026-01-15T05:46:02Z"
   },
   {
+    "id": "awb_8623a7287f28f788f03c",
+    "name": "Megafon FM",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "hits",
+      "pop"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:50Z"
+  },
+  {
     "id": "awb_e68c8289cb7ee3e8f47a",
     "name": "MegaLive",
     "country": "HU",
@@ -3665,6 +3965,27 @@
     "updatedAt": "2026-12-25T10:02:33Z"
   },
   {
+    "id": "awb_4bf69687f96047920eff",
+    "name": "Mix FM",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [],
+    "tags": [
+      "1980s",
+      "dance",
+      "disco",
+      "retro"
+    ],
+    "homepage": "https://mixfm.hu/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:51Z"
+  },
+  {
     "id": "awb_37073da0edda27e59380",
     "name": "Mixradio fresh",
     "country": "HU",
@@ -3681,6 +4002,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:05:13Z"
+  },
+  {
+    "id": "awb_44af10e9b97d38995daa",
+    "name": "MixRadio Retro Kedvencek",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [],
+    "tags": [
+      "retro"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:51Z"
   },
   {
     "id": "awb_eaec68ba753ddc770a24",
@@ -3707,16 +4046,19 @@
       "hu"
     ],
     "categories": [
+      "news",
       "pop"
     ],
     "tags": [
+      "news",
+      "top hits",
       "top-hits"
     ],
     "homepage": "https://magyarnews.online/",
     "favicon": null,
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-28T01:33:35Z"
   },
   {
     "id": "awb_5a904aa8a4d09cd8ca46",
@@ -4093,6 +4435,25 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_1405bd86d4fe521626a9",
+    "name": "Niklo Radio",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "schlager",
+      "volksmusik"
+    ],
+    "homepage": "https://laut.fm/nikloradio",
+    "favicon": "https://assets.laut.fm/a64f2ac9f995eea5314d2de959f8c244?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T11:54:51Z"
+  },
+  {
     "id": "awb_23831d4179869ebf057b",
     "name": "Nonstop Radio",
     "country": "HU",
@@ -4107,6 +4468,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T20:18:35Z"
+  },
+  {
+    "id": "awb_50a37bde87721defdd38",
+    "name": "Nosztalgia Real Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://www.nosztalgiarealradio.hu/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/nosztalgia-real-radio.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:57Z"
   },
   {
     "id": "awb_d60a38a55699226cc4d9",
@@ -4700,6 +5085,29 @@
     "updatedAt": "2026-01-15T08:46:38Z"
   },
   {
+    "id": "awb_c2d50ff114edca85bdd1",
+    "name": "Party Dj Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "electronic",
+      "hip-hop"
+    ],
+    "tags": [
+      "dance",
+      "hip hop",
+      "trance"
+    ],
+    "homepage": "https://www.partydjradio.hu/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/party-dj-radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:59Z"
+  },
+  {
     "id": "awb_a67e8c76df98d79d016c",
     "name": "Passion Radió Hungary",
     "country": "HU",
@@ -5139,6 +5547,30 @@
     "updatedAt": "2026-11-20T13:08:08Z"
   },
   {
+    "id": "awb_73d4acfe48bff566e76f",
+    "name": "Rádió 24",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://radio24.hu/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/radio-24-radio24-hu.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:57Z"
+  },
+  {
     "id": "awb_701a9ba9a946cf1420b4",
     "name": "Rádió 47",
     "country": "HU",
@@ -5504,6 +5936,26 @@
     "updatedAt": "2026-12-13T13:55:14Z"
   },
   {
+    "id": "awb_a38f3977427b378fe11c",
+    "name": "Rádió Kéve",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "news"
+    ],
+    "homepage": "https://keve-keszthely.webnode.hu/radio-keve2/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/radio-keve.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:56Z"
+  },
+  {
     "id": "awb_c8c5500839b21fd56b4d",
     "name": "Rádió M",
     "country": "HU",
@@ -5622,6 +6074,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T10:09:58Z"
+  },
+  {
+    "id": "awb_2955cb93a978e4951dc6",
+    "name": "Rádió Smile",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "news",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "http://www.radiosmile.hu/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:51Z"
   },
   {
     "id": "awb_d7dceda2ff1a05dd521b",
@@ -6276,18 +6751,22 @@
       "hu"
     ],
     "categories": [
-      "pop"
+      "pop",
+      "rock"
     ],
     "tags": [
       "contemporary hits",
+      "hits",
+      "pop",
+      "rock",
       "top hits",
       "top-hits"
     ],
     "homepage": "https://roxyradio.hu/",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-28T00:40:24Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-31T16:20:53Z"
   },
   {
     "id": "awb_0f3f098cb05d3cd8eaee",
@@ -6421,6 +6900,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
+    "id": "awb_0e4fc527b67094fdb049",
+    "name": "Start Rádió 98.4 FM",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:52Z"
   },
   {
     "id": "awb_8d0b088687602b55cde4",
@@ -6771,6 +7266,28 @@
     "updatedAt": "2026-12-27T23:49:08Z"
   },
   {
+    "id": "awb_47c08dd7fe07b550fe0f",
+    "name": "Szigetség Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://radio.szigetseg.hu/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/szigetseg-radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:57Z"
+  },
+  {
     "id": "awb_42ebfdc66b8d67cb84a2",
     "name": "Sztráda Rádió",
     "country": "HU",
@@ -7065,6 +7582,27 @@
     "updatedAt": "2026-12-25T14:23:40Z"
   },
   {
+    "id": "awb_87605773622ba4c45b9c",
+    "name": "Topfm Nyíregyháza",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "http://www.topfmnyiregyhaza.hu/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/topfm-nyiregyhaza.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:59Z"
+  },
+  {
     "id": "awb_6e9f14dcfc80ce9e7966",
     "name": "Tordas Rádió",
     "country": "HU",
@@ -7144,6 +7682,28 @@
     "updatedAt": "2026-03-07T13:47:58Z"
   },
   {
+    "id": "awb_dd9b66adfea84c469839",
+    "name": "Trimedio Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://trimedio.hu/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/trimedio-radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:59Z"
+  },
+  {
     "id": "awb_9b1f16195dcb23efe64d",
     "name": "Underground FM",
     "country": "HU",
@@ -7158,6 +7718,55 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T16:27:25Z"
+  },
+  {
+    "id": "awb_857f8cce29ffd883732c",
+    "name": "VibeStation Rádió",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://www.vibestation.eu/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/vibestation-radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:57Z"
+  },
+  {
+    "id": "awb_14dbde5776d43d67bd7b",
+    "name": "Vindornya FM",
+    "country": "HU",
+    "subdivision": null,
+    "languages": [
+      "hu"
+    ],
+    "categories": [
+      "electronic",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "club",
+      "dance",
+      "electronic",
+      "house",
+      "pop",
+      "rock",
+      "trance"
+    ],
+    "homepage": "https://vindornyafm.app/",
+    "favicon": "https://archive.org/download/radiostationlogos/Hungary/vindornya-fm.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:58Z"
   },
   {
     "id": "awb_3fc56e2d91b9aeb8bed3",
@@ -7200,10 +7809,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://bdpstrock.hu/",
-    "favicon": "https://s2.audiostream.hu:9443/unsafe/500x0/smart/https://www.youventusradio.hu/APPLIKACIO/Youventus_Medium_Logo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-24"
+    "updatedAt": "2026-12-31T10:28:32Z"
   },
   {
     "id": "awb_9620d41b0e1f79f3c04a",
@@ -7214,16 +7823,19 @@
       "hu"
     ],
     "categories": [
+      "ambient",
       "pop"
     ],
     "tags": [
+      "chillout",
+      "love songs",
       "pop"
     ],
     "homepage": "https://www.youventusradio.hu/",
     "favicon": "https://www.youventusradio.hu/logo192.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T04:32:05Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T16:20:52Z"
   },
   {
     "id": "awb_f192dd0d6370539cb54d",

@@ -210,14 +210,21 @@
     "name": "BFBS Gurkha Radio",
     "country": "NP",
     "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "languages": [
+      "ne"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "military",
+      "pop"
+    ],
     "homepage": "https://radio.bfbs.com/stations/bfbs-gurkha-network",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-28T00:58:53Z"
+    "sourceCount": 3,
+    "updatedAt": "2026-12-31T21:31:41Z"
   },
   {
     "id": "awb_ac400a8eeae61b42d7cb",
@@ -520,6 +527,46 @@
     "updatedAt": "2026-09-10T20:29:56Z"
   },
   {
+    "id": "awb_9f067329f1f79f12e408",
+    "name": "Grace FM",
+    "country": "NP",
+    "subdivision": "Bagmati",
+    "languages": [
+      "ne"
+    ],
+    "categories": [
+      "folk",
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "folk",
+      "news",
+      "pop",
+      "talk"
+    ],
+    "homepage": "http://www.gracefm.com.np/",
+    "favicon": "https://archive.org/download/radiostationlogos/Nepal/grace-fm.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:31:43Z"
+  },
+  {
+    "id": "awb_c886b5ae5e8e725b7d9f",
+    "name": "Gurung Radio",
+    "country": "NP",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:32:05Z"
+  },
+  {
     "id": "awb_176fc0604d40fd92a5e2",
     "name": "Hajurko Radio",
     "country": "NP",
@@ -536,6 +583,45 @@
     "updatedAt": "2026-09-10T20:30:46Z"
   },
   {
+    "id": "awb_bece8f02f5ef32c422cd",
+    "name": "Hammar Online Redu",
+    "country": "NP",
+    "subdivision": null,
+    "languages": [
+      "ne"
+    ],
+    "categories": [
+      "folk"
+    ],
+    "tags": [
+      "folk"
+    ],
+    "homepage": "https://hammaronlineredu.liveblog365.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:31:44Z"
+  },
+  {
+    "id": "awb_55649a559c0bc74e37bc",
+    "name": "Hare Krsna FM 98.5",
+    "country": "NP",
+    "subdivision": null,
+    "languages": [
+      "ne"
+    ],
+    "categories": [],
+    "tags": [
+      "devotional",
+      "hindu"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:31:44Z"
+  },
+  {
     "id": "awb_435f4f6ee74f150145cf",
     "name": "Hetauda Online Radio",
     "country": "NP",
@@ -550,6 +636,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-09-10T20:29:18Z"
+  },
+  {
+    "id": "awb_796cee7f72d3cd962ce8",
+    "name": "Himal Radio - Nepali Filmy",
+    "country": "NP",
+    "subdivision": null,
+    "languages": [
+      "ne"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:31:43Z"
   },
   {
     "id": "awb_2c38aae7e809564bbe66",
@@ -975,22 +1077,6 @@
     "updatedAt": "2026-08-23"
   },
   {
-    "id": "awb_33941f233d0656d3e6d5",
-    "name": "Naya Radio",
-    "country": "NP",
-    "subdivision": null,
-    "languages": [
-      "ne"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.nayafm.com.np/",
-    "favicon": "https://www.nayafm.com.np/style/icon2.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T06:01:29Z"
-  },
-  {
     "id": "awb_2ca871d1d5af45402286",
     "name": "NB Radio Network",
     "country": "NP",
@@ -1021,6 +1107,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-09-10T20:29:54Z"
+  },
+  {
+    "id": "awb_6d9f60bf98458ee7d9d8",
+    "name": "Nepal Prabas Radio",
+    "country": "NP",
+    "subdivision": "Bagmati",
+    "languages": [
+      "ne"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": "https://archive.org/download/radiostationlogos/Nepal/nepal-prabas-radio.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:32:02Z"
   },
   {
     "id": "awb_91ea8890dbb8d614a85e",
@@ -1085,6 +1187,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-09-10T20:29:09Z"
+  },
+  {
+    "id": "awb_32fc290587964323270e",
+    "name": "Nepaliko Radio",
+    "country": "NP",
+    "subdivision": "Bagmati",
+    "languages": [
+      "ne"
+    ],
+    "categories": [
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://www.nepalikoradio.com.np/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:31:46Z"
   },
   {
     "id": "awb_1dcf419cdbfc65ea9324",
@@ -1302,6 +1426,22 @@
     "updatedAt": "2026-09-10T20:31:03Z"
   },
   {
+    "id": "awb_8a108ce7ead6b7129a01",
+    "name": "Radio Betana",
+    "country": "NP",
+    "subdivision": null,
+    "languages": [
+      "ne"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://www.radiobetana.com.np/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:31:58Z"
+  },
+  {
     "id": "awb_ccbd2fd6816e8d9e5211",
     "name": "Radio Bhimeshwar",
     "country": "NP",
@@ -1349,6 +1489,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T14:00:26Z"
+  },
+  {
+    "id": "awb_9398b4360be451c3ff66",
+    "name": "Radio Chhahari",
+    "country": "NP",
+    "subdivision": null,
+    "languages": [
+      "ne"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:32:05Z"
   },
   {
     "id": "awb_b89bfff33748f43328ca",
@@ -1431,6 +1587,22 @@
     "updatedAt": "2026-09-10T20:31:04Z"
   },
   {
+    "id": "awb_18944a4563c3ca119714",
+    "name": "Radio Deshbyapi",
+    "country": "NP",
+    "subdivision": null,
+    "languages": [
+      "ne"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": "https://archive.org/download/radiostationlogos/Nepal/radio-deshbyapi.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:32:00Z"
+  },
+  {
     "id": "awb_2d2c7fd6413525865531",
     "name": "Radio Entertainment",
     "country": "NP",
@@ -1445,6 +1617,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-09-10T20:30:27Z"
+  },
+  {
+    "id": "awb_ccf40ec9555e0bda0d17",
+    "name": "Radio Fulariya",
+    "country": "NP",
+    "subdivision": "Sudurpashchim",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": "https://archive.org/download/radiostationlogos/Nepal/radio-fulariya.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:32:03Z"
   },
   {
     "id": "awb_fce30cecda8ff40b5dda",
@@ -1670,6 +1856,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-09-10T20:29:49Z"
+  },
+  {
+    "id": "awb_82e15f68dcd27e5872da",
+    "name": "Radio Madhuban",
+    "country": "NP",
+    "subdivision": "Madhesh",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": "https://archive.org/download/radiostationlogos/Nepal/radio-madhuban.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:32:00Z"
   },
   {
     "id": "awb_32c0818c2c0931c066df",
@@ -2124,6 +2324,40 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-28T10:11:59Z"
+  },
+  {
+    "id": "awb_5219ae90b6df60f9751a",
+    "name": "Radio Tharuhat",
+    "country": "NP",
+    "subdivision": "Madhesh",
+    "languages": [
+      "ne"
+    ],
+    "categories": [],
+    "tags": [
+      "entertainment"
+    ],
+    "homepage": "https://radiotharuhat.com/",
+    "favicon": "https://archive.org/download/radiostationlogos/Nepal/radio-tharuhat.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:31:46Z"
+  },
+  {
+    "id": "awb_7056865e6186dc392d49",
+    "name": "Radio Upatyaka",
+    "country": "NP",
+    "subdivision": "Bagmati",
+    "languages": [
+      "ne"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:32:00Z"
   },
   {
     "id": "awb_11e732b1a34dfc7949b6",

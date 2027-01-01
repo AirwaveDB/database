@@ -1391,7 +1391,7 @@
   },
   {
     "id": "awb_6da0c54cfc95b7fc3981",
-    "name": "DR p4 København",
+    "name": "DR P4 København",
     "country": "DK",
     "subdivision": null,
     "languages": [
@@ -1401,8 +1401,8 @@
     "tags": [
       "regional radio"
     ],
-    "homepage": "https://www.dr.dk/lyd/programmer",
-    "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
+    "homepage": "http://www.dr.dk/p4kbh",
+    "favicon": "http://www.dr.dk/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T01:07:32Z"
@@ -1462,7 +1462,7 @@
       "regional radio"
     ],
     "homepage": "https://www.dr.dk/lyd/p4vest",
-    "favicon": "http://www.dr.dk/favicon.ico",
+    "favicon": "https://www.dr.dk/favicon.ico",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-11T21:07:46Z"
@@ -1653,7 +1653,7 @@
       "regional",
       "regional radio"
     ],
-    "homepage": "https://www.dr.dk/lyd/p4",
+    "homepage": "https://www.dr.dk/lyd/p4syd",
     "favicon": "https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg",
     "type": "public",
     "sourceCount": 2,
@@ -5708,6 +5708,50 @@
     "updatedAt": "2026-12-31T01:16:32Z"
   },
   {
+    "id": "awb_047211b1df2e1ea7e6f4",
+    "name": "Skala FM Midtjylland",
+    "country": "DK",
+    "subdivision": "Midtjylland",
+    "languages": [
+      "da"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://skala.fm/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/skala-fm-dk.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:57:26Z"
+  },
+  {
+    "id": "awb_37eee72f370d11141656",
+    "name": "Skala FM Østjylland",
+    "country": "DK",
+    "subdivision": "Midtjylland",
+    "languages": [
+      "da"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top 40"
+    ],
+    "homepage": "https://skala.fm/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/skala-fm-dk.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:57:25Z"
+  },
+  {
     "id": "awb_8e4dfd21b57ea7fa9d19",
     "name": "Skala FM Sønderjylland",
     "country": "DK",
@@ -6271,6 +6315,27 @@
     "updatedAt": "2026-12-31T01:16:35Z"
   },
   {
+    "id": "awb_098fcb29ff71415efe8b",
+    "name": "VLR Østjylland",
+    "country": "DK",
+    "subdivision": "Midtjylland",
+    "languages": [
+      "da"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "pop"
+    ],
+    "homepage": "https://vlr.dk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/vlr-dk.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:57:28Z"
+  },
+  {
     "id": "awb_6bc09ffba05934157d24",
     "name": "VLR Sønderjylland",
     "country": "DK",
@@ -6311,6 +6376,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T01:16:36Z"
+  },
+  {
+    "id": "awb_f738833c8b71a45ae82e",
+    "name": "VLR Vestjylland",
+    "country": "DK",
+    "subdivision": "Midtjylland",
+    "languages": [
+      "da"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "pop"
+    ],
+    "homepage": "https://vlr.dk/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/vlr-dk.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:57:29Z"
   },
   {
     "id": "awb_ac9f88d16633c8ecfe53",

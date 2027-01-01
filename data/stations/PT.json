@@ -2622,6 +2622,20 @@
     "updatedAt": "2026-12-25T16:27:11Z"
   },
   {
+    "id": "awb_381a3a3ba5f778b17d52",
+    "name": "NWC Music",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/nwc-music",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T14:50:52Z"
+  },
+  {
     "id": "awb_6d62907fbf34a1ff0996",
     "name": "NWOBHM",
     "country": "PT",
@@ -2944,7 +2958,7 @@
     "id": "awb_ee706552e7ec7d2f7447",
     "name": "Posto Emissor do Funchal (PEF) - Canal 2 FM",
     "country": "PT",
-    "subdivision": "Região Autónoma da Madeira",
+    "subdivision": "Madeira",
     "languages": [
       "pt"
     ],
@@ -4676,7 +4690,7 @@
       "talk",
       "variety"
     ],
-    "homepage": "https://rcb-radiocovadabeira.pt/",
+    "homepage": "http://www.rcb-radiocovadabeira.pt/",
     "favicon": "https://rcb-radiocovadabeira.pt/wp-content/uploads/2026/04/logo-rcb-radio-cova-da-beira_pequeno-0c0c46.svg",
     "type": null,
     "sourceCount": 2,
@@ -6455,10 +6469,113 @@
     "updatedAt": "2026-12-11T23:16:58Z"
   },
   {
+    "id": "awb_5679a296fcb9594ad845",
+    "name": "Radio Nigga: Alt",
+    "country": "PT",
+    "subdivision": "Porto",
+    "languages": [],
+    "categories": [
+      "metal",
+      "rock"
+    ],
+    "tags": [
+      "alternative rock",
+      "grunge",
+      "metalcore",
+      "nu metal"
+    ],
+    "homepage": "https://nigga.pt/",
+    "favicon": "https://nigga.pt/favicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T15:41:46Z"
+  },
+  {
+    "id": "awb_64e92ce4d3352dec4fe5",
+    "name": "Radio Nigga: Brutal",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "metal"
+    ],
+    "tags": [
+      "brutal death metal",
+      "death metal",
+      "grindcore",
+      "pornogrind"
+    ],
+    "homepage": "https://nigga.pt/",
+    "favicon": "https://nigga.pt/favicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T17:00:23Z"
+  },
+  {
+    "id": "awb_f2cc18b32a1a2a1df6d7",
+    "name": "Radio Nigga: Chill",
+    "country": "PT",
+    "subdivision": "Porto",
+    "languages": [],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "downtempo",
+      "jazz",
+      "soul"
+    ],
+    "homepage": "https://nigga.pt/",
+    "favicon": "https://nigga.pt/favicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:56:26Z"
+  },
+  {
+    "id": "awb_07fdee85997c2803a03c",
+    "name": "Radio Nigga: Doom",
+    "country": "PT",
+    "subdivision": "Porto",
+    "languages": [],
+    "categories": [
+      "metal"
+    ],
+    "tags": [
+      "bsdm",
+      "doom metal",
+      "dungeon synth"
+    ],
+    "homepage": "https://nigga.pt/",
+    "favicon": "https://nigga.pt/favicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T17:04:06Z"
+  },
+  {
+    "id": "awb_6b0864d2009f3150f854",
+    "name": "Radio Nigga: Hood",
+    "country": "PT",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "g-funk",
+      "hip hop",
+      "rap"
+    ],
+    "homepage": "https://nigga.pt/",
+    "favicon": "https://nigga.pt/favicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T17:04:40Z"
+  },
+  {
     "id": "awb_88bfdfca3c8d18f4ed3d",
     "name": "Radio Nigga: Party",
     "country": "PT",
-    "subdivision": null,
+    "subdivision": "Porto",
     "languages": [
       "en",
       "pt"
@@ -6469,13 +6586,14 @@
     "tags": [
       "edm",
       "eurodance",
-      "happy hardcore"
+      "happy hardcore",
+      "trance"
     ],
     "homepage": "https://nigga.pt/",
     "favicon": "https://nigga.pt/favicon.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-30T23:29:36Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T17:02:12Z"
   },
   {
     "id": "awb_7fb0c61b69a3f2149298",
@@ -8189,26 +8307,6 @@
     "updatedAt": "2026-12-17T00:44:51Z"
   },
   {
-    "id": "awb_0ff45749c35b31305d25",
-    "name": "Radio Transforma",
-    "country": "PT",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [
-      "talk"
-    ],
-    "tags": [
-      "talk"
-    ],
-    "homepage": "https://radiotransforma.net/",
-    "favicon": "https://radiotransforma.net/wp-content/uploads/2025/05/cropped-logo-radio-192x192.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-09-24T12:35:01Z"
-  },
-  {
     "id": "awb_8f96685422bf46cb6c41",
     "name": "Radio TugaNet",
     "country": "PT",
@@ -8399,7 +8497,7 @@
     "id": "awb_50d7203a5d8d0550a436",
     "name": "Radio Vibe",
     "country": "PT",
-    "subdivision": "Lisboa",
+    "subdivision": "Amadora",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -9746,6 +9844,27 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T15:23:14Z"
+  },
+  {
+    "id": "awb_4ff6843fd7e66401f351",
+    "name": "RTP Fado (Antena 1 Fado)",
+    "country": "PT",
+    "subdivision": "Lisboa",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "antena 1",
+      "fado",
+      "portuguese music",
+      "rtp"
+    ],
+    "homepage": "https://www.rtp.pt/play/direto/antena1fado",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rtp-fado.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:32:37Z"
   },
   {
     "id": "awb_adaa300130527492f959",

@@ -1650,7 +1650,7 @@
     "id": "awb_220fda69d8fc5f51ddbc",
     "name": "DzikieRadio",
     "country": "PL",
-    "subdivision": "Żywiecki",
+    "subdivision": "Śląskie",
     "languages": [
       "pl"
     ],
@@ -3484,6 +3484,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-30T18:20:09Z"
+  },
+  {
+    "id": "awb_78bf9b40516ab184de0e",
+    "name": "Informatics Productions Radio",
+    "country": "PL",
+    "subdivision": "Lubelskie",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://lttstore.pl/",
+    "favicon": "https://lttstore.pl/radioicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-11T21:00:01Z"
   },
   {
     "id": "awb_16b12f987753df67fd7a",
@@ -15590,6 +15604,45 @@
     "updatedAt": "2026-06-01T14:00:31Z"
   },
   {
+    "id": "awb_8876b21de8d8aee9be77",
+    "name": "Red7.pl - Kanał Club Nights",
+    "country": "PL",
+    "subdivision": null,
+    "languages": [
+      "pl"
+    ],
+    "categories": [],
+    "tags": [
+      "club",
+      "dance",
+      "dj sets"
+    ],
+    "homepage": "https://red7.pl/",
+    "favicon": "https://red7.pl/gallery/768d2a72f61a27a9cd6507930930513e.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:06:35Z"
+  },
+  {
+    "id": "awb_e90a71f71013f912529b",
+    "name": "Red7.pl - Kanał Disco",
+    "country": "PL",
+    "subdivision": null,
+    "languages": [
+      "pl"
+    ],
+    "categories": [],
+    "tags": [
+      "dance",
+      "disco"
+    ],
+    "homepage": "https://red7.pl/disco",
+    "favicon": "https://red7.pl/gallery/034048418234c60d445763e2203de0f6.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:06:46Z"
+  },
+  {
     "id": "awb_d936b9b922eac4338078",
     "name": "Red7.pl - Kanał Główny",
     "country": "PL",
@@ -15612,6 +15665,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_df3fa8c5aa6677a2574a",
+    "name": "Red7.pl - Kanał Rap i Hip-Hop",
+    "country": "PL",
+    "subdivision": null,
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hip hop",
+      "rap"
+    ],
+    "homepage": "https://red7.pl/rap",
+    "favicon": "https://red7.pl/gallery/5895fe85adc4eb60aeba393c38a41e49.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:06:47Z"
   },
   {
     "id": "awb_227b883f6a874bc36237",
@@ -18232,8 +18306,8 @@
     "tags": [
       "pop"
     ],
-    "homepage": "https://www.rmfon.pl/play,79#p",
-    "favicon": "https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
+    "homepage": "http://www.rmfon.pl/play,79",
+    "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T12:44:18Z"
@@ -18813,10 +18887,10 @@
       "smooth-jazz"
     ],
     "homepage": "https://www.smoothjazz.com.pl/",
-    "favicon": "http://bcast.vigormultimedia.com:7000/sj_logo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 6,
-    "updatedAt": "2026-12-11T22:35:14Z"
+    "updatedAt": "2026-12-31T23:40:56Z"
   },
   {
     "id": "awb_d4e9b951cc81c034ecc8",
@@ -19963,6 +20037,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T19:19:38Z"
+  },
+  {
+    "id": "awb_54ff74f7714dd4bc6dfe",
+    "name": "Wyzynyclassic",
+    "country": "PL",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "classical",
+      "jazz",
+      "talk"
+    ],
+    "tags": [
+      "filmmusik",
+      "jazz",
+      "klassik",
+      "talk"
+    ],
+    "homepage": "https://laut.fm/wyzynyclassic",
+    "favicon": "https://assets.laut.fm/2d5f76c3464296782dbfb8efc9818d9a?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T14:07:52Z"
   },
   {
     "id": "awb_925aea30188c5f6a1862",

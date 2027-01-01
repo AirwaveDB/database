@@ -491,24 +491,6 @@
     "updatedAt": "2026-12-25T16:16:49Z"
   },
   {
-    "id": "awb_1794cd04267c2c48fd2d",
-    "name": "Blackmetal.live",
-    "country": "BE",
-    "subdivision": null,
-    "languages": [
-      "de",
-      "fr",
-      "nl"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T17:26:15Z"
-  },
-  {
     "id": "awb_235998d16fadeba058e2",
     "name": "BNL",
     "country": "BE",
@@ -5911,6 +5893,36 @@
     "updatedAt": "2026-12-13T15:38:32Z"
   },
   {
+    "id": "awb_c344d9b3d7d4ae32991b",
+    "name": "Radio Groot Haaltert",
+    "country": "BE",
+    "subdivision": null,
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "disco",
+      "dutch",
+      "easy listening",
+      "nederlands",
+      "oldies",
+      "pop",
+      "pop-schlager",
+      "rock",
+      "vlaams"
+    ],
+    "homepage": "https://laut.fm/radio-groot-haaltert",
+    "favicon": "https://assets.laut.fm/dd6d3814f4d9db372e2fedc4d2a3d3ad?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:11:22Z"
+  },
+  {
     "id": "awb_a2aeb0037cf04112ed49",
     "name": "Radio Hoeselt",
     "country": "BE",
@@ -7927,6 +7939,20 @@
     "updatedAt": "2026-12-25T13:40:30Z"
   },
   {
+    "id": "awb_f6f8385011bcef99010f",
+    "name": "Radiosender kelmis laut.fm",
+    "country": "BE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/radiosender-kelmis-laut-fm",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T15:37:09Z"
+  },
+  {
     "id": "awb_f1d73580e3ead4d228ff",
     "name": "RadioSpinner - Atmospheric Breaks",
     "country": "BE",
@@ -8308,6 +8334,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T13:05:32Z"
+  },
+  {
+    "id": "awb_f1cc5dde4cd3e4c4ee42",
+    "name": "Rod Stewart",
+    "country": "BE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/rodstewart",
+    "favicon": "https://assets.laut.fm/d104315ed6ea67023e9f3aa88eb8aa86?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T12:23:36Z"
   },
   {
     "id": "awb_abd63ab6fccac1f6c01d",
@@ -10267,7 +10307,7 @@
       "pop",
       "vrt"
     ],
-    "homepage": "http://www.radio2.be/",
+    "homepage": "https://radio2.be/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,

@@ -47,8 +47,6 @@
     ],
     "categories": [],
     "tags": [
-      "1970s",
-      "1980s",
       "1990s",
       "tegucigalpa"
     ],
@@ -56,7 +54,7 @@
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-23T22:53:19Z"
+    "updatedAt": "2026-12-31T13:01:59Z"
   },
   {
     "id": "awb_7fa479168eea292f3bc9",
@@ -66,21 +64,15 @@
     "languages": [
       "es"
     ],
-    "categories": [
-      "news"
-    ],
+    "categories": [],
     "tags": [
-      "entretenimiento",
-      "noticias",
-      "noticias y comentarios",
-      "radio hablada",
-      "varios"
+      "tarifados"
     ],
     "homepage": "https://abcradiohn.com/",
     "favicon": "https://cdn.onlineradiobox.com/img/l/5/27425.v10.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T21:34:12Z"
+    "updatedAt": "2026-12-31T13:01:59Z"
   },
   {
     "id": "awb_759c91c908fef313bb57",
@@ -182,6 +174,47 @@
     "updatedAt": "2026-11-25T22:00:59Z"
   },
   {
+    "id": "awb_e3202a8b78488ae4b94d",
+    "name": "Beat Radio HD",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin",
+      "pop",
+      "reggae"
+    ],
+    "tags": [
+      "merengue",
+      "pop",
+      "reggae",
+      "reggaeton"
+    ],
+    "homepage": "http://beatradiohd.blogspot.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:44Z"
+  },
+  {
+    "id": "awb_3449ae131ccec655b24a",
+    "name": "Bendicion FM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://ssl.hostingtico.com/",
+    "favicon": "https://ui-avatars.com/api/?name=Bendicion+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T16:58:39Z"
+  },
+  {
     "id": "awb_707fe0fb634b30a838cd",
     "name": "Bendicion Radio HN",
     "country": "HN",
@@ -196,6 +229,46 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T16:54:28Z"
+  },
+  {
+    "id": "awb_9d12bbf370022141e0fd",
+    "name": "Blue Wave Radio 101.1 FM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:46Z"
+  },
+  {
+    "id": "awb_6fc80995744e8482d37a",
+    "name": "Bolsa De Empleos Honduras",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://www.bolsadeempleos.info/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:48Z"
   },
   {
     "id": "awb_d79d448ff9105f165947",
@@ -242,6 +315,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T23:36:53Z"
+  },
+  {
+    "id": "awb_496605224ac13a6b5b73",
+    "name": "Carbonal 95.3 FM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:47Z"
   },
   {
     "id": "awb_75b0355ed6c6ccd8afda",
@@ -319,6 +408,38 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T03:31:41Z"
+  },
+  {
+    "id": "awb_4fd62423f34293ccc8f3",
+    "name": "Doble M Stereo 97.1 FM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:46Z"
+  },
+  {
+    "id": "awb_b35a90ee3a64fab4dd46",
+    "name": "El Reportero HN",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:46Z"
   },
   {
     "id": "awb_27db8ccba7933673d88b",
@@ -408,13 +529,9 @@
       "pop"
     ],
     "tags": [
-      "1970s",
-      "1980s",
-      "1990s",
       "70s",
       "80s",
       "90s",
-      "classic hits",
       "classic-hits",
       "music",
       "oldies",
@@ -424,7 +541,43 @@
     "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-25T22:03:56Z"
+    "updatedAt": "2026-12-31T12:00:40Z"
+  },
+  {
+    "id": "awb_1ca09f00d6da0295b77b",
+    "name": "Estereo Lean",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:46Z"
+  },
+  {
+    "id": "awb_36724a89fe5cd21e53a5",
+    "name": "Estereo McIntosh",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://www.stereomcintosh1035.com/",
+    "favicon": "https://archive.org/download/radiostationlogos/Honduras/estereo-mcintosh.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:57Z"
   },
   {
     "id": "awb_a2b5535023ba1a996840",
@@ -540,6 +693,76 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T10:08:05Z"
+  },
+  {
+    "id": "awb_8993362b23d5ef9ae7bd",
+    "name": "FM Fama 97.7",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=FM+Fama+97.7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T13:15:50Z"
+  },
+  {
+    "id": "awb_d3f111308dc250880e00",
+    "name": "FM Fama 97.9",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=FM+Fama+97.9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-25T19:25:57Z"
+  },
+  {
+    "id": "awb_a08bd5ca84589fcdf006",
+    "name": "Freedom 96.1",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "bachata",
+      "reggaeton",
+      "salsa"
+    ],
+    "homepage": "http://freedomhn.com/",
+    "favicon": "https://archive.org/download/radiostationlogos/Honduras/freedom-96-1.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:55Z"
+  },
+  {
+    "id": "awb_81b70f039d8aa4cf19b8",
+    "name": "Frontera 95.1 FM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:47Z"
   },
   {
     "id": "awb_ffe8e9b4284009bbf7d7",
@@ -847,6 +1070,22 @@
     "updatedAt": "2026-12-25T23:36:54Z"
   },
   {
+    "id": "awb_00fc074097688ccd6989",
+    "name": "La Voz de la Bendicion 98.7 FM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:47Z"
+  },
+  {
     "id": "awb_ca5c407f1ad5eac93c02",
     "name": "LHT FM 104.1",
     "country": "HN",
@@ -859,6 +1098,53 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-08-23"
+  },
+  {
+    "id": "awb_a456de1e427f44660060",
+    "name": "Lluvia FM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "reggaeton",
+      "rock"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:49Z"
+  },
+  {
+    "id": "awb_bd41da068c21063c536c",
+    "name": "Logos FM 104.9",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "news",
+      "pop"
+    ],
+    "homepage": "http://logosfm.hn/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:46Z"
   },
   {
     "id": "awb_dccc055c196981a802e5",
@@ -961,7 +1247,7 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/516/musiquera.5a9c0d95.jpg",
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-12-25T17:02:03Z"
+    "updatedAt": "2026-12-31T12:00:40Z"
   },
   {
     "id": "awb_3354dc36adedfaf3c222",
@@ -1003,6 +1289,42 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:12:26Z"
+  },
+  {
+    "id": "awb_04d5d2534fa1a5bf6953",
+    "name": "Oasis RadioHN",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "oldies"
+    ],
+    "homepage": "https://laut.fm/oasisradiohn",
+    "favicon": "https://assets.laut.fm/b470d63f37735d0b48013f32d42f9f99?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T11:50:43Z"
+  },
+  {
+    "id": "awb_8e28c8707d2f3c5bd30b",
+    "name": "Omega Stereo 100.3 FM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:47Z"
   },
   {
     "id": "awb_ba0120db26f6e53a279c",
@@ -1067,6 +1389,38 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T18:15:37Z"
+  },
+  {
+    "id": "awb_cbee0f356ce350b39d7c",
+    "name": "Puringla Radio",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:48Z"
+  },
+  {
+    "id": "awb_c61f7a013534d832030d",
+    "name": "Radio 0820 Cantarranas",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://radio0820cantarranas.com/",
+    "favicon": "https://archive.org/download/radiostationlogos/Honduras/radio-0820-cantarranas.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:54Z"
   },
   {
     "id": "awb_970d895496596ed787f8",
@@ -1186,6 +1540,28 @@
     "updatedAt": "2026-12-26T00:17:11Z"
   },
   {
+    "id": "awb_2b5112d6d253c0e5a393",
+    "name": "Radio Cascada",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "ballads",
+      "ranchera",
+      "reggaeton"
+    ],
+    "homepage": "https://radiocascadahn.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:48Z"
+  },
+  {
     "id": "awb_9773840975d5b73e5f97",
     "name": "Radio Catacamas",
     "country": "HN",
@@ -1203,6 +1579,47 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-30T19:20:00Z"
+  },
+  {
+    "id": "awb_9bf7b48b5b7ad543539c",
+    "name": "Radio Cholula Triunfeña",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin",
+      "reggae"
+    ],
+    "tags": [
+      "bachata",
+      "cumbia",
+      "reggae",
+      "romantic",
+      "salsa"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:48Z"
+  },
+  {
+    "id": "awb_7f1a0217fdaeaf67d48b",
+    "name": "Radio Cima Deportes HN",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:46Z"
   },
   {
     "id": "awb_efa31a603504632b195d",
@@ -1237,22 +1654,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-25T22:20:38Z"
-  },
-  {
-    "id": "awb_dd53b292112523b00611",
-    "name": "Radio Cristiana Internacional",
-    "country": "HN",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=Radio+Cristiana+Internacional&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T11:10:32Z"
   },
   {
     "id": "awb_6f7452a352eebb98b838",
@@ -1365,6 +1766,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T09:18:43Z"
+  },
+  {
+    "id": "awb_f9bf1dc8b6a6b5dfb398",
+    "name": "Radio Fabulosa",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "classic rock",
+      "hits",
+      "pop",
+      "rnb"
+    ],
+    "homepage": "https://radiofabulosa.com/",
+    "favicon": "https://archive.org/download/radiostationlogos/Honduras/radio-fabulosa.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:57Z"
   },
   {
     "id": "awb_bcc3d89a1f154947712b",
@@ -1483,6 +1908,34 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T22:44:20Z"
+  },
+  {
+    "id": "awb_30c36a9e8833bb81cc41",
+    "name": "Radio Internacional La Hondureña",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "dance",
+      "latin",
+      "merengue",
+      "pop",
+      "reggaeton",
+      "rock",
+      "salsa"
+    ],
+    "homepage": "https://rih504.blogspot.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:46Z"
   },
   {
     "id": "awb_c52371d4a5c0b55b0af7",
@@ -1613,6 +2066,51 @@
     "updatedAt": "2026-12-25T18:59:14Z"
   },
   {
+    "id": "awb_41c31072db090df3eae4",
+    "name": "Radio Luz",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://radioluzhn.com/",
+    "favicon": "https://archive.org/download/radiostationlogos/Honduras/radio-luz.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:55Z"
+  },
+  {
+    "id": "awb_c6194ee4b6836c84420d",
+    "name": "Radio Mahanaim",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "gospel"
+    ],
+    "homepage": "http://radiomahanaimhn.com/",
+    "favicon": "https://archive.org/download/radiostationlogos/Honduras/radio-mahanaim.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:57Z"
+  },
+  {
     "id": "awb_d53f5af637bc97f7d9c8",
     "name": "Radio Mass",
     "country": "HN",
@@ -1629,6 +2127,27 @@
     "updatedAt": "2026-12-26T00:44:37Z"
   },
   {
+    "id": "awb_b249380b2be16850956f",
+    "name": "Radio Millenium 970 AM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult contemporary",
+      "hits"
+    ],
+    "homepage": "http://www.circuitopop.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:48Z"
+  },
+  {
     "id": "awb_454fe604ee2ff315a22d",
     "name": "Radio Moderna",
     "country": "HN",
@@ -1643,6 +2162,38 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T18:30:34Z"
+  },
+  {
+    "id": "awb_9346ce5e1c3c07defaa8",
+    "name": "Radio Naranja 105.3 FM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:50Z"
+  },
+  {
+    "id": "awb_ad953b28b293ad484809",
+    "name": "Radio Odeco FM 97.1",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:49Z"
   },
   {
     "id": "awb_34a68c373193bc9d67e4",
@@ -1832,6 +2383,22 @@
     "updatedAt": "2026-12-25T22:06:24Z"
   },
   {
+    "id": "awb_21d71e63586e74d4e80a",
+    "name": "Radio Trujillo Colon",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:49Z"
+  },
+  {
     "id": "awb_40bac9690cdbadc8a0d0",
     "name": "Radio Unidad Evangelica",
     "country": "HN",
@@ -1846,6 +2413,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T10:19:47Z"
+  },
+  {
+    "id": "awb_e415ae86cae929682ceb",
+    "name": "Radio Uno",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news",
+      "religious",
+      "talk"
+    ],
+    "tags": [
+      "christian",
+      "culture",
+      "news",
+      "romantic",
+      "talk"
+    ],
+    "homepage": "https://radiouno830.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:48Z"
   },
   {
     "id": "awb_7f63e1ab9754a3e1688c",
@@ -1970,24 +2563,23 @@
     "categories": [
       "hip-hop",
       "latin",
+      "pop",
       "reggae"
     ],
     "tags": [
-      "ag multimedia",
+      "dembow",
       "hip hop",
-      "la mera yema",
-      "radio activa",
-      "radioactiva 99.7 fm",
-      "radioactivahn",
       "reggae",
       "reggaeton",
+      "top 40",
+      "trap",
       "urbana"
     ],
     "homepage": "https://radioactiva997.com/",
     "favicon": "https://cdn-profiles.tunein.com/s130685/images/logog.jpg?t=159294",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-25T20:56:29Z"
+    "updatedAt": "2026-12-31T13:01:59Z"
   },
   {
     "id": "awb_89164260c7867f9302d4",
@@ -2104,6 +2696,24 @@
     "updatedAt": "2026-12-26T06:20:18Z"
   },
   {
+    "id": "awb_e61c51f452d8df10d69a",
+    "name": "Sagui FM Choluteca",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "urban"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:48Z"
+  },
+  {
     "id": "awb_1ebe2935126c18924b87",
     "name": "SB Stereo",
     "country": "HN",
@@ -2118,6 +2728,44 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T17:29:17Z"
+  },
+  {
+    "id": "awb_a3126fd7c027c20e0cd8",
+    "name": "Sensa Stereo FM 99.1",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:49Z"
+  },
+  {
+    "id": "awb_e8f2b4e36495c6317fca",
+    "name": "Stereo Cafe 100.3",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "grupero",
+      "reggaeton",
+      "romantic"
+    ],
+    "homepage": "https://sites.google.com/view/stereo-cafe-hn",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:49Z"
   },
   {
     "id": "awb_238d8de3b9a4e6a8eeaf",
@@ -2195,6 +2843,22 @@
     "updatedAt": "2026-01-15T06:03:28Z"
   },
   {
+    "id": "awb_52594a9463c12643811b",
+    "name": "Stereo Fe 98.9 FM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:51Z"
+  },
+  {
     "id": "awb_b732e4bd38f473ac7b72",
     "name": "Stereo Hits",
     "country": "HN",
@@ -2259,6 +2923,22 @@
     "updatedAt": "2026-11-18T02:59:25Z"
   },
   {
+    "id": "awb_5de8029195de4dd075c5",
+    "name": "Stereo Palma",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:49Z"
+  },
+  {
     "id": "awb_aaf316a501f1738850fd",
     "name": "Suave FM 102.5 Tegucigalpa",
     "country": "HN",
@@ -2267,18 +2947,16 @@
       "es"
     ],
     "categories": [
-      "pop"
+      "latin"
     ],
     "tags": [
-      "pop",
-      "tegucigalpa",
-      "top 40"
+      "reggaeton"
     ],
     "homepage": "http://www.suave.hn/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:49:44Z"
+    "updatedAt": "2026-12-31T13:01:59Z"
   },
   {
     "id": "awb_905984f85565e163ccc3",
@@ -2345,6 +3023,48 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T19:32:45Z"
+  },
+  {
+    "id": "awb_87e9c93caf18208cea95",
+    "name": "Suprema FM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "religious",
+      "talk"
+    ],
+    "tags": [
+      "christian",
+      "news",
+      "pop",
+      "talk"
+    ],
+    "homepage": "https://www.chrradios.hn/suprema-fm",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:50Z"
+  },
+  {
+    "id": "awb_b74c1d78ee6d04b0a7c8",
+    "name": "Tic Tac Estereo",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": "https://ui-avatars.com/api/?name=Tic+Tac+Estereo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-26T03:51:06Z"
   },
   {
     "id": "awb_4d4ad2699fcd623a779a",
@@ -2464,5 +3184,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T17:54:30Z"
+  },
+  {
+    "id": "awb_a43e041786dac3037c69",
+    "name": "Z Radio 88.5 FM",
+    "country": "HN",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "banda",
+      "regional mexican"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:50Z"
   }
 ]

@@ -60,6 +60,27 @@
     "updatedAt": "2026-12-31T02:17:23Z"
   },
   {
+    "id": "awb_1e00f5316c89c9c8a9c3",
+    "name": "Europa FM Andorra",
+    "country": "AD",
+    "subdivision": "Encamp",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop"
+    ],
+    "homepage": "https://www.cadenapirenaica.com/web/europafm/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/europa-fm-andorra.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:32:33Z"
+  },
+  {
     "id": "awb_78161707a0c7917e52dd",
     "name": "Exa FM",
     "country": "AD",
@@ -173,6 +194,29 @@
     "updatedAt": "2026-10-17T04:36:32Z"
   },
   {
+    "id": "awb_fcc0421e7b5ae6b6816e",
+    "name": "Pròxima FM",
+    "country": "AD",
+    "subdivision": "Encamp",
+    "languages": [
+      "ca"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "rock"
+    ],
+    "homepage": "http://proximafm.cat/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/proxima-fm.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:32:35Z"
+  },
+  {
     "id": "awb_b8021b5c9937f496c3c9",
     "name": "Pròxima FM 94.6",
     "country": "AD",
@@ -212,6 +256,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T02:19:20Z"
+  },
+  {
+    "id": "awb_ea4ef64ddf9b140ac19a",
+    "name": "RAC105 Andorra",
+    "country": "AD",
+    "subdivision": "Encamp",
+    "languages": [
+      "ca"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://www.cadenapirenaica.com/web/rac105/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/rac105-andorra.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:32:32Z"
   },
   {
     "id": "awb_dfd2b8d9929b0f7d2d1e",
@@ -423,5 +487,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T02:17:26Z"
+  },
+  {
+    "id": "awb_e08639b628249e42c63f",
+    "name": "Viquiràdio",
+    "country": "AD",
+    "subdivision": "Escaldes-Engordany",
+    "languages": [
+      "ca"
+    ],
+    "categories": [
+      "community"
+    ],
+    "tags": [
+      "catalan music",
+      "community radio",
+      "educational"
+    ],
+    "homepage": "https://www.viquiradio.com/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/viquiradio-2.jpg",
+    "type": "community",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:32:30Z"
   }
 ]

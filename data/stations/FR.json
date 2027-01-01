@@ -82,29 +82,6 @@
     "updatedAt": "2026-12-13T18:35:45Z"
   },
   {
-    "id": "awb_7963b57de75968b22fba",
-    "name": "@Magic Radio",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "1980s",
-      "flac",
-      "pop",
-      "sanspub"
-    ],
-    "homepage": "https://magic-radio.net/",
-    "favicon": "https://cdn-profiles.tunein.com/s9527/images/logod.jpg",
-    "type": null,
-    "sourceCount": 3,
-    "updatedAt": "2026-12-24T02:29:29Z"
-  },
-  {
     "id": "awb_571d1ac056fcda1f432f",
     "name": "* Meme dans les orties *",
     "country": "FR",
@@ -801,8 +778,8 @@
       "hot adult contemporary",
       "pop"
     ],
-    "homepage": "http://www.centpourcent.com/",
-    "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico",
+    "homepage": "https://www.centpourcent.com/",
+    "favicon": "https://images.lesindesradios.fr/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/centpourcent/images/logo_HuGMY5WoOm.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T15:08:54Z"
@@ -3118,6 +3095,35 @@
     "updatedAt": "2026-12-30T17:58:31Z"
   },
   {
+    "id": "awb_9903a69afd87f3c9cc6b",
+    "name": "Allerlei Buntes",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "country",
+      "latin",
+      "oldies"
+    ],
+    "tags": [
+      "country",
+      "discofox",
+      "instrumental",
+      "latin",
+      "ndw",
+      "nickelodeon",
+      "oldies",
+      "schlager"
+    ],
+    "homepage": "https://laut.fm/allerlei-buntes",
+    "favicon": "https://assets.laut.fm/baa66fded424e9d6d9ec00f82614efc0?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:04:09Z"
+  },
+  {
     "id": "awb_8cd3ae305aac24123b31",
     "name": "Alliance Musik",
     "country": "FR",
@@ -3635,7 +3641,7 @@
     "tags": [
       "classical"
     ],
-    "homepage": "https://www.allzicradio.com/fr/",
+    "homepage": "http://www.allzicradio.com/",
     "favicon": "https://www.allzicradio.com/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 2,
@@ -4912,6 +4918,25 @@
     "updatedAt": "2026-08-16T17:39:50Z"
   },
   {
+    "id": "awb_f9b3b545f24ee45f244b",
+    "name": "Ast`Radio",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [
+      "variety",
+      "webradio"
+    ],
+    "homepage": "https://astradio.fr/",
+    "favicon": "https://astradio.fr/AstRadio.png",
+    "type": "internet",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T21:46:59Z"
+  },
+  {
     "id": "awb_1c198754a9a07b836ce3",
     "name": "Atlantic 2000 international",
     "country": "FR",
@@ -5816,7 +5841,7 @@
     "tags": [
       "oldies"
     ],
-    "homepage": "https://www.bide-et-musique.com/index.html",
+    "homepage": "http://www.bide-et-musique.com/",
     "favicon": "https://www.bide-et-musique.com/images/logo.png",
     "type": null,
     "sourceCount": 2,
@@ -16823,7 +16848,7 @@
       "regional"
     ],
     "homepage": "https://www.francebleu.fr/armorique",
-    "favicon": "https://www.francebleu.fr/images/favicon-112.png",
+    "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/France_Bleu_2021.svg/800px-France_Bleu_2021.svg.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T10:29:52Z"
@@ -19631,20 +19656,6 @@
     "updatedAt": "2026-12-25T23:34:15Z"
   },
   {
-    "id": "awb_293903b85ca37c484f5a",
-    "name": "Fréquence Sillé",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://frequence-sille.org/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
-  },
-  {
     "id": "awb_0486d0fcfa338e929cba",
     "name": "Fréquence Terre - la Radio Nature",
     "country": "FR",
@@ -20447,7 +20458,7 @@
     "categories": [],
     "tags": [],
     "homepage": "http://generations.fr/",
-    "favicon": "http://generations.fr/media/radio/thumb/90x90_generations-freestyle-logo-smartphone.jpg",
+    "favicon": "https://generations.fr/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T07:01:02Z"
@@ -20480,7 +20491,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://generations.fr/radio/webradio/15/generations-girl",
+    "homepage": "http://generations.fr/",
     "favicon": "https://generations.fr/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 2,
@@ -23392,8 +23403,8 @@
       "love songs",
       "pop"
     ],
-    "homepage": "https://www.hotmixradio.com/",
-    "favicon": "https://www.hotmixradio.com/favicon.ico",
+    "homepage": "https://hotmixradio.com/",
+    "favicon": "https://cdn.hotmixradio.com/hotmix-love-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T11:13:22Z"
@@ -25076,6 +25087,42 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T16:18:18Z"
+  },
+  {
+    "id": "awb_af9100807d02e4b414ba",
+    "name": "Instrumental",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/instrumental",
+    "favicon": "https://assets.laut.fm/b41b85f2135424168205a9e20f0a59d4?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T12:52:33Z"
+  },
+  {
+    "id": "awb_2c8cad2be8421f20390e",
+    "name": "International Und Coverhits",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "latin"
+    ],
+    "tags": [
+      "cover",
+      "international",
+      "latin"
+    ],
+    "homepage": "https://laut.fm/international_und_coverhits",
+    "favicon": "https://assets.laut.fm/148df73776e5e46b13d32752971608b1?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T13:55:45Z"
   },
   {
     "id": "awb_778686898375142be29f",
@@ -27118,7 +27165,7 @@
       "chiptunes",
       "retro games"
     ],
-    "homepage": "http://www.kohina.com/",
+    "homepage": "https://kohina.com/",
     "favicon": "https://kohina.com/favicon/favicon-192.png",
     "type": null,
     "sourceCount": 2,
@@ -28547,6 +28594,20 @@
     "updatedAt": "2026-12-14T01:53:28Z"
   },
   {
+    "id": "awb_ca13347effeb263c272f",
+    "name": "LE BON MIX",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.lebonmix.radio/",
+    "favicon": "https://admuzzum.xdevel.com/cloud/x/cid/35/im/png/XZXW/Q/XY/20dcef61bfe95be20b65258bba132163.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:07Z"
+  },
+  {
     "id": "awb_d879a8c9e6e14fd34089",
     "name": "Le Bon Mix - AAC128LC",
     "country": "FR",
@@ -28603,6 +28664,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T07:47:33Z"
+  },
+  {
+    "id": "awb_1e9197a430ebd4e9cd1a",
+    "name": "Le Bon Mix : qualité HiFi Flac 1411 Kbps 16 bits",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.lebonmix.radio/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T15:00:28Z"
   },
   {
     "id": "awb_61b33954b589b1564d83",
@@ -29243,6 +29318,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-27T20:38:18Z"
+  },
+  {
+    "id": "awb_4301b1134dfbbac50c09",
+    "name": "Les Oliviers De David",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chill",
+      "lounge",
+      "variete francaise"
+    ],
+    "homepage": "https://laut.fm/les-oliviers-de-david",
+    "favicon": "https://assets.laut.fm/25caa9207add5eb53160bac7864b0a3d?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T11:55:04Z"
   },
   {
     "id": "awb_a8e74fcce8cba690c80a",
@@ -32439,6 +32536,29 @@
     "updatedAt": "2026-01-15T07:04:00Z"
   },
   {
+    "id": "awb_7963b57de75968b22fba",
+    "name": "Magic radio",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "flac",
+      "pop",
+      "sanspub"
+    ],
+    "homepage": "https://magic-radio.net/",
+    "favicon": "https://cdn-profiles.tunein.com/s9527/images/logod.jpg",
+    "type": null,
+    "sourceCount": 3,
+    "updatedAt": "2026-12-24T02:29:29Z"
+  },
+  {
     "id": "awb_d9ad4d2468622aa07c83",
     "name": "Magic Radio - Proxima",
     "country": "FR",
@@ -33717,26 +33837,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T04:17:54Z"
-  },
-  {
-    "id": "awb_163c858d69725892fb3a",
-    "name": "Mistral FM Nice",
-    "country": "FR",
-    "subdivision": "Alpes-Maritimes",
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "hits"
-    ],
-    "homepage": "https://www.mistralfm.com/",
-    "favicon": "https://www.mistralfm.com/upload/players/6ac88a6e8290c1.06912586.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-01T20:35:17Z"
   },
   {
     "id": "awb_666c4f2b255ad7838219",
@@ -39215,25 +39315,6 @@
     "updatedAt": "2026-09-18T18:54:22Z"
   },
   {
-    "id": "awb_2e192cbc00bad57f94cd",
-    "name": "NRJ Détente",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [
-      "nrj",
-      "webradio"
-    ],
-    "homepage": "https://www.nrj.fr/",
-    "favicon": null,
-    "type": "internet",
-    "sourceCount": 1,
-    "updatedAt": "2026-09-18T18:49:49Z"
-  },
-  {
     "id": "awb_11a525a59fa05fea6272",
     "name": "NRJ Dieppe",
     "country": "FR",
@@ -43340,10 +43421,10 @@
       "webradio"
     ],
     "homepage": "https://outofparadise79.wixsite.com/radio-wave-station",
-    "favicon": "https://ecmanager4.pro-fhi.net:3450/media/servers/IMG_1285.jpeg",
+    "favicon": null,
     "type": "internet",
     "sourceCount": 1,
-    "updatedAt": "2026-12-26T00:02:05Z"
+    "updatedAt": "2027-01-01T00:07:36Z"
   },
   {
     "id": "awb_90cc78c19e82acb6c68f",
@@ -45406,13 +45487,22 @@
     "name": "Puissance Max la Radio",
     "country": "FR",
     "subdivision": "Auvergne-Rhône-Alpes",
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top 40",
+      "top hits"
+    ],
     "homepage": "https://puissance-max-la-radio.fr/",
     "favicon": "https://www.image-heberg.fr/files/17675323612993863926.png",
     "type": null,
-    "sourceCount": 1,
+    "sourceCount": 2,
     "updatedAt": "2026-12-12T03:20:52Z"
   },
   {
@@ -47400,6 +47490,28 @@
     "updatedAt": "2026-12-31T04:11:04Z"
   },
   {
+    "id": "awb_4f8c9d8c6a9a7865f6de",
+    "name": "Radio Bandol",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "news",
+      "pop"
+    ],
+    "tags": [
+      "local news",
+      "pop"
+    ],
+    "homepage": "https://radiobandol.com/",
+    "favicon": "https://radiobandol.com/uploads/user-music/2864/site-logo/sitelogo_124_1790424230_d8f256.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T07:16:35Z"
+  },
+  {
     "id": "awb_ac3018bc26df5e5fe994",
     "name": "Radio Bar Sardine",
     "country": "FR",
@@ -48078,10 +48190,10 @@
       "émission"
     ],
     "homepage": "https://radiobroussaille.fr/",
-    "favicon": "https://stream.radiobroussaille.fr:8443/favicon-32x32.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-26T00:41:33Z"
+    "updatedAt": "2026-12-31T10:58:42Z"
   },
   {
     "id": "awb_8bb915a60a93e3a33b53",
@@ -49263,7 +49375,7 @@
       "classical",
       "talk & speech"
     ],
-    "homepage": "https://www.radiocourtoisie.fr/",
+    "homepage": "http://www.radiocourtoisie.fr/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -50962,8 +51074,8 @@
     "homepage": "https://radiofuego.fr/",
     "favicon": "https://radiofuego.fr/favicon.png",
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-05-04T12:36:57Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-05-01T08:24:02Z"
   },
   {
     "id": "awb_0b9a0c1b07cdc965fb19",
@@ -51431,22 +51543,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
-  },
-  {
-    "id": "awb_65b76bf0bf0c2d4ce954",
-    "name": "Radio Grand Paris",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://ecmanager2.pro-fhi.net/",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fecmanager2.pro-fhi.net&size=128",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T21:24:41Z"
   },
   {
     "id": "awb_b7f99d3906839b2612bb",
@@ -53119,32 +53215,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T04:14:00Z"
-  },
-  {
-    "id": "awb_88adfe0cd16ddce2317c",
-    "name": "Radio Mirror Park",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "ambient",
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "alternative",
-      "chill",
-      "indie",
-      "indie pop",
-      "indie rock"
-    ],
-    "homepage": "https://mirror-park-radio.vercel.app/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-06-23T21:56:37Z"
   },
   {
     "id": "awb_c87c4c9832f22977a979",
@@ -55039,7 +55109,7 @@
   },
   {
     "id": "awb_783f7bd5d0e0d9d88795",
-    "name": "Radio Pulsar",
+    "name": "RADIO PULSAR",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -60242,18 +60312,26 @@
     "updatedAt": "2026-01-15T02:47:38Z"
   },
   {
-    "id": "awb_e30da563b29d31640894",
-    "name": "RFI Monde",
+    "id": "awb_b4e5644fd1ee7300fd03",
+    "name": "RFI Khmer",
     "country": "FR",
     "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://live02.rfi.fr/rfimonde-64.mp3",
+    "languages": [
+      "km"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "homepage": "https://www.rfi.fr/km/",
     "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:07Z"
+    "updatedAt": "2026-12-31T21:32:07Z"
   },
   {
     "id": "awb_9796b3508cf1a94ff597",
@@ -62240,6 +62318,27 @@
     "updatedAt": "2026-12-25T19:10:29Z"
   },
   {
+    "id": "awb_f930a3f559a4ffd89948",
+    "name": "RNC Radio Normandie Cherbourg",
+    "country": "FR",
+    "subdivision": "Normandie",
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "oldies & retro hits 70s 80s 90s 00s"
+    ],
+    "homepage": "https://www.radionormandiecherbourg.com/",
+    "favicon": "https://radionormandiecherbourg.com/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T17:36:50Z"
+  },
+  {
     "id": "awb_fcce15b7ddd67976587a",
     "name": "Road FM",
     "country": "FR",
@@ -62537,18 +62636,15 @@
       "rock"
     ],
     "tags": [
-      "classic rock",
       "classic-rock",
-      "heavy metal",
       "metal",
-      "pop rock",
       "pop-rock",
       "rock"
     ],
     "homepage": "https://rstlss.com/",
-    "favicon": "https://rstlss.com/favicon.ico",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -63998,6 +64094,30 @@
     "updatedAt": "2026-12-31T04:18:55Z"
   },
   {
+    "id": "awb_bc77e42011f15b3d845f",
+    "name": "SooChrys Radio Live",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "ad-free",
+      "ambient",
+      "binaural",
+      "instrumental",
+      "original music",
+      "relaxation",
+      "zen"
+    ],
+    "homepage": "https://soochrys.com/radio-live/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T09:40:09Z"
+  },
+  {
     "id": "awb_2b19bb0bb0da7813c24e",
     "name": "Soov Radio",
     "country": "FR",
@@ -64936,7 +65056,7 @@
       "rap"
     ],
     "homepage": "https://www.lesonunique.com/",
-    "favicon": "https://www.lesonunique.com/favicon.ico",
+    "favicon": "https://assets.radioplayer.org/250/2501931/600/600/m6gk85hg.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-24T08:41:27Z"
@@ -66941,7 +67061,7 @@
   },
   {
     "id": "awb_1cfef3b6daad55befecd",
-    "name": "Ulia.Radio",
+    "name": "Ulia.radio",
     "country": "FR",
     "subdivision": null,
     "languages": [],
@@ -68362,6 +68482,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-01T08:12:54Z"
+  },
+  {
+    "id": "awb_47bbc9ceae16c6907e64",
+    "name": "vive-la-france",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/vive-la-france",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:32:02Z"
   },
   {
     "id": "awb_b00db4d2972196a0169a",

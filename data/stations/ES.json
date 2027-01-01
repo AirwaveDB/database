@@ -1014,6 +1014,30 @@
     "updatedAt": "2026-12-27T18:20:42Z"
   },
   {
+    "id": "awb_c47c257051e15da8570a",
+    "name": "90 Party",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "acid",
+      "house",
+      "sesiones dj",
+      "techno",
+      "trance progresive"
+    ],
+    "homepage": "https://laut.fm/90party",
+    "favicon": "https://assets.laut.fm/cf0e46f16f9f0e1836fd4a6eb16e673f?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T09:35:33Z"
+  },
+  {
     "id": "awb_bdb0e5c2819f8d910eee",
     "name": "93.6 Global Radio",
     "country": "ES",
@@ -1642,6 +1666,34 @@
     "updatedAt": "2026-12-13T15:56:55Z"
   },
   {
+    "id": "awb_300fc6e7535583065a4f",
+    "name": "Aldaia Ràdio 89.4 FM",
+    "country": "ES",
+    "subdivision": "Valencia",
+    "languages": [
+      "ca"
+    ],
+    "categories": [
+      "sports"
+    ],
+    "tags": [
+      "aldaia",
+      "cultural",
+      "debates y deportes",
+      "deportes",
+      "entrevistas",
+      "local radio",
+      "municipal",
+      "musicals",
+      "tertulias"
+    ],
+    "homepage": "https://www.aldaiaradio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:09:36Z"
+  },
+  {
     "id": "awb_6d8876f956c78e107ebc",
     "name": "ALEX WOLF RADIO",
     "country": "ES",
@@ -1667,8 +1719,8 @@
       "rock",
       "toxic"
     ],
-    "homepage": "https://alexwolfradio.com/",
-    "favicon": "https://dabplus.live/logo/3487909e60c040fd8cc4534dd3f7f44a.png",
+    "homepage": "https://alexwolfradio.com/?from=radio_browser",
+    "favicon": "https://alexwolfradio.com/assets/radio-logo.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-11-14T23:05:03Z"
@@ -1694,6 +1746,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-30T20:15:36Z"
+  },
+  {
+    "id": "awb_3be05f2f577af7dcd4eb",
+    "name": "Alicante danielkomarov22 City & Beach FM",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/alicante-danielkomarov22-city-beach-fm",
+    "favicon": "https://assets.laut.fm/8e7599a73c109385b21f6c19ab945895?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T09:31:28Z"
   },
   {
     "id": "awb_d2495dcbecb5d04eb592",
@@ -2035,6 +2101,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-23T22:46:17Z"
+  },
+  {
+    "id": "awb_00dc64376a29f5277392",
+    "name": "Antena 3",
+    "country": "ES",
+    "subdivision": "Madrid",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.atresplayer.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:53:14Z"
   },
   {
     "id": "awb_636fecd44b9a9bf22d2f",
@@ -3089,6 +3169,28 @@
     "updatedAt": "2026-12-13T19:37:11Z"
   },
   {
+    "id": "awb_ad436f496b4bf8c13e05",
+    "name": "Bolero",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies"
+    ],
+    "tags": [
+      "discofox",
+      "schlager",
+      "schlager-oldies"
+    ],
+    "homepage": "https://laut.fm/bolero",
+    "favicon": "https://assets.laut.fm/857c0fd42e3c0818546459038d762967?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T12:06:05Z"
+  },
+  {
     "id": "awb_90dd1bc538796331ae0b",
     "name": "BOM Radio",
     "country": "ES",
@@ -3536,25 +3638,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T06:44:30Z"
-  },
-  {
-    "id": "awb_85f90385d19afd6724fa",
-    "name": "Cadena Dial Zafra-Río Bodión",
-    "country": "ES",
-    "subdivision": "Extremadura",
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [
-      "extremadura",
-      "local"
-    ],
-    "homepage": "https://www.radiotvzafra.es/en-directo/cadena-dial-zafra",
-    "favicon": "https://graph.facebook.com/cadenadial/picture?width=200&height=200",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T22:08:13Z"
   },
   {
     "id": "awb_84990220cc4e9f800626",
@@ -6761,30 +6844,21 @@
     "id": "awb_7873efbaff4258f66a9d",
     "name": "ClásicaRock",
     "country": "ES",
-    "subdivision": "Barcelona [Barcelona]",
+    "subdivision": "Madrid, Comunidad de",
     "languages": [
       "es"
     ],
     "categories": [
-      "blues",
-      "metal",
-      "punk",
       "rock"
     ],
     "tags": [
-      "alternative",
-      "blues",
       "classic rock",
-      "heavy metal",
-      "metal",
-      "punk",
-      "rock",
-      "trash metal"
+      "rock"
     ],
-    "homepage": "http://clasicarock.com/",
-    "favicon": "https://clasicarock.com/storage/2026/06/Logo2-2.jpg",
+    "homepage": "https://clasicarock.com/",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-12-31T03:02:00Z"
   },
   {
@@ -7687,7 +7761,7 @@
       "sports",
       "talk"
     ],
-    "homepage": "https://www.cope.es/emisoras/andalucia/cordoba-provincia/cordoba#",
+    "homepage": "https://www.cope.es/directos/cordoba",
     "favicon": "https://www.cope.es/favicon/cope/apple-touch-icon-192x192.png",
     "type": null,
     "sourceCount": 2,
@@ -10051,6 +10125,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T23:08:28Z"
+  },
+  {
+    "id": "awb_c8267b6a53463028b215",
+    "name": "DI Carlo",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/dicarlo",
+    "favicon": "https://assets.laut.fm/f9c2c8f744d8a00c8887b736b3a36add?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T13:06:54Z"
   },
   {
     "id": "awb_cfdcac7b9c01f3a05c9e",
@@ -12873,7 +12963,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://flashradio.es/index.html",
-    "favicon": "https://flashradio.es/img/logo.png",
+    "favicon": "https://flashradio.es/img/covers/cover.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-06-07T14:48:39Z"
@@ -13013,26 +13103,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T00:06:32Z"
-  },
-  {
-    "id": "awb_065c7bc35512cbfe3d83",
-    "name": "Formentera Ràdio",
-    "country": "ES",
-    "subdivision": "Illes Balears [Islas Baleares]",
-    "languages": [
-      "ca",
-      "es"
-    ],
-    "categories": [],
-    "tags": [
-      "illes balears",
-      "local"
-    ],
-    "homepage": "https://www.formenteraradio.net/",
-    "favicon": "https://graph.facebook.com/FormenteraRadio/picture?width=200&height=200",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T22:16:30Z"
   },
   {
     "id": "awb_c0cb6b07597c74ec550f",
@@ -14017,20 +14087,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T19:58:28Z"
-  },
-  {
-    "id": "awb_e6a54cf50a35be610eac",
-    "name": "Gracia Celestial",
-    "country": "ES",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://sites.google.com/view/radiograciacelestial/home?authuser=0",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:06Z"
   },
   {
     "id": "awb_ecd5c76b16ba30c3668a",
@@ -16453,10 +16509,10 @@
       "x68000"
     ],
     "homepage": "https://radio.josema.zapto.org:8443/public/retro",
-    "favicon": "https://radio.josema.zapto.org:8443/static/uploads/browser_icon_retro/192.1792001088.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-13T15:40:49Z"
+    "updatedAt": "2026-12-31T16:51:18Z"
   },
   {
     "id": "awb_b185a35bb9fcc78f3c27",
@@ -16792,6 +16848,31 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
+    "id": "awb_e6ca23e075d509e45b88",
+    "name": "Klinik Radio",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "deep house",
+      "dj",
+      "electronic",
+      "house",
+      "minimal",
+      "mix",
+      "progressive house",
+      "techno"
+    ],
+    "homepage": "https://laut.fm/klinikradio",
+    "favicon": "https://assets.laut.fm/e06c0b0dd36708ee41c6057e9c29df06?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T13:44:02Z"
+  },
+  {
     "id": "awb_18756ec48442c385a9ff",
     "name": "Km0radio",
     "country": "ES",
@@ -16887,6 +16968,27 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
+    "id": "awb_1f9bb6ac84d2149fb5f2",
+    "name": "LA 1",
+    "country": "ES",
+    "subdivision": "Madrid",
+    "languages": [],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "broncano",
+      "el tiempo",
+      "humor",
+      "news"
+    ],
+    "homepage": "https://www.rtve.es/",
+    "favicon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Logo_La_1.svg/3840px-Logo_La_1.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:36:35Z"
+  },
+  {
     "id": "awb_88a125da886ac37ff8ad",
     "name": "LA 2",
     "country": "ES",
@@ -16899,6 +17001,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-27T18:32:57Z"
+  },
+  {
+    "id": "awb_49a26d4aa23866e674a3",
+    "name": "La 2 FM",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits"
+    ],
+    "homepage": "https://laut.fm/la2fm",
+    "favicon": "https://assets.laut.fm/b32ac8ef0290fa414336a2308e682d6a?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T12:34:30Z"
   },
   {
     "id": "awb_86f34a0ea05e474bda13",
@@ -19459,6 +19579,31 @@
     "updatedAt": "2026-12-22T22:34:35Z"
   },
   {
+    "id": "awb_8f14ee777b69d9038140",
+    "name": "Loudsoundmetal",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "metal",
+      "rock"
+    ],
+    "tags": [
+      "alternative",
+      "hard rock",
+      "heavy metal",
+      "metalcore",
+      "nu metal",
+      "power metal",
+      "thrash metal"
+    ],
+    "homepage": "https://laut.fm/loudsoundmetal",
+    "favicon": "https://assets.laut.fm/32b45e7633f7020e457c2d99b0503d61?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T09:44:25Z"
+  },
+  {
     "id": "awb_06bfe041e1e4649a8fcf",
     "name": "Lounge & Coffee Radio",
     "country": "ES",
@@ -20557,6 +20702,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-27T19:22:14Z"
+  },
+  {
+    "id": "awb_222c7ffa757f64f77d5d",
+    "name": "MirrorHeadz",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/mirrorheadz",
+    "favicon": "https://assets.laut.fm/b336cb929da0370ea13b1cb833ba39d2?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T14:57:43Z"
   },
   {
     "id": "awb_0bc82554eb9d347b890e",
@@ -25071,6 +25230,30 @@
     "updatedAt": "2026-12-31T03:02:14Z"
   },
   {
+    "id": "awb_e0aeab3716ea3db9b4e3",
+    "name": "Only Hits Radio",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "charts",
+      "dance",
+      "hits",
+      "pop",
+      "top charts"
+    ],
+    "homepage": "https://laut.fm/onlyhitsradio",
+    "favicon": "https://assets.laut.fm/1ad900c090feca34b659ef1e23403ef3?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:07:52Z"
+  },
+  {
     "id": "awb_842ead255b5f919e1e5e",
     "name": "Only Romantic Radio",
     "country": "ES",
@@ -25505,6 +25688,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T10:31:13Z"
+  },
+  {
+    "id": "awb_dccddc834ad2b9d89209",
+    "name": "peguera live",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/peguera-live",
+    "favicon": "https://assets.laut.fm/ffccb7a0cae5cf6b4deafeb9d9e170d3?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T11:44:20Z"
   },
   {
     "id": "awb_45d42be42c133fbdfaff",
@@ -27057,7 +27254,7 @@
       "community radio",
       "free radio"
     ],
-    "homepage": "https://www.radioalmaina.org/",
+    "homepage": "https://radioalmaina.org/",
     "favicon": "https://radioalmaina.org/wp-content/uploads/2023/10/cropped-logo_radio_almaina-1-180x180.png",
     "type": "community",
     "sourceCount": 3,
@@ -27513,28 +27710,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T01:32:14Z"
-  },
-  {
-    "id": "awb_73e4fe368d73be00f78c",
-    "name": "Radio Averroes",
-    "country": "ES",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "classic hits",
-      "hits",
-      "pop"
-    ],
-    "homepage": "http://www.radioa.es/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T02:50:21Z"
   },
   {
     "id": "awb_d4ba9015a23e391aeb3d",
@@ -28773,31 +28948,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:04Z"
-  },
-  {
-    "id": "awb_8620a54ca22227ffadcb",
-    "name": "Radio Dikela (AAC+ Móvil)",
-    "country": "ES",
-    "subdivision": "Madrid",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "christian",
-      "evangelico",
-      "flamenco",
-      "gospel",
-      "mobile",
-      "worship"
-    ],
-    "homepage": "https://dikela.org/",
-    "favicon": "https://dikela.org/content/uploads/photos/2026/09/dikela_logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T10:54:59Z"
   },
   {
     "id": "awb_5c6be1d017db9203f7b6",
@@ -31914,7 +32064,7 @@
     "id": "awb_07b14453a759a00034ba",
     "name": "Radio MARCA, escucha la radio que hace afición",
     "country": "ES",
-    "subdivision": "Andalucía",
+    "subdivision": "Galicia [Galicia]",
     "languages": [
       "es",
       "eu",
@@ -31929,7 +32079,7 @@
       "país vasco"
     ],
     "homepage": "https://www.marca.com/radio.html",
-    "favicon": "https://pbs.twimg.com/profile_images/830439040218439682/M7-5RkWu_200x200.jpg",
+    "favicon": "https://pbs.twimg.com/profile_images/2016095581370765312/RnTun6kd_200x200.jpg",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-26T01:09:16Z"
@@ -32883,33 +33033,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T02:59:04Z"
-  },
-  {
-    "id": "awb_744408a1f601027bb7e8",
-    "name": "Radio O Drom",
-    "country": "ES",
-    "subdivision": "Sevilla",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "alabanza",
-      "christian",
-      "gospel",
-      "kangeri",
-      "kanguery",
-      "romani",
-      "romany",
-      "worship"
-    ],
-    "homepage": "https://dikela.org/radio?channel=internacional",
-    "favicon": "https://dikela.org/content/uploads/photos/2026/09/dikela_logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:30:15Z"
   },
   {
     "id": "awb_f5696abb22648047bdd6",
@@ -35680,6 +35803,27 @@
     "updatedAt": "2026-12-31T02:51:17Z"
   },
   {
+    "id": "awb_b2433f9f57fd4f6fe992",
+    "name": "Radio Túria l'Eliana 90.6 FM",
+    "country": "ES",
+    "subdivision": "Valencia",
+    "languages": [
+      "ca"
+    ],
+    "categories": [],
+    "tags": [
+      "leliana",
+      "local",
+      "municipal",
+      "musical"
+    ],
+    "homepage": "https://www.radioturia.es/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T09:52:52Z"
+  },
+  {
     "id": "awb_cb32e23ca3fbf9f17b19",
     "name": "Radio TX",
     "country": "ES",
@@ -36871,6 +37015,33 @@
     "updatedAt": "2026-12-31T02:56:35Z"
   },
   {
+    "id": "awb_13c1e8ac582d2f9f55e3",
+    "name": "Radiofilferro",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "ca"
+    ],
+    "categories": [
+      "country",
+      "jazz",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "country",
+      "funk",
+      "jazz",
+      "pop",
+      "rock"
+    ],
+    "homepage": "https://laut.fm/radiofilferro",
+    "favicon": "https://assets.laut.fm/4a1c70c1567c04c8ce11a90878152b79?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:54:24Z"
+  },
+  {
     "id": "awb_ebe704e6a3b896a18d63",
     "name": "Radiofusion",
     "country": "ES",
@@ -37305,6 +37476,22 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:12:13Z"
+  },
+  {
+    "id": "awb_609412ee9b96fa22bf8e",
+    "name": "Radiowuff 1",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/radiowuff1",
+    "favicon": "https://assets.laut.fm/ade89c1b6b762de7ce8c5c8cbf9972a9?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:23:33Z"
   },
   {
     "id": "awb_b8d369eeb17da7b5d814",
@@ -41542,6 +41729,26 @@
     "updatedAt": "2026-12-31T02:50:13Z"
   },
   {
+    "id": "awb_e23c6b849af356e1fe62",
+    "name": "Sol FM Córdoba 94.4",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "pop"
+    ],
+    "homepage": "https://solfmcordoba.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T00:45:31Z"
+  },
+  {
     "id": "awb_319055defdec584156cf",
     "name": "Sol Latino",
     "country": "ES",
@@ -43594,27 +43801,6 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
-    "id": "awb_eb498b2350159f48c149",
-    "name": "VibesFM",
-    "country": "ES",
-    "subdivision": "Barcelona [Barcelona]",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "latin"
-    ],
-    "tags": [
-      "jersey club",
-      "reggaeton"
-    ],
-    "homepage": "https://vibesfm.blueglint.uk/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-06T20:06:35Z"
-  },
-  {
     "id": "awb_03bd17e0dee509342b3d",
     "name": "VILASSAR RADIO",
     "country": "ES",
@@ -43674,6 +43860,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T02:56:39Z"
+  },
+  {
+    "id": "awb_2d9852844be9af167ae8",
+    "name": "Villaverdeclassic",
+    "country": "ES",
+    "subdivision": null,
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "homepage": "https://laut.fm/villaverdeclassic",
+    "favicon": "https://assets.laut.fm/f773715c8d265eb1bae38e6a494a8aa2?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T10:00:41Z"
   },
   {
     "id": "awb_9ffc5eb068147da69e23",
@@ -43893,6 +44099,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T10:18:07Z"
+  },
+  {
+    "id": "awb_fa8e731a076c6ddc9869",
+    "name": "Voz Cristiana",
+    "country": "ES",
+    "subdivision": "Galicia [Galicia]",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "christian",
+      "radio variedades"
+    ],
+    "homepage": "https://vozcristianaradio.com/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T00:24:35Z"
   },
   {
     "id": "awb_c2dbde1526ddc8adae2d",
@@ -44432,7 +44659,7 @@
       "regional"
     ],
     "homepage": "https://www.zintzilik.net/",
-    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV3vMNatPA5rYMqc_2JYTK7LqwaN2xuYLJxdfBOtJpnw&s=10",
+    "favicon": "https://www.zintzilik.net/files/2025/10/cropped-zintzilik_burua_2025_2026-768x186.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T20:23:15Z"

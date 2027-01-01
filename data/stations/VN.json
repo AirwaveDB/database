@@ -173,7 +173,7 @@
     "id": "awb_6cf70790d5b9d94b64f0",
     "name": "Hà Nội Community Radio",
     "country": "VN",
-    "subdivision": "Hà Nội",
+    "subdivision": "Hanoi",
     "languages": [],
     "categories": [
       "community"
@@ -419,10 +419,10 @@
     "categories": [],
     "tags": [],
     "homepage": "https://livestream.rvasia.org:8443/",
-    "favicon": "https://livestream.rvasia.org:8443/rvalogo.png",
+    "favicon": null,
     "type": null,
     "sourceCount": 2,
-    "updatedAt": "2026-08-23"
+    "updatedAt": "2027-01-01T02:24:41Z"
   },
   {
     "id": "awb_2be47e7710c08fc009fc",
@@ -441,6 +441,35 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:09Z"
+  },
+  {
+    "id": "awb_4a7099b90f65a8db30d5",
+    "name": "Scientific Sound Asia Radio",
+    "country": "VN",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic",
+      "hip-hop",
+      "reggae"
+    ],
+    "tags": [
+      "deep house",
+      "drum'n'bass",
+      "funk",
+      "hip hop",
+      "psy trance",
+      "reggae",
+      "techno",
+      "trance"
+    ],
+    "homepage": "https://www.scientificsound.asia/",
+    "favicon": "https://archive.org/download/radiostationlogos/Vietnam/scientific-sound-asia-radio.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:16:37Z"
   },
   {
     "id": "awb_7902646b928d81f9e02e",
@@ -462,6 +491,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-30T20:17:19Z"
+  },
+  {
+    "id": "awb_f4d5d51208dfe74fe886",
+    "name": "TNRadio Thái Nguyên",
+    "country": "VN",
+    "subdivision": null,
+    "languages": [
+      "vi"
+    ],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "talk",
+      "variety"
+    ],
+    "homepage": "https://baothainguyen.vn/phat-thanh",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T00:55:15Z"
   },
   {
     "id": "awb_c6bd22794d4da3aae88e",

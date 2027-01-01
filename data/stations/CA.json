@@ -15812,17 +15812,21 @@
     ],
     "categories": [
       "hip-hop",
-      "rock"
+      "rock",
+      "talk"
     ],
     "tags": [
+      "hip hop",
       "hip-hop",
-      "rock"
+      "radio communautaire",
+      "rock",
+      "talk"
     ],
     "homepage": "https://969fm.ca/",
-    "favicon": null,
+    "favicon": "https://969fm.ca/css/img/favicon.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-24"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T15:51:59Z"
   },
   {
     "id": "awb_57cf041d3d0fc63aafbc",
@@ -17564,29 +17568,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T21:05:24Z"
-  },
-  {
-    "id": "awb_30ea838e9fae9381a4cb",
-    "name": "CJXY 107.9 \"Y108\" Burlington, ON",
-    "country": "CA",
-    "subdivision": "Ontario",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "rock"
-    ],
-    "tags": [
-      "burlington",
-      "commercial",
-      "hamilton",
-      "mainstream rock"
-    ],
-    "homepage": "http://www.y108.ca/",
-    "favicon": "https://y108.ca/wp-content/uploads/sites/6/2020/09/cropped-y108_512x512_v1-2.png?w=180",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:00:07Z"
   },
   {
     "id": "awb_5fea2af359e07ae4bdc4",
@@ -28937,7 +28918,7 @@
       "filipino",
       "ofw"
     ],
-    "homepage": "https://tambayan.app/livestream-map",
+    "homepage": "https://tambayan.app/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -31095,6 +31076,36 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
+  },
+  {
+    "id": "awb_b24b846ab22ba817e830",
+    "name": "Radio Himbing",
+    "country": "CA",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "tl"
+    ],
+    "categories": [
+      "kids"
+    ],
+    "tags": [
+      "baby",
+      "bedtime",
+      "children",
+      "family",
+      "filipino",
+      "hele",
+      "lullaby",
+      "ofw",
+      "oyayi",
+      "sleep"
+    ],
+    "homepage": "https://tambayan.app/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-09T13:06:18Z"
   },
   {
     "id": "awb_473ea49b923b000c6669",
@@ -36062,24 +36073,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-19T13:45:13Z"
-  },
-  {
-    "id": "awb_1e186f8fa0a98b8963b4",
-    "name": "WSL RADIO TV",
-    "country": "CA",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "canadian"
-    ],
-    "homepage": "https://streaming.viphosting.cl/",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreaming.viphosting.cl&size=128",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T17:14:45Z"
   },
   {
     "id": "awb_eb5a45ff863a1c0db17a",

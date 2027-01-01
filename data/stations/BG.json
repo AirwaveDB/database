@@ -278,6 +278,28 @@
     "updatedAt": "2026-12-07T09:57:47Z"
   },
   {
+    "id": "awb_86302a26fc40f694fdc2",
+    "name": "Balkan Party Radio",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "folk",
+      "pop"
+    ],
+    "tags": [
+      "folk",
+      "pop"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:19:17Z"
+  },
+  {
     "id": "awb_910c621e0dea0c87c654",
     "name": "Balkan Radio",
     "country": "BG",
@@ -1204,6 +1226,25 @@
     "updatedAt": "2026-09-27T08:31:52Z"
   },
   {
+    "id": "awb_b5e923f9c120ae7dd229",
+    "name": "EILO Mixotic Radio",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "electronic",
+      "mixes"
+    ],
+    "homepage": "https://eilo.org/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-09-27T08:31:46Z"
+  },
+  {
     "id": "awb_70fc963c5abd9fa7ba1d",
     "name": "EILO Psychedelic Radio",
     "country": "BG",
@@ -1834,6 +1875,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T03:10:26Z"
+  },
+  {
+    "id": "awb_578c68658320bb3242f5",
+    "name": "House Radio Wave",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "house"
+    ],
+    "homepage": "https://houseradio.free.bg/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:19:16Z"
   },
   {
     "id": "awb_f702fac3b24ed942cc29",
@@ -2766,6 +2827,29 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_96e964d1087fd444ebb0",
+    "name": "Party FM",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "pop",
+      "rock",
+      "top 40"
+    ],
+    "homepage": "https://partyfm.eu/",
+    "favicon": "https://archive.org/download/radiostationlogos/Bulgaria/party-fm.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:13:32Z"
+  },
+  {
     "id": "awb_d2869b066f426591c732",
     "name": "PetiPolk Radio",
     "country": "BG",
@@ -2800,6 +2884,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:06Z"
+  },
+  {
+    "id": "awb_95b540f459d96016781f",
+    "name": "R.NOSTALGIA BKP",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [
+      "bg",
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "pop",
+      "rnb"
+    ],
+    "homepage": null,
+    "favicon": "https://radiodns.mpbnl.nl/logos/note/radio-nostalgia.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:28:56Z"
   },
   {
     "id": "awb_a299ce1dfd22e379fe85",
@@ -3027,6 +3134,27 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
+    "id": "awb_a7f1bb2cf03c501bdbf9",
+    "name": "Radio Bansko",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "pop"
+    ],
+    "homepage": "https://radiobansko.bg/",
+    "favicon": "https://archive.org/download/radiostationlogos/Bulgaria/radio-bansko.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:13:36Z"
+  },
+  {
     "id": "awb_76a1b86b2f3c005505bb",
     "name": "Radio Beatport",
     "country": "BG",
@@ -3116,6 +3244,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-05-30T14:12:50Z"
+  },
+  {
+    "id": "awb_777fb42c28765d22a0bf",
+    "name": "Radio Bizonio",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "hip-hop"
+    ],
+    "tags": [
+      "hip hop",
+      "rap",
+      "rnb"
+    ],
+    "homepage": "https://radiobizonio.com/",
+    "favicon": "https://archive.org/download/radiostationlogos/Bulgaria/radio-bizonio.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:13:35Z"
   },
   {
     "id": "awb_1262ca9199335dfdb701",
@@ -3611,14 +3761,25 @@
     "name": "Radio Helikon",
     "country": "BG",
     "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "1990s",
+      "2000s",
+      "disco",
+      "hits",
+      "pop"
+    ],
     "homepage": "http://radio.helikon.bg/",
     "favicon": "http://radio.helikon.bg/images_v2/icons/android-icon-192x192.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-05-08T15:45:21Z"
+    "sourceCount": 2,
+    "updatedAt": "2026-12-31T16:13:36Z"
   },
   {
     "id": "awb_aa9119bef0cd0d1a3cc9",
@@ -4599,6 +4760,30 @@
     "updatedAt": "2026-01-14T23:32:04Z"
   },
   {
+    "id": "awb_ed717407b979a0bae530",
+    "name": "Radio Vis Vitalis",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "tags": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "homepage": "http://presstv.bg/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:19:17Z"
+  },
+  {
     "id": "awb_62b8efbc94173b0d4ecb",
     "name": "Radio Vitosha",
     "country": "BG",
@@ -4914,6 +5099,22 @@
     "updatedAt": "2026-12-26T01:04:37Z"
   },
   {
+    "id": "awb_03c9a1a7b36626cfb0f5",
+    "name": "Shtastika",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [
+      "bg"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://www.shtastika.com/",
+    "favicon": "https://archive.org/download/radiostationlogos/Bulgaria/shtastika.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:13:36Z"
+  },
+  {
     "id": "awb_45ed70c48c394ebf572a",
     "name": "Smooth One Radio",
     "country": "BG",
@@ -4972,6 +5173,20 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_8a901410cd3d30f3d958",
+    "name": "sunnybeach",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/sunnybeach",
+    "favicon": "https://assets.laut.fm/668a1b7c5b00823a85b9ac8871ff9146?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T14:46:02Z"
   },
   {
     "id": "awb_80f9995373aa0628ac8a",
@@ -5117,6 +5332,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:04Z"
+  },
+  {
+    "id": "awb_7ca4ad3e1fadc9d0e5bf",
+    "name": "Tvoeto Radio",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "top 40"
+    ],
+    "homepage": "http://www.tvoetoradio.net/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:19:17Z"
   },
   {
     "id": "awb_a6748b129fd7d94f736a",
@@ -6458,6 +6694,30 @@
     "updatedAt": "2026-12-25T12:20:28Z"
   },
   {
+    "id": "awb_94fffbaf2441ca255e63",
+    "name": "Радио Поздрави",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "folk",
+      "hip-hop",
+      "pop"
+    ],
+    "tags": [
+      "folk",
+      "hip hop",
+      "pop"
+    ],
+    "homepage": "https://pozdrav.eu/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:19:17Z"
+  },
+  {
     "id": "awb_d87209ba957558d16a55",
     "name": "Радио Рибка.бг",
     "country": "BG",
@@ -6495,6 +6755,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T19:18:48Z"
+  },
+  {
+    "id": "awb_4650011814d79036195d",
+    "name": "Радио Татковина",
+    "country": "BG",
+    "subdivision": null,
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "folk",
+      "pop"
+    ],
+    "tags": [
+      "folk",
+      "pop"
+    ],
+    "homepage": "http://www.tatkovina.eu/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:19:17Z"
   },
   {
     "id": "awb_4bbfac9dc37017676440",
@@ -6578,10 +6860,36 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
-    "id": "awb_ceac03347026f81dacb7",
-    "name": "��� � ����� �����",
+    "id": "awb_843fd6052093c98755d1",
+    "name": "Радио Шлагер",
     "country": "BG",
-    "subdivision": "Sofia (stolitsa)",
+    "subdivision": null,
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "oldies",
+      "rock"
+    ],
+    "tags": [
+      "1960s",
+      "1970s",
+      "1980s",
+      "1990s",
+      "oldies",
+      "rock"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:19:16Z"
+  },
+  {
+    "id": "awb_ceac03347026f81dacb7",
+    "name": "��� � ����� ��������",
+    "country": "BG",
+    "subdivision": "Kardzhali",
     "languages": [
       "bg"
     ],
@@ -6595,7 +6903,7 @@
       "public radio",
       "talk"
     ],
-    "homepage": "https://bnrnews.bg/sofia",
+    "homepage": "https://bnrnews.bg/kardzhali",
     "favicon": null,
     "type": "public",
     "sourceCount": 6,

@@ -1081,7 +1081,7 @@
     "id": "awb_2fa776d53aeabbad20dc",
     "name": "Guldkanalen 60-tal",
     "country": "SE",
-    "subdivision": "Skåne län [SE-12]",
+    "subdivision": "Skåne",
     "languages": [
       "sv"
     ],
@@ -1808,6 +1808,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T01:22:28Z"
+  },
+  {
+    "id": "awb_ecd6fad1161df96c0655",
+    "name": "meanwhile",
+    "country": "SE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/meanwhile",
+    "favicon": "https://assets.laut.fm/f201ea0d731ec4d81a463d9639738d4b?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T15:33:31Z"
   },
   {
     "id": "awb_3fb4b6561297113655bf",
@@ -3986,6 +4000,22 @@
     "updatedAt": "2026-11-17T14:41:04Z"
   },
   {
+    "id": "awb_849ea8a427b2d95e3c9a",
+    "name": "RadioGodis",
+    "country": "SE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "1980s"
+    ],
+    "homepage": "https://www.radiogodis.se/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-24T08:43:26Z"
+  },
+  {
     "id": "awb_926a4f5e93c731164bb5",
     "name": "RadioHits",
     "country": "SE",
@@ -5291,9 +5321,9 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.sverigesradio.se/nyheter/p4-sjuharad",
-    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQtosAvN4DU-pQuFNjv-DkYUobGoZnBrfsYdv-ZfWEHw&s",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {

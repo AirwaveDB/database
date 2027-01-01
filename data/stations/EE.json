@@ -122,6 +122,26 @@
     "updatedAt": "2026-11-15T17:23:14Z"
   },
   {
+    "id": "awb_86335ba7b7146e20d602",
+    "name": "Duo Country",
+    "country": "EE",
+    "subdivision": null,
+    "languages": [
+      "et"
+    ],
+    "categories": [
+      "country"
+    ],
+    "tags": [
+      "country"
+    ],
+    "homepage": "https://duocountry.pleier.ee/",
+    "favicon": "https://www.celsoazevedo.com/files/2026/duo-country.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:57:17Z"
+  },
+  {
     "id": "awb_9fcd277b3ce41af9d984",
     "name": "Duo Country",
     "country": "EE",
@@ -1392,6 +1412,28 @@
     "updatedAt": "2026-08-23"
   },
   {
+    "id": "awb_4ee7e93cdc7d2fed66e3",
+    "name": "R2 Music",
+    "country": "EE",
+    "subdivision": null,
+    "languages": [
+      "et"
+    ],
+    "categories": [
+      "pop",
+      "public"
+    ],
+    "tags": [
+      "pop",
+      "public radio"
+    ],
+    "homepage": "https://eestiraadio.err.ee/r2music",
+    "favicon": "https://www.celsoazevedo.com/files/2026/r2-music.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:57:12Z"
+  },
+  {
     "id": "awb_b2a07249382e9a0758ce",
     "name": "R2 Pop",
     "country": "EE",
@@ -1426,6 +1468,29 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-12-31T02:03:26Z"
+  },
+  {
+    "id": "awb_5b2f379ebad1067d5d2e",
+    "name": "R2 Rap",
+    "country": "EE",
+    "subdivision": null,
+    "languages": [
+      "et"
+    ],
+    "categories": [
+      "hip-hop",
+      "public"
+    ],
+    "tags": [
+      "hip hop",
+      "public radio",
+      "rap"
+    ],
+    "homepage": "https://eestiraadio.err.ee/r2p",
+    "favicon": "https://www.celsoazevedo.com/files/2026/r2-rap.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:57:15Z"
   },
   {
     "id": "awb_b2c408042f979c98cee9",
@@ -1670,6 +1735,29 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-12-31T02:03:29Z"
+  },
+  {
+    "id": "awb_fcbfec5695a4740f16ac",
+    "name": "Raadio 2",
+    "country": "EE",
+    "subdivision": null,
+    "languages": [
+      "et"
+    ],
+    "categories": [
+      "pop",
+      "public"
+    ],
+    "tags": [
+      "alternative",
+      "pop",
+      "public radio"
+    ],
+    "homepage": "https://eestiraadio.err.ee/raadio2",
+    "favicon": "https://www.celsoazevedo.com/files/2026/raadio-2.png",
+    "type": "public",
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:57:14Z"
   },
   {
     "id": "awb_bc89e5ef597dc4739628",

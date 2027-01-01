@@ -1,5 +1,24 @@
 [
   {
+    "id": "awb_5d75f6cf402975c485be",
+    "name": "Afrik Info 91.3",
+    "country": "GN",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "talk",
+      "variety"
+    ],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T00:57:40Z"
+  },
+  {
     "id": "awb_a61e465c9aa5a82e7aaf",
     "name": "Bonheur FM Guinée",
     "country": "GN",
@@ -105,5 +124,44 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T00:31:01Z"
+  },
+  {
+    "id": "awb_73b81e78f0e388afb930",
+    "name": "RKS Guinée 94.9 FM",
+    "country": "GN",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": null,
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:20:46Z"
+  },
+  {
+    "id": "awb_40a010fef569371168b1",
+    "name": "Soleil FM",
+    "country": "GN",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "news",
+      "talk"
+    ],
+    "tags": [
+      "education",
+      "news",
+      "talk"
+    ],
+    "homepage": "https://soleilfmguinee.net/",
+    "favicon": "https://archive.org/download/radiostationlogos/Guinea/soleil-fm.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T16:14:54Z"
   }
 ]

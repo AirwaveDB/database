@@ -79,6 +79,20 @@
     "updatedAt": "2026-12-31T07:42:31Z"
   },
   {
+    "id": "awb_d05a52abc6e0ddb51eac",
+    "name": "abaddon-magazine",
+    "country": "RS",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/abaddon-magazine",
+    "favicon": "https://assets.laut.fm/d8068be250a3e0bd4c766dbdc4019ee5?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T12:04:50Z"
+  },
+  {
     "id": "awb_647842d7bfa80a21387a",
     "name": "Active Radio Bečej",
     "country": "RS",
@@ -464,6 +478,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T08:27:56Z"
+  },
+  {
+    "id": "awb_33dda0df602dc539e04a",
+    "name": "Comi Li Dzons",
+    "country": "RS",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/comi-li-dzons",
+    "favicon": "https://assets.laut.fm/93cc20ae14bcc0c50d234b38a0afd840?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T14:50:03Z"
   },
   {
     "id": "awb_ee46e1a951b8e7637f9f",
@@ -1242,6 +1270,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T20:07:39Z"
+  },
+  {
+    "id": "awb_7eab75bceab92e1a4132",
+    "name": "KejFM",
+    "country": "RS",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/kejfm",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T14:56:48Z"
   },
   {
     "id": "awb_2f833c80c1025afabe5b",
@@ -3012,6 +3054,20 @@
     "updatedAt": "2026-12-11T21:37:42Z"
   },
   {
+    "id": "awb_24097edebb8ab175e17f",
+    "name": "Naxi Radio Live - Serbia",
+    "country": "RS",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.naxi.rs/live",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T22:41:46Z"
+  },
+  {
     "id": "awb_ae57eac04d4aa4635163",
     "name": "Naxi Reggae Radio",
     "country": "RS",
@@ -3098,6 +3154,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T06:14:36Z"
+  },
+  {
+    "id": "awb_dea266b70be8ccf77155",
+    "name": "Neus musik",
+    "country": "RS",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/neus-musik",
+    "favicon": "https://assets.laut.fm/0d85db09ebcbbe1403ea499ff4b45984?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T14:39:47Z"
   },
   {
     "id": "awb_6e6938907681e54c6a23",
@@ -4741,6 +4811,28 @@
     "updatedAt": "2026-12-23T18:41:00Z"
   },
   {
+    "id": "awb_72cb241dd3f8b854114f",
+    "name": "Radio Caribrod",
+    "country": "RS",
+    "subdivision": "Pirotski okrug",
+    "languages": [
+      "bg",
+      "sr"
+    ],
+    "categories": [
+      "news"
+    ],
+    "tags": [
+      "bulgarian",
+      "local news"
+    ],
+    "homepage": "https://rtcaribrod.rs/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-12T01:32:13Z"
+  },
+  {
     "id": "awb_84d4e9960ec062f6ccf3",
     "name": "Radio Centar FM 98.7 (Kragujevac)",
     "country": "RS",
@@ -5399,27 +5491,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T04:10:46Z"
-  },
-  {
-    "id": "awb_f4f6628978af975dacf1",
-    "name": "Radio Istocnik",
-    "country": "RS",
-    "subdivision": "Kolubarski okrug",
-    "languages": [
-      "sr"
-    ],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "orthodox church",
-      "religious"
-    ],
-    "homepage": "https://radioistocnik.info/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T13:26:06Z"
   },
   {
     "id": "awb_efdabcc1de627345cd89",
@@ -8858,26 +8929,6 @@
     "updatedAt": "2026-08-24"
   },
   {
-    "id": "awb_68fd71336deb063c41fe",
-    "name": "Radio Trstenik 94.2",
-    "country": "RS",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "pop",
-      "rock"
-    ],
-    "homepage": "https://www.rtvtrstenik.rs/",
-    "favicon": "https://www.rtvtrstenik.rs/media/2019/02/rtv-trstenik-logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-09-08T11:28:10Z"
-  },
-  {
     "id": "awb_42bbc23fdd69cbfcf9f7",
     "name": "Radio Una Bečej",
     "country": "RS",
@@ -9588,6 +9639,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T01:51:44Z"
+  },
+  {
+    "id": "awb_012d3534ea8b7849c824",
+    "name": "STAP IT, GET SOME HELP FM",
+    "country": "RS",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://laut.fm/stap-it-get-some-help-fm",
+    "favicon": "https://assets.laut.fm/0d85db09ebcbbe1403ea499ff4b45984?t=_120x120",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-31T14:35:32Z"
   },
   {
     "id": "awb_2eb6c3d4eabf9f8fc6f0",
