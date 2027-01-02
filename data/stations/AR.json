@@ -1388,31 +1388,6 @@
     "updatedAt": "2026-12-11T20:25:12Z"
   },
   {
-    "id": "awb_afc606f5317904b24e9b",
-    "name": "Aspen 93.7 Corrientes (AAC Stream)",
-    "country": "AR",
-    "subdivision": "Corrientes",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "classic hits",
-      "classic rock",
-      "etc",
-      "pop",
-      "pop español"
-    ],
-    "homepage": "http://www.reproface.com.ar/aspenfm",
-    "favicon": "http://www.reproface.com.ar/img/logo/aspen.png?85674",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T20:52:15Z"
-  },
-  {
     "id": "awb_72c1ca8a337dfc86ca6b",
     "name": "Aspen Mar del Plata 89.3",
     "country": "AR",
@@ -2735,22 +2710,6 @@
     "updatedAt": "2026-12-25T19:24:32Z"
   },
   {
-    "id": "awb_4ef3e13c83d4ef9186c7",
-    "name": "Class FM 91.9",
-    "country": "AR",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": "https://ui-avatars.com/api/?name=Class+FM+91.9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T19:47:17Z"
-  },
-  {
     "id": "awb_19fad14e71c31be10027",
     "name": "Classic Hits",
     "country": "AR",
@@ -4035,6 +3994,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T16:13:06Z"
+  },
+  {
+    "id": "awb_b778f363d9434ce753f2",
+    "name": "DJ Javier Radio",
+    "country": "AR",
+    "subdivision": "Santa Fe",
+    "languages": [
+      "es"
+    ],
+    "categories": [],
+    "tags": [
+      "variety"
+    ],
+    "homepage": "https://www.djjavier.com.ar/",
+    "favicon": "https://www.djjavier.com.ar/assets/dj-javier-app-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-02T03:35:49Z"
   },
   {
     "id": "awb_5b32fb7fac1be3436123",
@@ -13403,22 +13380,6 @@
     "updatedAt": "2026-12-27T23:35:04Z"
   },
   {
-    "id": "awb_f257c15489a2e82ce711",
-    "name": "LRA 15 Radio Nacional Tucumán Mercedes Sosa",
-    "country": "AR",
-    "subdivision": "Tucumán",
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radioarg.net/nacional-tucuman",
-    "favicon": "https://admin.auto-messenger.ru/storage/city_radio/39636/50239/conversions/H9LNBRJiRFWDcRJxhluYZVwBNXi6NI-metabmFjaW9uYWwtdHVjdW1hbi5wbmc=--lg.webp",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T00:42:48Z"
-  },
-  {
     "id": "awb_8db2c6141871c3d90e23",
     "name": "LRA 16 Radio Nacional La Quiaca",
     "country": "AR",
@@ -15837,6 +15798,29 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_fb378db77a3057fb2d8d",
+    "name": "Mundo Ramazza Radio",
+    "country": "AR",
+    "subdivision": "Santa Fe",
+    "languages": [
+      "es"
+    ],
+    "categories": [
+      "latin",
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "latin pop",
+      "music 80s 90s"
+    ],
+    "homepage": "https://mundoramazzaradio.blogspot.com/",
+    "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl47c9oOMJH8g8pX1JBO_Piqg4Ahs9S487vQAPavF3vsx8CzIMeYj7pWR6xiDNU5OfFUSE-OWt9NoRRk7_0G2mOcXLeWFgl_VC_FBUPk0w0SO98-R2Mu0C-5ouZMfwaZmPUiDb4oNp3Raik0uV17YSPYNH8uruAaBVQc441SfxsfAxr_NRBHkLqxS5t5Ey/s320/logo%20redondo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T15:26:39Z"
+  },
+  {
     "id": "awb_0025eed361cb04399bca",
     "name": "Music 91.5",
     "country": "AR",
@@ -16121,29 +16105,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:08:58Z"
-  },
-  {
-    "id": "awb_2cfb9675769072f6ac4e",
-    "name": "Nexus Radio",
-    "country": "AR",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "electronic"
-    ],
-    "tags": [
-      "dance",
-      "electronic",
-      "house",
-      "techno"
-    ],
-    "homepage": "https://streampanel.online/radio/nexus-radio",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-24T15:37:51Z"
   },
   {
     "id": "awb_8ad1c951fb70448421e1",
@@ -18770,29 +18731,6 @@
     "updatedAt": "2026-12-11T20:53:45Z"
   },
   {
-    "id": "awb_57293e3956c43c555156",
-    "name": "Radio Asamblea 94.1",
-    "country": "AR",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "news",
-      "talk"
-    ],
-    "tags": [
-      "news",
-      "talk",
-      "variety"
-    ],
-    "homepage": "https://radioasamblea.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-30T23:21:42Z"
-  },
-  {
     "id": "awb_00b91235660847dc7aab",
     "name": "Radio Atómika",
     "country": "AR",
@@ -19963,22 +19901,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T11:38:00Z"
-  },
-  {
-    "id": "awb_0879c9bc5e003c62ee50",
-    "name": "Radio Contacto 104.5",
-    "country": "AR",
-    "subdivision": "Tucumán",
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radioarg.net/radio-contacto-1045",
-    "favicon": "https://radioarg.net/storage/radios/7866/9988/conversions/radio-contacto-1045-lg.webp",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T20:44:53Z"
   },
   {
     "id": "awb_d2abf03fad23478966d9",
@@ -21470,22 +21392,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T16:13:21Z"
-  },
-  {
-    "id": "awb_e1a838459ff526ba82d1",
-    "name": "Radio Folclorisimo AM 1410",
-    "country": "AR",
-    "subdivision": "Buenos Aires",
-    "languages": [
-      "es"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radioarg.net/radio-folclorisimo",
-    "favicon": "https://radioarg.net/storage/radios/7905/10027/conversions/radio-folclorisimo-am-1410-lg.webp",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T03:17:09Z"
   },
   {
     "id": "awb_361b337edb05e6a5f21a",
@@ -29515,7 +29421,7 @@
     "id": "awb_46b56d28787f1f663c61",
     "name": "VIP Radio Clásicos",
     "country": "AR",
-    "subdivision": "Ciudad Autonoma de Buenos Aires",
+    "subdivision": "Ciudad Autónoma de Buenos Aires",
     "languages": [
       "en"
     ],

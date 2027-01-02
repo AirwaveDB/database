@@ -116,25 +116,6 @@
     "updatedAt": "2026-12-13T19:28:36Z"
   },
   {
-    "id": "awb_e2927f511948904f0382",
-    "name": "broken teeth radio",
-    "country": "LT",
-    "subdivision": "Kauno miestas",
-    "languages": [
-      "en",
-      "lt"
-    ],
-    "categories": [],
-    "tags": [
-      "experimental"
-    ],
-    "homepage": "http://brokenteeth.space/",
-    "favicon": "https://voxfutura.space/noize/noize.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T01:56:58Z"
-  },
-  {
     "id": "awb_24d292dc00864b1d6bee",
     "name": "Christmas Radio",
     "country": "LT",
@@ -174,26 +155,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:51:52Z"
-  },
-  {
-    "id": "awb_53c8fe5ccdd72603047a",
-    "name": "Criminal Tribe",
-    "country": "LT",
-    "subdivision": "Vilnius",
-    "languages": [
-      "lt"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "hits"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:08:48Z"
   },
   {
     "id": "awb_f709daaa4b9d0a260029",
@@ -515,9 +476,9 @@
     "categories": [],
     "tags": [],
     "homepage": "https://leproradio.com/",
-    "favicon": "https://leproradio.com/static/img/icon90.png",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-23"
   },
   {
@@ -963,6 +924,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-01T19:28:29Z"
+  },
+  {
+    "id": "awb_a7503a878ca6ec15b27f",
+    "name": "Molėtai FM",
+    "country": "LT",
+    "subdivision": null,
+    "languages": [
+      "lt"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "lithuanian",
+      "moletai",
+      "pop"
+    ],
+    "homepage": "https://moletaifm.lt/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T19:58:01Z"
   },
   {
     "id": "awb_3953764be7533b8aac08",

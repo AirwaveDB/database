@@ -1242,7 +1242,7 @@
       "relaxing",
       "smooth jazz"
     ],
-    "homepage": "https://alswin.nl/music.aspx",
+    "homepage": "https://alswin.nl/music",
     "favicon": "https://alswin.nl/images/music/station-logo.png",
     "type": null,
     "sourceCount": 2,
@@ -1496,7 +1496,7 @@
     "id": "awb_07bf9ee97706c567f369",
     "name": "Arrow",
     "country": "NL",
-    "subdivision": "Noord-Holland",
+    "subdivision": "amsterdam",
     "languages": [
       "nl"
     ],
@@ -1561,7 +1561,7 @@
       "rock"
     ],
     "homepage": "https://www.arrow.nl/",
-    "favicon": "https://www.arrow.nl/wp-content/themes/bones-master/library/images/apple-touch-icon.png",
+    "favicon": "https://www.arrow.nl/wp-content/themes/bones-master/favicon.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
@@ -1888,6 +1888,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-07T22:24:44Z"
+  },
+  {
+    "id": "awb_bcd68a2d708b1fef016c",
+    "name": "Best Radio NL",
+    "country": "NL",
+    "subdivision": "Gelderland",
+    "languages": [
+      "nl"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "classic hits",
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://bestradio.nl/",
+    "favicon": "https://bestradio.nl/brand/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T12:42:37Z"
   },
   {
     "id": "awb_8b05efd4ff7123fd6f37",
@@ -2387,30 +2410,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
-  },
-  {
-    "id": "awb_51f0c9911b20c2642531",
-    "name": "Bromsnor Radio",
-    "country": "NL",
-    "subdivision": null,
-    "languages": [
-      "nl"
-    ],
-    "categories": [
-      "oldies"
-    ],
-    "tags": [
-      "golden oldies",
-      "nederlandstalig",
-      "piratenmuziek",
-      "polka",
-      "schlager"
-    ],
-    "homepage": "https://www.bromsnorradio.nl/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-17T16:46:57Z"
   },
   {
     "id": "awb_b0b758a294ba2aac1241",
@@ -4299,7 +4298,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.discoclassicradio.nl/#",
-    "favicon": "https://www.discoclassicradio.nl/img/logo-alt.png",
+    "favicon": "https://www.discoclassicradio.nl/img/header-logo.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-05-15T14:37:44Z"
@@ -7104,7 +7103,7 @@
       "hits",
       "pop"
     ],
-    "homepage": "http://hopparadio.nl/",
+    "homepage": "http://www.hopparadio.nl/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -11834,7 +11833,7 @@
   },
   {
     "id": "awb_07f37dcda9704329f8c3",
-    "name": "Omroep Horst aan de maas",
+    "name": "Omroep Horst aan de Maas!",
     "country": "NL",
     "subdivision": "Limburg",
     "languages": [
@@ -14265,7 +14264,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://qmusic.nl/",
-    "favicon": "https://qmusic.nl/favicon.ico",
+    "favicon": "https://i.postimg.cc/rpNC78qV/Qmusic-Summer.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T14:21:03Z"
@@ -15162,6 +15161,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T01:16:37Z"
+  },
+  {
+    "id": "awb_a2048e577513c1357044",
+    "name": "Radio Atlantis Rotterdam 103 FM",
+    "country": "NL",
+    "subdivision": "Zuid-Holland",
+    "languages": [
+      "en",
+      "nl"
+    ],
+    "categories": [],
+    "tags": [
+      "anni '80",
+      "disco",
+      "history",
+      "popular",
+      "swing"
+    ],
+    "homepage": "https://www.radio-atlantis.nl/",
+    "favicon": "https://radio-atlantis.nl/icon.svg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T15:37:43Z"
   },
   {
     "id": "awb_db59d34c4637e8065c80",
@@ -17176,6 +17198,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T23:47:21Z"
+  },
+  {
+    "id": "awb_ca2ade340c326555731c",
+    "name": "Radio Salaam Nederland",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [
+      "ar",
+      "nl"
+    ],
+    "categories": [
+      "news",
+      "religious"
+    ],
+    "tags": [
+      "islam",
+      "koran",
+      "news",
+      "quran",
+      "religious"
+    ],
+    "homepage": "https://radiosalaam.nl/",
+    "favicon": "https://radiosalaam.nl/logo.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T18:22:56Z"
   },
   {
     "id": "awb_c8458235b8fb87788d07",
@@ -21052,7 +21100,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://soulradio.nl/",
+    "homepage": "https://www.soulradio.nl/",
     "favicon": "https://www.soulradio.nl/favicon.ico",
     "type": null,
     "sourceCount": 2,
@@ -21315,8 +21363,8 @@
     "tags": [
       "synth"
     ],
-    "homepage": "http://stationoneinternetradio.nl/",
-    "favicon": "http://stationoneinternetradio.nl/img/S1%20logo%20klein.jpg",
+    "homepage": "https://stationoneinternetradio.nl/",
+    "favicon": "https://stationoneinternetradio.nl/img/S1%20logo%20klein.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T10:17:09Z"
@@ -21525,6 +21573,24 @@
     "updatedAt": "2026-01-14T22:54:11Z"
   },
   {
+    "id": "awb_37d4638245a70132f61f",
+    "name": "Sublime - Live",
+    "country": "NL",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "jazz"
+    ],
+    "tags": [
+      "jazz"
+    ],
+    "homepage": "https://sublime.nl/",
+    "favicon": "https://6nl7xj2ntppk.b-cdn.net/73cf20f2-a361-480b-bc2f-bec43b6a2bd5",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-01-14T22:54:12Z"
+  },
+  {
     "id": "awb_ec5da34dd8ee53199bc8",
     "name": "Sublime Jazz",
     "country": "NL",
@@ -21546,24 +21612,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_37d4638245a70132f61f",
-    "name": "Sublime Live",
-    "country": "NL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "jazz"
-    ],
-    "tags": [
-      "jazz"
-    ],
-    "homepage": "https://sublime.nl/",
-    "favicon": "https://6nl7xj2ntppk.b-cdn.net/73cf20f2-a361-480b-bc2f-bec43b6a2bd5",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-14T22:54:12Z"
   },
   {
     "id": "awb_00685b349cb65e86672f",
@@ -21753,6 +21801,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-12T01:32:16Z"
+  },
+  {
+    "id": "awb_1189acbafe497eb5617d",
+    "name": "Synthetic FM - The radio for the Synth lovers",
+    "country": "NL",
+    "subdivision": "Burgenland",
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "darksynth",
+      "darkwave",
+      "ebm",
+      "electronic",
+      "goldwave",
+      "minimalsynth",
+      "synthwave"
+    ],
+    "homepage": "https://www.syntheticfm.com/",
+    "favicon": "https://syntheticfm.com/logo-syntheticfm1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T22:58:09Z"
   },
   {
     "id": "awb_22bba6fa72d1203bfd00",
@@ -22401,20 +22475,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
-  },
-  {
-    "id": "awb_a41f37ffcd209ad27e25",
-    "name": "Tweede Kamer",
-    "country": "NL",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://debatdirect.tweedekamer.nl/agenda",
-    "favicon": "https://debatdirect.tweedekamer.nl/static/icons/apple-touch-icon.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-09-02T16:30:05Z"
   },
   {
     "id": "awb_3b6c6c7bb905139fae6e",

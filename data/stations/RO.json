@@ -7019,7 +7019,7 @@
     "homepage": "https://pescobar.radio/",
     "favicon": "https://image.radioking.io/radios/701141/logo/6451afd2-e9e2-4738-a826-eea1b1ba0585.jpeg",
     "type": null,
-    "sourceCount": 3,
+    "sourceCount": 2,
     "updatedAt": "2026-12-13T14:18:35Z"
   },
   {
@@ -12366,20 +12366,6 @@
     "updatedAt": "2026-12-13T11:13:07Z"
   },
   {
-    "id": "awb_5ead6c8d5c0b4cf51f08",
-    "name": "Radio Noise Manele",
-    "country": "RO",
-    "subdivision": "București",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.radionoise.ro/",
-    "favicon": "https://www.radionoise.ro/wp-content/uploads/2026/07/Radio-Noise-Manele-Logo.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:07:35Z"
-  },
-  {
     "id": "awb_e2ce522cb7fb07b290c4",
     "name": "Radio Noise Mix",
     "country": "RO",
@@ -13974,21 +13960,25 @@
     ],
     "categories": [
       "electronic",
+      "hip-hop",
       "pop"
     ],
     "tags": [
+      "1980s",
       "1990s",
+      "2000s",
       "dance",
       "eurodance",
+      "hip hop",
       "hits",
       "pop",
       "trance"
     ],
     "homepage": "https://radiospace90.com/",
-    "favicon": null,
+    "favicon": "https://radiospace90.com/wp-content/themes/radiospace/assets/img/rs-cover-512.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-24T00:25:05Z"
+    "updatedAt": "2027-01-01T21:51:18Z"
   },
   {
     "id": "awb_57d5e18e23be2e85bcf5",
@@ -17383,8 +17373,27 @@
     "updatedAt": "2026-12-25T11:01:13Z"
   },
   {
+    "id": "awb_e08d762d69e1114571af",
+    "name": "STAR FM România",
+    "country": "RO",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "dance",
+      "manele",
+      "petrecere",
+      "populară"
+    ],
+    "homepage": "https://xat.com/starfmromania2022",
+    "favicon": "https://i.imgur.com/wkjIvJW.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-08-24"
+  },
+  {
     "id": "awb_3f75373f9ae70747afc1",
-    "name": "Star Fm -Sebeș 90.1 FM",
+    "name": "Star Fm Sebeș 90,1 FM",
     "country": "RO",
     "subdivision": null,
     "languages": [],
@@ -17406,29 +17415,10 @@
       "talk"
     ],
     "homepage": "https://radiostarsebes.ro/",
-    "favicon": "https://radiostarsebes.ro/wp-content/uploads/2015/08/340-logo-300x280.png",
+    "favicon": "https://radiostarsebes.ro/wp-content/uploads/2015/08/logo-big.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-25T22:14:30Z"
-  },
-  {
-    "id": "awb_e08d762d69e1114571af",
-    "name": "STAR FM România",
-    "country": "RO",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "dance",
-      "manele",
-      "petrecere",
-      "populară"
-    ],
-    "homepage": "https://xat.com/starfmromania2022",
-    "favicon": "https://i.imgur.com/wkjIvJW.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-08-24"
   },
   {
     "id": "awb_4c98ee0b3cfc9eca30bf",
@@ -18912,7 +18902,7 @@
     "id": "awb_b6db44a201471e498e92",
     "name": "Urban FM",
     "country": "RO",
-    "subdivision": "București",
+    "subdivision": "Bucharest",
     "languages": [
       "ro"
     ],

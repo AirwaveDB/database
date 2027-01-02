@@ -801,16 +801,20 @@
       "it"
     ],
     "categories": [
+      "ambient",
       "jazz"
     ],
     "tags": [
-      "jazz"
+      "chillout",
+      "jazz",
+      "rnb",
+      "smooth jazz"
     ],
     "homepage": "https://fr.crystalweb.net:2020/public/amberhorizon",
-    "favicon": null,
+    "favicon": "https://i.postimg.cc/X74vK2ND/Snapshot-20261230230651.jpg",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-30T17:23:01Z"
+    "updatedAt": "2027-01-01T17:27:01Z"
   },
   {
     "id": "awb_83f7bda4e2a6d19775ed",
@@ -1541,7 +1545,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://bru-zane.com/classical-radio/",
+    "homepage": "https://bru-zane.com/en/",
     "favicon": "https://bru-zane.com/wp-content/uploads/2019/09/logo-small.png",
     "type": null,
     "sourceCount": 2,
@@ -2102,7 +2106,7 @@
     "id": "awb_3ee84cff80c76bbba429",
     "name": "Controradio",
     "country": "IT",
-    "subdivision": "Toscana",
+    "subdivision": "Toscana,Firenze,Florence",
     "languages": [
       "it"
     ],
@@ -3873,8 +3877,8 @@
       "siracusa",
       "top 40"
     ],
-    "homepage": "https://radiofmitalia.it/",
-    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhi7A9SgjFDaVWz6VaMev6zGnoY5jJ4lPT6alD6XZSWA&s=10",
+    "homepage": "http://www.radiofmitalia.it/",
+    "favicon": "https://cdn-radiotime-logos.tunein.com/s73498q.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T16:42:46Z"
@@ -9265,6 +9269,32 @@
     "updatedAt": "2026-12-25T17:13:48Z"
   },
   {
+    "id": "awb_d7904e7703f39f01aa2a",
+    "name": "ORBITA24 Live",
+    "country": "IT",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "24/7",
+      "ai-generated",
+      "indie",
+      "pop",
+      "rock",
+      "soul"
+    ],
+    "homepage": "https://orbita24live.com/",
+    "favicon": "https://orbita24live.com/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T16:41:09Z"
+  },
+  {
     "id": "awb_965aef759318a0956463",
     "name": "Ossido",
     "country": "IT",
@@ -9904,25 +9934,6 @@
     "updatedAt": "2026-12-11T21:54:45Z"
   },
   {
-    "id": "awb_7a134be05a688fc5f96b",
-    "name": "Promoradio Network",
-    "country": "IT",
-    "subdivision": "Calabria",
-    "languages": [
-      "it"
-    ],
-    "categories": [],
-    "tags": [
-      "adult contemporary",
-      "reggio calabria"
-    ],
-    "homepage": "https://www.promovideotv.com/radio/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T14:26:32Z"
-  },
-  {
     "id": "awb_7b2b591432dbee3821b5",
     "name": "Punto Radio",
     "country": "IT",
@@ -9957,29 +9968,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T13:42:13Z"
-  },
-  {
-    "id": "awb_70c8e60b245683caa84c",
-    "name": "Purple Piper - Progressive Rock",
-    "country": "IT",
-    "subdivision": null,
-    "languages": [
-      "en",
-      "it"
-    ],
-    "categories": [
-      "rock"
-    ],
-    "tags": [
-      "neo-progressive rock",
-      "prog rock",
-      "progressive rock"
-    ],
-    "homepage": "http://www.purplepiper.eu/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-27T17:53:52Z"
   },
   {
     "id": "awb_b1781e6161cfab25ed78",
@@ -10081,6 +10069,25 @@
     "updatedAt": "2026-12-24T00:52:33Z"
   },
   {
+    "id": "awb_1f495865fa1b2023ff25",
+    "name": "R101 '80",
+    "country": "IT",
+    "subdivision": "Lombardia",
+    "languages": [
+      "it"
+    ],
+    "categories": [],
+    "tags": [
+      "1980s",
+      "mediaset"
+    ],
+    "homepage": "http://www.r101.it/",
+    "favicon": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucjEwMS5pdC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8xMS9XZWJSYWRpb19Bbm5pODAucG5n/-/0/0?r=2d1acc3a439e0e6bd267c06144ef8248",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-24T05:01:05Z"
+  },
+  {
     "id": "awb_5f2f76f9d53191d14bdf",
     "name": "R101 '90",
     "country": "IT",
@@ -10098,25 +10105,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T04:24:02Z"
-  },
-  {
-    "id": "awb_1f495865fa1b2023ff25",
-    "name": "R101 80",
-    "country": "IT",
-    "subdivision": "Lombardia",
-    "languages": [
-      "it"
-    ],
-    "categories": [],
-    "tags": [
-      "1980s",
-      "mediaset"
-    ],
-    "homepage": "https://www.r101.it/web-radio/r101-80/",
-    "favicon": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucjEwMS5pdC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8xMS9XZWJSYWRpb19Bbm5pODAucG5n/-/0/0?r=2d1acc3a439e0e6bd267c06144ef8248",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-24T05:01:05Z"
   },
   {
     "id": "awb_d1751e52acffdaf06894",
@@ -11083,25 +11071,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-27T23:35:55Z"
-  },
-  {
-    "id": "awb_cd9e806b5d0eb70c5d5c",
-    "name": "Radio 6023",
-    "country": "IT",
-    "subdivision": null,
-    "languages": [
-      "it"
-    ],
-    "categories": [],
-    "tags": [
-      "university",
-      "variety"
-    ],
-    "homepage": "http://6023.it/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-30T18:01:37Z"
   },
   {
     "id": "awb_086db92acd123a3df259",
@@ -14866,7 +14835,7 @@
       "capri",
       "pop"
     ],
-    "homepage": "https://radiocapri.it/",
+    "homepage": "http://radiocapri.it/",
     "favicon": null,
     "type": null,
     "sourceCount": 3,
@@ -17992,7 +17961,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.radioelettrica.it/",
+    "homepage": "http://www.radioelettrica.it/",
     "favicon": "https://www.radioelettrica.it/wp-content/uploads/2018/10/cropped-icon-1-180x180.png",
     "type": null,
     "sourceCount": 2,
@@ -18085,7 +18054,7 @@
   },
   {
     "id": "awb_ed62f4d6b6d8e5237cc3",
-    "name": "RADIO EMOTIONS",
+    "name": "Radio emotions",
     "country": "IT",
     "subdivision": null,
     "languages": [
@@ -19436,34 +19405,26 @@
     ],
     "categories": [
       "blues",
-      "folk",
       "hip-hop",
       "jazz",
       "metal",
-      "reggae",
-      "rock"
+      "reggae"
     ],
     "tags": [
       "blues",
-      "dub",
-      "electro swing",
-      "folk music",
-      "hard rock",
-      "hip hop",
       "hip-hop",
       "jazz",
       "metal",
       "rap",
       "reggae",
       "rnb",
-      "rock'n'roll",
       "soul"
     ],
     "homepage": "https://www.radiofurgoncino.xyz/",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-24T04:28:16Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-08-24"
   },
   {
     "id": "awb_d5673ec21f5df658e287",
@@ -20024,7 +19985,7 @@
       "classic italian pop",
       "pop"
     ],
-    "homepage": "https://www.radiogibson.net/smartdevice/#index",
+    "homepage": "http://www.radiogibson.net/",
     "favicon": "http://listen.radiogibson.net/images/logo.png",
     "type": null,
     "sourceCount": 2,
@@ -25126,7 +25087,7 @@
   },
   {
     "id": "awb_76757a1cd3642a2d972b",
-    "name": "RADIO NOSTALGIA LIGURIA",
+    "name": "Radio Nostalgia Liguria",
     "country": "IT",
     "subdivision": "Liguria",
     "languages": [
@@ -26151,6 +26112,22 @@
     "updatedAt": "2026-05-15T17:36:38Z"
   },
   {
+    "id": "awb_3387732a6b3af24b5bd4",
+    "name": "Radio PaneBurroMarmellata",
+    "country": "IT",
+    "subdivision": "Emilia-Romagna",
+    "languages": [
+      "it"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "http://www.paneburromarmellata.it/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-02T03:21:56Z"
+  },
+  {
     "id": "awb_ff2bf62841b2184b0ac2",
     "name": "Radio Parenti",
     "country": "IT",
@@ -27156,7 +27133,7 @@
       "pop",
       "top 40"
     ],
-    "homepage": "https://www.radiopuglia.it/",
+    "homepage": "http://www.radiopuglia.it/",
     "favicon": "https://www.radiopuglia.it/wp/wp-content/uploads/2025/02/logo-top.png",
     "type": null,
     "sourceCount": 2,
@@ -27849,7 +27826,7 @@
       "roma",
       "talk"
     ],
-    "homepage": "http://www.radiorock.it/",
+    "homepage": "https://radiorock.it/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -30140,6 +30117,20 @@
     "updatedAt": "2026-12-24T03:07:17Z"
   },
   {
+    "id": "awb_b0becc1eac072c303c48",
+    "name": "Radio Studio Delta",
+    "country": "IT",
+    "subdivision": "Emilia-Romagna",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.radiostudiodelta.it/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T10:07:40Z"
+  },
+  {
     "id": "awb_5a1c6ef5b072d05885ba",
     "name": "Radio Studio Due",
     "country": "IT",
@@ -30997,8 +30988,8 @@
       "pop",
       "retro"
     ],
-    "homepage": "http://www.radiotime.it/",
-    "favicon": "https://www.radiotime.it/wp-content/uploads/2020/01/cropped-logo_time_512-180x180.png",
+    "homepage": "https://www.radiotime.it/time-90/",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUwaKxgXZU3ofYOSL9yw-iRw40I0p-8kOPLATmFeM1pA&s=10",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-24T04:15:58Z"
@@ -31353,22 +31344,6 @@
     "updatedAt": "2026-12-26T23:27:12Z"
   },
   {
-    "id": "awb_d1bf3bf788664f88176a",
-    "name": "Radio Trst A",
-    "country": "IT",
-    "subdivision": "Trieste",
-    "languages": [
-      "sl"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.raiplaysound.it/radiotrsta",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-24T10:16:34Z"
-  },
-  {
     "id": "awb_2046d6907446fbd59f3d",
     "name": "Radio Tsunami",
     "country": "IT",
@@ -31703,7 +31678,7 @@
   },
   {
     "id": "awb_03d9a9e39dbd2aab079e",
-    "name": "Radio Vallebelbo",
+    "name": "RADIO VALLEBELBO",
     "country": "IT",
     "subdivision": "Liguria",
     "languages": [
@@ -31718,8 +31693,8 @@
       "electronica",
       "news"
     ],
-    "homepage": "http://www.radiovallebelbo.it/",
-    "favicon": "http://www.radiovallebelbo.it/sites/all/themes/radiovallebelbo/graphics/favicons/apple-touch-icon.png",
+    "homepage": "https://www.radiovallebelbo.it/it/diretta-radio",
+    "favicon": "https://play5.newradio.it/contents/uploads/logo-447.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T02:14:09Z"
@@ -32778,7 +32753,7 @@
       "pop"
     ],
     "homepage": "https://www.radio59muse.it/",
-    "favicon": "https://wzftvswuehcouoyrqdca.supabase.co/storage/v1/object/sign/station-assets/d799c55a-113a-4a9b-93d9-757f8f6e41d1/logo-1790172140467.jpg?token=eyJraWQiOiIxYTE5ZGU3Zi01Y2I3LTRjNTgtOWFiOS0zNmNmODIwNTNkNWMiLCJhbGciOiJIUzUxMiJ9.eyJ1cmwiOiJzdGF0aW9uLWFzc2V0cy9kNzk5YzU1YS0xMTNhLTRhOWItOTNkOS03NTdmOGY2ZTQxZDEvbG9nby0xNzkwMTcyMTQwNDY3LmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTI1MDY1NTIsImV4cCI6MTc5MjUwNzQ1Mn0.G_ldGgstHHhjd6mhkzqyhdqGjIZyf-7hiREnxvya1Npuo5LwOKn9bHWM0R9icV2fF-cwZ3bGhMeBwaUlGMc1bQ",
+    "favicon": "https://radiopassport.it/media/radio59muse-600.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-19T12:02:31Z"
@@ -33664,27 +33639,6 @@
     "updatedAt": "2026-12-25T13:35:02Z"
   },
   {
-    "id": "awb_1ea30a3dd246a4e1162b",
-    "name": "Radionova 97",
-    "country": "IT",
-    "subdivision": null,
-    "languages": [
-      "it"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "hits",
-      "pop"
-    ],
-    "homepage": "https://www.radionova97.it/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-30T23:53:56Z"
-  },
-  {
     "id": "awb_9339f415bf9c04a17dc4",
     "name": "Radioout",
     "country": "IT",
@@ -34318,14 +34272,13 @@
       "pop"
     ],
     "tags": [
-      "pop",
       "pop-music"
     ],
     "homepage": "https://www.raiplaysound.it/isoradio",
-    "favicon": "https://www.raiplaysound.it/assets/img/canali/logo-raiisoradio.svg",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-24T01:44:15Z"
+    "sourceCount": 1,
+    "updatedAt": "2026-08-24"
   },
   {
     "id": "awb_258cdc3be0c87a29a20d",
@@ -34347,26 +34300,6 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-12-13T13:55:16Z"
-  },
-  {
-    "id": "awb_a26a2c05f52e5b494ddb",
-    "name": "Rai News 24",
-    "country": "IT",
-    "subdivision": null,
-    "languages": [
-      "it"
-    ],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "news"
-    ],
-    "homepage": "https://www.rainews.it/notiziari/rainews24",
-    "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/0d/50/65/0d5065ff-33dc-b8e1-0bb5-468c9ec29fc5/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1200x630wa.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T08:47:21Z"
   },
   {
     "id": "awb_bf28fc27a5310c5bcba2",
@@ -34399,20 +34332,6 @@
     "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
-    "id": "awb_3c2ad83f6a62c68025cf",
-    "name": "Rai Radio 1",
-    "country": "IT",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.raiplaysound.it/radio1",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-03-01T19:55:32Z"
-  },
-  {
     "id": "awb_d208e40f255125819dcd",
     "name": "Rai Radio 1",
     "country": "IT",
@@ -34434,22 +34353,6 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-12-11T20:27:33Z"
-  },
-  {
-    "id": "awb_f87c08ece781cf0b06ea",
-    "name": "Rai Radio 1 FVG",
-    "country": "IT",
-    "subdivision": "Friuli Venezia Giulia",
-    "languages": [
-      "it"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://www.sedefvg.rai.it/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T21:28:48Z"
   },
   {
     "id": "awb_4d5805b981c48b51d06f",
@@ -34478,26 +34381,23 @@
   },
   {
     "id": "awb_46bdce5ba9b217227757",
-    "name": "Rai Radio 2",
+    "name": "RAI Radio 2",
     "country": "IT",
     "subdivision": null,
     "languages": [
       "it"
     ],
     "categories": [
-      "news",
-      "talk"
+      "news"
     ],
     "tags": [
       "general",
-      "news",
-      "talk",
-      "variety"
+      "news"
     ],
     "homepage": "https://www.raiplaysound.it/radio2",
-    "favicon": "https://i.imgur.com/gWbnr2R.jpg",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-12-26T02:18:07Z"
   },
   {
@@ -34691,20 +34591,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-28T22:03:18Z"
-  },
-  {
-    "id": "awb_73d69c9dfc930e6c2dc6",
-    "name": "Rai Radio Tutta Italiana",
-    "country": "IT",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.raiplaysound.it/radiotuttaitaliana",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-03-01T21:31:04Z"
   },
   {
     "id": "awb_ba08fe31af4606c78c02",
@@ -35987,27 +35873,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-07-30T11:34:48Z"
-  },
-  {
-    "id": "awb_045c16ae7d2e8c900e14",
-    "name": "RL1 - Radio L'Aquila 1",
-    "country": "IT",
-    "subdivision": "Abruzzo",
-    "languages": [
-      "it"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "local radio",
-      "pop"
-    ],
-    "homepage": "https://www.radiolaquila1.it/",
-    "favicon": "https://www.celsoazevedo.com/files/2026/rl1-radio-laquila-1.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T03:03:19Z"
   },
   {
     "id": "awb_280328cae4d12217dd70",
@@ -38720,6 +38585,30 @@
     "updatedAt": "2026-12-12T00:01:33Z"
   },
   {
+    "id": "awb_9170303a27298b1ce5e1",
+    "name": "Studio Cassino",
+    "country": "IT",
+    "subdivision": "Sondrio",
+    "languages": [
+      "en",
+      "it"
+    ],
+    "categories": [
+      "electronic",
+      "jazz"
+    ],
+    "tags": [
+      "electronica",
+      "jazz",
+      "r&b/"
+    ],
+    "homepage": "https://www.studiocassino.net/",
+    "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi13ayagAujs96ucvwy42pj2V-b9oQLDwPsQ6ZXTcnUcNmiDFChkD9gb9obGZ3aDrjin02sydfe5Llnxsq8A3pzrVhPQg7l1e55z9NDYAHv5K5uMTUl-W-rnJFNkr44f4wMkHC2Lylp8leDPgY6_9dywxtMNxiF5FL2_ZOvEjK9RLhj99R9KgyKreCtW7Q/s512/IMG_7792.jpeg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T10:11:53Z"
+  },
+  {
     "id": "awb_2d2bd485275e865f991e",
     "name": "Studio Dance",
     "country": "IT",
@@ -40955,7 +40844,7 @@
       "rock",
       "soft rock"
     ],
-    "homepage": "https://www.virginradio.it/web-radio/virgin-radio-rock-ballads/",
+    "homepage": "https://www.virginradio.it/sezioni/2015/virgin-radio-rock-ballads",
     "favicon": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cudmlyZ2lucmFkaW8uaXQvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTEvV2VicmFkaW8tVmlyZ2luLTIwMjAtUm9ja0JhbGxhZHMtMTU4ODA2MjM0NzE4NXBuZy12aXJnaW5fcmFkaW9fcm9ja19iYWxsYWRzLnBuZw/-/0/0?r=11acbeadd748211a27a11f42433abe6a",
     "type": null,
     "sourceCount": 3,

@@ -3488,7 +3488,7 @@
       "top hits"
     ],
     "homepage": "https://lepesradio.hu/",
-    "favicon": "https://scontent.fotp3-4.fna.fbcdn.net/v/t39.30808-6/277737567_377371304399291_4221378848616454439_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=efb6e6&_nc_ohc=rUfADwJ2GQAAX_v5m7F&_nc_ht=scontent.fotp3-4.fna&oh=00_AfAPMds_1VmbRIlMzE-daonobgNaFbaQOx7GdHzXrm16UQ&oe=65B52F58",
+    "favicon": "https://online-radio.hu/radio/logo/lepes-radio.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-01-15T03:14:10Z"
@@ -6399,25 +6399,6 @@
     "updatedAt": "2026-08-24"
   },
   {
-    "id": "awb_99239d916629a20f5e35",
-    "name": "RadioOne - Arabesk",
-    "country": "HU",
-    "subdivision": null,
-    "languages": [
-      "hu"
-    ],
-    "categories": [],
-    "tags": [
-      "arabesk",
-      "turkish"
-    ],
-    "homepage": "https://radioone.hu/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-18T00:03:00Z"
-  },
-  {
     "id": "awb_5bba0fc2333fada7a811",
     "name": "RadioOne - Chillout",
     "country": "HU",
@@ -6438,68 +6419,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-18T00:03:01Z"
-  },
-  {
-    "id": "awb_fd0a0c166045a7bffb27",
-    "name": "RadioOne - Italo Disco",
-    "country": "HU",
-    "subdivision": null,
-    "languages": [
-      "hu"
-    ],
-    "categories": [],
-    "tags": [
-      "1980s",
-      "disco",
-      "italo disco"
-    ],
-    "homepage": "https://radioone.hu/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-23T22:52:13Z"
-  },
-  {
-    "id": "awb_412fc38babe0d7e25b1e",
-    "name": "RadioOne - Lo-Fi Nyelvtanuló",
-    "country": "HU",
-    "subdivision": null,
-    "languages": [
-      "en",
-      "hu"
-    ],
-    "categories": [],
-    "tags": [
-      "educational",
-      "language learning",
-      "lo-fi"
-    ],
-    "homepage": "https://radioone.hu/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-18T00:03:01Z"
-  },
-  {
-    "id": "awb_3c90b319ead7a681e1b8",
-    "name": "RadioOne - Trance",
-    "country": "HU",
-    "subdivision": null,
-    "languages": [
-      "hu"
-    ],
-    "categories": [
-      "electronic"
-    ],
-    "tags": [
-      "electronic",
-      "trance"
-    ],
-    "homepage": "https://radioone.hu/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-18T00:02:58Z"
   },
   {
     "id": "awb_d81b2575628f288229bd",
@@ -7408,6 +7327,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:04Z"
+  },
+  {
+    "id": "awb_ff10699da96986257865",
+    "name": "Tilos DJ Palotai",
+    "country": "HU",
+    "subdivision": "Budapest",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://tilos.hu/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-02T07:51:16Z"
   },
   {
     "id": "awb_3d370e77e32d3b50b9f2",

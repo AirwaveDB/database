@@ -6243,6 +6243,29 @@
     "updatedAt": "2026-01-15T04:04:00Z"
   },
   {
+    "id": "awb_a9b1b1a083387eba5061",
+    "name": "Радио 1",
+    "country": "BG",
+    "subdivision": "Sofia (stolitsa)",
+    "languages": [
+      "bg"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "adult",
+      "classic",
+      "pop",
+      "retro"
+    ],
+    "homepage": "https://www.radio1.bg/",
+    "favicon": "https://i.imgur.com/BYAvFT9.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-02T02:53:12Z"
+  },
+  {
     "id": "awb_010bceb459c94a8b4437",
     "name": "Радио Bulgaria ON AIR Русе 103.9 FM",
     "country": "BG",
@@ -6887,9 +6910,9 @@
   },
   {
     "id": "awb_ceac03347026f81dacb7",
-    "name": "��� � ����� ��������",
+    "name": "��� � ����� �����",
     "country": "BG",
-    "subdivision": "Kardzhali",
+    "subdivision": "Sofia (stolitsa)",
     "languages": [
       "bg"
     ],
@@ -6903,7 +6926,7 @@
       "public radio",
       "talk"
     ],
-    "homepage": "https://bnrnews.bg/kardzhali",
+    "homepage": "https://bnrnews.bg/sofia",
     "favicon": null,
     "type": "public",
     "sourceCount": 6,

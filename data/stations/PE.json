@@ -3158,32 +3158,6 @@
     "updatedAt": "2026-12-20T18:29:25Z"
   },
   {
-    "id": "awb_5a6d3b077cb4cb16ba2e",
-    "name": "Mix One · Urbano (DJ con IA, en vivo 24/7)",
-    "country": "PE",
-    "subdivision": "Cusco",
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "latin"
-    ],
-    "tags": [
-      "ai dj",
-      "dancehall",
-      "dj mix",
-      "latin",
-      "perreo",
-      "reggaeton",
-      "urbano"
-    ],
-    "homepage": "https://mix.portallive.app/",
-    "favicon": "https://mix.portallive.app/recursos/mixone_512.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-20T18:29:26Z"
-  },
-  {
     "id": "awb_16e91f4e7c8b095b9f9f",
     "name": "Mix Radio Y Mas",
     "country": "PE",
@@ -4291,28 +4265,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-27T03:06:22Z"
-  },
-  {
-    "id": "awb_a18268aa75333c0cb249",
-    "name": "Radio Agricultura 1400 AM",
-    "country": "PE",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "news",
-      "talk"
-    ],
-    "tags": [
-      "news",
-      "talk"
-    ],
-    "homepage": "https://radioagriculturacajamarca.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-30T19:27:14Z"
   },
   {
     "id": "awb_16ee141cda4f498bbf17",
@@ -8647,7 +8599,7 @@
     "id": "awb_c56fa9d075886b73b17b",
     "name": "Radio Nor Andina 101.9 MHz FM - Cajamarca, Celendín",
     "country": "PE",
-    "subdivision": "Cajamarca",
+    "subdivision": "Cajamarca, Celendín",
     "languages": [],
     "categories": [],
     "tags": [],
@@ -10616,27 +10568,6 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-11T19:50:29Z"
-  },
-  {
-    "id": "awb_489acc156b0b3f751a5f",
-    "name": "Radio Tropical 105.7",
-    "country": "PE",
-    "subdivision": null,
-    "languages": [
-      "es"
-    ],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "news",
-      "variety"
-    ],
-    "homepage": "http://www.corporaciontropicalpuerto.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:13:10Z"
   },
   {
     "id": "awb_5149adc736d45f00095b",
@@ -12654,6 +12585,30 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T16:22:31Z"
+  },
+  {
+    "id": "awb_78581490323b164c19c9",
+    "name": "Yana Saqra Radio",
+    "country": "PE",
+    "subdivision": "Cusco",
+    "languages": [],
+    "categories": [
+      "folk",
+      "metal"
+    ],
+    "tags": [
+      "black metal",
+      "death metal",
+      "doom metal",
+      "folk metal",
+      "heavy metal",
+      "thrash metal"
+    ],
+    "homepage": "https://www.yanasaqra.com/",
+    "favicon": "https://www.yanasaqra.com/imagenes/yana-saqra.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T22:45:49Z"
   },
   {
     "id": "awb_26057c811b9438477b6a",

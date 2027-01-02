@@ -817,22 +817,15 @@
     "id": "awb_0ad944f45f20057280c5",
     "name": "Radio Kef",
     "country": "TN",
-    "subdivision": "Le Kef",
-    "languages": [
-      "ar"
-    ],
-    "categories": [
-      "public"
-    ],
-    "tags": [
-      "public radio",
-      "regional"
-    ],
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
     "homepage": "http://www.radiokef.tn/",
-    "favicon": "https://www.radiokef.tn/kef/android-chrome-512x512.png",
-    "type": "public",
-    "sourceCount": 2,
-    "updatedAt": "2026-12-31T04:05:19Z"
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-01-14T22:54:12Z"
   },
   {
     "id": "awb_01edaf908604a62c7ade",
@@ -932,6 +925,27 @@
     "type": "public",
     "sourceCount": 1,
     "updatedAt": "2026-12-31T04:05:09Z"
+  },
+  {
+    "id": "awb_6e56e8f7ace5d0bcecc2",
+    "name": "Radio Nefzawa",
+    "country": "TN",
+    "subdivision": "Kébili",
+    "languages": [
+      "ar"
+    ],
+    "categories": [
+      "folk"
+    ],
+    "tags": [
+      "folk",
+      "folk music"
+    ],
+    "homepage": "https://www.nefzawa.net/",
+    "favicon": "https://www.nefzawa.net/favicon.svg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T19:25:50Z"
   },
   {
     "id": "awb_686581c727acabffeb35",

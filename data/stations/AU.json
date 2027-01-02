@@ -666,28 +666,6 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
-    "id": "awb_b69f0b70bc306d7e4f69",
-    "name": "2BOB Radio - Taree - 104.7 FM (MP3)",
-    "country": "AU",
-    "subdivision": "New South Wales",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "community"
-    ],
-    "tags": [
-      "alternative",
-      "community radio",
-      "miscellaneous"
-    ],
-    "homepage": "http://www.2bobradio.org.au/",
-    "favicon": "https://i.ibb.co/Bq2Nrmt/2bob-logo-with-omni-mic-clear-1.jpg",
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-24T10:31:01Z"
-  },
-  {
     "id": "awb_bf5893e6cf41fe98c641",
     "name": "2BOB Radio 104.7FM",
     "country": "AU",
@@ -696,9 +674,9 @@
     "categories": [],
     "tags": [],
     "homepage": "http://www.2bobradio.org.au/",
-    "favicon": "http://www.2bobradio.org.au/uploads/5/1/7/2/5172313/published/1129539.png?1517876270",
+    "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -29358,26 +29336,6 @@
     "updatedAt": "2026-12-12T01:43:20Z"
   },
   {
-    "id": "awb_654d1c68bbe03d10e73e",
-    "name": "Radio Sphinkta-X",
-    "country": "AU",
-    "subdivision": "Victoria",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "electronic"
-    ],
-    "tags": [
-      "experimental electronic music"
-    ],
-    "homepage": "https://radio.ozziepowercyclist.com.au/myradio",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T17:49:57Z"
-  },
-  {
     "id": "awb_a5ab1dfb28d4a2872651",
     "name": "Radio Trainwreck Live",
     "country": "AU",
@@ -32505,7 +32463,7 @@
       "electronic",
       "top 40"
     ],
-    "homepage": "https://starterfm.com.au/station/starterfm/",
+    "homepage": "https://starterfm.com.au/",
     "favicon": "https://starterfm.com.au/wp-content/uploads/2020/06/Starter-24-Short-tr-e1726924490144.png",
     "type": null,
     "sourceCount": 2,
@@ -32558,6 +32516,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T16:13:32Z"
+  },
+  {
+    "id": "awb_abcb0fd4b45b44c3655f",
+    "name": "Stereo 10 Brisbane",
+    "country": "AU",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "1980s",
+      "classic hits",
+      "oldies"
+    ],
+    "homepage": "http://stereo10.net/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-12-23T20:00:54Z"
   },
   {
     "id": "awb_d5aec60e10c044510418",

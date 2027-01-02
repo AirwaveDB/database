@@ -807,7 +807,7 @@
     "homepage": "https://enigma.101.ru/",
     "favicon": null,
     "type": null,
-    "sourceCount": 2,
+    "sourceCount": 1,
     "updatedAt": "2026-08-24"
   },
   {
@@ -3221,27 +3221,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
-  },
-  {
-    "id": "awb_2a8d2a2037e901d58611",
-    "name": "Bolshoe Radio",
-    "country": "RU",
-    "subdivision": null,
-    "languages": [
-      "ru"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "classic hits",
-      "russian hits"
-    ],
-    "homepage": "http://big-radio.ru/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-15T00:09:17Z"
   },
   {
     "id": "awb_6f23f521470e70fc98cb",
@@ -7471,6 +7450,35 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:06Z"
+  },
+  {
+    "id": "awb_3675debaec8f47170ae4",
+    "name": "FolkRadio.ru",
+    "country": "RU",
+    "subdivision": "Sankt-Peterburg",
+    "languages": [
+      "ru"
+    ],
+    "categories": [
+      "folk",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "folk",
+      "folk music",
+      "folk rock",
+      "folklore",
+      "folkrock",
+      "indie folk",
+      "irish folk",
+      "pop folk"
+    ],
+    "homepage": "https://folkradio.ru/",
+    "favicon": "https://folkradio.ru/favicon.ico",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T23:10:11Z"
   },
   {
     "id": "awb_7c1120f254e8c24a996d",
@@ -13606,23 +13614,6 @@
     "updatedAt": "2026-01-14T22:54:07Z"
   },
   {
-    "id": "awb_e1faf44f62f4b1cf44d7",
-    "name": "Programiqa",
-    "country": "RU",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "танцевальная",
-      "электронная"
-    ],
-    "homepage": "http://programiqa.ru/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:09Z"
-  },
-  {
     "id": "awb_d46ba4a1ef4b741ce8f7",
     "name": "Progressive Electronic",
     "country": "RU",
@@ -13716,27 +13707,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
-  },
-  {
-    "id": "awb_853241d4edf3238b18b8",
-    "name": "radcap",
-    "country": "RU",
-    "subdivision": null,
-    "languages": [
-      "en",
-      "ru"
-    ],
-    "categories": [],
-    "tags": [
-      "hardrock",
-      "radcap",
-      "space music"
-    ],
-    "homepage": "http://radcap.ru/hardrock-m.html",
-    "favicon": "http://radcap.ru/apple-touch-icon.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-01-15T00:33:22Z"
   },
   {
     "id": "awb_c0bc5398289ba896388c",
@@ -15650,6 +15620,27 @@
     "updatedAt": "2026-12-13T19:08:33Z"
   },
   {
+    "id": "awb_853241d4edf3238b18b8",
+    "name": "RADCAP:",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "categories": [],
+    "tags": [
+      "hardrock",
+      "radcap",
+      "space music"
+    ],
+    "homepage": "http://radcap.ru/spacemusic.html",
+    "favicon": "http://radcap.ru/apple-touch-icon.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-01-15T00:33:22Z"
+  },
+  {
     "id": "awb_c2b5639df6064b626cdb",
     "name": "RADCAP: DARK / DOOM / NOIR / FUNERAL / AMBIENT JAZZ",
     "country": "RU",
@@ -16265,7 +16256,7 @@
       "rock"
     ],
     "homepage": "http://radcap.ru/artrock.html",
-    "favicon": "http://radcap.ru/apple-touch-icon.png",
+    "favicon": "http://radcap.ru/stylegraf/artrock2.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:03Z"
@@ -20293,7 +20284,7 @@
   },
   {
     "id": "awb_9441478c7278df1a5958",
-    "name": "Radio Caprice - Piano",
+    "name": "Radio Caprice - PIANO",
     "country": "RU",
     "subdivision": null,
     "languages": [],
@@ -20304,7 +20295,7 @@
       "piano"
     ],
     "homepage": "http://radcap.ru/piano.html",
-    "favicon": "http://radcap.ru/graf2/rclogo.png",
+    "favicon": "http://radcap.ru/apple-touch-icon.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-24T10:38:40Z"
@@ -23244,6 +23235,22 @@
     "updatedAt": "2026-10-20T14:51:37Z"
   },
   {
+    "id": "awb_3eca7b0926157f2954c2",
+    "name": "Radio Medver Zoomer Club",
+    "country": "RU",
+    "subdivision": null,
+    "languages": [
+      "ru"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.radiomedved.ru/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T15:14:00Z"
+  },
+  {
     "id": "awb_9269704cc4e0c771bccf",
     "name": "Radio Melodiya",
     "country": "RU",
@@ -23617,29 +23624,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
-  },
-  {
-    "id": "awb_786851bf2ba60e10059f",
-    "name": "Radio Orthodox Chants",
-    "country": "RU",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "chants",
-      "choral",
-      "christian",
-      "orthodox",
-      "russian",
-      "traditional"
-    ],
-    "homepage": "http://www.orthodox-chants.ru/",
-    "favicon": "http://www.orthodox-chants.ru/2.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-03-01T12:37:26Z"
   },
   {
     "id": "awb_b5239a5579df143d7989",
@@ -30662,7 +30646,7 @@
   },
   {
     "id": "awb_f4610770ba0d73f83f4a",
-    "name": "Веда радио",
+    "name": "Веда Радио",
     "country": "RU",
     "subdivision": null,
     "languages": [
@@ -30674,7 +30658,7 @@
     "tags": [
       "classical"
     ],
-    "homepage": "http://vedaradio.fm/listen",
+    "homepage": "https://vedaradio.fm/",
     "favicon": "https://vedaradio.fm/wp-content/uploads/2024/01/vrlogo2.png",
     "type": null,
     "sourceCount": 2,
@@ -31426,20 +31410,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T05:05:52Z"
-  },
-  {
-    "id": "awb_555b5751067d898cde9e",
-    "name": "Говору нет FM",
-    "country": "RU",
-    "subdivision": "Krasnodarskij kraj",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://govorunet.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T02:43:43Z"
   },
   {
     "id": "awb_85115860c75ae1de75e3",
@@ -41566,30 +41536,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T14:06:30Z"
-  },
-  {
-    "id": "awb_a472a34d116c1e3caba2",
-    "name": "Радио Рекорд Тула 91.3 FM",
-    "country": "RU",
-    "subdivision": null,
-    "languages": [
-      "ru"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "dance radio",
-      "pop",
-      "record",
-      "region 71",
-      "tula"
-    ],
-    "homepage": "https://top-radio.ru/tula/rekord",
-    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241214_232240732.jpg?alt=media&token=b471bb8f-87c5-432f-8616-2e42ab7065dd",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-26T00:59:55Z"
   },
   {
     "id": "awb_5912bbad4752c8b7c774",

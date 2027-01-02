@@ -646,28 +646,6 @@
     "updatedAt": "2026-12-31T04:37:13Z"
   },
   {
-    "id": "awb_3c7950acada4088ea1f0",
-    "name": "Alef FM",
-    "country": "TR",
-    "subdivision": "Mardin",
-    "languages": [
-      "tr"
-    ],
-    "categories": [
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "pop",
-      "rock"
-    ],
-    "homepage": "https://www.aleffm.com/",
-    "favicon": "https://www.aleffm.com/wp-content/uploads/2023/08/Alef-FM-Mini-Mavi-2.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:35:26Z"
-  },
-  {
     "id": "awb_603cfd16c1f82810e90f",
     "name": "Alem Fm",
     "country": "TR",
@@ -1402,22 +1380,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T20:23:25Z"
-  },
-  {
-    "id": "awb_c23a84b6f06d25fbee31",
-    "name": "Bey FM 103",
-    "country": "TR",
-    "subdivision": "Konya",
-    "languages": [
-      "tr"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:35:32Z"
   },
   {
     "id": "awb_321bf15a6efe6be31bfe",
@@ -3481,29 +3443,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T01:42:11Z"
-  },
-  {
-    "id": "awb_fefe3635358a8618b62e",
-    "name": "Fecr Radyo",
-    "country": "TR",
-    "subdivision": "Gaziantep",
-    "languages": [
-      "ar",
-      "ku",
-      "tr"
-    ],
-    "categories": [
-      "talk"
-    ],
-    "tags": [
-      "culture",
-      "talk"
-    ],
-    "homepage": "http://www.fecrradyo.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:35:49Z"
   },
   {
     "id": "awb_129d744debd235be00e4",
@@ -5654,22 +5593,6 @@
     "updatedAt": "2026-12-27T23:44:37Z"
   },
   {
-    "id": "awb_5e31cea0cb775ef6ab74",
-    "name": "KAYÜ FM 100.8",
-    "country": "TR",
-    "subdivision": "Kayseri",
-    "languages": [
-      "tr"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:36:13Z"
-  },
-  {
     "id": "awb_c910c80202b70d6376ee",
     "name": "Kemençe Fm",
     "country": "TR",
@@ -6705,22 +6628,6 @@
     "updatedAt": "2026-12-25T18:09:22Z"
   },
   {
-    "id": "awb_d368629649a1b3f6cdfa",
-    "name": "Mavi Radyo FM 99.1",
-    "country": "TR",
-    "subdivision": "Hatay",
-    "languages": [
-      "tr"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:36:31Z"
-  },
-  {
     "id": "awb_e79ae702ea8256b736ae",
     "name": "Max FM",
     "country": "TR",
@@ -6988,30 +6895,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-03-25T06:14:35Z"
-  },
-  {
-    "id": "awb_b37f2bdbe5b3b5df663e",
-    "name": "Mercan FM",
-    "country": "TR",
-    "subdivision": "Giresun",
-    "languages": [
-      "tr"
-    ],
-    "categories": [
-      "folk",
-      "pop",
-      "talk"
-    ],
-    "tags": [
-      "folk",
-      "pop",
-      "talk"
-    ],
-    "homepage": "https://mercanfm.com.tr/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:36:33Z"
   },
   {
     "id": "awb_bdeeb134b2f4cff9874b",
@@ -10980,6 +10863,26 @@
     "updatedAt": "2026-12-13T18:22:43Z"
   },
   {
+    "id": "awb_322364ae8f644355c43e",
+    "name": "Radyo Elmas",
+    "country": "TR",
+    "subdivision": "İstanbul",
+    "languages": [],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "arabesk",
+      "pop",
+      "türkü"
+    ],
+    "homepage": "https://radyoelmas.com.tr/",
+    "favicon": "https://www.radyoelmas.com.tr/assets/elmas.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T22:32:35Z"
+  },
+  {
     "id": "awb_b505e0cdf2f644f42011",
     "name": "Radyo EN",
     "country": "TR",
@@ -13578,27 +13481,6 @@
     "updatedAt": "2026-12-25T15:44:58Z"
   },
   {
-    "id": "awb_7110f4e73a6ba3ccab92",
-    "name": "Radyo Tokat",
-    "country": "TR",
-    "subdivision": "Tokat",
-    "languages": [
-      "tr"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:35:49Z"
-  },
-  {
     "id": "awb_ef4c7e4e4942e326ad35",
     "name": "Radyo Ton 94.0 FM",
     "country": "TR",
@@ -14877,27 +14759,6 @@
     "updatedAt": "2026-12-31T04:37:35Z"
   },
   {
-    "id": "awb_c958501bb9f4c0f43668",
-    "name": "Ses FM",
-    "country": "TR",
-    "subdivision": "Uşak",
-    "languages": [
-      "tr"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "love songs",
-      "pop"
-    ],
-    "homepage": "https://www.sesfm.com.tr/",
-    "favicon": "https://www.sesfm.com.tr/wp-content/themes/fieb-radyo/assets/img/logo-icon-180.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:36:20Z"
-  },
-  {
     "id": "awb_e0bb6da44b3b99d85080",
     "name": "Sesiniz FM",
     "country": "TR",
@@ -15225,27 +15086,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T04:36:25Z"
-  },
-  {
-    "id": "awb_f0db3adb9fe555377aaf",
-    "name": "ST Endüstri Radyo",
-    "country": "TR",
-    "subdivision": "İstanbul",
-    "languages": [
-      "tr"
-    ],
-    "categories": [],
-    "tags": [
-      "business",
-      "ekonomi",
-      "endüstri",
-      "industry"
-    ],
-    "homepage": "https://radyo.stendustri.com.tr/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-12T01:07:51Z"
   },
   {
     "id": "awb_46a9ecfdc513963015c8",

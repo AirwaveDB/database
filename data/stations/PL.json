@@ -1633,6 +1633,30 @@
     "updatedAt": "2026-12-10T06:19:16Z"
   },
   {
+    "id": "awb_8ccdbc90817e2b2041f1",
+    "name": "Dr Zen Focus Radio",
+    "country": "PL",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "ambient",
+      "jazz"
+    ],
+    "tags": [
+      "ai music",
+      "focus",
+      "instrumental",
+      "jazz",
+      "lounge",
+      "swing"
+    ],
+    "homepage": "https://drzenfocus.com/",
+    "favicon": "https://drzenfocus.com/img/icon-512.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T11:14:13Z"
+  },
+  {
     "id": "awb_ee4f8a2a67f27990e349",
     "name": "Dubstep24h",
     "country": "PL",
@@ -6737,7 +6761,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://radiobaobab.pl/",
+    "homepage": "http://www.radiobaobab.pl/radiobaobab/",
     "favicon": "http://radiobaobab.pl/images/logo.gif",
     "type": null,
     "sourceCount": 2,
@@ -9380,6 +9404,27 @@
     "updatedAt": "2026-08-24"
   },
   {
+    "id": "awb_fb2ff2f7a97178be293a",
+    "name": "Radio Kama&Andrew Collective",
+    "country": "PL",
+    "subdivision": "Pomorskie",
+    "languages": [
+      "pl"
+    ],
+    "categories": [],
+    "tags": [
+      "books",
+      "polish",
+      "romance",
+      "thriller"
+    ],
+    "homepage": "https://www.kamaandrew.pl/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T14:29:22Z"
+  },
+  {
     "id": "awb_521c406c4f0135dd35b3",
     "name": "Radio Kampus",
     "country": "PL",
@@ -10451,6 +10496,30 @@
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-08-24"
+  },
+  {
+    "id": "awb_301ac85ecfaa8b5482ea",
+    "name": "Radio Miłość Wolność",
+    "country": "PL",
+    "subdivision": "Kujawsko-Pomorskie",
+    "languages": [
+      "pl"
+    ],
+    "categories": [
+      "oldies",
+      "pop"
+    ],
+    "tags": [
+      "dance",
+      "disco-polo",
+      "oldies",
+      "pop"
+    ],
+    "homepage": "https://sites.google.com/view/radio-milosc-wolnosc",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T18:17:33Z"
   },
   {
     "id": "awb_9b9c9f0c7791b16f2c71",
@@ -12518,6 +12587,32 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-14T15:32:15Z"
+  },
+  {
+    "id": "awb_0821f77bfde3ab8fcade",
+    "name": "Radio Refrain Rock",
+    "country": "PL",
+    "subdivision": null,
+    "languages": [
+      "en",
+      "pl"
+    ],
+    "categories": [
+      "metal",
+      "rock"
+    ],
+    "tags": [
+      "ai music",
+      "hard rock",
+      "heavy metal",
+      "power metal",
+      "rock"
+    ],
+    "homepage": "https://radiorefrain.com/rock/",
+    "favicon": "https://radiorefrain.com/img/rock/znak-512.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T11:14:13Z"
   },
   {
     "id": "awb_ad340859866280c20eae",
@@ -15036,7 +15131,7 @@
     "id": "awb_86034d8d798abb2f07fb",
     "name": "RadioBEST.pl",
     "country": "PL",
-    "subdivision": "Śląskie",
+    "subdivision": "Gorny Slask",
     "languages": [
       "pl"
     ],
@@ -15236,6 +15331,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T01:56:50Z"
+  },
+  {
+    "id": "awb_e15b6337c212882f5865",
+    "name": "RadioNaRaz",
+    "country": "PL",
+    "subdivision": "Śląskie",
+    "languages": [
+      "pl"
+    ],
+    "categories": [],
+    "tags": [
+      "independent music",
+      "podcast",
+      "variety"
+    ],
+    "homepage": "https://grupapodskrzydlem.pl/radionaraz/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T12:21:54Z"
   },
   {
     "id": "awb_53eb2f356852a5d438c3",
@@ -17838,7 +17953,7 @@
   },
   {
     "id": "awb_5c4790d9447f8b6ef88b",
-    "name": "RMF Piosenka Filmowa",
+    "name": "RMF PIOSENKA FILMOWA",
     "country": "PL",
     "subdivision": "Mazowieckie",
     "languages": [
@@ -17848,7 +17963,7 @@
     "tags": [
       "rmf piosenka filmowa"
     ],
-    "homepage": "https://www.rmfon.pl/play,166#p",
+    "homepage": "https://www.rmfon.pl/",
     "favicon": "https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -18306,8 +18421,8 @@
     "tags": [
       "pop"
     ],
-    "homepage": "http://www.rmfon.pl/play,79",
-    "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
+    "homepage": "https://www.rmfon.pl/play,79#p",
+    "favicon": "https://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-13T12:44:18Z"

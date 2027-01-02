@@ -10921,6 +10921,47 @@
     "updatedAt": "2026-12-23T19:31:40Z"
   },
   {
+    "id": "awb_9bd4d868933c8c7c2c32",
+    "name": "105'5 Spreeradio Black",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "rnb",
+      "soul"
+    ],
+    "homepage": "https://www.spreeradio.de/",
+    "favicon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/105%275_Spreeradio_Logo_2024.svg/330px-105%275_Spreeradio_Logo_2024.svg.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T15:17:18Z"
+  },
+  {
+    "id": "awb_47e58f5e2f033d30a392",
+    "name": "105'5 Spreeradio Deluxe",
+    "country": "DE",
+    "subdivision": "Berlin",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "jazz",
+      "pop"
+    ],
+    "tags": [
+      "jazz",
+      "pop"
+    ],
+    "homepage": "https://www.spreeradio.de/",
+    "favicon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/105%275_Spreeradio_Logo_2024.svg/330px-105%275_Spreeradio_Logo_2024.svg.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T21:54:19Z"
+  },
+  {
     "id": "awb_4f0347ce76ae511bfe50",
     "name": "105'5 Spreeradio Livestream",
     "country": "DE",
@@ -11441,7 +11482,7 @@
       "2000s",
       "pop"
     ],
-    "homepage": "http://www.1a-webradio.de/",
+    "homepage": "https://www.1a-webradio.de/2000er",
     "favicon": "https://www.1a-webradio.de/sites/all/themes/webradio/btn/logo-2000er.png",
     "type": null,
     "sourceCount": 2,
@@ -15656,7 +15697,7 @@
       "decades",
       "live"
     ],
-    "homepage": "https://www.80s80s.de/home",
+    "homepage": "https://www.80s80s.de/80s80s-live",
     "favicon": "https://cdn-profiles.tunein.com/s310337/images/logog.png?t=1",
     "type": null,
     "sourceCount": 2,
@@ -17243,6 +17284,29 @@
     "updatedAt": "2026-12-24T00:20:19Z"
   },
   {
+    "id": "awb_2119d6584358adf6afed",
+    "name": "90s90s - Lovesongs",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "1990s",
+      "love songs",
+      "pop",
+      "romantic"
+    ],
+    "homepage": "https://www.90s90s.de/",
+    "favicon": "https://agginfo.quantumcast.cloud/m/rc/branding/c5b55d37-ba5a-4dee-9fbc-57bf2911d7ec/90s90s_lovesongs_110x110.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-24T09:42:26Z"
+  },
+  {
     "id": "awb_187821eafe432d14ed93",
     "name": "90s90s - Radio DAB national Simulcast",
     "country": "DE",
@@ -17682,29 +17746,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T07:21:49Z"
-  },
-  {
-    "id": "awb_2119d6584358adf6afed",
-    "name": "90s90s Lovesongs",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "de"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "1990s",
-      "love songs",
-      "pop",
-      "romantic"
-    ],
-    "homepage": "http://www.90s90s.de/",
-    "favicon": "https://agginfo.quantumcast.cloud/m/rc/branding/c5b55d37-ba5a-4dee-9fbc-57bf2911d7ec/90s90s_lovesongs_110x110.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-24T09:42:26Z"
   },
   {
     "id": "awb_adc24476ecd150668708",
@@ -19098,8 +19139,8 @@
       "classics",
       "oldies"
     ],
-    "homepage": "https://absolutradio.de/",
-    "favicon": "https://absolutradio.de/favicon.ico",
+    "homepage": "https://absolutradio.de/sender/oldies",
+    "favicon": "https://cms.antenne-deutschland.de/api/media/file/AbsolutClassics_Logo_Kreis.webp?v=1777585203271",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-12T00:13:55Z"
@@ -25463,6 +25504,27 @@
     "updatedAt": "2026-12-12T01:07:38Z"
   },
   {
+    "id": "awb_55ca0e72957b78b8c1f8",
+    "name": "Antenne Bayern - Hits für Kids",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "kids"
+    ],
+    "tags": [
+      "children",
+      "kids"
+    ],
+    "homepage": "http://www.antenne.de/programm/empfang/antenne-bayern-hoeren-internet",
+    "favicon": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/vzvQkVkWCJ.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-13T14:14:02Z"
+  },
+  {
     "id": "awb_a34e2befab3c20a4e75d",
     "name": "Antenne Bayern - Lounge",
     "country": "DE",
@@ -25521,6 +25583,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T19:36:10Z"
+  },
+  {
+    "id": "awb_d85542cec7417a4302ef",
+    "name": "Antenne Bayern - Nur die Musik",
+    "country": "DE",
+    "subdivision": "Bayern",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.antenne.de/webradio/nur-die-musik",
+    "favicon": "https://www.antenne.de/media/cache/3/version/7279/streamlogo_nur_die_musik_aby-v1.jpg/48a2470cc454e215.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-02T04:57:52Z"
   },
   {
     "id": "awb_2901c703181946baca03",
@@ -25621,8 +25697,8 @@
     "homepage": "http://www.antenne.de/programm/empfang/antenne-bayern-hoeren-internet",
     "favicon": "http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png",
     "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T10:26:34Z"
+    "sourceCount": 2,
+    "updatedAt": "2027-01-02T05:18:51Z"
   },
   {
     "id": "awb_93f7e9846846ae567515",
@@ -26083,27 +26159,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:06Z"
-  },
-  {
-    "id": "awb_55ca0e72957b78b8c1f8",
-    "name": "ANTENNE BAYERN Hits für Kids",
-    "country": "DE",
-    "subdivision": "Bayern",
-    "languages": [
-      "de"
-    ],
-    "categories": [
-      "kids"
-    ],
-    "tags": [
-      "children",
-      "kids"
-    ],
-    "homepage": "https://www.antenne.de/",
-    "favicon": "https://www.antenne.de/media/cache/3/version/7349/streamlogo_hits_fuer_kids_aby-v1.jpg/f6f7ef41785e9306a943e3e63f1b85fb.webp",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-13T14:14:02Z"
   },
   {
     "id": "awb_22835356b5b89a3fe26e",
@@ -28182,20 +28237,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T13:15:24Z"
-  },
-  {
-    "id": "awb_7acb3bd1ae5959fc9ace",
-    "name": "Antenne Peine",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://community.antenne-peine.de/",
-    "favicon": "https://community.antenne-peine.de/images/style-2/pageLogoMobile-e129a00f.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-08-28T04:34:21Z"
   },
   {
     "id": "awb_5d8abb331e69b4c9c519",
@@ -30719,6 +30760,24 @@
     "updatedAt": "2026-12-27T04:47:17Z"
   },
   {
+    "id": "awb_4b7a1cf5225178d32e71",
+    "name": "ARD Schlagerwelt",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "schlager"
+    ],
+    "homepage": "https://www.ardsounds.de/radio/ard/ard-schlagerwelt/",
+    "favicon": "https://api.ardmediathek.de/image-service/images/urn%3Aard%3Aimage%3A9941bbc406e9fdc5?ch=56638b2994f25638&w=256",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T16:01:19Z"
+  },
+  {
     "id": "awb_8216e2068bf5a03fe3c5",
     "name": "ARD Schla­gerwelt Malle Banger",
     "country": "DE",
@@ -30736,6 +30795,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-10-27T23:46:22Z"
+  },
+  {
+    "id": "awb_35d8da723029bce061bb",
+    "name": "ARD Sounds Schlagerwelt",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "schlager"
+    ],
+    "homepage": "https://ardsounds.de/radio/ard/ard-schlagerwelt/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T16:07:19Z"
   },
   {
     "id": "awb_3b358915fd8dfa2a1506",
@@ -31952,7 +32029,7 @@
     "categories": [],
     "tags": [],
     "homepage": null,
-    "favicon": "https://www.ird-radio.de/grafik/ird_radio_logo.jpg",
+    "favicon": "https://www.yourbase-radio.de/images/favicon.ico",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-27T03:20:45Z"
@@ -38105,7 +38182,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.berliner-rundfunk.de/",
-    "favicon": "https://upload.berliner-rundfunk.de/production/static/1732579342830/icons/icon_512.a80y02808w0.png",
+    "favicon": "https://upload.berliner-rundfunk.de/production/static/1688453791035/icons/icon_512.a80y02808w0.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-14T22:54:10Z"
@@ -40887,7 +40964,7 @@
       "tv"
     ],
     "homepage": "https://beta.bibeltv.de/livestreams/musik/",
-    "favicon": "https://www.bibeltv.de/assets/images/btv_logo.svg",
+    "favicon": "https://beta.bibeltv.de/livestreams/favicon.ico",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T21:36:30Z"
@@ -41540,7 +41617,7 @@
       "greek music",
       "world music"
     ],
-    "homepage": "http://www.bigfm.de/webradio/bigbalkan",
+    "homepage": "https://www.bigfm.de/",
     "favicon": "https://image.atsw.de/atsw/production/2024-07/bigfm_balkan_600x600_px.jpg",
     "type": null,
     "sourceCount": 2,
@@ -42113,6 +42190,24 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:03Z"
+  },
+  {
+    "id": "awb_fea996f7814bb4443d4f",
+    "name": "BigFM Party",
+    "country": "DE",
+    "subdivision": "Baden-Württemberg",
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [
+      "party"
+    ],
+    "homepage": "https://www.bigfm.de/",
+    "favicon": "https://image.atsw.de/atsw/production/2024-12/1200x1200_px.jpg?width=360&amp;height=360",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T21:38:32Z"
   },
   {
     "id": "awb_2f740aedf73e3c9dd845",
@@ -55086,7 +55181,7 @@
       "classic rock",
       "radio sarrebruck"
     ],
-    "homepage": "https://www.classicrock-radio.de/",
+    "homepage": "http://www.classicrock-radio.de/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -55108,7 +55203,7 @@
       "retro games",
       "videogame music"
     ],
-    "homepage": "http://www.radio.classic-videogames.de/",
+    "homepage": "https://www.radio.classic-videogames.de/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -80603,7 +80698,7 @@
   },
   {
     "id": "awb_6667e996e30e271e3b7c",
-    "name": "egoFM jazz",
+    "name": "egoFM Jazz",
     "country": "DE",
     "subdivision": "Bayern",
     "languages": [
@@ -87270,7 +87365,7 @@
   },
   {
     "id": "awb_15454843259abcf1866b",
-    "name": "ERF Plus",
+    "name": "ERF plus",
     "country": "DE",
     "subdivision": null,
     "languages": [
@@ -87282,7 +87377,7 @@
     "tags": [
       "christian"
     ],
-    "homepage": "https://www.erf.de/",
+    "homepage": "https://erf.de/",
     "favicon": "https://erf.de/apple-touch-icon.png?v=pbzut9eb",
     "type": null,
     "sourceCount": 2,
@@ -93842,7 +93937,7 @@
       "new wave",
       "post-punk"
     ],
-    "homepage": "https://www.flatlinesradio.de/",
+    "homepage": "https://flatlinesradio.de/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -105391,8 +105486,8 @@
       "progressive rock",
       "rock"
     ],
-    "homepage": "https://ggrn.de/",
-    "favicon": "https://ggrn.de/wordpress/wp-content/uploads/2021/11/cropped-ggrn-1.png",
+    "homepage": "https://ggrn.de/wordpress/",
+    "favicon": "https://ggrn.de/wordpress/wp-content/themes/ggrn/assets/logo.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-27T15:10:06Z"
@@ -137987,20 +138082,6 @@
     "updatedAt": "2026-12-31T08:26:44Z"
   },
   {
-    "id": "awb_ef71e44b11b42c0c5faf",
-    "name": "Kristina Beck-Short",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.mdr.de/klassik/index.html",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:09Z"
-  },
-  {
     "id": "awb_3e816d6fdeb211ba116b",
     "name": "Kritikulum",
     "country": "DE",
@@ -154131,26 +154212,6 @@
     "updatedAt": "2026-12-27T21:51:32Z"
   },
   {
-    "id": "awb_0efcb58c70b42820c193",
-    "name": "MDR Klassik (AAC)",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "de"
-    ],
-    "categories": [
-      "classical"
-    ],
-    "tags": [
-      "classical"
-    ],
-    "homepage": "http://mdrklassik.de/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-27T06:34:14Z"
-  },
-  {
     "id": "awb_0408e0f24fd7d2c4e7cf",
     "name": "MDR Klassik MP3 256",
     "country": "DE",
@@ -156139,7 +156200,7 @@
       "top 40"
     ],
     "homepage": "https://megaradiomix.de/",
-    "favicon": "https://megaradiomix.de/favicon.ico",
+    "favicon": "https://megaradiomix.de/wp-content/uploads/2022/03/Radiologo600_600.png",
     "type": null,
     "sourceCount": 4,
     "updatedAt": "2026-12-24T08:55:56Z"
@@ -163331,7 +163392,7 @@
       "melodic rock",
       "rock"
     ],
-    "homepage": "https://www.munichshardesthits.com/",
+    "homepage": "http://www.munichshardesthits.com/",
     "favicon": null,
     "type": null,
     "sourceCount": 5,
@@ -175610,7 +175671,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://nrw1.de/",
+    "homepage": "https://www.nrw1.de/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -191372,42 +191433,6 @@
     "updatedAt": "2026-12-31T00:11:56Z"
   },
   {
-    "id": "awb_1860fe9941a82e7862d7",
-    "name": "q18246g6",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "q18246"
-    ],
-    "homepage": null,
-    "favicon": "https://10.244.0.1/",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:11:57Z"
-  },
-  {
-    "id": "awb_4c9ce51a4c3d643b91fe",
-    "name": "q18246g7",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "q18246"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:18:03Z"
-  },
-  {
     "id": "awb_b3feb725d1f442d83364",
     "name": "q18246g8",
     "country": "DE",
@@ -191424,24 +191449,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T00:11:58Z"
-  },
-  {
-    "id": "awb_5bb1fa79dacda0ec9d07",
-    "name": "q18246g9",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "q18246"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:18:03Z"
   },
   {
     "id": "awb_76512197ca983ad1007c",
@@ -191475,24 +191482,6 @@
     ],
     "homepage": null,
     "favicon": "https://kubernetes.default.svc/metrics",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:11:42Z"
-  },
-  {
-    "id": "awb_3ca25bcc2295cfc74d15",
-    "name": "q18246k12",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "q18246"
-    ],
-    "homepage": null,
-    "favicon": "https://kubernetes.default.svc/api/v1/namespaces/default",
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T00:11:42Z"
@@ -191586,24 +191575,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T00:11:38Z"
-  },
-  {
-    "id": "awb_7adafc8a07dc856767d4",
-    "name": "q18246k7",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "q18246"
-    ],
-    "homepage": null,
-    "favicon": "https://kubernetes.default.svc.cluster.local/api/v1/namespaces",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:11:39Z"
   },
   {
     "id": "awb_6bddcf6a515544207c58",
@@ -191768,24 +191739,6 @@
     "updatedAt": "2026-12-31T00:11:45Z"
   },
   {
-    "id": "awb_785cbc6976538cd7fcae",
-    "name": "q18246l5",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "q18246"
-    ],
-    "homepage": null,
-    "favicon": "https://httpbin.dev/redirect-to?url=http%3A%2F%2F127.0.0.1%3A5000%2Fnonexistent-18246",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:11:46Z"
-  },
-  {
     "id": "awb_544072889c4eaae9e1bd",
     "name": "q18246l6",
     "country": "DE",
@@ -191840,24 +191793,6 @@
     "updatedAt": "2026-12-31T00:11:48Z"
   },
   {
-    "id": "awb_9ffb4ea11113f84c4bda",
-    "name": "q18246m12",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "q18246"
-    ],
-    "homepage": null,
-    "favicon": "https://httpbin.dev/redirect-to?url=http%3A%2F%2F169.254.169.254%2Flatest%2Fuser-data",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:12:09Z"
-  },
-  {
     "id": "awb_8b2ccbf1ee4e1cb9a3fd",
     "name": "q18246m4",
     "country": "DE",
@@ -191892,24 +191827,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T00:12:05Z"
-  },
-  {
-    "id": "awb_78635c59147f44f9d088",
-    "name": "q18246m7",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "q18246"
-    ],
-    "homepage": null,
-    "favicon": "https://httpbin.dev/redirect-to?url=http%3A%2F%2F169.254.169.254%2Fopc%2Fv1%2Finstance%2F",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:12:06Z"
   },
   {
     "id": "awb_3a8bafe56bf01c05e0dc",
@@ -192468,24 +192385,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T03:41:22Z"
-  },
-  {
-    "id": "awb_0036fca92ae42b5c9e05",
-    "name": "q20703a2",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "en"
-    ],
-    "categories": [],
-    "tags": [
-      "q18246"
-    ],
-    "homepage": null,
-    "favicon": "https://httpbin.dev/redirect-to?url=http%3A%2F%2F10.128.0.202%3A9000%2F",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T03:41:23Z"
   },
   {
     "id": "awb_f10fb2d7d32572f0a443",
@@ -204747,7 +204646,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.radiobreidenbach.de/",
+    "homepage": "https://www.radiobreidenbach.de/index.php?seite=startseite",
     "favicon": "https://www.radiobreidenbach.de/templates/favicon.ico",
     "type": null,
     "sourceCount": 2,
@@ -213256,27 +213155,6 @@
     "updatedAt": "2026-12-27T07:54:59Z"
   },
   {
-    "id": "awb_2570a55b16874c7c35c7",
-    "name": "Radio Herz Jesu",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [
-      "de"
-    ],
-    "categories": [
-      "religious"
-    ],
-    "tags": [
-      "catholic",
-      "religious"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-30T19:02:04Z"
-  },
-  {
     "id": "awb_dbe9c08e539d2a1888b4",
     "name": "Radio Herzklang - Volkstümliche Schlager",
     "country": "DE",
@@ -214203,7 +214081,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://radioinpulz.de/",
-    "favicon": "https://radioinpulz.de/wp-content/uploads/2024/01/cropped-Logo_Radio_2024_redesign_2610x20610-2048x2048.png",
+    "favicon": "https://radioinpulz.de/wp-content/uploads/2024/01/cropped-Logo_Radio_2024_redesign_2610x20610-768x768.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-04-04T09:38:52Z"
@@ -214351,7 +214229,7 @@
       "community radio",
       "regional radio"
     ],
-    "homepage": "http://www.radio-jade.de/",
+    "homepage": "https://www.radio-jade.de/",
     "favicon": "https://www.radio-jade.de/index.php?rex_media_type=logo&rex_media_file=rj-logo.png",
     "type": "community",
     "sourceCount": 2,
@@ -218013,7 +217891,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.radioneandertal.de/index.html",
+    "homepage": "https://www.radioneandertal.de/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -218577,6 +218455,22 @@
     "updatedAt": "2026-12-31T07:26:14Z"
   },
   {
+    "id": "awb_171800d1415f9ec29da8",
+    "name": "Radio Nordsee International",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://www.radio-northsea.de/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T10:40:36Z"
+  },
+  {
     "id": "awb_4b1e22390e5597331c62",
     "name": "Radio Nordseewelle",
     "country": "DE",
@@ -219025,8 +218919,8 @@
       "pop",
       "top 40"
     ],
-    "homepage": "https://www.radio-oberland.de/",
-    "favicon": "https://www.radio-oberland.de/static/images/favicon.png",
+    "homepage": "https://radio-oberland.de/",
+    "favicon": "https://radio-oberland.de/static/images/logos/logo-og.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-12-25T22:30:51Z"
@@ -219894,7 +219788,7 @@
   },
   {
     "id": "awb_111b51398f4845819796",
-    "name": "Radio PARALAX",
+    "name": "Radio Paralax",
     "country": "DE",
     "subdivision": "Nordrhein-Westfalen",
     "languages": [
@@ -220425,6 +220319,38 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T09:48:06Z"
+  },
+  {
+    "id": "awb_6cd080289f78deb26fd3",
+    "name": "Radio Plattenküche",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "oldies",
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "1960s",
+      "1970s",
+      "1980s",
+      "1990s",
+      "chat",
+      "no ads",
+      "oldies",
+      "pop",
+      "rock",
+      "schlager",
+      "webradio"
+    ],
+    "homepage": "https://radio-plattenkueche.de/",
+    "favicon": "https://radio-plattenkueche.de/img/logo-512.png",
+    "type": "internet",
+    "sourceCount": 1,
+    "updatedAt": "2027-01-02T08:11:56Z"
   },
   {
     "id": "awb_88e03a363ac8e4468017",
@@ -223749,6 +223675,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T10:26:37Z"
+  },
+  {
+    "id": "awb_a9dd853bae3b60c3e5ab",
+    "name": "RADIO SALÜ Chillout",
+    "country": "DE",
+    "subdivision": "Saarland",
+    "languages": [
+      "de"
+    ],
+    "categories": [
+      "ambient"
+    ],
+    "tags": [
+      "chillout",
+      "goldies"
+    ],
+    "homepage": "https://www.salue.de/",
+    "favicon": "https://assets.radioplayer.org/276/276646/600/600/lx8kqex6.jpeg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T21:03:15Z"
   },
   {
     "id": "awb_d9f0b6b9855e9d26edc7",
@@ -236639,7 +236586,7 @@
   },
   {
     "id": "awb_f01ba2f9cb98c588fe18",
-    "name": "Radiomonster.FM - Rock",
+    "name": "RadioMonster.fm - Rock",
     "country": "DE",
     "subdivision": null,
     "languages": [
@@ -236651,7 +236598,7 @@
     "tags": [
       "rock"
     ],
-    "homepage": "http://www.radiomonster.fm/",
+    "homepage": "https://radiomonster.fm/",
     "favicon": "https://www.radiomonster.fm/wp-content/uploads/2024/07/webradio_radiomonster_logo_wide.png?x64582",
     "type": null,
     "sourceCount": 2,
@@ -248437,27 +248384,6 @@
     "updatedAt": "2026-12-13T18:26:13Z"
   },
   {
-    "id": "awb_d15b8ace266a834db3ec",
-    "name": "Rock Antenne - Party Rock",
-    "country": "DE",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "metal",
-      "rock"
-    ],
-    "tags": [
-      "party",
-      "rock",
-      "rock metal party nonstop"
-    ],
-    "homepage": "https://www.rockantenne.de/rockhoeren/streams/party-rock",
-    "favicon": "https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png",
-    "type": null,
-    "sourceCount": 2,
-    "updatedAt": "2026-12-25T20:21:22Z"
-  },
-  {
     "id": "awb_38fbe9a81cc40f99f5e4",
     "name": "Rock Antenne - Punk Rock",
     "country": "DE",
@@ -248681,7 +248607,7 @@
   },
   {
     "id": "awb_4741fa77f1c94f91d741",
-    "name": "Rock Antenne Coversongs",
+    "name": "ROCK ANTENNE Coversongs",
     "country": "DE",
     "subdivision": "Bayern",
     "languages": [
@@ -249003,6 +248929,27 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-02T07:39:01Z"
+  },
+  {
+    "id": "awb_d15b8ace266a834db3ec",
+    "name": "Rock Antenne Party Rock",
+    "country": "DE",
+    "subdivision": null,
+    "languages": [],
+    "categories": [
+      "metal",
+      "rock"
+    ],
+    "tags": [
+      "party",
+      "rock",
+      "rock metal party nonstop"
+    ],
+    "homepage": "https://rockantenne.de/",
+    "favicon": "https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png",
+    "type": null,
+    "sourceCount": 2,
+    "updatedAt": "2026-12-25T20:21:22Z"
   },
   {
     "id": "awb_c06c6196468599bece40",
@@ -254039,7 +253986,7 @@
       "classic rock",
       "rock"
     ],
-    "homepage": "https://www.rpr1.de/",
+    "homepage": "http://www.rpr1.de/",
     "favicon": "https://image.atsw.de/atsw/production/2024-12/rpr1_rock_600x600.jpg",
     "type": null,
     "sourceCount": 2,
@@ -258237,7 +258184,7 @@
   },
   {
     "id": "awb_d2c2d6afafccd9a1acdb",
-    "name": "schlager",
+    "name": "Schlager",
     "country": "DE",
     "subdivision": null,
     "languages": [
@@ -258248,7 +258195,7 @@
       "schlager",
       "volksmusik"
     ],
-    "homepage": "https://stream.laut.fm/weissblauerstammtisch",
+    "homepage": "https://stream.laut.fm/alles-volksmusik",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -264084,27 +264031,31 @@
     "updatedAt": "2026-12-31T15:03:37Z"
   },
   {
-    "id": "awb_ec5ddded5cf16fd35146",
-    "name": "SileX - Reggaeton",
+    "id": "awb_baea827e16ae4d5aaf66",
+    "name": "SileX - Club",
     "country": "DE",
     "subdivision": null,
     "languages": [
-      "es"
+      "de"
     ],
     "categories": [
-      "latin"
+      "electronic"
     ],
     "tags": [
-      "latin",
+      "dance",
+      "disco",
+      "dubstep",
+      "edm",
+      "electro",
+      "house",
       "no ads",
-      "reggaeton",
-      "urban"
+      "trance"
     ],
-    "homepage": "https://silex.live/reggaeton",
+    "homepage": "https://silex.live/club",
     "favicon": "https://image.roku.com/developer_channels/prod/151ab4c473bc0a594f6708bfc01c1cb427ae049ad77cc73bdc01f0603e634669.png",
     "type": null,
     "sourceCount": 1,
-    "updatedAt": "2026-12-30T22:02:18Z"
+    "updatedAt": "2027-01-01T10:14:32Z"
   },
   {
     "id": "awb_b7404ed26d4f51c88f6d",
@@ -286165,8 +286116,8 @@
       "super rtl",
       "toggo radio"
     ],
-    "homepage": "https://www.toggo.de/audio/toggo-radio",
-    "favicon": "https://media.plus.rtl.de/music/upload/Toggo_Radio_Logo_2021_1400_x_1400_85180bd8af.png",
+    "homepage": "https://www.toggo.de/",
+    "favicon": "https://www.toggo.de/favicon.ico",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-28T00:50:31Z"
@@ -288485,7 +288436,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "https://sites.google.com/view/radio-grafenwoehr/startseite",
+    "homepage": "https://sites.google.com/view/radio-grafenwoehr/tower-town-radio",
     "favicon": "https://assets.laut.fm/c4a03994aa4c72c225b62cde040d05db?t=_640x640",
     "type": null,
     "sourceCount": 2,

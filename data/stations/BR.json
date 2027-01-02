@@ -2153,20 +2153,6 @@
     "updatedAt": "2026-12-31T20:37:12Z"
   },
   {
-    "id": "awb_98e7abab216794c84bb3",
-    "name": "ALECE FM",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://aleceplay.al.ce.gov.br/category.php?name=ALECE+FM",
-    "favicon": "https://aleceplay.al.ce.gov.br/uploads/covers/66f2bb20956d8.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-03-15T12:59:19Z"
-  },
-  {
     "id": "awb_2bc1104cdcb986c489f2",
     "name": "Alerta Penedo",
     "country": "BR",
@@ -10522,7 +10508,7 @@
     "id": "awb_d73a54bc2c6c8c5775c8",
     "name": "Conecta FM - Marília",
     "country": "BR",
-    "subdivision": "São Paulo",
+    "subdivision": "Sao Paulo (Brazil)",
     "languages": [],
     "categories": [
       "ambient",
@@ -25422,23 +25408,6 @@
     "updatedAt": "2026-12-31T20:41:13Z"
   },
   {
-    "id": "awb_3c5fef63d8f04f04a5b3",
-    "name": "Metropolitana FM 93.7 Foz",
-    "country": "BR",
-    "subdivision": "Paraná",
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "foz do iguacu",
-      "parana"
-    ],
-    "homepage": null,
-    "favicon": "https://cdn.onlineradiobox.com/img/l/8/137498.v4.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T18:07:04Z"
-  },
-  {
     "id": "awb_ec0bf5e53d137ec6d11d",
     "name": "Metropolitana FM 97,7 Maceió",
     "country": "BR",
@@ -29516,20 +29485,6 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
-    "id": "awb_3caef80c8885d10693fd",
-    "name": "Odisséia FM",
-    "country": "BR",
-    "subdivision": "Rio Grande do Sul",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://odisseia.fm.br/site/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T16:43:47Z"
-  },
-  {
     "id": "awb_78a22e6ca42dda069238",
     "name": "Oiapoque FM 91.9",
     "country": "BR",
@@ -29982,6 +29937,24 @@
     "updatedAt": "2026-12-13T17:12:05Z"
   },
   {
+    "id": "awb_6be82bf2e2b2369e36af",
+    "name": "OWH_S35834",
+    "country": "BR",
+    "subdivision": "Bahia",
+    "languages": [
+      "pt"
+    ],
+    "categories": [],
+    "tags": [
+      "popular"
+    ],
+    "homepage": "https://www.owh.radio.br/",
+    "favicon": "https://cp-1.owh.radio.br/static/uploads/album_art.1779240973.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T21:58:20Z"
+  },
+  {
     "id": "awb_1030f262e592044683bd",
     "name": "P12 Hitmix",
     "country": "BR",
@@ -30297,6 +30270,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T00:04:49Z"
+  },
+  {
+    "id": "awb_de25cf0a546e93624484",
+    "name": "Paraense Gospel Mix",
+    "country": "BR",
+    "subdivision": "Pará",
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "gospel"
+    ],
+    "homepage": "https://paraensegospelmix.com/",
+    "favicon": "https://paraensegospelmix.com/logo.webp",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T22:54:15Z"
   },
   {
     "id": "awb_f3f4afab57dfd55f23a7",
@@ -34611,6 +34604,31 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-13T19:58:39Z"
+  },
+  {
+    "id": "awb_838bf9ac8245dce5169c",
+    "name": "Rádio Agora FM",
+    "country": "BR",
+    "subdivision": null,
+    "languages": [
+      "pt"
+    ],
+    "categories": [
+      "pop",
+      "rock"
+    ],
+    "tags": [
+      "flashback",
+      "internacional",
+      "mpb",
+      "pop-rock",
+      "rock"
+    ],
+    "homepage": "https://radioagorafm.com.br/site/",
+    "favicon": "https://radioagorafm.com.br/site/wp-content/uploads/2018/10/cropped-1532048845779-1-1.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-02T00:08:43Z"
   },
   {
     "id": "awb_c4cd24ac024d7b75f34c",
@@ -42758,22 +42776,6 @@
     "updatedAt": "2026-12-31T19:49:43Z"
   },
   {
-    "id": "awb_fc24a7361e3364e911df",
-    "name": "Rádio Cast Betinho",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "http://cursinhopopularherbertdesouza.blogspot.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-30T23:28:13Z"
-  },
-  {
     "id": "awb_64d4f45a9fc689cc7b26",
     "name": "Rádio Castanhal 105.9 FM",
     "country": "BR",
@@ -43861,23 +43863,6 @@
     "updatedAt": "2026-12-27T20:34:16Z"
   },
   {
-    "id": "awb_c883cbd72a031d734efb",
-    "name": "Rádio Cidade 100.1 FM Foz",
-    "country": "BR",
-    "subdivision": "Paraná",
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "foz do iguacu",
-      "parana"
-    ],
-    "homepage": null,
-    "favicon": "https://cdn.onlineradiobox.com/img/l/3/70823.v24.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T16:38:26Z"
-  },
-  {
     "id": "awb_3baf8eccf3a9b096f11f",
     "name": "Rádio Cidade 101",
     "country": "BR",
@@ -44229,28 +44214,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T07:53:40Z"
-  },
-  {
-    "id": "awb_52933c5afe1b63752f7e",
-    "name": "Rádio Cidade Livre Rio Claro",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [
-      "community",
-      "news"
-    ],
-    "tags": [
-      "community radio",
-      "news"
-    ],
-    "homepage": "https://redecidadelivre.com.br/home/",
-    "favicon": null,
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-30T23:42:56Z"
   },
   {
     "id": "awb_260951b314c1c7835f7b",
@@ -45770,26 +45733,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T20:38:14Z"
-  },
-  {
-    "id": "awb_9a096811e1b4be759c6b",
-    "name": "Rádio Comunitária Noroeste",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [
-      "community"
-    ],
-    "tags": [
-      "community"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:31:12Z"
   },
   {
     "id": "awb_5f174301d3d27e6688ba",
@@ -50602,22 +50545,6 @@
     "updatedAt": "2026-12-31T19:50:23Z"
   },
   {
-    "id": "awb_ebfef081ac01f44d2a52",
-    "name": "Rádio Esperança FM",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://sv16.hdradios.net/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Esperan%C3%A7a+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-26T04:24:42Z"
-  },
-  {
     "id": "awb_f059c5f19997b7ccd64c",
     "name": "Rádio Esperança Viva",
     "country": "BR",
@@ -52334,22 +52261,6 @@
     "updatedAt": "2026-11-25T20:46:24Z"
   },
   {
-    "id": "awb_955bf2db1d92c714177d",
-    "name": "Rádio Flashback Fc",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://srvsh.com.br/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Flashback+Fc&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-24T10:37:48Z"
-  },
-  {
     "id": "awb_2e5f5220c29da5ce1a84",
     "name": "Rádio Flashback Fm",
     "country": "BR",
@@ -52406,26 +52317,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-12T00:52:48Z"
-  },
-  {
-    "id": "awb_7da174e59b162857d103",
-    "name": "Rádio Floresta Digital",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [
-      "community"
-    ],
-    "tags": [
-      "community radio"
-    ],
-    "homepage": "https://redeflorestadigital.org.br/",
-    "favicon": null,
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-30T23:39:00Z"
   },
   {
     "id": "awb_4646db8b6a1e0f531448",
@@ -63423,26 +63314,6 @@
     "updatedAt": "2026-12-31T20:37:46Z"
   },
   {
-    "id": "awb_be62c204dc3249f4ec1a",
-    "name": "Rádio Mercado Sul",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [
-      "community"
-    ],
-    "tags": [
-      "community radio"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-30T23:07:25Z"
-  },
-  {
     "id": "awb_74173710e02372d9ed51",
     "name": "Rádio Messias",
     "country": "BR",
@@ -64453,26 +64324,6 @@
     "updatedAt": "2026-12-25T22:30:11Z"
   },
   {
-    "id": "awb_2e616cd69e0f7f73ed83",
-    "name": "Rádio Mixtura",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [
-      "community"
-    ],
-    "tags": [
-      "community radio"
-    ],
-    "homepage": "https://www.radiomixtura.net.br/",
-    "favicon": null,
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-30T23:45:16Z"
-  },
-  {
     "id": "awb_ccb84f60f7a349ca14e8",
     "name": "RÁDIO MMP",
     "country": "BR",
@@ -64487,24 +64338,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T20:38:32Z"
-  },
-  {
-    "id": "awb_70829c5b3f9636a0c3b7",
-    "name": "Rádio Mocambos",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [
-      "afrobeat"
-    ],
-    "homepage": "https://radio.taina.net.br/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:18:06Z"
   },
   {
     "id": "awb_f8c5ee479a0085edee53",
@@ -66418,22 +66251,6 @@
     "updatedAt": "2026-12-31T19:50:56Z"
   },
   {
-    "id": "awb_9dcc527c2e432852f6c5",
-    "name": "Rádio Nordeste Evangélica",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radio.midiaserverbr.com/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Nordeste+Evang%C3%A9lica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T19:52:09Z"
-  },
-  {
     "id": "awb_b9ccdee0b99dfcfbf133",
     "name": "Rádio Nordeste Fm 104.9 - Sua rádio Cidadã",
     "country": "BR",
@@ -66945,6 +66762,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T16:53:15Z"
+  },
+  {
+    "id": "awb_04bd1b2fa73a7ac9ee4b",
+    "name": "Rádio Nova Fé FM",
+    "country": "BR",
+    "subdivision": "Bahia",
+    "languages": [],
+    "categories": [
+      "religious"
+    ],
+    "tags": [
+      "bahia",
+      "gospel",
+      "valente"
+    ],
+    "homepage": "https://radionovafefm.com.br/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T17:44:06Z"
   },
   {
     "id": "awb_ba13ce2419f056dac0f1",
@@ -67774,6 +67611,20 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T19:51:02Z"
+  },
+  {
+    "id": "awb_b0634118f322a5f5abdd",
+    "name": "Radio oca🛖🛖🛖",
+    "country": "BR",
+    "subdivision": "São Paulo",
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://dj.sparko-lab.com/api/radio/stream/cmydpiw3v0sdfp70i51t414or/gusty-Highrise_gusty",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-02T01:27:39Z"
   },
   {
     "id": "awb_55b160c2d767d578578f",
@@ -71208,22 +71059,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T19:51:07Z"
-  },
-  {
-    "id": "awb_b4ca5b5e99fc6b75a13b",
-    "name": "Rádio Porteira Velha",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://srvsh.com.br/",
-    "favicon": "https://ui-avatars.com/api/?name=R%C3%A1dio+Porteira+Velha&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T21:30:38Z"
   },
   {
     "id": "awb_58d08a691a9346dbc97e",
@@ -78295,26 +78130,6 @@
     "updatedAt": "2026-12-31T20:38:48Z"
   },
   {
-    "id": "awb_eb8fc6e6666769d2e8e4",
-    "name": "Rádio Spiral",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [
-      "talk"
-    ],
-    "tags": [
-      "talk"
-    ],
-    "homepage": "https://spiralwealth.com.br/radio/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-11-25T19:55:43Z"
-  },
-  {
     "id": "awb_96030c9f1c1fe421c3ed",
     "name": "Rádio Stereo Mix",
     "country": "BR",
@@ -79740,22 +79555,6 @@
     "updatedAt": "2026-12-31T20:39:08Z"
   },
   {
-    "id": "awb_a7efbc6fe97c0a18b0fd",
-    "name": "Rádio Teixeirinha",
-    "country": "BR",
-    "subdivision": "Rio Grande do Sul",
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "tradicionalista gaúcha"
-    ],
-    "homepage": "https://www.100anosteixeirinha.com.br/",
-    "favicon": "https://www.100anosteixeirinha.com.br/favicon-32x32.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-25T23:25:54Z"
-  },
-  {
     "id": "awb_d0c30ac8f2890452a79e",
     "name": "Rádio Teletronix 76.3",
     "country": "BR",
@@ -80050,22 +79849,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T19:49:48Z"
-  },
-  {
-    "id": "awb_3fdd7224c987ee48fd01",
-    "name": "Rádio Terreiros",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://radio.taina.net.br/public/terreiros",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:46:37Z"
   },
   {
     "id": "awb_fe0722585bca807c6776",
@@ -88906,22 +88689,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T20:37:52Z"
-  },
-  {
-    "id": "awb_87529e17689877b9f426",
-    "name": "RJ FM",
-    "country": "BR",
-    "subdivision": null,
-    "languages": [
-      "pt"
-    ],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://paineldj.com.br/",
-    "favicon": "https://ui-avatars.com/api/?name=RJ+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-26T05:10:29Z"
   },
   {
     "id": "awb_228cee2dc91130a29063",

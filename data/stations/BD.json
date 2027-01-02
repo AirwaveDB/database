@@ -435,22 +435,6 @@
     "updatedAt": "2026-12-30T20:50:42Z"
   },
   {
-    "id": "awb_809269610900edb1379e",
-    "name": "Radio Shadhin",
-    "country": "BD",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [
-      "bangla"
-    ],
-    "homepage": "https://radioshadhin.fm/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-26T00:59:57Z"
-  },
-  {
     "id": "awb_a266d88466cf6ee68a36",
     "name": "Radio Sondhi",
     "country": "BD",
@@ -628,6 +612,74 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-24T07:22:06Z"
+  },
+  {
+    "id": "awb_bd04ef100c3c077911b6",
+    "name": "Zero Radio",
+    "country": "BD",
+    "subdivision": null,
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "highrise",
+      "pop",
+      "requests"
+    ],
+    "homepage": "https://highrise-radio.lilian702263.workers.dev/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T12:54:21Z"
+  },
+  {
+    "id": "awb_1b48842818c150f6dfc1",
+    "name": "Zero Radio BD",
+    "country": "BD",
+    "subdivision": null,
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "highrise",
+      "pop",
+      "requests"
+    ],
+    "homepage": "https://highrise-radio.lilian702263.workers.dev/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T13:01:27Z"
+  },
+  {
+    "id": "awb_878d3e431ef01273eef8",
+    "name": "Zero Radio BD 2",
+    "country": "BD",
+    "subdivision": null,
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "highrise",
+      "pop",
+      "requests"
+    ],
+    "homepage": "https://highrise-radio-2.lilian702263.workers.dev/",
+    "favicon": null,
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T13:56:03Z"
   },
   {
     "id": "awb_73fc093796983605b984",

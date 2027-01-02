@@ -1454,6 +1454,20 @@
     "updatedAt": "2026-12-31T16:22:36Z"
   },
   {
+    "id": "awb_9b00eeecceb31f1dfc01",
+    "name": "Aksyon Radyo Catbalogan",
+    "country": "PH",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [],
+    "homepage": "https://aksyonradyo.mbcmediagroup.com/",
+    "favicon": "https://upload.wikimedia.org/wikipedia/en/c/cd/DYMS_logo_2021.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2026-04-09T07:25:45Z"
+  },
+  {
     "id": "awb_57b5c481fd01ee2ce131",
     "name": "Aksyon Radyo Cebu",
     "country": "PH",
@@ -1494,20 +1508,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-23T11:24:58Z"
-  },
-  {
-    "id": "awb_f54d633ab5a58d65a86b",
-    "name": "Aksyon Radyo Tacloban",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://aksyonradyo.mbcmediagroup.com/",
-    "favicon": "https://upload.wikimedia.org/wikipedia/en/7/7d/DYVL_logo_2021.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-04-09T07:19:43Z"
   },
   {
     "id": "awb_0865f3ee960c74d44351",
@@ -2744,7 +2744,7 @@
     "categories": [],
     "tags": [],
     "homepage": "https://www.brigadanews.ph/bnfm-cotabato/",
-    "favicon": "https://brigadanews.ph/fmstreamv2/assets/stationLogo/cotabato.jpg",
+    "favicon": "https://brigada-news-ph.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/07/11223747/cropped-Untitled-design-1-2.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T13:52:15Z"
@@ -2804,20 +2804,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-06-24T14:05:45Z"
-  },
-  {
-    "id": "awb_dec0b80ac405cb2156ed",
-    "name": "Brigada News FM Gensan",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.brigadanews.ph/bnfm-gensan-3/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-28T10:31:09Z"
   },
   {
     "id": "awb_6640381cf018cfb8f88e",
@@ -3735,24 +3721,6 @@
     "updatedAt": "2026-01-14T22:54:06Z"
   },
   {
-    "id": "awb_46163874fb1464abed47",
-    "name": "DXMY 90.9 RMN Cotabato",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "news"
-    ],
-    "homepage": "https://rmn.ph/dxmy729cotabato/",
-    "favicon": "https://i0.wp.com/rmn.ph/wp-content/uploads/2019/08/cotabato.png?w=400&ssl=1",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-26T00:33:33Z"
-  },
-  {
     "id": "awb_208cc9389dfd883667a1",
     "name": "DXRC Radyo Commando Mellow Touch Bukidnon",
     "country": "PH",
@@ -4163,7 +4131,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.easyrock.com.ph/radio?station=93.5-easy-rock-boracay",
+    "homepage": "https://www.easyrock.com.ph/boracay/",
     "favicon": "https://www.easyrock.com.ph/apple-touch-icon.png",
     "type": null,
     "sourceCount": 2,
@@ -4514,7 +4482,7 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://radyoph.com/station/favorite-all-hit-radio-tagum",
+    "homepage": "https://radyoph.com/station/febn",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -5868,20 +5836,6 @@
     "updatedAt": "2026-01-14T22:54:09Z"
   },
   {
-    "id": "awb_d9620b6e7efaa3cd7a49",
-    "name": "K5 News FM Guihulngan",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.amfmph.com/k5-news-fm-guihulngan-20067.html",
-    "favicon": "https://www.amfmph.com/wp-content/uploads/amfmph/sweet-fm-k5-logo-1.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-02-17T10:33:47Z"
-  },
-  {
     "id": "awb_65079b6c87fe55c12a24",
     "name": "K5 News FM Iloilo",
     "country": "PH",
@@ -6329,8 +6283,8 @@
     "languages": [],
     "categories": [],
     "tags": [],
-    "homepage": "https://www.loveradio.com.ph/radio?station=99.5-love-radio-legazpi",
-    "favicon": "https://static.loveradio.com.ph/stations/2023/8/GUPrjc_6Tn55iX-9luNFi.webp",
+    "homepage": "https://www.loveradio.com.ph/legazpi/",
+    "favicon": "https://www.loveradio.com.ph/apple-touch-icon.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-12-27T20:43:43Z"
@@ -9715,20 +9669,6 @@
     "updatedAt": "2026-12-11T20:02:24Z"
   },
   {
-    "id": "awb_2455bebc3d5d609fafd4",
-    "name": "RPN DZRL Batac",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://tunein.rpnradio.com/batac",
-    "favicon": "https://tunein.rpnradio.com/images/banners/batac_b.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-06-10T12:08:24Z"
-  },
-  {
     "id": "awb_1a0c0bbd587678a993ed",
     "name": "RTG FM ㋡",
     "country": "PH",
@@ -10895,28 +10835,6 @@
     "updatedAt": "2026-01-14T22:54:04Z"
   },
   {
-    "id": "awb_252e086c543828b05526",
-    "name": "X FM Naga City, Philippines",
-    "country": "PH",
-    "subdivision": "Camarines Sur",
-    "languages": [
-      "en"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "classic hits",
-      "pop",
-      "top 40"
-    ],
-    "homepage": "https://xfmnaga.impnlee.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T09:49:09Z"
-  },
-  {
     "id": "awb_4a35b0d6b220e0004fa1",
     "name": "XFM 100.7 DAVAO REGION",
     "country": "PH",
@@ -11247,20 +11165,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:10Z"
-  },
-  {
-    "id": "awb_af384df54d15eee61931",
-    "name": "Yes The Best Iligan",
-    "country": "PH",
-    "subdivision": null,
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-01-14T22:54:03Z"
   },
   {
     "id": "awb_5b26588e32e5e1d5d328",

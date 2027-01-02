@@ -1998,7 +1998,7 @@
     "tags": [
       "lounge music"
     ],
-    "homepage": "http://www.addictradio.net/",
+    "homepage": "https://www.addictradio.net/",
     "favicon": "https://www.addictradio.net/favicon.jpg",
     "type": null,
     "sourceCount": 2,
@@ -5841,7 +5841,7 @@
     "tags": [
       "oldies"
     ],
-    "homepage": "http://www.bide-et-musique.com/",
+    "homepage": "https://www.bide-et-musique.com/index.html",
     "favicon": "https://www.bide-et-musique.com/images/logo.png",
     "type": null,
     "sourceCount": 2,
@@ -6779,7 +6779,7 @@
   },
   {
     "id": "awb_d4bfb7345ded7206638c",
-    "name": "Cacao Radio",
+    "name": "Cacao-Radio",
     "country": "FR",
     "subdivision": null,
     "languages": [
@@ -11006,32 +11006,6 @@
     "updatedAt": "2026-12-31T04:17:07Z"
   },
   {
-    "id": "awb_d7e180fb682abf8f55a2",
-    "name": "CultureAddict",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "electronic",
-      "hip-hop",
-      "pop"
-    ],
-    "tags": [
-      "electronic",
-      "indie",
-      "pop",
-      "rap",
-      "soul"
-    ],
-    "homepage": "https://www.cultureaddict.fr/",
-    "favicon": "https://www.cultureaddict.fr/wp-content/uploads/2021/06/logo-512-170x170.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:15:20Z"
-  },
-  {
     "id": "awb_b3132066bd2ec7e49587",
     "name": "cyb.rip radio",
     "country": "FR",
@@ -11126,6 +11100,28 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-31T04:19:00Z"
+  },
+  {
+    "id": "awb_90d3daece4b67e20823d",
+    "name": "Débats Gérard de Suresnes (radiosurle.net)",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "talk"
+    ],
+    "tags": [
+      "debats",
+      "fun-radio",
+      "trash talk"
+    ],
+    "homepage": "https://radiosurle.net/",
+    "favicon": "https://radiosurle.net/radiogerard_icon.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-02T01:01:43Z"
   },
   {
     "id": "awb_708502614b3e6e3b0773",
@@ -11992,26 +11988,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-15T03:20:40Z"
-  },
-  {
-    "id": "awb_04fe17aee61b7e6e0c08",
-    "name": "Dropzone Fréquency",
-    "country": "FR",
-    "subdivision": "Provence-Alpes-Côte-d’Azur",
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "electronic"
-    ],
-    "tags": [
-      "house"
-    ],
-    "homepage": "https://dropzone-frequency.com/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:20:52Z"
   },
   {
     "id": "awb_050790c4ecda000d5cb7",
@@ -18090,29 +18066,6 @@
     "updatedAt": "2026-12-25T21:38:38Z"
   },
   {
-    "id": "awb_b51392bb70bd2d32adb0",
-    "name": "France Musique | La Jazz",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "jazz",
-      "public"
-    ],
-    "tags": [
-      "jazz",
-      "public radio",
-      "radio france"
-    ],
-    "homepage": "https://www.francemusique.fr/webradio-la-jazz/",
-    "favicon": null,
-    "type": "public",
-    "sourceCount": 2,
-    "updatedAt": "2026-12-25T17:40:41Z"
-  },
-  {
     "id": "awb_5792669c9c487aa8c778",
     "name": "France Musique | Ocora - Musiques du monde",
     "country": "FR",
@@ -18265,6 +18218,29 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-05-11T21:10:29Z"
+  },
+  {
+    "id": "awb_b51392bb70bd2d32adb0",
+    "name": "France Musique La Jazz",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "jazz",
+      "public"
+    ],
+    "tags": [
+      "jazz",
+      "public radio",
+      "radio france"
+    ],
+    "homepage": "https://www.francemusique.fr/webradio-la-jazz",
+    "favicon": null,
+    "type": "public",
+    "sourceCount": 2,
+    "updatedAt": "2026-12-25T17:40:41Z"
   },
   {
     "id": "awb_b34fbea2c7cd4da3011b",
@@ -20428,7 +20404,7 @@
     "categories": [],
     "tags": [],
     "homepage": "http://generations.fr/",
-    "favicon": "https://generations.fr/apple-touch-icon-120x120.png",
+    "favicon": "http://generations.fr/media/radio/thumb/90x90_brandnew.png",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-01-15T08:27:56Z"
@@ -20491,7 +20467,7 @@
     ],
     "categories": [],
     "tags": [],
-    "homepage": "http://generations.fr/",
+    "homepage": "http://generations.fr/radio/webradio/15/generations-girl",
     "favicon": "https://generations.fr/apple-touch-icon-120x120.png",
     "type": null,
     "sourceCount": 2,
@@ -23694,8 +23670,8 @@
       "pop rock",
       "poprock"
     ],
-    "homepage": "https://www.hotmixradio.com/",
-    "favicon": "https://www.hotmixradio.com/favicon.ico",
+    "homepage": "https://hotmixradio.com/",
+    "favicon": "https://cdn.hotmixradio.com/hotmix-pop_rock-fr-mp3.jpg",
     "type": null,
     "sourceCount": 2,
     "updatedAt": "2026-09-18T18:24:27Z"
@@ -25036,7 +25012,7 @@
       "information",
       "talk"
     ],
-    "homepage": "https://inforadio.fr/",
+    "homepage": "https://www.inforadio.fr/",
     "favicon": "https://cdn-profiles.tunein.com/s361349/images/logog.jpg?t=1",
     "type": null,
     "sourceCount": 2,
@@ -26877,24 +26853,6 @@
     "updatedAt": "2026-12-13T15:07:52Z"
   },
   {
-    "id": "awb_34cb218ce0f3dd0507c3",
-    "name": "KFM",
-    "country": "FR",
-    "subdivision": "Guyane (française)",
-    "languages": [
-      "fr"
-    ],
-    "categories": [],
-    "tags": [
-      "outre-mer"
-    ],
-    "homepage": "http://kfmguyane.fr/",
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-11T22:53:03Z"
-  },
-  {
     "id": "awb_7470107e13ffbec5ec15",
     "name": "Kickdrum",
     "country": "FR",
@@ -27871,31 +27829,6 @@
     "updatedAt": "2026-01-15T02:40:05Z"
   },
   {
-    "id": "awb_7e2fd5ec0f13b7f01b97",
-    "name": "La P’tite Radio",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [],
-    "categories": [
-      "hip-hop",
-      "oldies",
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "electro",
-      "hip hop",
-      "oldies",
-      "pop",
-      "rock"
-    ],
-    "homepage": "https://la-ptite-radio.fr/",
-    "favicon": "https://la-ptite-radio.fr/application-android/icone-radio.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-20T08:42:54Z"
-  },
-  {
     "id": "awb_27cf624db44328b94c85",
     "name": "La Patate Douce",
     "country": "FR",
@@ -28434,7 +28367,7 @@
       "latin-music"
     ],
     "homepage": "https://www.latina.fr/",
-    "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/latina/images/favicon.ico",
+    "favicon": "https://ecouter.lesindesradios.net/logos/orange329.png",
     "type": null,
     "sourceCount": 3,
     "updatedAt": "2026-08-24"
@@ -33780,28 +33713,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-11-22T01:57:42Z"
-  },
-  {
-    "id": "awb_1a9e81e1277efa5f1eec",
-    "name": "Miondo Radio",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "electronic"
-    ],
-    "tags": [
-      "electronic",
-      "funk",
-      "rnb"
-    ],
-    "homepage": "https://miondoradio.com/",
-    "favicon": "https://miondoradio.com/assets/images/icon-192.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:09:15Z"
   },
   {
     "id": "awb_60da46fdf64b4992c0d6",
@@ -42779,28 +42690,6 @@
     "updatedAt": "2026-12-28T00:19:45Z"
   },
   {
-    "id": "awb_deca8728af638b4c42e2",
-    "name": "Ornithorynque",
-    "country": "FR",
-    "subdivision": "Pays-de-la-Loire",
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "community"
-    ],
-    "tags": [
-      "community radio",
-      "local radio",
-      "soundtrack"
-    ],
-    "homepage": "http://www.ornithorynque.net/",
-    "favicon": null,
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:15:22Z"
-  },
-  {
     "id": "awb_8d5d1a182d3dc06f8f5f",
     "name": "Ouest FM Guyane",
     "country": "FR",
@@ -43695,7 +43584,7 @@
       "arabesk",
       "arabesk fantazi"
     ],
-    "homepage": "https://youtube.com/@oztarkan?si=HoHovorMf_seHqgw",
+    "homepage": "https://youtube.com/@oztarkan?si=GalYsZO5l2AhH-U5",
     "favicon": "https://cdn-profiles.tunein.com/s360777/images/logod.jpg?t=639242961550000000",
     "type": null,
     "sourceCount": 2,
@@ -43993,7 +43882,7 @@
       "christian",
       "chrétien"
     ],
-    "homepage": "http://www.pharefm.com/",
+    "homepage": "http://pharefm.com/",
     "favicon": null,
     "type": null,
     "sourceCount": 2,
@@ -46881,31 +46770,6 @@
     "updatedAt": "2026-01-15T08:44:42Z"
   },
   {
-    "id": "awb_cea2bec169fb50d20905",
-    "name": "Radio Alpa",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "electronic"
-    ],
-    "tags": [
-      "deep house",
-      "drum and bass",
-      "electronic",
-      "house",
-      "jungle",
-      "techno"
-    ],
-    "homepage": "https://radioalpa.com/",
-    "favicon": "https://radioalpa.com/wp-content/uploads/2022/09/fav.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-05-01T18:18:01Z"
-  },
-  {
     "id": "awb_30df0b2f6aed09a330cd",
     "name": "Radio Alsace",
     "country": "FR",
@@ -47195,27 +47059,6 @@
     "updatedAt": "2026-11-06T11:13:09Z"
   },
   {
-    "id": "awb_01f749e58aa52490d633",
-    "name": "Radio Arverne (256 kbps AAC)",
-    "country": "FR",
-    "subdivision": "Auvergne-Rhône-Alpes",
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "community"
-    ],
-    "tags": [
-      "community radio",
-      "french music"
-    ],
-    "homepage": "https://radioarverne.com/",
-    "favicon": "https://www.celsoazevedo.com/files/2026/fr-radio-arverne.png",
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:16:09Z"
-  },
-  {
     "id": "awb_4c407870a54d50a6702c",
     "name": "Radio AS",
     "country": "FR",
@@ -47276,33 +47119,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-01-14T22:54:07Z"
-  },
-  {
-    "id": "awb_28fa7d9da854bf0d93ab",
-    "name": "Radio Avallon",
-    "country": "FR",
-    "subdivision": "Bourgogne-Franche-Comté",
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "community",
-      "news",
-      "pop"
-    ],
-    "tags": [
-      "alternative",
-      "community radio",
-      "local radio",
-      "news",
-      "pop",
-      "top 40"
-    ],
-    "homepage": "https://www.radioavallon.fr/",
-    "favicon": "https://www.radioavallon.fr/wp-content/uploads/2025/09/Logo-2-300x300.png",
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:13:05Z"
   },
   {
     "id": "awb_186423714e4173978550",
@@ -49863,34 +49679,6 @@
     "updatedAt": "2026-12-31T04:15:56Z"
   },
   {
-    "id": "awb_e8205447c9be6e23a2b5",
-    "name": "Radio Dragon",
-    "country": "FR",
-    "subdivision": "Auvergne-Rhône-Alpes",
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "community",
-      "electronic",
-      "news",
-      "pop"
-    ],
-    "tags": [
-      "community radio",
-      "electronic",
-      "hits",
-      "news",
-      "pop",
-      "top 40"
-    ],
-    "homepage": "https://radiodragon.org/",
-    "favicon": null,
-    "type": "community",
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:15:34Z"
-  },
-  {
     "id": "awb_6eaf4c2bf2aab64cfa3b",
     "name": "Radio du Triangle",
     "country": "FR",
@@ -51133,7 +50921,7 @@
   },
   {
     "id": "awb_5478f63cd5230bb69cfd",
-    "name": "Radio G!",
+    "name": "Radio G",
     "country": "FR",
     "subdivision": null,
     "languages": [],
@@ -51262,6 +51050,23 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T21:56:38Z"
+  },
+  {
+    "id": "awb_a8d83851b2dd380fc60d",
+    "name": "Radio Gérard",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [],
+    "categories": [],
+    "tags": [
+      "débats",
+      "fun radio"
+    ],
+    "homepage": "https://radiosurle.net/",
+    "favicon": "https://radiosurle.net/radiogerard_icon.jpg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-02T00:06:54Z"
   },
   {
     "id": "awb_200b7e2a359fce0a6c05",
@@ -51409,7 +51214,7 @@
       "community radio",
       "eclectic"
     ],
-    "homepage": "http://www.radiograffiti.fr/",
+    "homepage": "https://radiograffiti.fr/",
     "favicon": "https://radiograffiti.fr/wp-content/uploads/2022/12/cropped-graffiti_logo-270x270.png",
     "type": "community",
     "sourceCount": 2,
@@ -52768,28 +52573,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T15:16:23Z"
-  },
-  {
-    "id": "awb_d34040949afc238abb8f",
-    "name": "Radio Mandarin d'Europe",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr",
-      "zh"
-    ],
-    "categories": [
-      "news"
-    ],
-    "tags": [
-      "culture",
-      "news"
-    ],
-    "homepage": null,
-    "favicon": null,
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T00:25:18Z"
   },
   {
     "id": "awb_ebe738abb7b15d7de56e",
@@ -59535,29 +59318,6 @@
     "updatedAt": "2026-12-13T14:28:31Z"
   },
   {
-    "id": "awb_5a899a2610485832be61",
-    "name": "RCL RADIO",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "pop"
-    ],
-    "tags": [
-      "1970s",
-      "1980s",
-      "1990s",
-      "pop"
-    ],
-    "homepage": "https://rclradio.fr/",
-    "favicon": "https://rclradio.fr/wp-content/uploads/2025/02/RCL-Radio-Logo-2.jpg",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:10:31Z"
-  },
-  {
     "id": "awb_731235cc6f2c2043c324",
     "name": "RCL-Jumbo",
     "country": "FR",
@@ -61119,33 +60879,6 @@
     "updatedAt": "2026-12-23T21:00:17Z"
   },
   {
-    "id": "awb_897ce6375d6c5642957f",
-    "name": "RGRadio",
-    "country": "FR",
-    "subdivision": null,
-    "languages": [
-      "fr"
-    ],
-    "categories": [
-      "electronic",
-      "pop",
-      "rock"
-    ],
-    "tags": [
-      "club",
-      "dance",
-      "electronic",
-      "french music",
-      "pop",
-      "rock"
-    ],
-    "homepage": "https://www.rgradio.fr/",
-    "favicon": "https://www.rgradio.fr/wp-content/themes/rgradio/assets/img/icon-256.png?v=1790937075",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-31T04:15:10Z"
-  },
-  {
     "id": "awb_ab8dfabf81516613b84f",
     "name": "RGZ-Radio",
     "country": "FR",
@@ -62092,20 +61825,6 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-25T09:45:12Z"
-  },
-  {
-    "id": "awb_5531562d6d24e61186a3",
-    "name": "RMN",
-    "country": "FR",
-    "subdivision": "Bretagne",
-    "languages": [],
-    "categories": [],
-    "tags": [],
-    "homepage": "https://www.rmn.bzh/",
-    "favicon": "https://static.mytuner.mobi/media/tvos_radios/zqwhqb3axdeh.png",
-    "type": null,
-    "sourceCount": 1,
-    "updatedAt": "2026-12-13T18:41:21Z"
   },
   {
     "id": "awb_679f02eb1ef2d3b65f69",
@@ -63440,6 +63159,50 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-02-01T10:39:49Z"
+  },
+  {
+    "id": "awb_8d79fc9cab425ab48eeb",
+    "name": "Seven Île-de-France",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top hits"
+    ],
+    "homepage": "https://sevenradio.fr/ile-de-france/",
+    "favicon": "https://sevenradio.fr/medias/2023/09/Ile-de-France.jpeg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-02T09:04:43Z"
+  },
+  {
+    "id": "awb_9d83e31935668347a4f3",
+    "name": "Seven Pays de la Loire",
+    "country": "FR",
+    "subdivision": null,
+    "languages": [
+      "fr"
+    ],
+    "categories": [
+      "pop"
+    ],
+    "tags": [
+      "hits",
+      "pop",
+      "top hits"
+    ],
+    "homepage": "https://sevenradio.fr/",
+    "favicon": "https://sevenradio.fr/medias/2026/02/Pays-de-la-Loire.jpeg",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-02T09:01:33Z"
   },
   {
     "id": "awb_11ca6f0df1563a25462a",
@@ -65741,6 +65504,26 @@
     "type": null,
     "sourceCount": 1,
     "updatedAt": "2026-12-26T02:14:18Z"
+  },
+  {
+    "id": "awb_47747ba2e5175fac10f6",
+    "name": "Techno Radio & House Music | FLUX RADIO",
+    "country": "FR",
+    "subdivision": "Var",
+    "languages": [],
+    "categories": [
+      "electronic"
+    ],
+    "tags": [
+      "eletronic",
+      "house music",
+      "techno"
+    ],
+    "homepage": "https://flux.radio/",
+    "favicon": "https://flux.radio/assets/img/logo/favicon.png",
+    "type": null,
+    "sourceCount": 1,
+    "updatedAt": "2027-01-01T11:00:31Z"
   },
   {
     "id": "awb_ffeba91c1a23fee5f722",
